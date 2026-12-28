@@ -1,0 +1,6 @@
+[PASS] opening comparison identities and posterior variance
+[PASS] Two exact first-pair counterexamples, each via two independent oracles
+[PASS] Exact premature reinsertion counterexample and valid tail deferral
+[PASS] 140 exact prefix comparisons, 320 four-vote swaps and 140 prepending tests
+[PASS] 8 exact algebraic identities
+[PASS] 5720 grid comparisons, 855 threshold and scale cases, 803 direct five-vote transfers, all six routes

@@ -40,4 +40,4 @@ $$
 $$
 Playing the maximizing strong list first always attains at least $B_4$, proving the claim.
 
-**Dependencies.** The positive gap invokes the analytical n=5 theorem. At a particular input the two maxima may instead be evaluated over all 120 permutations. The [exact rule](rule.py) and [checks](check.py) use this second approach.
+**Dependencies.** The positive gap invokes the [symbolic five-voter theorem](../../symbolic/README.md). At a particular input the two maxima may instead be evaluated over all 120 permutations. The [exact rule](rule.py) and [checks](check.py) use this second approach.

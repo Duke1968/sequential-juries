@@ -1,0 +1,49 @@
+[PASS] 12 revisions with both digests and named checks
+[PASS] 148 distinct checker names, source digests and output records
+[PASS] additional rational scans and superseded audit failure preserved
+[PASS] terminal checker, C++ probe, inputs and outputs
+[PASS] repair01 1 changed files, 8 reconciled runs
+[PASS] repair03 3 changed files, 3 reconciled runs
+[PASS] repair04 5 changed files, 3 reconciled runs
+[PASS] 12 amended files including two fixed-incumbent qualifications
+[PASS] 353 unchanged evidence rows, 3 completed, 116 auxiliary roles, 12 revisions
+[PASS] six_thirdx/run 10 products 323537586 visits, maximum depth 43
+[PASS] six_xd/run 12 products 59505915 visits, maximum depth 43
+[PASS] six_zc/run 12 products 158982108 visits, maximum depth 44
+[PASS] 199 distinct shell runs, 147 Python runs, five controls and five retained prior failures
+[PASS] 214 stages, 219 driver assignments and 127 auxiliary diagnostics
+[PASS] ledger largeRatio 47 drivers, 0 pending, 0 execution only
+[PASS] ledger copier 87 drivers, 0 pending, 0 execution only
+[PASS] ledger suffices 210 drivers, 0 pending, 0 execution only
+[PASS] ledger ties 211 drivers, 0 pending, 0 execution only
+[PASS] 65 earlier texts, 70 parts, 163 citation roles, five compatible blocks
+[PASS] 214 stages, 219 primary, 127 additional, 5 controls, 5 retries
+[PASS] scope largeRatio 48 stages 47 drivers 0 open
+[PASS] scope copier 86 stages 87 drivers 0 open
+[PASS] scope suffices 158 stages 210 drivers 0 open
+[PASS] scope ties 171 stages 211 drivers 0 open
+[PASS] scope sharpRegions 174 stages 211 drivers 0 open
+[PASS] separate earlier drivers 8 total pending 0
+[PASS] 351 routes, 351 bound comparisons, 0 open
+[PASS] 3456210 q=3, 5040 scores, ties=0, threshold nodes=16, gap floor/10^15=33756894600
+[PASS] 2456310 q=3, 5040 scores, ties=0, threshold nodes=16, gap floor/10^15=12285071198
+[PASS] 2356410 q=3, 5040 scores, ties=0, threshold nodes=10, gap floor/10^15=5862897570
+[PASS] 3456120 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=467677098
+[PASS] 3465210 q=3, 5040 scores, ties=0, threshold nodes=2, gap floor/10^15=643112246
+[PASS] 3564210 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=534694587
+[PASS] 4563210 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=1381540
+[PASS] 3465120 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=2780705
+[PASS] seam0 q=0, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=10631163265
+[PASS] seam1 q=2, 5040 scores, ties=0, threshold nodes=10, gap floor/10^15=55598512070
+[PASS] seam2 q=1, 5040 scores, ties=0, threshold nodes=2, gap floor/10^15=290504948486
+[PASS] seam3 q=2, 5040 scores, ties=0, threshold nodes=4, gap floor/10^15=447683236989
+[PASS] seam4 q=4, 5040 scores, ties=0, threshold nodes=36, gap floor/10^15=74498372
+[PASS] seam5 q=5, 5040 scores, ties=5, threshold nodes=26, gap floor/10^15=0
+[PASS] seam6 q=6, 5040 scores, ties=5, threshold nodes=16, gap floor/10^15=0
+[PASS] 75600 exact scores, 138 copying equalities
+[PASS] 8989 closed/open cells, 186480 order enclosures, 9 tied profiles, eight interior and four C=3/2 strict witnesses
+[PASS] 6 posterior identities, 377 cells (293 boundary), 844 tally checks, 210 interleavings, 2 shortlist ties
+[PASS] posterior ratio, curvature identities and exact scalar bounds
+[PASS] 800,000 posterior ratio probes
+[PASS] 504 exact comparisons including 153 equal stopped values before insertion
+[PASS] 5 exhaustive seven-voter tests of the weak-pair rule including all ties

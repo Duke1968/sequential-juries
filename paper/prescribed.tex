@@ -1,0 +1,343 @@
+\section{Prescribing the strongest voter's position}\label{sec:large}
+The strict inequality at $n=27$ separates early and late orders. For sufficiently large juries we can prescribe a single position for the strongest voter in every optimum. The number of attainable positions grows linearly with $k$.
+
+\begin{theorem}[Prescribed position]\label{lg:large}
+For every $k\ge1000$ and every integer $1\le \ell\le 3\lfloor k/1000\rfloor$,
+there are strictly increasing rational abilities $0<a_1<\cdots<a_n<1$ such that
+\[
+ \boxed{\quad \operatorname{pos}_\pi(a_n)=k+\ell\qquad\text{for every optimal fixed order }\pi.\quad}
+\]
+The conclusion holds on an open set of profiles.
+In particular $\ell=3$ excludes all three positions $k,k+1,k+2$.
+\end{theorem}
+
+Here $\ell=1$ gives the quota itself and $\ell=2$ forces the strongest voter past it. At $\ell=3\lfloor k/1000\rfloor$ the distance beyond the quota is $3\lfloor k/1000\rfloor-1$.
+
+\subsection{The profile and comparison order}
+Let
+\[
+ s=\lfloor k/1000\rfloor,\quad R=20s,\quad H=Q+\ell-R,\quad f=k-1-\ell,
+ \qquad\varepsilon=2^{-10R},\qquad \eta=2^{-n^2}.
+\]
+Multiply the following entries by $\eta$ to obtain the actual abilities.
+\[
+\begin{array}{lcl}
+\toprule
+\text{Group}&\text{Count}&\text{Ability divided by }\eta\\
+\midrule
+\text{Fillers}& f & i\eta^2,\quad 1\le i\le f\\
+\text{Opening voters}& R & q_i=\varepsilon\,4^{i-R},\quad 1\le i\le R\\
+\text{Intermediate voter}&1&Z=1/4\\
+\text{Ordinary high voters}& H-1 & 1+i\eta^2,\quad 1\le i<H\\
+\text{Strongest voter}&1& 1+\eta\\
+\bottomrule
+\end{array}
+\]
+Let $\sigma$ start with the $R$ opening voters in increasing order, then the $H$
+high voters with the strongest \emph{penultimate within this block} and the
+others increasing, then $Z$, then all fillers in increasing order. Its
+strongest voter is at $p=R+H-1=k+\ell$. We prove
+\begin{equation}\label{win:gap}
+ \rho(\sigma)-\rho(\pi)>2^{-10}\eta^2
+ \quad\text{whenever }\operatorname{pos}_\pi(a_n)\ne p.
+\end{equation}
+Thus no optimization over the other ranks within the target position is needed.
+
+\paragraph{Mechanism.}
+The opening votes usually split enough to let the entire high block act.
+A small ability increase is then worth most one vote before that block ends.
+A separate comparison excludes interspersed fillers that could change the
+absolute position.
+
+\paragraph{The case $n=2001$.}
+Choose $k=1000$ and $\ell=3$. In one-based ranks the comparison order is
+\[
+ \bigl(997,\ldots,1016,\quad 1018,\ldots,1999,\quad
+ 2001,\quad 2000,\quad 1017,\quad 1,\ldots,996\bigr).
+\]
+There are $20+982=1002$ voters before rank $2001$. By \eqref{win:gap}, every
+order putting that voter in position $1000$, $1001$ or $1002$ loses strictly.
+
+The generator \path{peak_window/profile.py} reproduces the exact profile in \path{peak_window/profile-2001.csv}. Its entries are encoded symbolically to avoid underflow. We prove the gap by first optimizing over types and then comparing positions within the high block.
+
+\subsection{Separating the voter types}
+The following argument refines the late-position example in \path{peak_bound/README.md}.
+First delete the fillers, put all $H$ high abilities equal to one and retain the
+quota $Q$. Start at signed value $v=0$. At ability $h>|v|$, ballot $e=\pm1$
+has probability $(h+ev)/(2h)$ and changes $v$ to $(v+eh)/2$.
+Otherwise copy the current sign and leave $v$ unchanged. The score is the
+expected magnitude $x=|v|$ at quota or exhaustion. The unstopped score
+observes the entire list. Since $v$ is a martingale this gives an upper bound.
+The final two sections transfer the comparison to actual abilities.
+
+Write $K_h$ for one step on functions of magnitude. Its expected gains in
+magnitude and square are $(h-x)_+^2/(2h)$ and $(h^2-x^2)_+/4$.
+Set $D(x)=1-x^2$ and $\lambda=3/4$. Then
+\[
+ K_1 D=\lambda D,\qquad K_1 x^4=(1+10x^2+5x^4)/16.
+\]
+Let $F_r(x)$ denote the unstopped value of $r$ units followed by $Z$. For $r\ge2$,
+\begin{align}
+ F_r(x)&=1-B_r(1-x^2)+C_r(1-x^4),\label{win:poly}\\
+ C_r&=(5/16)^{r-2}/64,\qquad
+ B_r=(165/448)\lambda^{r-2}+(10/7)C_r.\notag
+\end{align}
+For $r=2$ only confirmation followed by dissent can give a gain at $Z$.
+Its probability is $(1-x^2)/8$, its output $(1-x)/4$ and the gain $x^2/8$.
+Adding this to $1-\lambda D/2$ proves the base case. Apply $K_1$ for induction.
+
+\begin{lemma}\label{win:place}
+Write $w=(q_1,\ldots,q_R,1^H,Z)$, with $1^H$ denoting $H$ unit ballots.
+Its stopped score exceeds the unstopped score of every different type order by
+more than $G=\lambda^H2^{-25R}$.
+\end{lemma}
+
+\begin{proof}
+\textit{Plan.} The $Z$ voter has a strict advantage at the very end of the
+unit block. The $q_i$ voters have almost no effect after a unit vote, but
+each gives a definite information gain in the increasing opening. Both
+comparisons can be made without stopping. Only the proposed order requires
+a correction for an early majority.
+
+\medskip\noindent
+\textit{Position of $Z$.}
+Suppose $Z$ precedes the last unit. Each nonunit voter $h$ leaves expected
+deficit at least $(1-h^2/4)D(x)$ by the square gain formula. At the last
+unit the expected magnitude is $1-D(x)/2$ given input $x$.
+The expected deficit immediately afterwards is at most $\lambda^H$,
+so the probability of magnitude at most $\varepsilon$ is at most $2\lambda^H$.
+Only then can later small voters help, by at most $\varepsilon$ in total.
+Thus this order's unstopped score is at most
+\[
+ 1-\tfrac12\lambda^{H-1}(1-1/64)(1-R\varepsilon^2/4)+2\varepsilon\lambda^H .
+\]
+The unstopped score of $w$ is at least $F_H(0)$ since $B_H>2C_H$.
+Subtracting the displayed bound from $F_H(0)$ and dividing by $\lambda^H$
+gives at least
+\[
+ \frac{1-8(5/12)^{H-2}}{672}-R\varepsilon^2-2\varepsilon>2^{-10}.
+\]
+Here and below $R=20s$ and $980s\le H\le2000s$.
+
+\noindent\textit{Small voters after a unit.}
+Suppose $Z$ follows all units. Before $Z$, after $j$ units, weight each
+history by its probability times $D(x)/\lambda^j$. A small vote cannot increase
+total weight. At a unit the new magnitudes $(1\pm x)/2$ receive fractions
+$(3\pm x)/6$ of the incoming weight by substitution. Each is at most $2/3$.
+
+Put $L=10R$, so $\varepsilon=2^{-L}$. For $j\ge L-1$, the last $L-1$ unit branches
+give dyadic image intervals of length $2\varepsilon$, one per branch string,
+partitioning $[0,1]$ apart from endpoints. This follows by composing the maps
+$x\mapsto(1\pm x)/2$ without the small voters. Interspersed small voters move
+the output by at most $\sum q_i<4\varepsilon/3$, since the unit maps contract.
+At most six such enlarged intervals meet either prescribed target
+$[0,\varepsilon]$ or $[Z-2\varepsilon,Z+2\varepsilon]$. Each string has weight at most
+$(2/3)^{L-1}$, also when small votes intervene. On the targets $D\ge1/2$,
+so either event has ordinary probability at most
+$18(2/3)^L\lambda^j$. For $1\le j\le L-2$ the first event is impossible,
+since without small voters the magnitude from zero is at least $2^{-j}$.
+
+Delete all small voters after $Z$. They help only if $Z$ leaves magnitude
+at most $\varepsilon$. This requires the second target and a dissent of probability
+at most $\varepsilon/Z$. The gain is at most $\varepsilon$ on this event.
+Next delete small voters after the first unit in reverse order. If $r$ units
+remain, the continuation is $F_r$. A deleted vote matters only on the first
+target and leaves magnitude at most $\varepsilon$ there. The oscillation of $F_r$
+on that interval is at most $2\lambda^r\varepsilon^2$ by \eqref{win:poly} for $r\ge2$,
+by $F_1(x)=(1+x^2)/2$ there, and by $F_0(x)=(Z^2+x^2)/(2Z)$ there.
+Since $j+r=H$, the cost of all deletions is bounded by
+\[
+ 72(R+1)(2/3)^{10R}\lambda^H\varepsilon^2<G/4.
+\]
+Indeed $32(2/3)^{10}<3/5$ and $72(R+1)(3/5)^R$ decreases for $R\ge20$
+from a value below $0.056$.
+
+\medskip\noindent\textit{The opening.}
+Before the first unit, exactly the successive records of ability are active.
+A record $h$ leaves magnitude between $3h/8$ and $h$, and all smaller
+abilities are at most $h/4$. Nonrecords copy. Any incomplete record list
+loses at least $(15/64)\lambda^{R-1}q_1^2>5\cdot2^{-5R}\varepsilon^2$ in expected
+square against the full increasing opening. Indeed insert missing records
+in sorted order. The input to each is at most a quarter of its ability, and
+each later record multiplies the gain by $\lambda$.
+The fourth moments differ by at most $\varepsilon^4$. Since
+$B_H>\lambda^H/2$ and $C_H<\lambda^H$, \eqref{win:poly} gives an advantage
+greater than $2G$ before the deletion costs. Only $w$ has all records and
+$Z$ last.
+
+\medskip\noindent\textit{Stopping.}
+Condition on the opening. A stop before $Z$ uses $b\ge H-\ell$ units, with at
+most $\ell$ opposing the winner. For each length and winning sign the number
+of opposing unit ballots is fixed. The number of stopped strings is at most
+$2(\ell+1)\binom H{3s}$. On a unit branch of probability $y$ the new magnitude
+is $y$ and $y(1-y)=(1-x^2)/4\le(1-x)/2$. Thus a string's probability times
+the possible remaining gain is at most $2^{-b}$. Using
+$\binom H{3s}\le(3H/(3s))^{3s}<2^{33s}$, the loss is at most
+$2^{-H+39s}<G/4$, since $2^{539s}(2/3)^{980s}<1/4$.
+The comparisons prove the lemma.
+\end{proof}
+
+\subsection{Which unit gains most from extra ability?}
+Let $g_i$ be the derivative of the stopped score of $w$ when the ability of
+its unit voter at position $i$ is raised from one. All unit ballots are active
+on every reached history. The final payoff $F_0$ is continuously differentiable
+even at copying, so these derivatives exist.
+
+\begin{lemma}\label{win:marg}
+For $p=R+H-1=k+\ell$, one has $g_p-g_i>1/128$ for every other unit position.
+\end{lemma}
+
+\begin{proof}
+Call an opening favorable if both signs have at least $\ell$ votes.
+Each specified sign has conditional probability at least $3/8$ at each opening
+ballot. By coupling with independent uniforms, the probability of an unfavorable
+opening is at most $2\mathbb{P}\{\operatorname{Bin}(20s,3/8)<3s\}<1/64$.
+For $s=1$ the bound is $2\sum_{j=0}^2\binom{20}j3^j5^{20-j}/8^{20}$.
+For $s\ge2$ use Markov's inequality on $3^{-X}$ for this binomial $X$,
+giving $(2/3)[27(3/4)^{20}]^s<1/64$.
+
+On a favorable opening the first possible stop is at the last unit,
+since $R+H=Q+\ell$. A stop there requires unanimous unit votes for the
+winner, so $Z$ copies, also under a sufficiently small perturbation.
+We may differentiate the unstopped score on these openings.
+
+At magnitude $x$ let $L_r(x)=\partial_h(K_h F_r)(x)|_{h=1}$ when $r$
+further units remain. For $r\ge2$, using
+$K_h x^2=(h^2+3x^2)/4$ and $K_h x^4=(h^4+10h^2x^2+5x^4)/16$ gives
+\[
+ L_r(x)=B_r/2-C_r(1+5x^2)/4.
+\]
+For $r\ge3$ this is at most $75/512$ since $B_2=25/64$ and
+$B_{r+1}\le3B_r/4$. For $r=2$ it is $(49-5x^2)/256$.
+The mean of $1-x^2$ after the preceding $H-3$ units is at most
+$\lambda^{H-3}$, so the conditional mean of $L_2$ is below $0.173$.
+
+For the penultimate unit, use
+\[
+ F_1(x)=(1+x^2)/2+(1-x)(2x-1)_+^2/16.
+\]
+Substitution at the two children gives
+\[
+ \boxed{\displaystyle
+ L_1(x)=\frac7{32}+\frac{(1-x)(2+4x+3x^2-x^3)}{64}\ge\frac7{32}.}
+\]
+For the last unit $F_0(x)=x+(Z-x)_+^2/(2Z)$.
+Only the dissenting child can benefit from $Z$. Its bonus is at most $Z/2$
+and decreases as $h$ increases, while the dissent probability has derivative
+$x/2$ at one. Thus $L_0(x)\le(1-x^2)/2+Z/4$ with conditional mean at most
+$\lambda^{H-1}/2+1/16<0.173$. The favorable margin exceeds $1/25$.
+
+On any opening, continuations from a unit ballot lie in $[0,1]$ and are
+$1$-Lipschitz in the signed input. Induct from the stopping payoff and $F_0$.
+The probability derivative contributes at most $1/2$ and the two child
+arguments have slopes $1/2$. The same bounds hold for the local ability
+derivative because the probability derivative is $-v/2$ and child slopes
+are $\pm1/2$. An unreached voter contributes zero. Averaging, the difference
+exceeds $(63/64)/25-2/64=13/1600>1/128$.
+\end{proof}
+
+\subsection{A unique strongest voter and the actual signal law}\label{win:scale}
+Raise one unit ability to $1+\eta$ in the auxiliary model, still without fillers.
+Call this the reduced model. We quantify both perturbations below to give the
+explicit rational profile in Theorem~\ref{lg:large}.
+
+\paragraph{Pathwise bounds.}
+For a prescribed ballot $e$, extend the auxiliary signed update to
+\[
+ U_e(v,h)=v+\tfrac12\big(eh-\max(-h,\min(v,h))\big).
+\]
+This gives the correct update on every realized branch and is separately
+$1$-Lipschitz in $v,h$. The positive probability is $(1+v/h)/2$ clipped to
+$[0,1]$. For nonfillers $h\ge q_1>2^{-n}$, so it is separately $2^n$-Lipschitz.
+Changing one unit by at most $\eta$ changes the signed value by at most
+$\eta$ on matched paths. Couple signs by common uniforms until a discrepancy.
+Its probability is at most $2n2^n\eta$ by a union bound. The stopped score
+of any type word changes by less than $2^{2n}\eta$, since magnitudes are
+bounded by two. Thus for types other than $w$, Lemma~\ref{win:place} leaves a
+strict gap of at least $G-2^{2n+1}\eta>2^{-n-1}$, using $H+25R<n$.
+
+\paragraph{Preserving the derivative comparison.}
+In the word $w$ all unit ballots stay active while the chosen unit is raised
+by $u\in[0,\eta]$. Before perturbation the distance from magnitude one after
+$i$ votes is at least $2^{-i}$, since a vote reduces this distance by at most
+a factor two. On each path the signed values are affine in $u$ through the
+unit block, with slopes bounded by one. The unit probability factors have
+first and second derivatives bounded by two. The stopping payoff at a decisive
+unit is affine, and the expected terminal payoff at $Z$ is $F_0$, with first
+derivative bounded by one and Lipschitz constant four for this derivative.
+By the product rule each path's probability times payoff has second derivative
+bounded by $32n^2$ on each smooth piece. The first derivative is continuous
+across the switches of $F_0$. There are at most $2^n$ paths, so the error
+in the first-order approximation for each choice is at most $2^{2n}\eta^2$.
+Lemma~\ref{win:marg} now gives the reduced comparison order an advantage of more
+than $\eta/256$ over each reduced order with the strongest at a different slot.
+
+\paragraph{Restoring the physical abilities.}
+Write the public posterior mean as $\eta v$, with actual ability $\eta h$.
+For $|v|<h$, integration of the signal density and Bayes' rule give
+\[
+ D_e=2+\eta^2v(eh-v),\qquad
+ \mathbb{P}(e)=\frac{(h+ev)D_e}{4h},\qquad
+ v_e=\frac{v+eh}{D_e}.
+\]
+Otherwise the voter copies. The posterior sign agrees with each realized
+ballot, and $|v|<2$ throughout. Indeed the distance of an active output
+magnitude from $h$ is $(h-ev)(1+\eta^2evh)/D_e>0$.
+The normalized accuracy $(2\rho-1)/\eta$ equals the expected magnitude
+at the decisive ballot. At $|v|,h\le2$ the probability and output errors
+relative to the auxiliary formulas at the same inputs are at most
+$32\eta^2$ each.
+
+\subsection{Why fillers cannot shift the strongest voter}
+In an actual order, ignore fillers only in the tally. Retain all their actual
+posterior updates and continue until either side has $Q$ nonfiller votes or
+the list ends. This can only delay stopping. Since $v$ is a martingale,
+the expected magnitude at this relaxed stop bounds the actual score above.
+
+Compare this relaxed score to the reduced score after deleting fillers.
+On matched nonfiller signs the signed values differ by at most $8n^2\eta^2$.
+Indeed each nonfiller has ability error at most $n\eta^2$ in normalized units,
+each update has scale error at most $32\eta^2$, and a filler changes the
+signed value by at most $2n\eta^2$. The pathwise Lipschitz bound of Section~\ref{win:scale}
+adds these errors. Coupling nonfiller ballots by common uniforms, the chance
+of a discrepancy is at most $n(32+2^n(8n^2+n))\eta^2$.
+Thus the score error is below $2^{2n}\eta^2$. For $\sigma$, all fillers
+are last, so actual and relaxed scores differ by at most $2n^2\eta^2$ as well.
+The reduced comparisons therefore settle \eqref{win:gap} whenever the nonfiller
+types differ from $w$ or the reduced strongest position differs from $p$.
+Indeed the normalized margin exceeds $\eta/256-3\cdot2^{2n}\eta^2>\eta/512$.
+
+\paragraph{An inserted filler.}
+In the remaining case, suppose a filler precedes the strongest voter.
+Prescribe exactly $\ell-1$ negative opening votes, leaving the opening
+voter immediately before the first filler positive if that predecessor
+is in the opening. There are $R=20s$ opening positions and $\ell\le3s$.
+Take all other opening votes and all units before the strongest positive.
+Require the first filler to be positive. Leave other fillers unrestricted.
+Use the extended ballot process even after a verdict.
+
+This event has probability at least $4^{-n}$. Before each opening voter the
+magnitude is at most a quarter of its ability in normalized units, also with
+intervening fillers. Either sign thus has probability at least $1/4$,
+and its output magnitude exceeds a quarter of that ability. The first unit
+receives magnitude at most $\varepsilon$ and every prescribed positive unit ballot
+has probability at least $1/4$. A first filler at the start is fair. Otherwise
+it follows a positive ballot and supports that side with probability at least
+$1/2$.
+
+The $p-1=k+\ell-1$ preceding nonfillers cast exactly $k$ positive votes.
+The actual verdict is decided before the strongest voter, while the relaxed
+tally still calls that voter. The incoming magnitude is at most
+$1-2^{-n}+8n^2\eta^2$ by the pathwise comparison. The strongest voter's
+conditional gain in expected magnitude is therefore
+\[
+ \frac{(1+\eta-|v|)^2}{2(1+\eta)}>2^{-2n-4}.
+\]
+Summing the nonnegative conditional increments between the two stopping
+times gives a loss greater than $2^{-4n-4}$ from this event alone.
+This exceeds the transfer errors plus $\eta/512$.
+\par\noindent Multiplying by $\eta/2$ proves \eqref{win:gap}. The finite collection of strict
+comparisons persists on a neighborhood by continuity of the ballot recursion,
+including at clipping where the disappearing branch has zero mass.\hfill$\square$
+
+The checks in \path{peak_window/check.py} verify the moment identities and constants used in the construction.

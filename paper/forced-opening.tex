@@ -1,0 +1,348 @@
+\section{Forcing the strongest voter to act before the quota}\label{sec:forced-opening}
+Can an optimum always put the strongest voter exactly at the quota? The following construction forces the strongest voter to act earlier. It also rules out a universally increasing opening pair.
+
+\begin{theorem}[Forced early block]\label{op:main}
+For every $n=2k+1\ge21$ there are strictly increasing rational abilities such that
+\[
+ \boxed{\quad\text{every optimal order starts with }a_{k+1},\,a_k.\quad}
+\]
+In fact the next $k-2$ positions contain the $k-2$ strongest voters.
+Thus every optimum places the strongest voter in positions $3,\ldots,k$.
+These conclusions hold throughout an open set of profiles.
+\end{theorem}
+
+Put $m=k-2\ge8$, so $n=2m+5$ and the quota is $Q=m+3$. Define
+\[
+ d=2^{-m},\qquad t=d^6,\qquad c=5/16,\qquad \eta=d^{16},\qquad
+ a_i=\eta(b_i+i\eta)\quad(1\le i\le n).
+\]
+The ordered list of $b_i$ has five types. The small additions $i\eta$ distinguish
+all voters, including those of type $\mathsf F$.
+\[
+\begin{array}{ccll}
+\toprule
+\text{Type}&\text{Count}&\text{Ranks (one-based)}&b_i\\
+\midrule
+\mathsf F&m+1&1,\ldots,k-1&0\\
+\mathsf X&1&k&7t/8\\
+\mathsf Y&1&k+1&t\\
+\mathsf B&2&k+2,k+3&w=(3-ct)d\\
+\mathsf H&m&k+4,\ldots,n&1\\
+\bottomrule
+\end{array}
+\]
+Let $\pi_*$ have type order $\mathsf{YXH}^{m}\mathsf{BBF}^{m+1}$,
+where exponents repeat only the immediately preceding letter.
+Use increasing ranks within each type. We prove
+\begin{equation}\label{op:claim}
+ \rho(\pi_*)-\rho(\pi)>\tfrac14 d^{26}
+ \quad\text{for every order $\pi$ without prefix $\mathsf{YXH}^{m}$.}
+\end{equation}
+No claim that $\pi_*$ itself is optimal is needed. At $n=21$ this prefix
+places ranks $11,10$ first, then ranks $14$ through $21$ in some order.
+
+\paragraph{Why a decrease can help.}
+A later voter switches from learning to copying at a threshold of the public
+posterior. Two equal voters in the auxiliary problem give a change of slope at that threshold.
+The larger opening voter going first makes agreement more likely. The
+construction places the threshold so this advantage outweighs the smaller
+posterior magnitude after agreement. The last step accounts for majority
+stopping, including any weak voter inserted ahead of the opening pair.
+
+\subsection{An auxiliary problem without stopping}
+First use a signed variable $v$, initially zero. For an ability $h>0$ with
+$|v|<h$ the ballot $e=\pm1$ has probability and new value
+\begin{equation}\label{op:aux}
+ p_e=\frac{h+ev}{2h},\qquad v_e=\frac{v+eh}{2}.
+\end{equation}
+Otherwise the voter copies the current sign, leaving $v$ unchanged.
+Ability zero always leaves $v$ unchanged. Write $\mathcal{U}$ for the expectation of
+the final $|v|$, with all ballots observed. Section~\ref{op:scale} transfers the calculation
+to the original model. At magnitude $u$ the gains in expected magnitude and
+expected square from one voter $h>0$ are
+\[
+ \frac{(h-u)_+^2}{2h},\qquad \frac{(h^2-u^2)_+}{4}.
+\]
+
+\paragraph{Stability.}
+If a continuation value is $1$-Lipschitz in magnitude, so is its expectation
+after one vote, separately in the initial magnitude and in ability.
+On $0\le u<h$ the two magnitudes $(h\pm u)/2$ have slopes of absolute value
+$1/2$ in either variable. The probability derivatives have magnitude at most
+$1/(2h)$, multiplying a difference of values at most $h$. The bound extends by
+continuity to the copying region, including $(0,0)$. Thus changing a list by
+total absolute amount $b$ changes $\mathcal{U}$ by at most $b$. In particular an inserted
+voter of ability $b$ changes the value by at most $b$.
+
+\paragraph{A run of unit voters.}
+Put $\lambda=3/4$. At a unit vote the expected deficit $1-v^2$ is multiplied
+by $\lambda$. The last unit vote has expected magnitude $(1+v^2)/2$ given its
+input. Hence $m$ unit voters starting at signed value $s$, $|s|<1$, yield
+\begin{equation}\label{op:unit}
+ U_m(s)=1-\tfrac12\lambda^{m-1}(1-s^2).
+\end{equation}
+Each sign string gives a distinct odd integer
+$q=\sum_{i=1}^m 2^{i-1}e_i$, with output $d(q+s)$. Write $p_q(s)$ for its
+probability. The factors are affine in $s$ with slopes of magnitude $2^{-i}$.
+The product rule gives $|p_q'|,|p_q''|\le1$ since $\sum_i2^{-i}<1$.
+
+\subsection{The two intermediate voters must come last}
+Temporarily give both $\mathsf B$ voters ability $w_0=3d$ and omit
+$\mathsf X,\mathsf Y,\mathsf F$. Put $P=\prod_{i=2}^{m-1}(1-2^{-i})>1/2$.
+\begin{lemma}\label{op:base}
+The word $\mathsf H^m\mathsf{BB}$ beats every other type order in $\mathcal{U}$
+by more than $2^{-11}d^2$.
+\end{lemma}
+\begin{proof}
+The two terminal voters can help only at magnitude $d$.
+This requires unanimity through $m-1$ unit votes, followed by dissent,
+with total probability $Pd$. At input $d$, one $\mathsf B$ adds $2d/3$
+and the pair adds $d$. Indeed the gain from two voters of common ability
+$w$ at any magnitude $u$ is
+\begin{equation}\label{op:bonus}
+ G_w(u)=\frac{(w-u)_+}{4}+\frac{3(w-u)_+^2}{8w}.
+\end{equation}
+For $u<w$ the first gives expected square $(w^2+3u^2)/4$ and the second
+then gives expected magnitude $5w/8+3u^2/(8w)$. Thus the target score
+is $U_m(0)+Pd^2$.
+
+\noindent
+We bound the gain through the last unit vote from each $\mathsf B$ placed
+before it by $\theta d^2$, where $\theta=(9/8)\lambda^7$.
+A voter before the first unit adds at most $9d^2/4$ to the starting second
+moment, so \eqref{op:unit} proves the bound for each such voter. If a $\mathsf B$
+remains between units, the input to the unit block has magnitude at most
+$s_0=3d/2$. After $1\le j\le m-2$ units the magnitude is at least
+$2^{-j}(1-s_0)>3d$, so all intervening $\mathsf B$ votes copy.
+After $m-1$ units the probability of magnitude below $3d$ is at most $3d$.
+Indeed only one child can be that small and its probability equals its magnitude.
+On these histories each intervening $\mathsf B$ adds at most $9d^2/4$ to the
+second moment, worth at most $27d^3/8<\theta d^2$ in expectation after the
+last unit. On all other histories both copy if present.
+
+With neither $\mathsf B$ terminal this gives an excess over $U_m(0)$ of at most
+$2\theta d^2$. With exactly one terminal, we must add its gain.
+If the other was placed between units, it can change the posterior only
+just before the last unit and at magnitude below $3d$. On those histories
+the last unit leaves magnitude at least $(1-3d)/2>3d$ with or without the
+intervention, so the terminal gain stays $2Pd^2/3$ in expectation.
+
+If the other voter opened, the unit block starts at magnitude $s=s_0$.
+Only $q=\pm1,\pm3$ can contribute to the terminal gain. The probability of
+unanimity through $m-1$ units is at most $P+s$, by coupling with the zero
+start until the first mismatch, of total probability at most
+$\sum_{i<m}s\,2^{-i}$. Conditional on that unanimity, the last dissent has
+probability at most $(1+s)d$. Each $|q|=3$ string has probability at most
+$(3+s)d$ from its last ballot. By the one-voter gain formula the expected
+terminal gain divided by $d^2$ is at most
+\[
+ \frac{(1+s)(P+s)(2+s)^2+2(3+s)s^2}{6}
+ \le \frac{2P}{3}+\frac1{64}.
+\]
+After subtracting $2P/3$, substitute $P=1$ and $s=1/160$ for an upper bound.
+The claim follows since $P>1/2$ and $1/6-\theta-1/64=343/393216>2^{-11}$.
+\end{proof}
+
+\subsection{Why the two small voters must open in reverse order}
+Restore $w=(3-ct)d$ and the voters $\mathsf X,\mathsf Y$ of abilities $7t/8,t$.
+Ignore zero voters. Let $F(z)$ denote $\mathcal{U}$ of $\mathsf H^m\mathsf{BB}$ starting
+at $0\le z\le t$.
+\begin{lemma}\label{op:kink}
+For $C=dp_{-3}(0)/4>d^2/64$,
+\[
+ \big|F(z)-F(0)-C(z-ct)_+\big|\le t^2.
+\]
+\end{lemma}
+\begin{proof}
+Add to \eqref{op:unit} the expectation of \eqref{op:bonus}. The two $q=\pm1$ terms
+form an even smooth function. For each, the gain and its first two derivatives
+in $z$ have absolute values at most $3d,d,d$, respectively, by $w>2d$.
+The product with $p_q$ has second derivative bounded by $6d$. The sum of the
+two terms thus changes from zero input by at most $6dt^2$.
+
+\noindent
+The only other possible contribution comes from $q=-3$.
+Here $(w-d|q+z|)_+=d(z-ct)_+$. In the linear term of \eqref{op:bonus},
+replacing $p_{-3}(z)$ by $p_{-3}(0)$ costs at most $dt^2/4$.
+The quadratic term contributes at most $3d^2t^2/(8w)<dt^2/4$.
+Together with the change at most $t^2/2$ in \eqref{op:unit} this proves the error bound.
+For $q=-3$ the first and last ballots are negative and all intermediate
+ballots are positive. Consequently
+\[
+ p_{-3}(0)=\frac18\,\prod_{i=3}^{m-1}(1-3\cdot2^{-i})\,3d
+ \ \ge\ \frac{3d}{32}>\frac{d}{16},
+\]
+using $\prod(1-u_i)\ge1-\sum u_i$ for $0\le u_i\le1$.
+\end{proof}
+
+\begin{lemma}\label{op:order}
+In the auxiliary problem $\mathsf{YX}\mathsf H^m\mathsf{BB}$ beats every
+other order of these types by more than $d^{10}$.
+\end{lemma}
+\begin{proof}
+Removing $\mathsf X,\mathsf Y$ and restoring $w_0$ changes any score by at most
+$2t+2ctd<3t$ by stability. Thus Lemma~\ref{op:base} settles all words in which
+the remaining order differs from $\mathsf H^m\mathsf{BB}$, since
+$2^{-11}d^2-6t>d^{10}$.
+
+In the remaining words a small voter after the first $\mathsf H$ but before the
+first $\mathsf B$ copies, since all magnitudes after $j\ge1$ units are at least
+$(1-t)2^{-j}>t$. Small voters after a $\mathsf B$ can be deleted at total cost
+at most $2t^2/w$. Indeed a block of such voters can matter only at incoming
+magnitude below $t$. Immediately after a $\mathsf B$ this event has probability
+at most $t/w$, since at most one output is that small and its probability is
+its magnitude divided by $w$. Conditional on the event use stability, charging
+at most $t$ per deleted voter. This argument also applies to a block after the
+second $\mathsf B$.
+
+Let $Z$ be the magnitude after the small voters placed before the first unit.
+The following values follow directly from \eqref{op:aux}.
+\[
+\begin{array}{lccccc}
+\toprule
+\text{Opening}&\varnothing&\mathsf X&\mathsf Y&\mathsf{XY}&\mathsf{YX}\\
+\midrule
+ \mathbb{E}[(Z/t-c)_+]&0&1/8&3/16&299/1024&33/112\\
+\bottomrule
+\end{array}
+\]
+In $\mathsf{YX}$ agreement has probability $11/14$ and yields $Z/t=11/16$.
+In $\mathsf{XY}$ the corresponding values are $23/32$ and $23/32$.
+Disagreement gives $3/16$ and $9/32$ respectively, both below $c$.
+The winning margin in the table is
+\[
+ \frac{33}{112}-\frac{299}{1024}=\frac{19}{7168}>\frac1{512}.
+\]
+Lemma~\ref{op:kink} now gives an advantage at least
+\[
+ \frac{d^2t}{64\cdot512}-2t^2-\frac{2t^2}{w}
+ \ \ge\ 2^{-15}d^8-2d^{11}>d^{10},
+\]
+where $d\le1/256$ and $t=d^6$.
+\end{proof}
+
+\subsection{Distinct positive abilities and majority stopping}\label{op:scale}
+Write the actual public posterior mean as $\eta v$ and ability as $\eta h$,
+where $h=b_i+i\eta<2$. At $|v|<h$, integrating the signal density above or
+below the cutoff $-v/h$ and using Bayes' rule gives
+\[
+ D_e=2+\eta^2v(eh-v),\qquad
+ p_e^{\rm act}=\frac{(h+ev)D_e}{4h},\qquad
+ v_e^{\rm act}=\frac{v+eh}{D_e}.
+\]
+At $|v|\ge h$ the voter copies. A realized vote agrees with the new posterior
+sign and $|v|<2$ throughout. Indeed, with $r=ev$, the difference between
+$h$ and the active output magnitude is $(h-r)(1+\eta^2 hr)/D_e>0$.
+The posterior is a martingale and the decisive vote gives the verdict.
+Hence the normalized score $(2\rho-1)/\eta$ is the expected magnitude at
+the first majority. Continuing past that time can only increase this score.
+
+\paragraph{Uniform comparison without stopping.}
+For every list, including a prefix, the expected final magnitude in the actual
+unstopped process differs from $\mathcal{U}$ by less than $d^{14}$.
+At fixed $v,h$, $|D_e-2|\le8\eta^2$, so the probability error relative to
+\eqref{op:aux} is at most $4\eta^2$ and the output error at most $16\eta^2$.
+An auxiliary continuation is $1$-Lipschitz on magnitudes in $[0,2]$.
+Replacing one actual ballot by its auxiliary counterpart therefore costs
+at most $24\eta^2+n\eta$, including the change in ability from $h$ to $b_i$.
+Replace ballots from last to first. The sum is at most
+$n(24\eta^2+n\eta)<d^{14}$ since $n+24<1/d$.
+
+Along a specified realized string we also have magnitude and signed errors
+below $d^{14}$. To include copying, extend the auxiliary signed update to
+\[
+ v+\bigl(eh-\max(-h,\min(v,h))\bigr)/2 .
+\]
+It is $1$-Lipschitz separately in $v,h$, agrees with \eqref{op:aux} for active
+votes, and agrees with every realized copy. The same error sum thus applies,
+with the extended update for zero-mass branches. A type $\mathsf F$ leaves
+the auxiliary value unchanged for either sign.
+
+\paragraph{The candidate and the other type orders.}
+For $\pi_*$ the first $m+4$ ballots end one position after quota. A stop
+before the second $\mathsf B$ requires unanimity through the first $\mathsf B$.
+On such a path the last unit leaves auxiliary magnitude at least $1-2d$.
+Both $\mathsf B$ voters therefore copy also in the actual process.
+The expected magnitude through the second $\mathsf B$ is a lower bound on the
+stopped score. On histories still live at that point, further observations
+can only help in expectation.
+Consequently $\pi_*$ has normalized score at least
+$\mathcal{U}(\mathsf{YX}\mathsf H^m\mathsf{BB})-d^{14}$.
+
+For any competing order, delete every $\mathsf F$ to obtain its positive
+auxiliary types. Its actual stopped score is bounded above by the
+unstopped score, hence by the auxiliary value of those types plus $d^{14}$.
+If these types differ in order from $\mathsf{YX}\mathsf H^m\mathsf{BB}$,
+Lemma~\ref{op:order} gives a normalized gap greater than
+$d^{10}-2d^{14}>d^{10}/2$.
+
+\paragraph{The explicit $21$-voter instance.}
+Here $m=8$ and all abilities have a common denominator,
+\[
+ a_i=\frac{2^{128}b_i+i}{2^{256}},\qquad
+ (b_1,\dots,b_{21})=
+ \bigl(\underbrace{0,\ldots,0}_{9},\,7\cdot2^{-51},\,2^{-48},\,
+ \underbrace{w,w}_{2},\,\underbrace{1,\ldots,1}_{8}\bigr),
+ \qquad w=\frac{3}{256}-\frac5{2^{60}} .
+\]
+In one-based ranks the comparison order is
+\[
+ (11,10,14,15,16,17,18,19,20,21,12,13,1,2,3,4,5,6,7,8,9).
+\]
+The lower bound in \eqref{op:claim} is $2^{-210}$ in accuracy.
+
+\subsection{An early filler necessarily loses information}
+It remains to treat orders with positive types $\mathsf{YX}\mathsf H^m\mathsf{BB}$
+and at least one $\mathsf F$ before the final $\mathsf H$. Extend the actual
+process through all ballots, even after a majority. Consider the following
+event, determined before the second $\mathsf B$.
+\begin{enumerate}
+ \item All ballots preceding the final $\mathsf H$ are positive.
+ \item The final $\mathsf H$ votes negatively.
+ \item The first $\mathsf B$ votes positively.
+\end{enumerate}
+The first condition has probability at least $2^{-2m-2}=d^2/4$.
+There are at most $2m+2$ such voters, each confirming a nonnegative bias
+with probability at least $1/2$.
+
+Under this condition the auxiliary magnitude after $\mathsf{YX}$ is
+$z=11t/16$. The first $m-1$ unit votes lift the signed value to
+$1-2d(1-z)$. The last unit dissents with auxiliary probability
+$r=d(1-z)$ and leaves signed value $-r$. The first $\mathsf B$ then has
+positive-vote probability $(w-r)/(2w)$ and leaves value $(w-r)/2$
+on a positive vote. Intervening zero types have no effect.
+
+For clarity, these calculations give the following strict actual bounds.
+At corresponding active inputs of type $\mathsf H$ or $\mathsf B$, the
+ballot probability error is less than $d^{12}$. Indeed the auxiliary
+probability, clipped to $[0,1]$, changes by at most
+$(d^{14}+n\eta)/(2w)$ under the input and ability errors. Add $4\eta^2$
+for the actual formula. Since $3d/4<r\le d$ and $5d/2<w<3d$, the
+last $\mathsf H$ dissents with probability greater than $d/2$ and
+the first $\mathsf B$ returns a positive vote with probability greater than $1/4$.
+The event therefore has probability greater than $d^3/32$.
+
+On this event, by the first $\mathsf B$ there have been at least
+$2+(m-1)+1+1=m+3$ positive votes, counting the early filler.
+Thus the second $\mathsf B$ is lost to majority stopping.
+Its incoming actual magnitude $u$ is less than $w/2$ by the path bound,
+since $(w-r)/2+d^{14}<w/2$. Its normalized ability $h$ is at least $w$.
+Its conditional increment in expected magnitude is
+\[
+ \sum_{e=\pm1}p_e^{\rm act}|v_e^{\rm act}|-u
+ =\frac{(h-u)^2}{2h}>\frac w8>\frac d4.
+\]
+All conditional increments are nonnegative. Summing those missed after
+the stopping time, just this event and this ballot cost more than
+$d^4/128$. The candidate's normalized advantage is therefore greater than
+$d^4/128-2d^{14}>d^{10}/2$.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{op:main}]
+Multiplication by $\eta/2$ proves \eqref{op:claim} in all cases.
+The gap is strict against every excluded permutation. Accuracy is continuous
+at positive abilities by the finite ballot recursion, including at a copy
+threshold where the disappearing branch has zero mass. Finiteness of the
+permutation set gives the open-neighborhood assertion.
+\end{proof}
+
+The checks in \path{opening_general/exact_core.py} enumerate the auxiliary type orders at $n=21,23,25$. The calculation in \path{opening_general/check_original.py} also compares the proposed order and its opening reversal directly from the signal densities for $n=21$. The general result follows from the inequalities above.

@@ -50,22 +50,72 @@ The following weak form of the final-pair comparison in \cite[Theorem~1]{ac22} i
 At any fixed prefix the last two voters may be put in decreasing ability order without reducing accuracy.
 \end{lemma}
 \begin{proof}
-On a live history one side trails by one. Let \(r\) be the signed bias for that side, and \(u>v\) the remaining abilities. Relative to declaring the leader, the change in conditional correctness is the mass of two trailing-side votes times their final signed bias. Write this product as \(L_{uv}\) in order \(u,v\). It vanishes for either order when \(r\le-u\). Only \(uv\) can give both votes when \(-u<r\le-v\). At \(r\ge v\) the weaker voter copies in either comparison on the branch of interest.
-
-For \(|r|<v\) put \(D_z=2+r(z-r)\) and \(p(r,z)=(z+r)D_z/(4z)\). If \(K(r,u)\le v\), substituting \(L_{uv}=p(r,u)(v+K(r,u))^2/(4v)\) and its reversal gives
-\[
- L_{uv}-L_{vu}=\frac{(u-v)(1-r^2)^2}{16uvD_uD_v}\,J(r).
-\]
-Writing \(s=|r|\), the polynomial is
-\begin{align*}
- J(r)&=(u^2+v^2)(2-r^2)+2uv(1-r^2)-(u+v)r(2-r^2-uv)-2r^2\\
- &\ge J(s)=[u(u-s)+v(v-s)](2-s^2)+2(1-s^2)(uv-s^2)\\
- &\hspace{39mm}{}+s[uv(u+v)-2s^3]>0.
-\end{align*}
-If \(K(r,u)>v\), let \(z_0=(v(2-r^2)-r)/(1-rv)\). Then \(v<z_0<u\) and \(K(r,z_0)=v\). For \(z\ge z_0\), \(L_{zv}=(z+r)^2/(4z)\). Direct differentiation gives
-\[
- \frac{d}{dz}\left[\frac{16zvD_v}{v-r}(L_{zv}-L_{vz})\right]
- =2D_v[z(2-r^2-vr)-v+r]>0,
-\]
-since the bracket at \(z=v\) is \((v+r)(1-vr)>0\). Apply the preceding comparison at \(z_0\) and average over histories.
+On a live history one side trails by one. Relative to declaring the leader, the gain in conditional correctness is the probability of both remaining voters supporting the trailer times its final signed posterior mean. Lemma~\ref{ins:pair} below shows that the larger ability first maximizes this product.
 \end{proof}
+
+To prove the lemma and obtain the quantitative comparison needed later, orient the state toward the trailing side and let $r$ be its signed posterior mean. Put $M=a_n$ and $B=a_{n-1}$.
+For $|r|<h$ put
+\[
+ D_h=2+r(h-r),\; p(r,h)=\frac{(h+r)D_h}{4h},\qquad
+ K(r,h)=\frac{h+r}{D_h},\qquad q(r,h)=p(r,h)K(r,h)=\frac{(h+r)^2}{4h}.
+\]
+Integration above the signal cutoff $-r/h$ gives the support probability $p$
+and the posterior mean $K$ after support. For $r\ge h$ support is certain
+with mean $r$, and for $r\le-h$ it is impossible. A realized ballot favors its
+own side, since $0<K(r,h)<h$ on active inputs. Indeed
+$h-K=(h-r)(1+hr)/D_h$.
+
+For $x>y$ let $P_{xy}$ be the probability of two votes for the trailer in order
+$x,y$, and $U_{xy}$ that probability times the resulting signed mean, zero for
+an impossible event. All comparisons use the same incoming $r$.
+
+\begin{lemma}\label{ins:pair}
+$P_{xy}\ge P_{yx}$ and $U_{xy}\ge U_{yx}$, with strict moment inequality for $-x<r<y$.
+If $x=M$, $y\le B$ and $-B\le r\le0$,
+then
+\begin{equation}\label{ins:eq:pair}
+ U_{xy}-U_{yx}\ge (M-B)^2/(8M).
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $r\le-x$ both events are impossible. For $r\ge y$ the weaker juror copies
+in either order on the event in question. For $-x<r\le-y$ only $xy$ can succeed,
+giving $U_{xy}=q(r,x)$, enough for \eqref{ins:eq:pair}.
+
+Suppose $|r|<y$. Write $h_z=K(r,z)$ and $p_z=p(r,z)$. If $h_x\le y$, substitution
+of $U_{xy}=p_x q(h_x,y)$ and the reverse gives, with $C=(x-y)(1-r^2)^2/(16xy)$,
+\[
+ U_{xy}-U_{yx}=\frac{C J(r)}{D_xD_y},\quad
+ J(r)=(x^2+y^2)(2-r^2)+2xy(1-r^2)-(x+y)r(2-r^2-xy)-2r^2 .
+\]
+For $r\ge0$, $J=[x(x-r)+y(y-r)](2-r^2)+2(1-r^2)(xy-r^2)
++r[xy(x+y)-2r^3]>0$. For $r=-z\le0$,
+\[
+ J(-z)\ge x^2-y^2+(1-z^2)(x+y)^2\ge 8y(x-y).
+\]
+The first inequality drops $2(y^2-z^2)+z(x+y)(2-z^2-xy)$. For the second put
+$b=y/x$, use $z\le b$ and $(1+b)[1+(1+b)^2]-8b=2(1-b)^2+b^2+b^3$.
+Both denominators are at most $2(1-z^2)$, giving a gap of at least $(x-y)^2/(8x)$.
+
+When $h_x>y$, increase $x$ from the boundary $h_x=y$ with $r,y$ fixed.
+Now $U_{xy}=q(r,x)$ and $U_{yx}=p_y q(h_y,x)$. For $r\ge0$ the difference
+increases since $h_y>r$. For $r=-z\le0$,
+\[
+ 8\partial_x\!\left(U_{xy}-U_{yx}-\frac{(x-y)^2}{8x}\right)
+ =1-2p_y+\frac{y^2-2z^2+2p_y h_y^2}{x^2}
+ \ge z/y-z^2/x^2\ge0.
+\]
+Here $p_y\le(1-z/y)/2$. This proves the claimed moment comparison throughout.
+
+For $r\le0$, $p_x\ge p_y$ and $h_x>h_y$. At a positive input, support increases
+with the input and decreases weakly with ability. Thus $P_{xy}\ge P_{yx}$.
+For $r>0$ and $h_x>y$, the final mean for $yx$ is $K(h_y,x)>h_x$,
+so the moment comparison implies the probability comparison. In the remaining case
+\begin{align*}
+ P_{xy}-P_{yx}&=\frac{C[2(x+y)+r(x-r)(y-r)]}{D_x^2D_y^2}\,L,\\
+ L&=16-2(x^2+y^2)-12r^2+2r^4+r(x+y)(8-3r^2-xy)+r^2(x^2+4xy+y^2)>0 .
+\end{align*}
+The first three terms already have positive sum.
+\end{proof}
+
+In particular, an increasing final pair $y,x$ with $y<x$ can occur in an optimum only if every live history reaching it has $r\le-x$ or $r\ge y$. If the penultimate voter is informative on even one such history, the last pair must decrease. Section~\ref{sec:dominant} shows why the qualification matters.

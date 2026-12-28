@@ -1,0 +1,122 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=.93in,headheight=14pt,headsep=14pt,footskip=26pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,newtxtext,newtxmath,microtype}
+\usepackage{xcolor,fancyhdr}
+\definecolor{navy}{HTML}{183853}
+\definecolor{teal}{HTML}{006960}
+\usepackage[colorlinks,urlcolor=teal,linkcolor=teal,pdftitle={A strict four-observation comparison for seven jurors}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}Sequential juries\enspace / \enspace Seven jurors}
+\fancyhead[R]{\small\sffamily\color{navy}Proof note\enspace / \enspace Symbolic reduction}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 2pt}
+\newcommand{\head}[1]{\par\smallskip{\large\bfseries\color{navy}#1}\par}
+\newcommand{\B}{\mathcal B}
+\newcommand{\E}{\mathbb E}
+\newcommand{\proofpdf}{https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/five-symbolic.pdf}
+\newcommand{\treeurl}{https://github.com/Duke1968/sequential-juries/blob/v3.0.0/evidence}
+\newcommand{\opref}{\href{\treeurl/n7/opening/four.md}{opening-pair lemma}}
+\newcommand{\Gref}{\href{\treeurl/symbolic/secondproof/README.md}{Appendix G}}
+\begin{document}
+{\LARGE\bfseries\color{navy}A strict four-observation comparison for seven jurors\par}
+This note gives the comparison used in Section~4.2 of the paper. Letters F--H refer to the
+\href{\proofpdf}{28-page exact symbolic proof}. We use its polynomial bounds without new subdivisions.
+
+\textbf{Proposition.} For four distinct abilities in $(0,1)$, every order maximizing the probability of a correct posterior decision after all four votes starts with an increasing triple. For three distinct abilities the increasing order uniquely maximizes the second moment of the final posterior bias.
+
+By the \opref, it suffices to improve any order whose second voter is strongest among the first three. Divide abilities and signed posterior biases by the ability $b$ of that voter and set $t=b^2$. Write
+\[
+  A=(x,1,h,z),\quad x,h\in(0,1),\quad 0<bz<1,\qquad
+  R(q,z)=(\min(x,q),\max(x,q),1,z).
+\]
+We will strictly improve $A$ by a permutation with an increasing triple, keeping $z$ last whenever $z>1$.
+For observations without stopping let $\B=\E |v_{\rm final}|/2$ in these units. For five-voter majority use $V=(\rho-1/2)/b$. Define
+\[
+ K(v,a)=\frac{a+v}{2+tv(a-v)},\qquad U=K(x/2,1),\quad u=K(-x/2,1),
+ \qquad C=\begin{cases}U&h\le U,\\ K(U,h)&h>U.\end{cases}
+\]
+Here $u<1/2<U$. The largest magnitude after $(x,1,h)$ is $C<1$, attained at unanimity. Indeed the largest output from incoming magnitude $v$ is $K(v,h)$ for $v<h$ and $v$ otherwise, an increasing function of $v$.
+
+\head{1. Passing between stopping and observation}
+If $z\le C$, append a voter $w>0$ below all four abilities and every positive-mass posterior magnitude after four observations in either order. There are finitely many such magnitudes and all are positive. For any proposed permutation $T$,
+\[
+                    \B(A)=V(A,w),\qquad V(T,w)\le\B(T).
+\]
+On old unanimity the fourth voter would copy. On a tie the last voter copies, and any ballot reaching quota agrees with its posterior. In the new order, observing a suppressed fourth vote can only improve the expected posterior decision. Thus a strict five-vote comparison suffices.
+
+For a fixed triple with final magnitude $J$, one further observation gives
+\[
+     4z\B=z^2+\E J^2-\E(J-z)_+^2 .
+\]
+Above $C$ the old subtracted term vanishes. Hence $4z[\B(R(h,z))-\B(A)]$ is nondecreasing for $z\ge C$. A strict comparison with this same triple at $C$ extends to every larger $z$. Appendix G allows the auxiliary value $z=C$ even if it coincides with another ability.
+
+\head{2. Strictness of the main rotation for $\boldsymbol{h\ge1/2}$}
+Take $z\le C$ and $T=R(h,z)$. In \Gref, \S\S1--3, write $s_i,r_i$ for old and new magnitudes at live history $i$ and $b_i$ for its old probability. On a split followed by dissent from vote two (history $S$), put $a=\min(x,h)$, $y=\max(x,h)$, $q=K(-a/2,y)$ and $f(v)=K(-v,1)$. Then
+\[
+                   s_S=K(-u,h),\qquad r_S=f(q),\qquad r_S-s_S\ge(1-h)/4>0 .
+\]
+Indeed $0\le -f'(v)\le1/2$ for $0\le v\le1/2$. With $D=2-tv(1+v)$, the upper bound follows from
+$D^2(1+2f')=t[2-6v^2+tv^2(1+v)^2]\ge0$.
+Also $\partial_d K(-u,d)=2(1-tu^2)/(2-tu(d+u))^2\ge3/8$ for $h\le d\le1$. Since $q\le f(a/2)$, we have $(q-u)_+\le(x-a)/4\le(1-h)/4$. Subtracting the possible loss $(1-h)/8$ from $3(1-h)/8$ gives the claim.
+
+The fifth voter always copies, so both fifth-vote corrections in G vanish. In the lower bound for $z\Delta V$, G still subtracts
+\[
+ b_S[I(s_S)-I(r_S)],\qquad I(k)=\frac{8+t}{64}z(z-k)_+-\frac{(z-k)_+^2}{16}.
+\]
+For $z>s_S$ this is strictly positive since $b_S>0$ and $I'(k)=-tz/64-k/8<0$ below $z$. For $z\le s_S$ the old split followed by confirmation (history $K$) has $s_K\ge s_S$ and zero suffix gain. Its actual difference is nonnegative, whereas G charges $zb_K(1-h)/500>0$ through $r_S$. In either case the actual difference strictly exceeds the certified nonnegative lower bound. Section 1 extends the conclusion to $z>C$.
+
+\newpage
+\head{3. The small rotation}
+Suppose $x\ge1/2>h\ge z$. The comparison with $R(h,z)$ is again strict. If $h\le u$ both remaining observations copy and the old value is $1/4+x^2/16$. The new opening $(h,x)$ has mean magnitude $x/2+h^2/(8x)>x/2$. Jensen's inequality applied to the third ballot gives a strict increase.
+
+For $u<h$ use \Gref, \S5. Write $S=s_S$, $K_0=s_K$, $A_0=r_A$ (the new magnitude after agreement followed by dissent), and $B_3$ for the new minus old value through three votes. The proven bound for $z\Delta V$ is
+\[
+ B_3 z+\frac{a_A}4(z-A_0)_+^2
+ -\sum_{i=S,K} W_i z(z-s_i)_+\ \ge0,\qquad W_i=\frac{b_i}{32}(3-s_i/h)^2 ,
+\]
+where $a_A$ is the new probability of history $A$. The actual old cost on an active branch is just $b_i(z-s_i)^2/4$. The deduction is strictly larger because
+$(3-s_i/h)^2-8(1-s_i/z)\ge(1+s_i/h)^2>0$ for $s_i<z\le h$. This proves strictness for $z>S$.
+
+For $z\le S$ use $S<A_0\le K_0\le h$. The last two inequalities are in G. For the first,
+$u\ge1/4$ gives $S=K(-u,h)\le4/29$, while $K(h/2,x)\le5/8$ gives $A_0\ge3/16$.
+Evaluate the displayed bound at the admissible knot $z=A_0$ to get $B_3\ge W_S(A_0-S)>0$. The old suffix is inactive for $z\le S$, so the strict gain persists.
+
+\head{4. Completing the cases for $\boldsymbol{h<1/2}$}
+\textbf{If $z\le U$}, Section 1 applies. Put $Y=\max(x,h,z)$. These cases exhaust the possibilities.
+
+\renewcommand{\arraystretch}{1.21}
+\begin{tabular}{@{}p{.265\linewidth}p{.69\linewidth}@{}}
+\toprule
+Condition & Strict improvement\\
+\midrule
+$Y\le1/2$ & \href{\treeurl/symbolic/early/README.md}{Appendix F} gives ADO with $w$ last. Its first three voters are increasing.\\
+$Y>1/2,\ h\ge z$ & Necessarily $x>1/2$. Use Section 3.\\
+$Y>1/2,\ u<h<z$ & \href{\treeurl/symbolic/low/README.md}{Appendix H} gives $R(z,h)$ since $w<h$.\\
+$Y>1/2,\ h\le u,\ h<z$ & Voter $h$ copies after either opening outcome. Thus $\B(A)=\B(x,1,z)\le\B(x,1,z,h)$. Improve the latter strictly to $R(z,h)$ by Section 2 if $z\ge1/2$ and Section 3 otherwise.\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\textbf{If $z>U$}, compare $R(h,z)$ and $A$ with the common benchmark $G(x/2)$, where $G(v)$ is the continuation from observing $1,z$ at incoming bias $v$. Voter $h$ can help the old order only after disagreement, of probability $Q=(1-p)[2-tp(1+p)]/4$, $p=x/2$. Conditional on that split, the second moment increases by
+\[
+ \frac{(h^2-u^2)_+(1-tu^2)^2}{(2-tu^2)^2-t^2h^2u^2}\le\frac{(h^2-u^2)_+}{4}.
+\]
+The denominator exceeds $4(1-tu^2)^2$ by $tu^2(4-3tu^2-th^2)$. All split magnitudes are below $z$. Hence the old gain is at most $h^2 D_0/(64z)$ with
+$D_0=4Q(1-u^2/h^2)_+\le(2-x)x(1-x/4)<\min(1,2x)$, using $u\ge(1-x/2)/2$ and $h<1/2$.
+
+By \href{\treeurl/n7/opening/README.md}{convexity} and the \opref, Eq.~(1), $G'(x/2)\ge x/(8z)$. The new opening has mean magnitude $y/2+a^2/(8y)$ for $a=\min(x,h)$, $y=\max(x,h)$. Its gain is therefore at least
+\[
+ \frac{x}{8z}\left(\frac y2+\frac{a^2}{8y}-\frac x2\right)
+ =\frac{h^2}{64z}
+ \begin{cases}1&h\le x,\\ X(2-X)^2&X=x/h<1.\end{cases}
+\]
+In the second case $X>2x$. Both bounds strictly exceed the old gain. More generally, for $h\le U$, the auxiliary estimate needed elsewhere follows directly from $u/U\ge(1-p)/(1+p)$, giving $D_0<8p(1-p)/(1+p)^2\le1$ and $D_0<4x$.
+
+\textbf{Consequences.} Only $3456,3465,3564,4563$ remain as prefixes of representatives with four informative voters, in zero-based ranks. For three votes append a stronger fourth. Its position stays fixed and $4z\B=z^2+\E J^2$, proving the unique moment maximizer. The particular improving permutation in the former rotation lemma is unnecessary.
+
+The quota-three calls in \href{\treeurl/n7/pair/gap.md}{the gap argument}, \href{\treeurl/n7/single/README.md}{the single-copy comparison} and \href{\treeurl/n7/weak_search/insertion.md}{the insertion argument} use the symbolic maximum identity directly. Thus all three calls and the strict comparison above can use the same five-voter proof.
+\end{document}

@@ -1,0 +1,226 @@
+\section{Where can the strongest voter appear?}\label{sec:insertion}
+An optimum need not have a unique last pair. The strongest voter, however, can never be last, even in a tie. The reason comes from a comparison along the branch on which a side one vote short of victory can still lose. The comparison gives a bound for each fixed order of the weaker voters.
+
+\subsection{An insertion inequality}
+Write $M=a_n$, $B=a_{n-1}$ and $Q=k+1$.
+Fix any order $w$ of the $2k$ weaker jurors. Write $\rho_j$ for the probability of
+a correct verdict when $M$ is inserted at position $j$, leaving $w$ intact.
+Run $w$ up to the first time $T$ either side collects \emph{$k$ votes}.
+This is one vote short of victory. Put
+\[
+ p_t=\Pr(T=t),\qquad s=\max\{t:p_t>0\},\qquad k\le T\le 2k-1.
+\]
+The index $s$ depends only on $w$ and the abilities. It is determined before voting.
+
+\begin{theorem}[Strongest-voter insertion]\label{ins:main}
+For every $w$ and every $k\le t\le n-2$, $t+2\le j\le n$,
+\begin{equation}\label{ins:eq:main}
+ \rho_{t+1}-\rho_j\ \ge\
+ \underbrace{\frac{(M-B)^2}{32M}}_{\displaystyle\alpha}\,p_t
+ -\underbrace{\frac M4}_{\displaystyle D}\,\Pr(T>t).
+\end{equation}
+In particular,
+\[
+ \boxed{\quad \rho_{s+1}>\rho_{s+2}\ge\cdots\ge\rho_n.\quad}
+\]
+In every optimal order, deleting $M$ to obtain $w$ gives $\operatorname{pos}(M)\le s+1\le n-1$.
+Here $s$ is computed separately for each deleted order, including those arising from tied optima.
+\end{theorem}
+
+\begin{proof}
+The two orders share the first $t$ ballots. On $T\le t$, if voting is still live,
+one side already has $k$ votes. Its opponent must win every remaining ballot.
+Lemma~\ref{ins:tail} below shows that moving $M$ forward cannot hurt on such a history.
+On $T=t$ the ballot just cast gave the leader its $k$th vote. The public posterior
+favors this leader, so the gain is at least $\alpha$ by the strict part of that lemma.
+
+On $T>t$ both tallies are below $k$. In the earlier order $M$ acts next.
+With incoming public posterior mean $x$, its expected outgoing magnitude is
+$(M^2+x^2)/(2M)\ge M/2$. The absolute posterior mean is a submartingale.
+At the decisive vote the posterior favorite wins, so conditional correctness
+is at least $1/2+M/4$. In the later order it is at most $1/2+M/2$, since
+posterior magnitude never exceeds $M$. The possible loss is at most $D$.
+Averaging proves \eqref{ins:eq:main}. Take $t=s$ for strict improvement and
+$t>s$ for the subsequent weak inequalities.
+\end{proof}
+
+\subsection{How much of the improvement survives later votes?}
+The comparison of probability and first moment in \path{n7/suffix/README.md} allows a pairwise improvement to pass through a common continuation. We need a lower bound uniform in the length of that continuation.
+Suppose one side has $k$ votes. Changing the verdict from that leader to the
+trailer improves conditional correctness by the probability of unanimous support
+for the trailer times its posterior mean on that event. It therefore suffices to
+track two quantities along a single branch. Let $P$ be its mass and $U$ its mass
+times the trailer's posterior mean. After one supporting ballot $u=U/P\ge0$.
+
+\begin{lemma}\label{ins:tail}
+Whenever the leader has $k$ votes, moving the strongest remaining voter to the
+front of the remaining list preserves or increases conditional accuracy. If this
+voter is $M$, moves at least one place, and the public posterior favors the leader,
+then the increase is at least $(M-B)^2/(32M)$.
+\end{lemma}
+
+\begin{proof}
+For an appended voter of ability $h$ the map of the two quantities is
+\[
+ (P,U)\longmapsto
+ \begin{cases}
+  (P\,p(u,h),P\,q(u,h)),&0\le u<h,\\
+  (P,U),&u\ge h.
+ \end{cases}
+\]
+It sends $(0,0)$ to itself. The formulas agree at $h$. The active Jacobian is
+\[
+ \begin{pmatrix}
+ (h+u^3)/(2h)&(2+h^2-3u^2)/(4h)\\
+ (h^2-u^2)/(4h)&(h+u)/(2h)
+ \end{pmatrix}.
+\]
+All entries are nonnegative. Thus both quantities are nondecreasing in both
+inputs. An adjacent exchange matters only if the preceding suffix voters all
+supported the trailer. Lemma~\ref{ins:pair} and this monotonicity show that each
+exchange moving a stronger voter one place earlier is weakly beneficial.
+In particular the whole remaining list may be sorted in decreasing ability.
+
+For the strict claim consider the final exchange moving $M$ to the front.
+The two orders now start $M,y$ and $y,M$ with the same following list $L$.
+The incoming mean is in $[-B,0]$. Write $(P_1,U_1)$ for the new pair's outputs
+and $(P_0,U_0)$ for the old pair's. We have $P_1\ge P_0$ and
+$U_1-U_0\ge(M-B)^2/(8M)$. If $P_0=0$ the full gain is at least $U_1$,
+since $q(u,h)\ge u$ on a nonnegative input, including copies.
+
+Suppose $P_0>0$. Then $U_0/P_0\ge M/2$, since $M$ confirmed the preceding
+vote. For a list $L$ write $H_L(u)$ for the final moment starting at mass one
+and mean $u$. Extend $H_L(u)=u$ above $M$. We claim, independently of list length,
+\[
+ H_L(u)\ge u,\qquad H_L'(u)\ge u/(2M)\quad(0\le u\le M)
+\]
+on every smooth piece. For the empty list this is immediate. For a leading
+voter $h$ acting at $u<h$, abbreviate $p=p(u,h)$, $v=K(u,h)$, $q=pv$.
+Then $q\ge u$, $p',v'\ge0$ and
+\[
+ p-q'=\frac{u(h^2-u^2)}{4h}\le M p',
+ \qquad 2M p'+p v'=q'+(2M-v)p'\ge p.
+\]
+Hence $H_{hL}(u)=pH_L(v)\ge u$ and
+$H_{hL}'(u)\ge v(p'+pv'/(2M))\ge q/(2M)$. Copying leaves the recursion unchanged.
+The functions are continuous and piecewise smooth. Thus $H_L'\ge1/4$ above $M/2$.
+By monotonicity in mass and then integration, the gain is at least
+\[
+ P_0\{H_L(U_1/P_0)-H_L(U_0/P_0)\}
+ \ \ge\ (U_1-U_0)/4\ \ge\ (M-B)^2/(32M).\qedhere
+\]
+\end{proof}
+
+\subsection{Consequences for all optimal orders}
+Set
+\[
+ R_t=\Pr(T\ge t),\qquad \delta=\frac{\alpha}{\alpha+D}
+ =\frac{(M-B)^2}{8M^2+(M-B)^2}.
+\]
+Thus $R_k=1$ and $R_{2k}=0$. These probabilities refer to the order obtained
+by deleting the strongest voter. The event $T>t$ simply says that both tallies
+are below $k$ after $t$ votes.
+
+\begin{corollary}\label{ins:reach}
+If an optimal order places $M$ at position $j>Q$, then
+\[
+ R_{t+1}\ \ge\ \delta R_t \qquad(k\le t\le j-2).
+\]
+In particular $M$ must be called with probability at least $\delta^{j-Q}$.
+A penultimate optimum for $n\ge5$ requires a tie after $n-3$ votes with
+probability at least $\delta^{k-1}$.
+\end{corollary}
+\begin{proof}
+By optimality and \eqref{ins:eq:main}, $0\ge\alpha R_t-(\alpha+D)R_{t+1}$.
+Iteration gives $R_{j-1}\ge\delta^{j-Q}$. On $T\ge j-1$ there cannot be a majority
+before position $j$. For $j=n-1$, the event $T\ge n-2$ is exactly a tie after
+$n-3$ votes.
+\end{proof}
+
+\begin{corollary}
+For each fixed weaker order $w$, placing $M$ last incurs a strictly positive
+loss bounded below solely by jury size and the top two abilities,
+\[
+ \max_{Q\le j<n}\rho_j-\rho_n\ \ge\ \frac M4\,\frac{\delta^k}{1-\delta^k}.
+\]
+\end{corollary}
+\begin{proof}
+Write $G$ for the left side. Apply \eqref{ins:eq:main} with $j=n$ to obtain
+$R_t\le G/\alpha+\delta^{-1}R_{t+1}$. Iterating gives
+$1\le(G/\alpha)\sum_{i=0}^{k-1}\delta^{-i}$, as claimed.
+\end{proof}
+
+\paragraph{Two examples with five jurors.}
+
+Take $M=4/5$ and $w=(8,2,12,3)/20$. The second voter copies, so $s=2$.
+Exact integration gives
+\[
+ \rho_3=\frac{289}{400},\qquad
+ \rho_4=\rho_5=\frac{32163}{46000},\qquad
+ \rho_3-\rho_5=\frac{67}{2875}.
+\]
+In the last order the third voter can dissent. Then the fourth voter copies
+the trailer, and $M$ decides. The weak exchange of the final two voters alone
+cannot establish the strict exclusion.
+
+
+
+Keep $M=4/5$ and take $w=(400,201,600,150)/1000$. Now $s=3$, but
+$\Pr(T>2)=9599/4020000<1/129=\delta$. Hence $\rho_3>\rho_4$, even though
+position four meets the bound $s+1$ and the final pair decreases.
+
+These calculations and the identities in the proof can be checked by \path{general_order/verify.py}.
+
+\subsection{An exact characterization under a large ability gap}\label{sec:dominant}
+The final-pair comparison is an existence statement. When the largest ability is sufficiently separated from the others, all permutations of an entire suffix can tie.
+\begin{theorem}[Dominant strongest voter]\label{dom:main}
+Suppose $M\ge3B$. Every optimal order has the form
+\[
+ \bigl(\ \pi(a_{k+1},\ldots,a_{2k}),\ M,\ \sigma(a_1,\ldots,a_k)\ \bigr).
+\]
+Here $\pi$ maximizes the expected squared public posterior mean after the first
+$k$ votes among permutations of the indicated voters, and $\sigma$ is arbitrary.
+Every such order is optimal. All $n$ ballots occur together with positive probability.
+If also $a_{i+1}\ge3a_i$ for $k+1\le i<2k$, then the unique maximizing prefix is
+increasing, so there are exactly $k!$ optimal orders.
+\end{theorem}
+
+\begin{proof}
+In the absence of stopping, the expectation of any convex, strictly increasing function of the final magnitude is convex and strictly increasing in the starting magnitude. Increasing an ability weakly raises this expectation, strictly if the new voter can be informative. These are the ballot-operator properties in \path{n7/opening/README.md}, Section~2.
+
+Before $M$ acts the posterior magnitude is less than $B$. Whichever ballot $M$ casts, the new magnitude is at least
+\[
+ K(-M/3,M)=\frac{2M/3}{2-4M^2/9}>M/3\ge B.
+\]
+All subsequent voters therefore copy. We compare scores $2\rho-1$, the expected terminal magnitude.
+
+\noindent\textbf{The strongest voter acts by $Q$.}
+Write any later order as $P,h_1,\ldots,h_k,M,L$, with $P$ nonempty.
+If still live after $P$, look for the first ballot opposing the last vote of
+$P$ in the next $k$ positions, up to and including the decisive ballot.
+If the verdict is reached without such dissent, including a verdict in $P$,
+the terminal magnitude is below $B<M/2$. This has positive probability by
+unanimity. If dissent occurs at $h_j$, its posterior magnitude is at most
+$h_j/2$. Continuing through $M$ gives an upper bound because all later voters
+copy. By the ballot-operator comparison this bound is at most the score of the fresh
+opening $h_j,\ldots,h_k,M$, completed arbitrarily. It reaches $M$ by $Q$.
+The best score among all early orders is at least $M/2$ by starting with $M$.
+Averaging gives a strict loss for the late order.
+
+\medskip\noindent\textbf{The optimal prefix.}
+All ballots through an early $M$ are observed. If $M$ acts before $Q$, prepend
+an unused voter. This raises the starting magnitude from zero to a positive
+value and strictly improves the score by the ballot-operator comparison. So $M$ acts at $Q$.
+A voter before $M$ who always copies could likewise be removed and prepended
+for a strict improvement. Every earlier voter therefore acts informatively
+somewhere. Replacing any of them by a stronger unused voter strictly improves
+on such histories and weakly improves elsewhere. This forces the stated set.
+At $M$ the expected magnitude is $M/2+\mathbb{E}[X_k^2]/(2M)$, proving the criterion.
+Under the extra gaps a first descent would force the lower voter to copy
+by the same copying bound applied to that pair. Thus the prefix must increase.
+Finally the first $k$ voters can agree and $M$ dissent with positive probability.
+All remaining voters then copy $M$ and the last ballot decides.
+
+\end{proof}
+
+For $a_i=4^{i-n}/2$ and $k\ge2$, precisely $k!/2$ of the optimal orders end in an increasing pair. The strict ratios persist on an open neighborhood. At three jurors the unique optimum is $\word{120}$ by \cite[Theorem~2]{ac22}, so five is the smallest size with an increasing final pair in an optimum. For instance, at $(1,2,3,4,16)/20$ the two optima are $(3,4,16,1,2)/20$ and $(3,4,16,2,1)/20$. Both reach the fifth vote with positive probability (\path{general_order/check_final_pair.py}).

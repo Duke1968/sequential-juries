@@ -28,12 +28,20 @@ Jurors & Minimum list size & Strongest in the list & Basis\\
 \end{center}
 The lists suggest a common pattern. The weakest voter comes last, the opening rises to the strongest voter by \(Q\), and the upper half including the median forms a single block that decreases after its peak. Section~\ref{sec:structure} shows that each of four precise restrictions can fail even when all the others hold. These restrictions are extrapolations from the small cases. The original conjecture is the single order ADO. For seven voters, Section~\ref{sec:sharp} gives the sharp ability ratio guaranteeing ADO and an example where varying only the weakest ability changes the winner five times.
 
-\paragraph{How late can the strongest voter be required to vote?}
-Call an order \emph{early} if it puts \(M=a_n\) by \(Q\), and \emph{late} otherwise. Write \(\rho\) for accuracy. Let \(n_{\min}\) denote the smallest odd \(n\ge3\) admitting a strict profile with
+\paragraph{A restriction valid at every odd size.}
+Delete the strongest voter $M=a_n$ and run the remaining order until one side first obtains $k$ votes. If the latest possible time of this event is $s$, every optimum giving this deleted order places $M$ by $s+1\le n-1$. Theorem~\ref{ins:main} also gives a quantitative comparison between earlier and later insertions. The final pair itself can tie in either order. In fact, if $M\ge3a_{n-1}$, all optima place $M$ at $Q$ and the $k$ weakest voters can follow in any order (Theorem~\ref{dom:main}).
+
+\paragraph{How early or late can the strongest voter be forced to act?}
+For every odd size from $21$ onward there are profiles where every optimum opens with the median voter and then the next weaker voter. The strongest voter must then occupy one of positions $3,\ldots,k$ (Theorem~\ref{op:main}). In the other direction, the earliest possible majority can precede the strongest voter in every optimum.
+Call an order \emph{early} if it puts \(M\) by \(Q\), and \emph{late} otherwise. Write \(\rho\) for accuracy. Let \(n_{\min}\) denote the smallest odd \(n\ge3\) admitting a strict profile with
 \begin{equation}\label{eq:minimum}
  \max_{\pi\ \mathrm{late}}\rho(\pi)>\max_{\pi\ \mathrm{early}}\rho(\pi).
 \end{equation}
-A tie across the two classes leaves an early optimum. Sections~\ref{sec:finite} and~\ref{sec:large} prove that the strict inequality holds for some profile at \(n=27\) and at every odd \(n\ge2001\). The small-jury results then give \(9\le n_{\min}\le27\). The finite construction uses a search over ability classes. The infinite family uses explicit comparisons of the marginal values of positions. Both exploit the possibility that a slight increase in ability is worth more just after \(Q\) than anywhere before it. Section~\ref{sec:regions} proves complementary exclusions, including a uniform restriction on the second-largest ability at nine.
+A tie across the classes leaves an early optimum. The strict comparison at $n=27$ in Section~\ref{sec:finite}, together with the small-jury results, gives $9\le n_{\min}\le27$. For each $k\ge1000$, Theorem~\ref{lg:large} goes further. By varying the profile we can make any one of
+\[
+                 k+1,\ k+2,\ \ldots,\ k+3\lfloor k/1000\rfloor
+\]
+the position of $M$ in every optimum. For example, with $2001$ jurors one profile forces position $1003$, outside the middle three. Section~\ref{sec:regions} gives complementary exclusions, including a uniform restriction on the second-largest ability at nine.
 
 \paragraph{Relation to social learning.}
 In observational learning an agent can rationally set aside private information after observing earlier actions \cite{banerjee}. With collective preferences, forward-looking incentives can also generate herding \cite{ak}. Here an individual chooses the state most likely to be correct at the time of voting. The designer chooses a fixed permutation. This distinction makes it possible to compare orders by the information in each public ballot, while charging the designer for lost observations once the majority forms. A continuation that adapts the order to earlier votes appears only as a bound in a proof.

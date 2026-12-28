@@ -17,7 +17,7 @@ $$
 $$
 The first three expressions apply for $|v|<b$. Otherwise use copying. Write $T_b$ for the corresponding expectation operator and $f(v)=|v|/2$.
 
-By the [five-voter theorem](../../abbreviated/README.md), a maximizing order for $V_3$ can be chosen as
+By the [five-voter theorem](../../symbolic/README.md), a maximizing order for $V_3$ can be chosen as
 $$
  S=(x,y,1,z,w),\qquad 0<w<\min(x,z),\quad\max(x,z)<y<1 .
 $$
@@ -152,4 +152,4 @@ $$
 $$
 both positive by their discriminants. Together with (1) this proves the theorem.
 
-The proof uses the analytical five-voter theorem and no computational certificates. The [checks](check.py) test identities and the strict comparison separately.
+The ordering input is the exact symbolic five-voter maximum identity. The gap comparison itself is analytical. The [checks](check.py) test identities and the strict comparison separately.

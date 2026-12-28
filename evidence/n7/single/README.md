@@ -18,7 +18,7 @@ $$
 * In the tree of $S$, consider every positive-mass history immediately before an informative vote, meaning that the next ability strictly exceeds the incoming bias magnitude. Disallow slot $i$ if such a history has length at least $i$ and the sign of its $i$th ballot occurs three times in that history.
 * The remaining insertions give exactly all winners. Slot 6 always survives. Other permitted slots need not be consecutive.
 
-**Computing the maxima.** For $B_3$ omit one of the six and compare the two [five-voter candidates](../../abbreviated/README.md) on the other five, for 12 scores total. The following counts for $B_4$ exclude the separate calculation of $m$ and tie tests.
+**Computing the maxima.** For $B_3$ omit one of the six and compare the two [five-voter candidates](../../symbolic/README.md) on the other five, for 12 scores total. The following counts for $B_4$ exclude the separate calculation of $m$ and tie tests.
 
 | Ratio $C=a_7/a_6$ | Permutations needed for $B_4$ | Count |
 |---|---|---:|

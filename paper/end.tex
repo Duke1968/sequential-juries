@@ -31,43 +31,49 @@ The smallest odd jury size at which every optimal order can be forced to place t
 At three the final-pair lemma suffices. At five and seven Theorems~\ref{thm:five} and~\ref{sev:main} supply an early maximizer at every strict profile. Theorem~\ref{fin:late} supplies a strict comparison with the best early order at 27.
 \end{proof}
 
+Theorem~\ref{lg:large} gives a different upper bound of $2001$ for the first odd size where the strongest voter can be forced outside all three middle positions. A profile forcing position $k+2$ alone would still allow one of those positions. The first odd size forcing a decreasing opening pair is also open and is at most $21$.
+
 There is no assumed monotonicity in jury size. At nine a counterexample would require \(B/M>3/4\). It would have to admit a maximizing word with the maximum sixth, seventh, or eighth with fifth ability below \(63M/64\). Finding a late maximizer alone would leave the possibility of an early tie. Conversely, a proof that each late order loses to some other order would suffice even if the improving permutation differed across profiles.
 
 The numerical evidence illustrates the limitations of local tests. Searches over a block of equal leading abilities and up to three other positive normalized strengths tested \(114696,35850,10764,3150\) scenarios at sizes \(9,11,13,15\), respectively. None gave a positive advantage for a late derivative over the best early one in the selected patterns. At 25, two further searches found \(19951\) of \(98304\) and \(33859\) of \(146240\) favorable local comparisons. In both searches every such candidate failed a separate test moving the first voter later. The screens use floating point and restricted families (\path{minimum_peak/search/}). They impose no lower bound on \(n_{\min}\). The open problem is to control the best early competitor globally when the top abilities nearly coincide but the remaining abilities are dispersed.
 
+\clearpage
 \section*{Proof materials and reproducibility}
+\small
 \phantomsection\addcontentsline{toc}{section}{Proof materials and reproducibility}
-The \href{https://github.com/Duke1968/sequential-juries/releases/tag/v2.0.0}{GitHub release \texttt{v2.0.0}}
-archives the paper, the 28-page \href{https://github.com/Duke1968/sequential-juries/releases/download/v2.0.0/five-symbolic.pdf}{exact symbolic proof} (\path{five-symbolic.pdf}), the optional 148-page \href{https://github.com/Duke1968/sequential-juries/releases/download/v2.0.0/five.pdf}{analytic proof} (\path{five.pdf}) and the verification files.
+The \href{https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.0}{GitHub release \texttt{v3.0.0}}
+archives the paper, the 28-page \href{https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/five-symbolic.pdf}{exact symbolic proof} (\path{five-symbolic.pdf}), the \href{https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/seven-transfer.pdf}{two-page comparison} from Section~\ref{sec:four-votes} and the verification files. Both proofs use the same supplement.
 Code and data paths are relative to the \path{evidence/} directory in the
-\href{https://github.com/Duke1968/sequential-juries/tree/v2.0.0/evidence}{repository}
+\href{https://github.com/Duke1968/sequential-juries/tree/v3.0.0/evidence}{repository}
 or the extracted \path{research-materials.zip}. To reconstruct the same directory from the arXiv ancillary files, run
 \begin{center}
 \small\verb|python3 restore.py evidence|
 \end{center}
 with a new destination. The script verifies a digest for each file. Run the checks from \path{evidence/}. The
-\href{https://github.com/Duke1968/sequential-juries/blob/v2.0.0/guide.md}{reproduction guide}
+\href{https://github.com/Duke1968/sequential-juries/blob/v3.0.0/guide.md}{reproduction guide}
 lists dependencies and full replay commands.
 \begin{center}\small
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
 Claim & Starting point\\\midrule
 Five & \path{symbolic/run.sh} checks the polynomial bounds and reductions. \path{examples.py} verifies the witnesses.\\
-Seven & \path{n7/EIGHT_ORDERS.md} maps the proof and \path{n7/audit/CONCLUSION.md} records the audit. The rotation in \path{n7/four_rotation/README.md} uses lemmas K, AJ, AC and AH from \path{abbreviated/}.\\
+Seven & \path{n7/PROOF-V3.md} maps the reductions. \path{n7/four_rotation/check_transfer.py} tests the strict comparison. \path{n7/audit/CONCLUSION.md} records the original audit.\\
 Sharp ratios & \path{n7/critical/README.md} and \path{n7/sharp/verify.py} give the inequalities and scalar test.\\
 Four properties & \path{weakest_last/verify.py} and \path{properties_2_4/audit.py} check the enumeration and reconcile the pattern results.\\
+Insertion and ties & \path{general_order/verify.py} and \path{general_order/check_final_pair.py} check identities and examples.\\
+Forced early block & \path{opening_general/README.md} gives the integer and signal-likelihood checks.\\
 Finite upper bounds & \path{minimum_peak/replay.py} runs both integer searches and derivative checks. See \path{minimum_peak/upper27/certificate.md}.\\
-Infinite family & \path{peak_bound/} gives detailed estimates. \path{peak_bound/check.py} checks auxiliary arithmetic.\\
+Prescribed position & \path{peak_window/profile.py} generates the rational profiles. \path{peak_window/check.py} checks the moment identities and margins.\\
 Regional exclusions & \path{minimum_peak/README.md} maps the proof cases to the extended, wide and frontier options of the replay script.\\
 \bottomrule
 \end{tabularx}
 \end{center}
-The computer-assisted results depend on the stated reductions, the implementations, and integer arithmetic with the specified overflow checks. The historical audit retained failed runs and their replacements. Its checks are computational cross-checks, with no claim of formal verification in a proof assistant.
+The computer-assisted results depend on the stated reductions, implementations and integer arithmetic with the specified overflow checks. The audit records failed runs and their replacements. The proof has not been formally verified in a proof assistant.
 
 \paragraph{Use of AI tools.}
 OpenAI Codex assisted with developing mathematical arguments, constructing counterexamples, writing and testing verification programs, and drafting the manuscript and supplementary material.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{9}\setlength{\itemsep}{3pt}
 \bibitem{ak}
 S.~N. Ali and N. Kartik.
 Herding with collective preferences.
