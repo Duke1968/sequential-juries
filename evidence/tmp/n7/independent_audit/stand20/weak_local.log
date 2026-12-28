@@ -1,0 +1,6 @@
+[PASS] identities posterior slopes, tangent, path limits, positive-part derivative pieces
+[PASS] curvature ['3/64', '1/72', '673/20000', '12187/2880000']
+[PASS] examples [(348, {'active': 522}), (160, {'active': 220, 'copy6': 20})]
+[PASS] moving {'copy5': 64, 'active': 94, 'copy6': 2}
+[PASS] global_examples (13, 50)
+[PASS] receipts (13, 'baseline sources and two fresh pyextra01 logs')

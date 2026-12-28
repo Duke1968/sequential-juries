@@ -1,0 +1,4 @@
+[PASS] placement, moment identities and majority loss
+[PASS] opening law, position indexing and error bounds
+[PASS] minority coefficient bounds for all 41 nearby positions
+[PASS] transfer of the strict gap

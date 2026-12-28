@@ -1,0 +1,29 @@
+{
+  "job": "q0first/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q0first/run.sh",
+  "started": "2026-12-27T11:07:51+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "76f8a48424ccdc58fecf2d9de59055fff1027ade3824bb5bd4473ccba361f87b",
+  "exit_code": 0,
+  "products": 10,
+  "visits": 8952664,
+  "maximum_depth": 29,
+  "finished": "2026-12-27T11:15:46+00:00",
+  "elapsed_seconds": 475.36,
+  "evidence": [
+    "[PASS] 336 values, 168 first\u2013seventh exchange bounds, 168 secants including 21 fourth-vote crossings",
+    "[PASS] w7 x4 visits 3991853 centered 1385837 swaps 610090 depth 29",
+    "[PASS] w7 x5 visits 2275387 centered 690212 swaps 447482 depth 29",
+    "[PASS] w7 x6 visits 549803 centered 131944 swaps 142958 depth 25",
+    "[PASS] w7 x7 visits 18433 centered 1061 swaps 8156 depth 20",
+    "[PASS] w6 x4 visits 974313 centered 387042 swaps 100115 depth 25",
+    "[PASS] w6 x5 visits 481589 centered 166033 swaps 74762 depth 23",
+    "[PASS] w6 x6 visits 77935 centered 20040 swaps 18928 depth 21",
+    "[PASS] w5 x4 visits 322545 centered 128297 swaps 32976 depth 22",
+    "[PASS] w5 x5 visits 77563 centered 24511 swaps 14271 depth 21",
+    "[PASS] w4 x4 visits 183243 centered 61531 swaps 30091 depth 22"
+  ]
+}

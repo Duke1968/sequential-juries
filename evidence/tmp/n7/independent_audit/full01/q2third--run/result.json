@@ -1,0 +1,29 @@
+{
+  "job": "q2third/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2third/run.sh",
+  "started": "2026-12-27T16:01:12+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "581376da5e411fa62822d68870648b5a76de8d8c2bee9d86bb6774aec0ede8ff",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 11,
+  "finished": "2026-12-27T16:03:08+00:00",
+  "elapsed_seconds": 116.5,
+  "evidence": [
+    "[PASS] q2third 108 centered wins, 36 integrated bounds, 6 zero terminal pairs",
+    "[PASS] q2third low m0 w4 visits 334810 depth 24 centered 166623",
+    "[PASS] q2third low m0 w5 visits 329313 depth 23 centered 164468",
+    "[PASS] q2third low m0 w6 visits 828130 depth 26 centered 414066",
+    "[PASS] q2third low m1 w4 visits 1948076 depth 28 centered 972986",
+    "[PASS] q2third low m1 w5 visits 306722 depth 24 centered 153340",
+    "[PASS] q2third low m1 w6 visits 106430 depth 21 centered 53216",
+    "[PASS] q2third high j0 visits 7631 depth 16 rotate 233 centered 3583",
+    "[PASS] q2third high j1 visits 7631 depth 16 rotate 233 centered 3583",
+    "[PASS] q2third high j2 visits 7631 depth 16 rotate 233 centered 3583",
+    "[PASS] q2third high j3 visits 241705 depth 25 rotate 11459 centered 109394"
+  ],
+  "log_sha256": "c282910f67e2aff2193e68f20848f30d95afdc6eaf2689cfcf1904750b054556"
+}

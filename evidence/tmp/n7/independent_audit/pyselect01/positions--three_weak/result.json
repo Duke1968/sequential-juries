@@ -1,0 +1,19 @@
+{
+  "job": "positions/three_weak",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/three_weak.py",
+  "started": "2026-12-27T11:24:10+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e6ae0906e3a3560af50172c81ef80cb2c573becd34ec5591141b9caa520badeb",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:24:57+00:00",
+  "elapsed_seconds": 47.11,
+  "evidence": [
+    "[PASS] q=3, 8 words, 204 full scans, 21 four-score, 75 tied, 171 tied outsiders, 1632 retained"
+  ],
+  "log_sha256": "bfb7f355f8005158414fb64fd1df1af8a41a8e1cf7223485e51ee0df305dbf5b"
+}

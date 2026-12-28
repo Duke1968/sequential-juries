@@ -1,0 +1,3 @@
+[PASS] 480 exact secant bounds, 480 positive bounds, 473 direct decisions
+[PASS] opening reversal or direct, visits 2330440 depth 25 swap 850225 direct 315001
+[PASS] opening reversal or direct, visits 13382466 depth 29 swap 3247410 direct 3443829

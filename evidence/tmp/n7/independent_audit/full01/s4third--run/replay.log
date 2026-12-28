@@ -1,0 +1,5 @@
+[PASS] exact strongest-third checks b<r0 15, b=r0 6, b>r0 69
+[PASS] descending curvature visits 11728 leaves 5865 depth 33
+[PASS] descending visits 12989015 leaves 6494523 depth 39
+[PASS] bca curvature visits 14630 leaves 7316 depth 25
+[PASS] bca visits 54792115 leaves 27208940 depth 36

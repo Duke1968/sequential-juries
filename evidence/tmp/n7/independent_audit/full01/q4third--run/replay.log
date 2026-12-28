@@ -1,0 +1,7 @@
+[PASS] third-place scans 54, excluded words 11376
+[PASS] direct case 0 visits 13177221 depth 40
+[PASS] direct case 1 visits 15703757 depth 42
+[PASS] exchange case 0 lead 0 visits 11721001 depth 30
+[PASS] exchange case 0 lead 2 visits 3155915 depth 30
+[PASS] exchange case 1 lead 0 visits 10966549 depth 33
+[PASS] exchange case 1 lead 2 visits 508339 depth 26

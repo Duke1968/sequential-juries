@@ -1,0 +1,107 @@
+\section{Four restrictions suggested by small juries}\label{sec:structure}
+
+Each representative for three, five and seven satisfies all of the following properties. In zero-based ranks let \(U=\{k,\ldots,2k\}\), the upper majority including the median.
+\begin{enumerate}[label=\textup{(P\arabic*)},leftmargin=3.3em]
+\item The weakest voter is last.
+\item The opening increases strictly through the strongest voter, whose position lies in \(\{2,\ldots,k+1\}\).
+\item The members of \(U\) occupy consecutive positions.
+\item In the subsequence of members of \(U\), abilities decrease after the strongest voter.
+\end{enumerate}
+The subsequence formulation lets us test (P4) independently of (P3).
+If \(j\) below-median voters open before the block, choose them from ranks \(1,\ldots,k-1\) and order the \(k-1-j\) remaining low voters before the final zero. If \(\ell\) other members of \(U\) precede the maximum, their choice fixes the whole block. Hence the number of words obeying all four conditions is
+\begin{equation}\label{eq:count}
+ N_k=\sum_{j=0}^{k-1}\frac{(k-1)!}{j!}
+ \sum_{\ell=\max(0,1-j)}^{k-j}\binom{k}{\ell}.
+\end{equation}
+For \(k=1,2,3,4,5\) this gives \(1,6,32,218,1870\). These are counts of a proposed family. Even its sufficiency fails at nine.
+
+\begin{theorem}\label{thm:four}
+For each of \textup{(P1)}--\textup{(P4)} there is a strict profile with a unique optimal order violating that property alone. There are also profiles where every optimum violates \textup{(P2)}, \textup{(P3)} and \textup{(P4)} simultaneously.
+\end{theorem}
+
+\subsection{When the weakest voter must leave the last position}
+Take \(50a=(1,2,4,25,28,29,34,35,37)\). The unique winner is
+\(\pi=\word{356784021}\). It places the weakest voter seventh. The best order ending in zero is \(\pi_0=\word{356784210}\), with
+\begin{equation}\label{eq:weak}
+ 74773821525 < 10^{18}\bigl(\rho(\pi)-\rho(\pi_0)\bigr)<74773821526 .
+\end{equation}
+Here is an integer certificate for the global comparison. Encode a node by bias \(N/D\) and unconditional mass \(WD/L\), initially \((N,D,W,L)=(0,1,1,1)\). At physical ability \(a/b\) a copy leaves the encoding unchanged. Otherwise put
+\[
+ u=aD+ebN,\quad H=2bD^2+eN(aD-ebN),\qquad
+ (N',D',W',L')=(euD,H,Wu,4abD^2L).
+\]
+These identities follow from \eqref{eq:transition}. The correct joint mass at a leaf won by \(e\) is \(W(D+eN)/(2L)\). Floor each mass in units of \(10^{-18}\) and sum to \(J\). There are at most \(2\sum_{i=0}^{4}\binom{4+i}{4}=252\) leaves, so \(J\le10^{18}\rho<J+252\). Enumeration of all \(9!\) permutations in \path{weakest_last/verify.py} gives the unique winner. Among the \(8!-1\) other words ending in zero, the largest \(J+252\) is \(780942748997215880\). Exact rational summation for the two displayed words gives floors \(780942864086276911\) and \(780942789312455385\), respectively, and gives \eqref{eq:weak} by subtracting before taking the floor. The likelihood calculation in \path{weakest_last/independent/} verifies the unrestricted comparison separately.
+
+Why is it worth voting with the weakest juror while a stronger juror remains? Hold the prefix \word{356784} fixed. By Lemma~\ref{lem:pair} it suffices to compare the three endings \(A=\word{021}\), \(B'=\word{120}\), \(C=\word{210}\). Pair each history with its sign reversal. Three tied histories account for the entire difference (\path{weakest_last/suffix.md}).
+\begin{center}
+\begin{tabular}{@{}crr@{}}
+\toprule
+First six votes & \(A-B'\) & \(A-C\)\\
+\midrule
+\(\mathord{+}\mathord{+}---\mathord{+}\)&\(-55641267\)&\(8624223\)\\
+\(\mathord{+}-\mathord{+}--\mathord{+}\)&\(52150591\)&\(-1134368\)\\
+\(\mathord{+}--\mathord{+}\mathord{+}-\)&\(14999581\)&\(-12474\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Entries are floors of \(10^{14}\) times unconditional contributions including the reflected history. On the first row the bias magnitude is below \(1/50\). On the other two it lies between \(2/50\) and \(4/50\). Both smaller voters initially copy there, but rank 1 can become informative after rank 2 dissents. The same fixed ending wins both comparisons after averaging. A second profile,
+\(10^5a=(1247,1456,2931,18031,24592,25414,28417,30341,30886)\),
+has the same unique winner and best weakest-last ending \(B'\).
+
+\subsection{Separating the remaining restrictions}
+
+For readability only, Tables~\ref{tab:bands} and~\ref{tab:odd} use \emph{one-based} voter numbers. Let \(c_i=L\) for \(i\le m\) and \(c_i=H\) otherwise. For each row of Table~\ref{tab:bands}, every strict profile satisfying
+\[
+           |a_i-c_i/1000|\le10^{-10}\quad(1\le i\le n)
+\]
+has the indicated unique optimal order. For example take \(a_i=c_i/1000+(i-8)10^{-11}\).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Uniform counterexamples. The last two columns give lower bounds on the pattern and derivative gaps.}\label{tab:bands}
+\begin{tabular}{@{}crrclrr@{}}
+\toprule
+Failed & \(n\) & \(m\) & \((L,H)\) & Unique winner, one-based & \(G\) & \(D\)\\
+\midrule
+2 &11&9 &\((40,65)\)&\word{5 8 9 10 7 11 6 4 3 2 1}&\(1.4\,10^{-8}\)&\(4.4\,10^{-4}\)\\
+3 &9 &6 &\((40,250)\)&\word{4 6 7 8 9 3 5 2 1}&\(7.5\,10^{-5}\)&\(2.7\,10^{-4}\)\\
+4 &11&9 &\((33,100)\)&\word{5 7 9 10 11 6 8 4 3 2 1}&\(1.5\,10^{-5}\)&\(4.6\,10^{-4}\)\\
+2,3,4&15&14&\((49,100)\)&\word{4 10 11 12 14 13 15 2 8 9 7 6 5 3 1}&\(1.1\,10^{-4}\)&\(1.0\,10^{-4}\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:four}]
+The first example violates only (P1). For Table~\ref{tab:bands} write \(f\) for reliability as a function of the abilities in position order. Specify the positions of the \(n-m\) high voters. Each resulting product of intervals contains all within-group permutations and their swap segments. The four rows require \(55,84,55,15\) products respectively. The high positions of the winning products are
+\(\{4,6\},\{3,4,5\},\{4,5\},\{7\}\).
+
+On these products \(G\) separates the lower bound of the winning product from the upper bound of every other product. Within each group on the winning product, \(D\) separates consecutive partial derivatives of \(f\) sorted in the order prescribed by the winning assignment. Specifically, at positions \(i,j\) with the larger rank prescribed at \(i\), one has \(f_i-f_j\ge D\). If the actual abilities there are \(b_i<b_j\), exchanging them improves reliability by at least \(D(b_j-b_i)\) by integration. Every inversion is therefore strictly suboptimal.
+
+For reproducibility, the bounds use \eqref{eq:transition} and the product rule down the tree. For example,
+\[
+ (p_+)_X=\frac{2+h^2-3X^2}{4h},\quad
+ (p_+)_h=\frac{X(h^2+X^2-2)}{4h^2},\quad
+ (X_e)_h=\frac{e(1-XX_e)}{D_e}.
+\]
+The posterior implementation and an independent likelihood-ratio implementation separate every live branch strictly from its threshold. They round outwards on grids \(10^{-30}\) and \(10^{-64}\), respectively (\path{properties_2_4/explicit.md}). The first winner has a descent \(10,7\) before 11. In the second, voter 3 separates 5 from the other upper voters. In the third, the upper block rises from 6 to 8 after 11. In the last, the descent \(14,13\), interruption by 2 and rise \(8,9\) violate all three conditions. Inspection verifies the other properties in each row.
+\end{proof}
+
+\begin{table}[htbp]
+\centering\small
+\caption{A second construction with \(a_i=\epsilon c_i+i\epsilon^2\), valid for all sufficiently small positive \(\epsilon\). Voter numbers start at one.}\label{tab:odd}
+\begin{tabular}{@{}crrcl@{}}
+\toprule Failed & \(n\)&\(m\)&\((L,H)\)& Unique winner, one-based\\\midrule
+2&11&9&\((45,73)\)&\word{5 8 9 10 7 11 6 4 3 2 1}\\
+3&9&6&\((1,7)\)&\word{3 6 7 8 9 4 5 2 1}\\
+4&11&9&\((1,3)\)&\word{5 7 9 10 11 6 8 4 3 2 1}\\
+2,3,4&15&14&\((23,47)\)&\word{4 10 11 12 14 13 15 2 8 9 7 6 5 3 1}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+There is also a rational two-term proof for the families in Table~\ref{tab:odd}. Every \(c_i\) is odd. After the first ballot at zero scale the normalized posterior has odd numerator over a positive power of two. A copy preserves this form and a midpoint update preserves it with a doubled denominator. Thus no equality with an integer threshold occurs. Defining \(F\) as half the zero-scale expected terminal magnitude and \(b_j=c_{\pi(j)}\) using one-based indices, local analyticity in the ordered strengths and squared scale gives
+\[
+ \rho_\pi=\tfrac12+\epsilon F(b)+
+ \epsilon^2\sum_j\pi(j)\partial_jF(b)+O(\epsilon^3).
+\]
+The two exact recursions in \path{properties_2_4/symbolic.md} separate the largest \(F\) from every other pattern by more than \(10^{-4}\), and its within-group partial derivatives by more than \(10^{-5}\). They check 209 pattern scores and 46 derivatives. Sorting by the derivatives uniquely maximizes the second coefficient. Finiteness makes the comparisons simultaneous. In these examples the strongest voter still acts by \(Q\). The next two sections isolate the position requirement.

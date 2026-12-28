@@ -1,0 +1,11 @@
+[PASS] seven exact 720-order scans, five tied pairs and both reversal obstructions
+[PASS] 408 active tied histories, both signed placements and clipping
+[PASS] 120 exact comparisons of both insertion estimates
+[PASS] chart0 cumulative13783645 depth39 stats 130077 2787793 691721 2257906 1024326
+[PASS] chart1 cumulative29974142 depth56 stats 529743 7866137 967201 3744658 1879333
+[PASS] chart2 cumulative30265567 depth56 stats 532554 7988063 974734 3757944 1879490
+[PASS] chart3 cumulative30279588 depth56 stats 532554 7995074 974734 3757944 1879490
+[PASS] 346512 chart 0 cumulative 4453511 depth 38 stats 149422 1429618 15120 470545 162051
+[PASS] 346512 chart 1 cumulative 87189238 depth 63 stats 5265983 35554379 16399 2527689 230170
+[PASS] 346512 chart 2 cumulative 87295925 depth 63 stats 5266133 35607573 16399 2527689 230170
+[PASS] 346512 chart 3 cumulative 87304940 depth 63 stats 5266133 35612081 16399 2527689 230170

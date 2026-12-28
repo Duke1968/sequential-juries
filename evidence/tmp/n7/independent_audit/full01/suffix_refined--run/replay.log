@@ -1,0 +1,4 @@
+[PASS] zero-scale identity on a unisolvent grid
+[PASS] 88806 integer coefficients, scale lower bound
+[PASS] 88806 integer coefficients, high tied magnitude
+[PASS] 324 conditional likelihood comparisons, 15 strict acb gains

@@ -1,0 +1,14 @@
+[PASS] 7 moment, secant and derivative identities
+[PASS] 16 rational comparisons, 3 obstructions to stronger rules
+[PASS] m0 nodes 4692741 max 30
+[PASS] m2 nodes 3378713 max 30
+[PASS] m0 additional nodes 693715 max 23
+[PASS] joint nodes 1287247 max 26
+[PASS] both low 27745079 nodes depth 43
+[PASS] both high 2710067 nodes depth 31
+[PASS] large x low 49122295 nodes depth 45
+[PASS] large x high 545495 nodes depth 26
+[PASS] large y low 33047315 nodes depth 40
+[PASS] large y high 887733 nodes depth 27
+[PASS] intermediate tail 0 nodes 56902957 depth 38
+[PASS] intermediate tail 1 nodes 48521255 depth 38

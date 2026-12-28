@@ -1,0 +1,23 @@
+[PASS] 280 boxes, 1120 exact secants, 258 sorting, 22 centered, 76 exchange tests
+[PASS] 3564120 slab 8 visits 151955 depth 24 center 57586 sort 18392
+[PASS] 3564120 slab 9 visits 225484 depth 25 center 89388 sort 23338
+[PASS] 3564120 slab 10 visits 345967 depth 31 center 155708 sort 17215
+[PASS] 3564120 slab 11 visits 718759 depth 35 center 350137 sort 9243
+[PASS] 3564120 slab 12 visits 1077521 depth 31 center 519519 sort 19242
+[PASS] 3564120 slab 13 visits 2104563 depth 41 center 990350 sort 61932
+[PASS] 3564120 slab 13 t 14 visits 17015 depth 17 center 8024 sort or swap 484
+[PASS] 3564120 slab 14 t 14 visits 80439 depth 22 center 34243 sort or swap 5977
+[PASS] 3564120 slab 15 t 14 visits 74049 depth 22 center 22392 sort or swap 14633
+[PASS] 3564120 slab 13 t 12 visits 32047 depth 19 center 13538 sort or swap 2486
+[PASS] 3564120 slab 14 t 12 visits 151935 depth 24 center 55599 sort or swap 20369
+[PASS] 3564120 slab 15 t 12 visits 172667 depth 23 center 45791 sort or swap 40543
+[PASS] 3564120 slab 13 t 10 visits 52503 depth 20 center 19801 sort or swap 6451
+[PASS] 3564120 slab 14 t 10 visits 256259 depth 25 center 87588 sort or swap 40542
+[PASS] 3564120 slab 15 t 10 visits 303261 depth 25 center 74891 sort or swap 76740
+[PASS] 3564120 slab 13 t 8 visits 84631 depth 23 center 31578 sort or swap 10738
+[PASS] 3564120 slab 14 t 8 visits 448359 depth 28 center 156288 sort or swap 67892
+[PASS] 3564120 slab 15 t 8 visits 541713 depth 28 center 143077 sort or swap 127780
+[PASS] 3564120 slab 13 t 6 visits 178167 depth 29 center 74032 sort or swap 15052
+[PASS] 3564120 slab 14 t 6 visits 1084077 depth 33 center 373181 sort or swap 168858
+[PASS] 3564120 slab 15 t 6 visits 1105299 depth 32 center 296796 sort or swap 255854
+[PASS] 3564120 slab 13 t 4 visits 4840003 depth 49 center 847768 sort or swap 1572234

@@ -1,0 +1,21 @@
+{
+  "job": "low_b/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/low_b/run.sh",
+  "started": "2026-12-27T13:58:32+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2a1509caac85dcce3cb10b0755b6002522f0aebb19f7ae0db7f70d32050010dd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T13:59:05+00:00",
+  "elapsed_seconds": 32.61,
+  "evidence": [
+    "[PASS] low b part 0, 4587 boxes depth 26",
+    "[PASS] low b part 1, 11201 boxes depth 26",
+    "[PASS] low b part 2, 3436 boxes depth 32"
+  ],
+  "log_sha256": "e3259949f36b0243d40d5cd5eef8eaf2b9664b2bbca9c422fe4bfd651f0df109"
+}

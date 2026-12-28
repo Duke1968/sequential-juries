@@ -1,0 +1,19 @@
+{
+  "job": "single/split_pair",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/single/split_pair.py",
+  "started": "2026-12-27T13:24:53+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "9d032662612d9c83f2a62763da4a3e4342f84e1e7bd57e128d3bc46e584d79e2",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:24:57+00:00",
+  "elapsed_seconds": 3.65,
+  "evidence": [
+    "[PASS] 1512 exact stopped comparisons, 5 split losses compensated, 432 ties"
+  ],
+  "log_sha256": "fd49f78b6646821e99a9b1cda2f90d1e22dd8077f8e3d4e3ad80455f926b21b0"
+}

@@ -1,0 +1,2 @@
+[PASS] 24 roots, 6035752 live nodes, 2997924 acceptances, 39928 justified discards including 6 roots
+[PASS] independently classified {'ratio': 2, 'order': 0, 'high': 2, 'gap': 5792, 'tail': 34132}

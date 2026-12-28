@@ -1,0 +1,16 @@
+[PASS] chart0 m0 H40 J590 boxes7521723 depth34
+[PASS] chart0 m2 H40 J590 boxes1698661 depth33
+[PASS] chart0 m-2 H40 J590 boxes19099 depth24
+[PASS] chart0 m4 H40 J590 boxes693 depth14
+[PASS] chart1 m0 H48 J640 boxes9861717 depth31
+[PASS] chart1 m2 H48 J640 boxes5011925 depth34
+[PASS] chart1 m-2 H48 J640 boxes255277 depth31
+[PASS] chart1 m4 H48 J640 boxes43819 depth25
+[PASS] chart2 m0 H48 J600 boxes2072567 depth30
+[PASS] chart2 m2 H48 J600 boxes1216697 depth37
+[PASS] chart2 m-2 H48 J600 boxes12171 depth18
+[PASS] chart2 m4 H48 J600 boxes1204249 depth30
+[PASS] chart2 m-2 H48 J740 boxes17495 depth29
+[PASS] chart2 m4 H48 J740 boxes167141 depth36
+[PASS] chart2 m-2 H48 J820 boxes17751 depth28
+[PASS] chart2 m4 H48 J820 boxes67429 depth23

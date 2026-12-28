@@ -1,0 +1,356 @@
+batch	job	process	products	visits	depth	review
+audit01	check_eight:audit	PASS	18			pending
+full01	seven_first/run	PANELS	21	178599611	41	0 empty by cut, see stage reference for source review
+full01	small_open/pair	PANELS	2	25760	37	0 empty by cut, see stage reference for source review
+full01	seven_second/run	PANELS	3	5526671	37	0 empty by cut, see stage reference for source review
+full01	seven_fourinc/run	PANELS	72	48115797	34	24 empty by cut, see stage reference for source review
+full01	q3top/run	PANELS	14	5014308	33	0 empty by cut, see stage reference for source review
+full01	seven_deep/run	PANELS	6	551964794	44	0 empty by cut, see stage reference for source review
+full01	thirdlast/run	PANELS	2	3558976	31	0 empty by cut, see stage reference for source review
+full01	u7bca/run	PANELS	2	25208574	30	0 empty by cut, see stage reference for source review
+full01	suffix_half/run	PANELS	52	330091342	46	0 empty by cut, see stage reference for source review
+full01	q3mid/run	PANELS	8	10524657	37	0 empty by cut, see stage reference for source review
+full01	seven_highz/run	PANELS	2	30069206	51	0 empty by cut, see stage reference for source review
+full01	midseven/run	PANELS	1	715797	42	0 empty by cut, see stage reference for source review
+full01	u3thirdedge/run	PANELS	1	1200931	27	0 empty by cut, see stage reference for source review
+full01	half_firstd/run	PANELS	13	13876056	38	0 empty by cut, see stage reference for source review
+full01	v3front/run	PANELS	8	170206	25	0 empty by cut, see stage reference for source review
+full01	seven_adjacent/run	PANELS	24	65834822	36	0 empty by cut, see stage reference for source review
+full01	copyseven/run	PANELS	1	6083	29	0 empty by cut, see stage reference for source review
+full01	suffix_refined/run	SYMBOLIC	2			2 sets of 88806 coefficients, see refined7.md and stand05
+full01	half_second/run	PANELS	14	10083534	34	0 empty by cut, see stage reference for source review
+full01	v3late/run	PANELS	1	12200160	43	0 empty by cut, see stage reference for source review
+full01	seven_middlez/run	PANELS	48	37169832	28	0 empty by cut, see stage reference for source review
+full01	cmove/run	PANELS	2	3027206	34	0 empty by cut, see stage reference for source review
+full01	weak_threshold/separation	PANELS	1	9904324	43	0 empty by cut, see stage reference for source review
+full01	half_firstb/run	PANELS	3	96528888	55	0 empty by cut, see stage reference for source review
+full01	v3reverse/run	PANELS	6	20242316	43	0 empty by cut, see stage reference for source review
+full01	seven_lowfour/run	PANELS	6	572724458	49	0 empty by cut, see stage reference for source review
+full01	dmove/run	PANELS	2	1462556	31	0 empty by cut, see stage reference for source review
+full01	seven_fifth/run	PANELS	17	3297777	46	0 empty by cut, see stage reference for source review
+full01	half_middle/run	PANELS	2	3383458	32	0 empty by cut, see stage reference for source review
+full01	v3high/run	PANELS	5	10589227	25	0 empty by cut, see stage reference for source review
+full01	seven_midlows/run	PANELS	36	135468306	41	0 empty by cut, see stage reference for source review
+full01	smallpair/run	PANELS	1	3423	36	0 empty by cut, see stage reference for source review
+full01	q4thirda/run	PANELS	4	70959048	47	0 empty by cut, see stage reference for source review
+full01	v3six/run	PANELS	5	5785737	34	0 empty by cut, see stage reference for source review
+full01	seven_highfour/run	PANELS	27	168964265	35	0 empty by cut, see stage reference for source review
+full01	first_d/run	PANELS	2	638767	39	0 empty by cut, see stage reference for source review
+full01	q4thirddirect/run	PANELS	3	31904348	45	0 empty by cut, see stage reference for source review
+full01	q3down/run	PANELS	5	10327495	34	0 empty by cut, see stage reference for source review
+full01	seven_latest/run	PANELS	15	282235329	46	0 empty by cut, see stage reference for source review
+full01	second_c/run	PANELS	1	6547837	44	0 empty by cut, see stage reference for source review
+full01	q4xy/run	PANELS	24	8856910	37	0 empty by cut, see stage reference for source review
+full01	v3promote/run	PANELS	16	65889504	44	0 empty by cut, see stage reference for source review
+full01	seven_halffifth/run	PANELS	10	2447638	30	0 empty by cut, see stage reference for source review
+full01	second_d/run	PANELS	1	762073	30	0 empty by cut, see stage reference for source review
+full01	q4opener/run	PANELS	48	22729058	29	0 empty by cut, see stage reference for source review
+full01	v3quarter/run	PANELS	8	4596620	33	0 empty by cut, see stage reference for source review
+full01	seven_nofifth/run	PANELS	29	59027583	37	0 empty by cut, see stage reference for source review
+full01	first_b/run	PANELS	4	6395919	43	0 empty by cut, see stage reference for source review
+full01	q4suffix/run	PANELS	2	39747715	39	0 empty by cut, see stage reference for source review
+full01	q3up/run	PANELS	28	12747460	33	0 empty by cut, see stage reference for source review
+full01	seven_thirdlow/run	PANELS	97	1578457063	43	0 empty by cut, see stage reference for source review
+full01	low_b/run	PANELS	3	19224	32	0 empty by cut, see stage reference for source review
+full01	t4y/run	PANELS	2	16901976	40	0 empty by cut, see stage reference for source review
+full01	q2last/run	PANELS	8	4526333	34	0 empty by cut, see stage reference for source review
+full01	seven_twohigh/run	PANELS	28	420174563	43	0 empty by cut, see stage reference for source review
+full01	open_pair/run	PANELS	4	3232	21	0 empty by cut, see stage reference for source review
+full01	q4y/run	PANELS	4	112226592	43	0 empty by cut, see stage reference for source review
+full01	q2low/run	PANELS	10	27212852	37	0 empty by cut, see stage reference for source review
+full01	third_pair/run	PANELS	3	33355007	42	0 empty by cut, see stage reference for source review
+full01	middle_below/run	PANELS	6	5021225	41	0 empty by cut, see stage reference for source review
+full01	q4yz/run	PANELS	2	613265	32	0 empty by cut, see stage reference for source review
+full01	q2weak/run	PANELS	2	9622862	34	0 empty by cut, see stage reference for source review
+full01	q4third/run	PANELS	6	55232782	42	0 empty by cut, see stage reference for source review
+full01	unit_below/run	PANELS	4	1812742	42	0 empty by cut, see stage reference for source review
+full01	t4leader/run	PANELS	2	3394	17	0 empty by cut, see stage reference for source review
+full01	q2middle/run	PANELS	4	4359488	31	0 empty by cut, see stage reference for source review
+full01	q4thirdinc/run	PANELS	4	25196428	36	0 empty by cut, see stage reference for source review
+full01	suffix_below/run	PANELS	2	30315576	33	0 empty by cut, see stage reference for source review
+full01	q4zd/run	PANELS	2	2048908	35	0 empty by cut, see stage reference for source review
+full01	q2promote/run	PANELS	72	3597352	28	0 empty by cut, see stage reference for source review
+full01	high_second/run	PANELS	6	78000807	44	0 empty by cut, see stage reference for source review
+full01	suffix_ordered/run	PANELS	2	81272546	39	0 empty by cut, see stage reference for source review
+full01	r4third/run	PANELS	5	115663084	48	0 empty by cut, see stage reference for source review
+full01	q2down/run	PANELS	16	14027340	34	0 empty by cut, see stage reference for source review
+full01	q4credit/tie	PANELS	2	153820249	32	0 empty by cut, see stage reference for source review
+full01	first_d_below/run	PANELS	2	4910507	63	0 empty by cut, see stage reference for source review
+full01	r4first/run	PANELS	16	182171620	66	0 empty by cut, see stage reference for source review
+full01	q2late/run	PANELS	17	8620372	43	0 empty by cut, see stage reference for source review
+full01	q4credit/joint	PANELS	14	22969144	41	0 empty by cut, see stage reference for source review
+full01	second_d_below/run	PANELS	1	3311157	33	0 empty by cut, see stage reference for source review
+full01	r4middle/run	PANELS	32	4835925	28	0 empty by cut, see stage reference for source review
+full01	q2early/run	PANELS	16	29311101	40	0 empty by cut, see stage reference for source review
+full01	eight7middle/run	PANELS	16	137912871	48	0 empty by cut, see stage reference for source review
+full01	first_b_below/run	PANELS	2	86431819	46	0 empty by cut, see stage reference for source review
+full01	r4small/run	PANELS	10	6677478	43	0 empty by cut, see stage reference for source review
+full01	q2sixlow/run	PANELS	12	8355151	30	0 empty by cut, see stage reference for source review
+full01	strong_suffix/run	PANELS	3	36192927	30	0 empty by cut, see stage reference for source review
+full01	low_b_below/run	PANELS	4	80614	34	0 empty by cut, see stage reference for source review
+full01	r4last/run	PANELS	21	8421369	3	0 empty by cut, see stage reference for source review
+full01	q2sixhigh/run	PANELS	35	6996695	32	0 empty by cut, see stage reference for source review
+full01	weak_triple/run	PANELS	5	10561794	41	0 empty by cut, see stage reference for source review
+full01	small_close/run	PANELS	9	70649	44	0 empty by cut, see stage reference for source review
+full01	r4lastpromote/run	PANELS	12	46251844	37	0 empty by cut, see stage reference for source review
+full01	q2open/run	PANELS	16	5450063	27	0 empty by cut, see stage reference for source review
+full01	u7x/run	PANELS	10	59971733	47	0 empty by cut, see stage reference for source review
+full01	middle_close/run	PANELS	10	28284334	52	0 empty by cut, see stage reference for source review
+full01	s4two/run	PANELS	2	15712906	29	0 empty by cut, see stage reference for source review
+full01	q2top/run	PANELS	12	6386028	33	0 empty by cut, see stage reference for source review
+full01	u7xy/run	PANELS	12	2740538	28	0 empty by cut, see stage reference for source review
+full01	pair_close/run	PANELS	5	47435418	37	0 empty by cut, see stage reference for source review
+full01	s4third/run	PANELS	4	67807488	39	0 empty by cut, see stage reference for source review
+full01	q2third/run	PANELS	10	4118079	28	0 empty by cut, see stage reference for source review
+full01	u3weak/run	PANELS	49	5122301	38	0 empty by cut, see stage reference for source review
+full01	unit_close/run	PANELS	8	5639654	47	0 empty by cut, see stage reference for source review
+full01	s4swap/run	PANELS	11	13312229	36	0 empty by cut, see stage reference for source review
+full01	q2swap/run	PANELS	8	8536588	29	0 empty by cut, see stage reference for source review
+full01	u7yx/run	PANELS	12	3388306	30	0 empty by cut, see stage reference for source review
+full01	suffix_close/run	PANELS	6	54162352	32	0 empty by cut, see stage reference for source review
+full01	t4cba/run	PANELS	6	17151292	41	0 empty by cut, see stage reference for source review
+full01	q1third/run	PANELS	16	6146422	43	0 empty by cut, see stage reference for source review
+full01	u7xy/run:high	PANELS	12	870093	25	0 empty by cut, see stage reference for source review
+full01	first_d_close/run	PANELS	10	39220587	64	0 empty by cut, see stage reference for source review
+full01	t4bca/run	PANELS	6	20467756	40	0 empty by cut, see stage reference for source review
+full01	q1fifth/run	PANELS	17	3500423	32	0 empty by cut, see stage reference for source review
+full01	u3weak/run:high	PANELS	49	2795671	34	0 empty by cut, see stage reference for source review
+full01	second_d_close/run	PANELS	1	6712639	39	0 empty by cut, see stage reference for source review
+full01	t4weak/run	PANELS	4	32755764	38	0 empty by cut, see stage reference for source review
+full01	q1down/run	PANELS	14	11908195	33	2 empty by cut, see stage reference for source review
+full01	u7yx/run:high	PANELS	12	2068992	30	0 empty by cut, see stage reference for source review
+full01	first_b_close/run	PANELS	11	148660866	46	0 empty by cut, see stage reference for source review
+full01	t4zc/run	PANELS	12	16623060	41	0 empty by cut, see stage reference for source review
+full01	q1four/run	PANELS	8	11788276	31	0 empty by cut, see stage reference for source review
+full01	seven_fourinc/run:96	PANELS	1	43617641	32	0 empty by cut, see stage reference for source review
+full01	low_b_close/run	PANELS	7	68151	34	0 empty by cut, see stage reference for source review
+full01	late_high/run	PANELS	18	56407460	53	0 empty by cut, see stage reference for source review
+full01	q1open/run	PANELS	8	22382490	30	0 empty by cut, see stage reference for source review
+full01	sixthird/run	PANELS	3	1168198	33	0 empty by cut, see stage reference for source review
+full01	third_high5/run	PANELS	6	64772610	38	0 empty by cut, see stage reference for source review
+full01	sixsecond/run	PANELS	1	4325774	43	0 empty by cut, see stage reference for source review
+full01	v3third/run	PANELS	16	2931526	29	0 empty by cut, see stage reference for source review
+full01	sixend/run	PANELS	1	292286	44	0 empty by cut, see stage reference for source review
+full01	v3third/mass	PANELS	3	558228	39	0 empty by cut, see stage reference for source review
+full01	five_positions/run	PANELS	5	4030363	35	0 empty by cut, see stage reference for source review
+full01	v3third/acb	PANELS	18	6035752	31	6 empty by cut, see stage reference for source review
+full01	five_inc/run	PANELS	1	309	11	0 empty by cut, see stage reference for source review
+full01	u7yx/run:both	PANELS	12	8540578	31	0 empty by cut, see stage reference for source review
+full01	five_third/run	PANELS	2	3743766	0	0 empty by cut, see stage reference for source review
+full01	v3bsmall/run	PANELS	4	856490	43	0 empty by cut, see stage reference for source review
+full01	five_tail/run	PANELS	13	349861	24	0 empty by cut, see stage reference for source review
+full01	v3b0/run	PANELS	8	6030005	35	0 empty by cut, see stage reference for source review
+full01	five_inner/run	PANELS	1	8725063	35	0 empty by cut, see stage reference for source review
+full01	v3b1/run	PANELS	22	14046673	49	0 empty by cut, see stage reference for source review
+full01	five_close/run	PANELS	1	1714118	34	0 empty by cut, see stage reference for source review
+full01	five_last/run	PANELS	2	105723524	41	0 empty by cut, see stage reference for source review
+full01	six_all/run	PANELS	6	103888704	42	0 empty by cut, see stage reference for source review
+full01	six_front/run	PANELS	2	215335254	41	0 empty by cut, see stage reference for source review
+full01	six_late/run	PANELS	14	1284528	32	0 empty by cut, see stage reference for source review
+full01	six_positions/run	PANELS	2	79508856	40	0 empty by cut, see stage reference for source review
+full01	six_highz/run	PANELS	2	57644754	42	0 empty by cut, see stage reference for source review
+full01	six_sec_order/run	PANELS	1	47132353	34	0 empty by cut, see stage reference for source review
+full01	six_second/run	PANELS	6	199163685	45	0 empty by cut, see stage reference for source review
+full01	six_last/run	PANELS	83	16662135	46	0 empty by cut, see stage reference for source review
+full01	six_inc/run	PANELS	4	9780	24	0 empty by cut, see stage reference for source review
+full01	six_fourinc/run	PANELS	3	33985791	34	0 empty by cut, see stage reference for source review
+full01	six_front/active	PANELS	2	4054860	34	0 empty by cut, see stage reference for source review
+full01	six_weakop/run	PANELS	12	229534612	45	0 empty by cut, see stage reference for source review
+full01	six_third_inc/run	PANELS	8	82228838	36	0 empty by cut, see stage reference for source review
+full01	six_thirdw/run	PANELS	4	248536385	42	0 empty by cut, see stage reference for source review
+full01	six_wtail/run	PANELS	10	767809888	41	0 empty by cut, see stage reference for source review
+full01	six_thirdx/run	INCOMPLETE				pending
+full01	six_tail12/run	PANELS	8	117584528	63	0 empty by cut, see stage reference for source review
+full01	six_midcopy/run	PANELS	2	51680651	38	0 empty by cut, see stage reference for source review
+full01	six_midcopy/active	PANELS	1	33449315	36	0 empty by cut, see stage reference for source review
+full01	six_zd/run	PANELS	7	13163986	28	0 empty by cut, see stage reference for source review
+full01	six_zc/run	INCOMPLETE				pending
+full01	six_xd/run	QUEUED				pending
+high01	midcopy7/run	PASS	8	602860	21	pending
+high01	midactive7/run	PASS	16	64786730	29	pending
+high01	q0down/run	RECHECKED	14	7520147	29	2 panels covered by opening and spacing, see deferred.tsv
+high01	q0open/run	PASS	8	20818554	34	pending
+high01	secondhigh7/run	PASS	4	23674802	40	pending
+high01	secondhigh7/third	PASS	4	2956654	29	pending
+high01	secondhigh7/first6	PASS	4	12117234	39	pending
+high01	firstlast7/run	PASS	8	11753436	30	pending
+high01	firstlast7/six	PASS	4	60270596	35	pending
+high01	pushsix7/run	PASS	16	7151367	30	pending
+high01	pushfive7/run	PASS	18	59519260	42	pending
+high01	q0fifth/run	PASS	16	7815729	35	pending
+high01	q0fourth/run	PASS	10	2745626	28	pending
+high01	q0first/run	PASS	10	8952664	29	pending
+high01	q0sixth/run	PASS	14	11922365	28	pending
+high01	thirdlate7/run	PASS	16	10524362	27	pending
+high01	thirdmiddle7/run:low	PASS	6	3272362	26	pending
+high01	thirdmiddle7/run:high	PASS	8	46351715	32	pending
+high01	thirdmiddle7/run:extend	PASS	8	4307846	29	pending
+high01	thirdreverse7/run	PASS	8	50513165	42	pending
+high02	q0down/run	PASS	14	7520147	29	2 panels covered by opening and spacing, see deferred.tsv
+highdiag01	thirdlate7/run:diagnostics	PASS	2			pending
+highdiag01	thirdmiddle7/run:diagnostics	PASS	2			pending
+highdiag01	thirdreverse7/run:diagnostics	PASS	1			pending
+highdiag01	pushfive7/run:diagnostics	PASS	1			pending
+open01	suffix_all/run	PASS	1			pending
+open01	seven_thirdinc/run	PASS	17			pending
+pos01	early_two/run	PASS	1			pending
+pos01	early_lower/run	PASS	16			pending
+pos01	third/run	PASS	1			pending
+pos01	third_lower/run	PASS	3			pending
+pos01	third_close/run	PASS	4			pending
+pos01	third_halves/run	PASS	28			pending
+pos01	late_close/run	PASS	2			pending
+pos01	late_lower/run	PASS	8			pending
+pyaux01	positions/one_weak	PASS	1			pending
+pyaux01	positions/two_weak	PASS	1			pending
+pyaux01	five_inner/check	PASS	1			pending
+pyaux01	six_front/check	PASS	2			pending
+pyaux01	six_front/active	PASS	1			pending
+pydep01	opening/check	EXECUTED				pending panel and source review
+pydep01	suffix/verify	EXECUTED				pending panel and source review
+pydep01	regimes/identities	EXECUTED				pending panel and source review
+pydep01	late/early_check	RECHECKED				missing probe.so in initial extraction, rebuilt and checked in pydep02
+pydep01	late/split	EXECUTED				pending panel and source review
+pydep01	between/check	RECHECKED				missing probe.so in initial extraction, rebuilt and checked in pydep02
+pydep01	lower_open/check	EXECUTED				pending panel and source review
+pydep01	descending/check	RECHECKED				missing probe.so in initial extraction, rebuilt and checked in pydep02
+pydep01	sixstrong/split	EXECUTED				pending panel and source review
+pydep01	sixlead/all	EXECUTED				pending panel and source review
+pydep01	agreeseven/check	EXECUTED				pending panel and source review
+pydep01	splitseven/check	EXECUTED				pending panel and source review
+pydep01	firstseven/check	EXECUTED				pending panel and source review
+pydep01	thirdlast/check	EXECUTED				pending panel and source review
+pydep01	midseven/check	EXECUTED				pending panel and source review
+pydep01	cmove/check	EXECUTED				pending panel and source review
+pydep01	ordered/check	EXECUTED				pending panel and source review
+pydep02	late/early_check	PASS	1			pending
+pydep02	between/check	PASS	1			pending
+pydep02	descending/check	PASS	1			pending
+pyextra01	late/quarter_check	PASS	1			pending
+pyextra01	late/check	PASS	1			pending
+pyextra01	late/ties	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	smallpair/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	first_d/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	low_b/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	three/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	three/weakest	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sorted_three/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sorted_three/cap_check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	late_high/ranks	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	half_four/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	six_positions/edge	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	core/verify	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	regimes/verify	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	regimes/neighborhoods	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	moment/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four_rotation/verify	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four_rotation/tailtest	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sharp/verify	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	critical/tied	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	critical/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	five/verify	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	five/six_check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	ranks/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixstrong/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixstrong/trio	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	twofold/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	twofold/pool	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weakfive/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weakfive/frontier	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weakfive/corners	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weakfive/wedge	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weakfive/fourth	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixpair/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixlead/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixcopy/probe	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixmiddle/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixinsertion/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixinsertion/slope	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixinsertion/curvature	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixsort/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	topfive/verify	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	pair/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	single/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	agreeseven/probe	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	splitseven/probe	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	late_five/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/check	RECHECKED				obsolete shortcut statistics, both paths passed, see position-repair04.tsv
+pyextra01	positions/boundary	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	twostrong/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	frontier/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/openings	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weakfive/fourth_scan	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weakfive/joint_scan	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/vary_fourth	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	late_all/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	five_mid/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	five_last/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	five_last/mixed	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	six_positions/prepend	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	suffix_all/gap	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sorted_three/obstruction	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	six_second/sharp	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	q4suffix/obstruction	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	v3b1/obstructions	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	fortyfour/rivals	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	nineteen/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four_weak/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixty/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	sixty/reversal	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weak_threshold/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weak_threshold/nonunanimous	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	weak_threshold/moving	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/opening_check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/third_edges	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	seven_deep/cuts	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	five_pair/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four_close/pieces	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four_close/switches	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	single/witnesses	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four/check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four/knots	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	four/lower	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	single/weighted_check	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	single/split_pair	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	single/informative	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/tied	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/last_high	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/rank_partition	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/q3sharp:--all	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyextra01	positions/high_scan	EXECUTED				see extra_roles.tsv for diagnostic scope
+pyselect01	regimes/cluster	EXECUTED				pending panel and source review
+pyselect01	regimes/cluster_audit	EXECUTED				pending panel and source review
+pyselect01	critical/slopes	EXECUTED				pending panel and source review
+pyselect01	critical/interval	EXECUTED				pending panel and source review
+pyselect01	core/pair_check	EXECUTED				pending panel and source review
+pyselect01	positions/counts	EXECUTED				pending panel and source review
+pyselect01	six_positions/threshold	EXECUTED				pending panel and source review
+pyselect01	six_positions/copiers	EXECUTED				pending panel and source review
+pyselect01	six_second/tail	EXECUTED				pending panel and source review
+pyselect01	four_close/witnesses	EXECUTED				pending panel and source review
+pyselect01	positions/three_weak	EXECUTED				pending panel and source review
+pyselect01	core/regional_audit	EXECUTED				pending panel and source review
+pyselect01	core/check_selection	EXECUTED				pending panel and source review
+red01	early_close/run	PASS	4			pending
+red01	third_below/run	PASS	1			pending
+red01	late_dp/run	PASS	2			pending
+sup01	weakfive/fourth_bounds	PASS	1			pending
+sup01	weakfive/fourth_below	PASS	2			pending
+sup01	sixcopy/check	PASS	2			pending
+sup01	sixmiddle/verify	PASS	1			pending
+sup01	five_pair/verify	PASS	3			pending
+sup01	six_midcopy/pair	PASS	1			pending
+sup01	seven_moment/verify_moment	PASS	3			pending
+sym01	opening/identities	PASS	1			pending
+sym01	moment/identities	PASS	1			pending
+sym01	suffix_half/odds	PASS	1			pending
+sym01	six_weakop/ident	PASS	1			pending
+sym01	six_sec_order/symbolic	PASS	1			pending
+sym01	seven_thirdinc/identities	PASS	1			pending
+sym01	six_thirdw/proof	PASS	2			pending
+sym01	descending/coefficients	PASS	1			pending
+sym01	topfive/coefficients	PASS	1			pending
+sym01	sixsort/verify	PASS	3			pending
+sym01	single/weighted	PASS	1			pending
+sym01	weakfive/joint	PASS	1			pending
+sym01	small_open/verify	PASS	1			pending

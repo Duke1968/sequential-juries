@@ -1,0 +1,19 @@
+{
+  "job": "positions/openings",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/openings.py",
+  "started": "2026-12-27T13:10:37+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d397564d10ce2858a8c5f6c6ddb93030c6524f83dd9ca4a125c56fa4d6dc144c",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:16:31+00:00",
+  "elapsed_seconds": 353.86,
+  "evidence": [
+    "[PASS] 144 complete scans, 89 with ties, all ten prefixes per profile, one-bit and 90-bit screens"
+  ],
+  "log_sha256": "7bb6feebdea2774883c09b34ba9b8aa40fe1d84f915d4931b725899c5aa29e5b"
+}

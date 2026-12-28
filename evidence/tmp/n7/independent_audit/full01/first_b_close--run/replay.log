@@ -1,0 +1,12 @@
+[PASS] first-b-close 220 exact exchanges, 12 fifth-vote threshold equalities, 40 high-ratio endpoints
+[PASS] close bca 52636478 boxes depth 46
+[PASS] close high 1,4 cumulative 9284 boxes depth 27
+[PASS] close high 1,3 cumulative 427205 boxes depth 34
+[PASS] close high 1,2 cumulative 3084199 boxes depth 34
+[PASS] close high 1,1 cumulative 3356455 boxes depth 34
+[PASS] close high 1,0 cumulative 31734432 boxes depth 37
+[PASS] close high 0,4 cumulative 31734481 boxes depth 37
+[PASS] close high 0,3 cumulative 33673185 boxes depth 41
+[PASS] close high 0,2 cumulative 53769700 boxes depth 41
+[PASS] close high 0,1 cumulative 54398026 boxes depth 41
+[PASS] close high 0,0 cumulative 96024388 boxes depth 41

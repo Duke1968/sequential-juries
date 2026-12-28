@@ -1,0 +1,3 @@
+[PASS] 10 posterior, mean, derivative and split threshold identities
+[PASS] four frozen sources and original 4952162 leaves at scale 2^26
+[PASS] 2^30 magnitude 10654991 visited 5327496 strict 0 empty depth 44 least 1

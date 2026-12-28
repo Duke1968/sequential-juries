@@ -1,0 +1,5 @@
+[PASS] 353 unchanged evidence rows, 3 completed, 116 auxiliary roles, 12 revisions
+[PASS] six_thirdx/run 10 products 323537586 visits, maximum depth 43
+[PASS] six_xd/run 12 products 59505915 visits, maximum depth 43
+[PASS] six_zc/run 12 products 158982108 visits, maximum depth 44
+[PASS] 199 distinct shell runs, 147 Python runs, five controls and five retained prior failures

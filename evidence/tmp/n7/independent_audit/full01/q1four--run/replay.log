@@ -1,0 +1,10 @@
+[PASS] ordered pair from a biased prior, 2250 positive coefficients
+[PASS] 238 rational values and slopes, 81 first–last comparisons, 115 middle bounds (30 thresholds), one obstruction
+[PASS] m0 y4 visits 230249 center 89555 swaps 25570 first-last 0 depth 30
+[PASS] m0 y5 visits 749521 center 304834 swaps 69927 first-last 0 depth 29
+[PASS] m0 y6 visits 1172379 center 479686 swaps 106504 first-last 0 depth 30
+[PASS] m0 y7 visits 1358651 center 565917 swaps 113409 first-last 0 depth 28
+[PASS] m1 y4 visits 1944229 center 870342 swaps 0 first-last 101773 depth 30
+[PASS] m1 y5 visits 2761011 center 1202103 swaps 0 first-last 178403 depth 31
+[PASS] m1 y6 visits 2532495 center 1101729 swaps 0 first-last 164519 depth 31
+[PASS] m1 y7 visits 1039741 center 459838 swaps 0 first-last 60033 depth 31

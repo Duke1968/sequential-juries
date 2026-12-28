@@ -1,0 +1,8 @@
+[PASS] low-b-close 327 exact comparisons, 9 threshold equalities, 240 informative ties
+[PASS] B0 r850 2028 boxes depth 22
+[PASS] B800 r850 16709 boxes depth 34
+[PASS] B830 r790 15075 boxes depth 31
+[PASS] B830 r760 13191 boxes depth 30
+[PASS] low-b-close tied lower B 83/100 cumulative 8330 boxes, depth 16, 17378794 cells
+[PASS] low-b-close tied lower B 80/100 cumulative 16761 boxes, depth 16, 28779505 cells
+[PASS] low-b-close tied lower B 45/100 cumulative 21148 boxes, depth 18, 31100322 cells

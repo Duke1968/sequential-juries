@@ -1,0 +1,2 @@
+[PASS] 3326 + 2686 + 33 + 38 scalar boxes, depth 29
+[PASS] 1080 exact copying comparisons, 432 at thresholds, and one fixed-suffix counterexample

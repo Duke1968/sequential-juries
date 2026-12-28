@@ -1,0 +1,9 @@
+[PASS] n=27 two integer searches and two derivative checks
+[PASS] n=29 two integer searches and two derivative checks
+[PASS] n=31 two integer searches and two derivative checks
+[PASS] n=33 two independent comparisons
+[PASS] n=9 ratio 53/100, two checks
+[PASS] ratios/regret
+[PASS] ratios/independent
+[PASS] ratios/check
+[PASS] near_equal/band

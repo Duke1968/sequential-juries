@@ -1,0 +1,18 @@
+{
+  "job": "late/early_check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh './n7/audit/rebuild_probe.sh' './.venv/bin/python3' n7/late/early_check.py",
+  "started": "2026-12-27T12:28:42+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bae016875c0766c6c634935ea96b2085de685fae738d4983ab4fbed07592c5b8",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T12:31:23+00:00",
+  "elapsed_seconds": 161.6,
+  "evidence": [
+    "[PASS] early-position scalar margins, 4,800 profiles \u00d7 360 rivals, 6 exact scans"
+  ],
+  "log_sha256": "ae39325e2b0192ccbbd70dcd2b2b8f67a5f40f111c1fe5fc2592abdc671837ff"
+}

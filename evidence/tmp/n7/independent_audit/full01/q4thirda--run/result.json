@@ -1,0 +1,23 @@
+{
+  "job": "q4thirda/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4thirda/run.sh",
+  "started": "2026-12-27T12:43:49+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3ef491bf34d5003a82dadfedbde068431fdbdbe5ff681ef3ded629bf2495c821",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T12:47:15+00:00",
+  "elapsed_seconds": 205.95,
+  "evidence": [
+    "[PASS] q4thirda lower-band-mass visits 5644820 leaves 2822424 depth 47",
+    "[PASS] q4thirda mass visits 2139274 leaves 1069651 depth 38",
+    "[PASS] q4thirda trailer visits 505550 leaves 251676 depth 29",
+    "[PASS] q4thirda tie visits 62669404 leaves 31334716 depth 31",
+    "[PASS] lower-w obstruction and 4513 exact profiles, 3285 informative, 1342 copying thresholds"
+  ],
+  "log_sha256": "d2920ce98b818988710aee57e355287aaec830ed91e9e3b6434d3119d42e0cf9"
+}

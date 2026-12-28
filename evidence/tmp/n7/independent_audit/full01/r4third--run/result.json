@@ -1,0 +1,26 @@
+{
+  "job": "r4third/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/r4third/run.sh",
+  "started": "2026-12-27T15:02:32+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "a3f2e8cdce75b1a2bfb13a94b18ed01e0933141eb4074dea93bf0a329ca61f26",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 8,
+  "finished": "2026-12-27T15:07:41+00:00",
+  "elapsed_seconds": 308.94,
+  "evidence": [
+    "[PASS] three strict, fully informative exchange obstructions",
+    "[PASS] exact extension comparisons 300",
+    "[PASS] exchange extension 0 visits 3515659 depth 30",
+    "[PASS] exchange extension 1 visits 1987939 depth 30",
+    "[PASS] exchange extension 2 visits 4563556 depth 31",
+    "[PASS] score and bound checks 488, including 112 with x>c",
+    "[PASS] low successor 0 visits 71487467 leaves 35743734 depth 48",
+    "[PASS] low successor 1 visits 34108463 leaves 17054232 depth 35"
+  ],
+  "log_sha256": "f8ad637eab3df6b8df7244118fc11edbfe14d35ee2a063a014c08af3ab0115a9"
+}

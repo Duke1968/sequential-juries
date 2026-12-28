@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "./n7/audit/standalone.py", line 178, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "./n7/audit/standalone.py", line 170, in main
+    f.flush()
+    ~~~~~~~^^
+ValueError: I/O operation on closed file.

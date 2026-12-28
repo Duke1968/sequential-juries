@@ -1,0 +1,6 @@
+[PASS] pair comparison, clipping secants, moment difference, 8/15 limit
+[PASS] exact integrated likelihoods for both prefix examples
+[PASS] short 52080 coefficients, 49392 positive
+[PASS] full 172938 coefficients, 171220 positive
+[PASS] swap 317053 coefficients, 313907 positive
+[PASS] clipped, exact rational intervals, 4814 leaves, depth 16

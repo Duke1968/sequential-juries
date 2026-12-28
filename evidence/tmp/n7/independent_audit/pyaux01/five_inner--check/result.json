@@ -1,0 +1,18 @@
+{
+  "job": "five_inner/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/five_inner/check.py",
+  "started": "2026-12-27T13:10:46+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "028e4f9f046eb0854382ed8962899507d4d8b1e12c7c9bffdb02bd694862f5ac",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T13:10:49+00:00",
+  "elapsed_seconds": 3.7,
+  "evidence": [
+    "[PASS] five inner 936 exact comparisons"
+  ],
+  "log_sha256": "b163a90bfaafc15f4615a5b7f2d346260c2c19369fc616bbe8f55cfabc906276"
+}

@@ -1,0 +1,3 @@
+[PASS] prefix 5 boxes 3867 accepted 1934 depth 21 gap 1 work 46035
+[PASS] prefix 4 boxes 31353 accepted 15677 depth 33 gap 1 work 1182363
+[PASS] 21600 exact late comparisons, 30 likelihood checks and two strict four-ballot obstructions

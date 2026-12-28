@@ -1,0 +1,31 @@
+{
+  "job": "u7yx/run:both",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/u7yx/run.sh both",
+  "started": "2026-12-27T17:23:44+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "81ce2507b4cdc008862bdd61905de371e07eaae767d2b437e6f9cfe045988752",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T17:29:43+00:00",
+  "elapsed_seconds": 359.06,
+  "evidence": [
+    "[PASS] mode 0 visits 1811437 swaps 598524 center 307195 direct 0 depth 31",
+    "[PASS] mode 1 visits 123621 swaps 17922 center 43871 direct 18 depth 25",
+    "[PASS] mode 2 visits 600747 swaps 168093 center 132221 direct 60 depth 26",
+    "[PASS] mode 3 visits 135481 swaps 20480 center 47021 direct 240 depth 23",
+    "[PASS] mode 4 visits 3031365 swaps 1201790 center 313893 direct 0 depth 31",
+    "[PASS] mode 5 visits 237023 swaps 64368 center 54144 direct 0 depth 25",
+    "[PASS] mode 6 visits 511419 swaps 153453 center 102167 direct 90 depth 24",
+    "[PASS] mode 7 visits 240465 swaps 50305 center 69747 direct 181 depth 23",
+    "[PASS] mode 8 visits 813561 swaps 385137 center 21644 direct 0 depth 27",
+    "[PASS] mode 9 visits 218377 swaps 95389 center 13800 direct 0 depth 22",
+    "[PASS] mode 10 visits 596601 swaps 258396 center 39905 direct 0 depth 28",
+    "[PASS] mode 11 visits 220481 swaps 83944 center 26294 direct 3 depth 23",
+    "[PASS] 360 boxes, 1080 secants, 360 swaps, 699 direct and 687 center tests"
+  ],
+  "log_sha256": "d818c1271ef18c35abbb6703c070491ce10adf38d41850d43202861aa79d6c7b"
+}

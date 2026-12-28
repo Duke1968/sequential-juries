@@ -1,0 +1,19 @@
+{
+  "job": "weakfive/wedge",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weakfive/wedge.py",
+  "started": "2026-12-27T13:07:25+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d5ce42163f60329ee3b621ef9994dba339572ba10d485da63d67f6ac09e59976",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:08:00+00:00",
+  "elapsed_seconds": 35.07,
+  "evidence": [
+    "[PASS] 24 wedge scans, 17 on the line, all four tie classes, 4 split-live profiles below, 5040 orders each"
+  ],
+  "log_sha256": "caf3c1466923ad5c7af6b3aa1bc11a123ee6e9a7ab7696191b45ce20ebc5c205"
+}

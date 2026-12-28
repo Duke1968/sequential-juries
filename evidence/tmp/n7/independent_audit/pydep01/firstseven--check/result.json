@@ -1,0 +1,19 @@
+{
+  "job": "firstseven/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/firstseven/check.py",
+  "started": "2026-12-27T12:28:37+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "c37184c834267a142a377488242050ea67e1b6a2f27f000b035e67237fd9f555",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:29:09+00:00",
+  "elapsed_seconds": 31.9,
+  "evidence": [
+    "[PASS] 850 exact stopped exchanges, 288 suffix sorts, 58 copying equalities, 385 agreement secants"
+  ],
+  "log_sha256": "0f4db133d0dee55cf98eb1c533af62f918c13a1217a5c81285aaf46cb7487659"
+}

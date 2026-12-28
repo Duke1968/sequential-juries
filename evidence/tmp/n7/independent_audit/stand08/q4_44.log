@@ -1,0 +1,8 @@
+[PASS] partition 44
+[PASS] algebra identities
+[PASS] examples 7
+[PASS] first_tests {'descending': 245, 'b=r': 29, 'exchange': 59, 'sort': 21}
+[PASS] third_tests (24, 40)
+[PASS] middle_tests (104, {'j=1': 24, 'a>y': 73, 'b=r': 52})
+[PASS] source digests 50
+[PASS] fortyfour markers, visits 3 0

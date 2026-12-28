@@ -1,0 +1,20 @@
+{
+  "job": "first_d/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/first_d/run.sh",
+  "started": "2026-12-27T12:49:29+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2a1509caac85dcce3cb10b0755b6002522f0aebb19f7ae0db7f70d32050010dd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T12:50:28+00:00",
+  "elapsed_seconds": 59.21,
+  "evidence": [
+    "[PASS] fifth contribution curvature 518 boxes depth 17",
+    "[PASS] first-sixth 638249 boxes depth 39"
+  ],
+  "log_sha256": "014f04feff00f098dee14acd09e8632e33c60de41dc17f35beea68511dd0933e"
+}

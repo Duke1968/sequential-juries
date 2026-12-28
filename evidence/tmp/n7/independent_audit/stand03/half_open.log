@@ -1,0 +1,10 @@
+[PASS] domain
+[PASS] identities
+[PASS] check_odds
+[PASS] 25 source digest comparisons
+[PASS] suffix_half slab%d check0 28 187754 28
+[PASS] suffix_half slab%d check1 24 329903588 46
+[PASS] half_firstd small 1 979573 38
+[PASS] half_firstd sector%d 12 12896483 38
+[PASS] half_second small slab%d 7 11465 17
+[PASS] half_second exchange slab%d 7 10072069 34

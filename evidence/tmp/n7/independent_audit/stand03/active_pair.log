@@ -1,0 +1,10 @@
+[PASS] small opening and confirmation slope
+[PASS] agree confirm 135 positive, 0 zero controls
+[PASS] agree dissent 135 positive, 0 zero controls
+[PASS] agree mass loss 360 positive, 0 zero controls
+[PASS] agree mass cap 360 positive, 0 zero controls
+[PASS] split confirm 135 positive, 0 zero controls
+[PASS] split dissent 135 positive, 0 zero controls
+[PASS] split mass loss 360 positive, 0 zero controls
+[PASS] split mass cap 360 positive, 0 zero controls
+[PASS] second moment gain 9504 positive, 0 zero controls

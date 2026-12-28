@@ -1,0 +1,13 @@
+[PASS] exact obstructions to both single comparisons
+[PASS] 192 exact likelihood comparisons across all eight charts
+[PASS] 60 exact copy profiles, both boundaries and one obstruction
+[PASS] copy visits6612847 depth32
+[PASS] m0 visits1364317 depth23
+[PASS] m2 visits5821391 depth30
+[PASS] chart3 calls13021243 depth32
+[PASS] chart4 calls5799423 depth37
+[PASS] chart5 calls17117681 depth39
+[PASS] chart0 calls248436399 depth40
+[PASS] chart1 calls86970743 depth37
+[PASS] chart2 calls305655991 depth40
+[PASS] chart6 calls77009853 depth41

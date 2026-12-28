@@ -1,0 +1,19 @@
+{
+  "job": "positions/tied",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/tied.py",
+  "started": "2026-12-27T13:25:06+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "9ad9a13ea4f57a55d60b5e77594243824d634efca9d10d979165790561550dc6",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:26:07+00:00",
+  "elapsed_seconds": 61.7,
+  "evidence": [
+    "[PASS] 66 full scans, 660 prefix checks, 12 threshold equalities, counts 329 225 106"
+  ],
+  "log_sha256": "7cac819e66008f93026d0b948d95c6078d07184834ca42be5fdca3ccaba605d7"
+}

@@ -1,0 +1,25 @@
+{
+  "job": "high_second/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/high_second/run.sh",
+  "started": "2026-12-27T14:55:26+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "191706aac0df1393312dd6b804397399c0da3174d6921bac4eabf0a16bd335f3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T15:00:57+00:00",
+  "elapsed_seconds": 331.32,
+  "evidence": [
+    "[PASS] 54 scans, 0 tied, 162 dominated orders, 54 exchanges, 2 reversal obstructions",
+    "[PASS] agreement 0 visits 5898475 depth 30",
+    "[PASS] agreement 1 visits 1247923 depth 28",
+    "[PASS] direct 0 visits 29615959 leaves 14796148 depth 44",
+    "[PASS] direct 1 visits 5914472 leaves 2952016 depth 42",
+    "[PASS] direct 2 visits 26605625 leaves 13302813 depth 35",
+    "[PASS] direct 3 visits 8718353 leaves 4359177 depth 34"
+  ],
+  "log_sha256": "2662137f325ccc182c83c6b71fcb7c30ce6d5f8907416cf8474728dba56e1277"
+}

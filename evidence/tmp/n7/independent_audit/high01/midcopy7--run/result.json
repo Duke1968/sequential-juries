@@ -1,0 +1,27 @@
+{
+  "job": "midcopy7/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/midcopy7/run.sh",
+  "started": "2026-12-27T10:33:37+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "46455adca3ee9ae4ee7aed2f081d5d30da5adc24d0122151ee13312f6a7d627b",
+  "exit_code": 0,
+  "products": 8,
+  "visits": 602860,
+  "maximum_depth": 21,
+  "finished": "2026-12-27T10:34:14+00:00",
+  "elapsed_seconds": 37.04,
+  "evidence": [
+    "[PASS] 192 rational profiles, 384 value bounds, 192 directional secants including 24 threshold crossings",
+    "[PASS] m0 j4 visits 76431 leaves 38088 depth 21",
+    "[PASS] m0 j5 visits 124508 leaves 62159 depth 21",
+    "[PASS] m0 j6 visits 104670 leaves 52323 depth 20",
+    "[PASS] m0 j7 visits 44593 leaves 22297 depth 18",
+    "[PASS] m1 j4 visits 50472 leaves 25131 depth 20",
+    "[PASS] m1 j5 visits 87873 leaves 43864 depth 20",
+    "[PASS] m1 j6 visits 79524 leaves 39754 depth 19",
+    "[PASS] m1 j7 visits 34789 leaves 17395 depth 17"
+  ]
+}

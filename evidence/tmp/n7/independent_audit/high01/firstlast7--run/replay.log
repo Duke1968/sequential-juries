@@ -1,0 +1,9 @@
+[PASS] firstlast7 118 exchange bounds, 236 directional slopes, 8 fifth thresholds
+[PASS] firstlast7 x4 visits 5594407 depth 30 exchange 1103558 centered 1693646
+[PASS] firstlast7 x5 visits 2058175 depth 29 exchange 482616 centered 546472
+[PASS] firstlast7 x6 visits 287403 depth 25 exchange 84109 centered 59593
+[PASS] firstlast7 x7 visits 5797 depth 17 exchange 2603 centered 296
+[PASS] firstlast7 lowz x4 visits 2548343 depth 29 exchange 419139 centered 855033
+[PASS] firstlast7 lowz x5 visits 1060039 depth 27 exchange 211402 centered 318618
+[PASS] firstlast7 lowz x6 visits 194567 depth 25 exchange 51017 centered 46267
+[PASS] firstlast7 lowz x7 visits 4705 depth 17 exchange 2041 centered 312

@@ -1,0 +1,21 @@
+{
+  "job": "second_d_below/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/second_d_below/run.sh",
+  "started": "2026-12-27T15:20:20+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "fc0cc635d9ba331b7f94cf8a6ae6036e338c4ea767056c1df0f1eb6c67b5c4a3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T15:20:50+00:00",
+  "elapsed_seconds": 30.06,
+  "evidence": [
+    "[PASS] second-d-below 3311157 nodes 1655567 leaves depth 33",
+    "[PASS] second-d-below 241 exact swaps, 241 derivatives, 37 with e>d, 11 active after C confirmation",
+    "[PASS] five strict 5040-order scans, four necessary winners at C=7/4, two failed second-fifth exchanges"
+  ],
+  "log_sha256": "e9c5c349cca23b57258da8e08d5438b499c64ab5fbd71297f0ef009c2f742d9f"
+}

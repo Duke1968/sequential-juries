@@ -1,0 +1,6 @@
+[PASS] beta 0..500 /1000 attempts 30 accepted 30 visits 346 depth 5
+[PASS] beta 500..600 /1000 attempts 36 accepted 36 visits 7180 depth 20
+[PASS] beta 600..640 /1000 attempts 42 accepted 42 visits 31634 depth 25
+[PASS] beta 640..670 /1000 attempts 42 accepted 42 visits 120666 depth 25
+[PASS] beta 670..690 /1000 attempts 42 accepted 42 visits 491244 depth 37
+[PASS] beta 690..700 /1000 attempts 52 accepted 47 visits 1973361 depth 55

@@ -1,0 +1,7 @@
+[PASS] ordered pair from a biased prior, 2250 positive coefficients
+[PASS] v3high 378 exchange bounds, 193 copy comparisons, 95 shared thresholds, 359 fully informative
+[PASS] high suffix copy visits40963 leaves19861 depth20
+[PASS] high suffix y4 visits2891493 leaves1445747 depth25
+[PASS] high suffix y5 visits3233721 leaves1616861 depth25
+[PASS] high suffix y6 visits2598575 leaves1299288 depth24
+[PASS] high suffix y7 visits1824475 leaves912238 depth25

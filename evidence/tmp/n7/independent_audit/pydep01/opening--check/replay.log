@@ -1,0 +1,3 @@
+[PASS] Two exact first-pair counterexamples, each via two independent oracles
+[PASS] Exact premature reinsertion counterexample and valid tail deferral
+[PASS] 140 exact prefix comparisons, 320 four-vote swaps and 140 prepending tests

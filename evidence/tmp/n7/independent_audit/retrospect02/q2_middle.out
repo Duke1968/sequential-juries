@@ -1,0 +1,5 @@
+[PASS] active exchange from four masses, 2250 positive and 144 zero full-grid coefficients
+[PASS] active secants, both derivative trees and corrected through-four constant
+[PASS] support split, moving sixth threshold and copying upper slope
+[PASS] 24+8+16 words, 4+64+8+16 panels and rank maps
+[PASS] exact threshold profiles, copied fifth before active sixth, exchange obstruction

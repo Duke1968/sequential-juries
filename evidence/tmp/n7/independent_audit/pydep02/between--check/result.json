@@ -1,0 +1,18 @@
+{
+  "job": "between/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh './n7/audit/rebuild_probe.sh' './.venv/bin/python3' n7/between/check.py",
+  "started": "2026-12-27T12:31:23+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bae016875c0766c6c634935ea96b2085de685fae738d4983ab4fbed07592c5b8",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T12:33:04+00:00",
+  "elapsed_seconds": 100.43,
+  "evidence": [
+    "[PASS] 25,000 profiles \u00d7 360 orders, 180,000 corrected derivative probes, 6 exact full scans"
+  ],
+  "log_sha256": "78523c8b62347dd910a7f498d376c3115841bc402e0ac0fa1d28504f86c55967"
+}

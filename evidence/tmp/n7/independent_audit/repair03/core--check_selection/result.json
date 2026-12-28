@@ -1,0 +1,19 @@
+{
+  "job": "core/check_selection",
+  "source_sha256": "d033ae18c1817c66aa49c5019daac8afee90744b736768183f1ce3cf67ffa67c",
+  "command": "'./.venv/bin/python3' -B n7/core/check_selection.py",
+  "started": "2026-12-27T12:31:32+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8ea99a9118514b6ac00cf4c17fe887711b370b0529a03e63cb701705d3f5545a",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T12:32:24+00:00",
+  "elapsed_seconds": 52.01,
+  "evidence": [
+    "[PASS] 58 exact full scans, 158070 completion checks, 3245 rank exclusions checked, general scores range 8 2520",
+    "[PASS] 2803 two-suffix checks, 4 one-bit regional scans, maximum 3 scores"
+  ],
+  "log_sha256": "8a962e474a3279b526444de96fc9804a7da595181de737670edf3d8ffa5be5da"
+}

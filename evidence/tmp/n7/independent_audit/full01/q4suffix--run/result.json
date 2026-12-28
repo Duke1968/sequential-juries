@@ -1,0 +1,21 @@
+{
+  "job": "q4suffix/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4suffix/run.sh",
+  "started": "2026-12-27T13:49:47+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7df5bed470864d8b173d924ba0514d1d4d9fbf13a580a7b43cbb1c8d675ac575",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T13:51:34+00:00",
+  "elapsed_seconds": 107.08,
+  "evidence": [
+    "[PASS] q4suffix trailer visits 970725 leaves 481652 depth 39",
+    "[PASS] q4suffix tie visits 38776990 leaves 19387482 depth 29",
+    "[PASS] q4suffix 2128 exact profiles, 1177 informative, 322 copying thresholds"
+  ],
+  "log_sha256": "8cf9aba25bd05ec85f9d7cf92a14aef0c6258fac43e32c5298cc6b68f0e6289c"
+}

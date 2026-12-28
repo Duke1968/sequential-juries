@@ -1,0 +1,19 @@
+{
+  "job": "positions/q3sharp:--all",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/q3sharp.py --all",
+  "started": "2026-12-27T13:26:11+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f8d3963e8b21f9308a6a3927a737d943a9c59ecc583ade4e74d59f274dddce7f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:26:50+00:00",
+  "elapsed_seconds": 38.87,
+  "evidence": [
+    "[PASS] q=3, eight distinct unique winners, 40320 scores, all joint likelihoods=True"
+  ],
+  "log_sha256": "ff96677def8135602256bf8d6572ed265f059a16ac25b7cdacbac559b77a0fc8"
+}

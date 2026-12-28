@@ -1,0 +1,6 @@
+[PASS] q=1 rank partition, 400 to 120
+[PASS] q=2 rank partition, 216 to 6
+[PASS] q=3 rank partition, 120 to 8
+[PASS] q=4 rank partition, 60 to 44 to 19 to 6
+[PASS] ten openings, two suffixes, four representatives, three when C>=2
+[PASS] closed-cell coverage for 3564120, q3up and q2promote

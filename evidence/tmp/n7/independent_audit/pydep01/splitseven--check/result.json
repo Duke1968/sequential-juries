@@ -1,0 +1,19 @@
+{
+  "job": "splitseven/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/splitseven/check.py",
+  "started": "2026-12-27T12:27:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d98c4d5276aaef308bf278848861632e2effd2af613d3e0ce533c47ecb5bb2f1",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:28:37+00:00",
+  "elapsed_seconds": 45.04,
+  "evidence": [
+    "[PASS] 144 exact seven-vote split recursions, both signs, convexity and 5/8 slopes"
+  ],
+  "log_sha256": "7909ba634378f0b81e8c97f5a3be3e63982f17445fc5955bac61162e4d2d872a"
+}

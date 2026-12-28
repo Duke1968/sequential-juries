@@ -1,0 +1,13 @@
+[PASS] 351 routes, 348 bound comparisons, 3 open
+[PASS] midcopy7/run 9 expected results
+[PASS] third/run 2 expected results
+[PASS] suffix_all/run 5 expected results
+[PASS] early_close/run 4 expected results
+[PASS] weakfive/fourth_bounds 1 expected results
+[PASS] small_open/verify 1 expected results
+[PASS] six_front/active 1 expected results
+[PASS] six_positions/threshold 1 expected results
+[PASS] v3third/mass 4 expected results
+[PASS] positions/check 1 expected results
+[PASS] between/check 1 expected results
+[PASS] 11 fresh executions with identical ordered markers

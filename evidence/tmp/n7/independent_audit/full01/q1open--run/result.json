@@ -1,0 +1,27 @@
+{
+  "job": "q1open/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q1open/run.sh",
+  "started": "2026-12-27T17:05:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "1ede215c29b84f1358f08eef944886dbfbbc4ee39201e3769d43af0ffdc4114f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 9,
+  "finished": "2026-12-27T17:16:54+00:00",
+  "elapsed_seconds": 671.03,
+  "evidence": [
+    "[PASS] q1open 280 exact likelihood differences, gradient secants and opening lower bounds",
+    "[PASS] q1open m1 j4 visits 451051 max 25 center 158483 reversal 67043",
+    "[PASS] q1open m1 j5 visits 1740907 max 29 center 557872 reversal 312582",
+    "[PASS] q1open m1 j6 visits 2475433 max 30 center 743580 reversal 494137",
+    "[PASS] q1open m1 j7 visits 1944813 max 30 center 592500 reversal 379907",
+    "[PASS] q1open m0 j4 visits 2722987 max 29 center 937391 reversal 424103",
+    "[PASS] q1open m0 j5 visits 6028043 max 29 center 1489687 reversal 1524335",
+    "[PASS] q1open m0 j6 visits 4383613 max 28 center 954296 reversal 1237511",
+    "[PASS] q1open m0 j7 visits 2635643 max 30 center 605144 reversal 712678"
+  ],
+  "log_sha256": "f59aeaa1ec6130f1e00c5af2876c6f67bae5929e623ab15a4b5109c01f478806"
+}

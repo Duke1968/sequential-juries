@@ -1,0 +1,17 @@
+{
+  "job": "six_weakop/ident",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_weakop/ident.py",
+  "started": "2026-12-27T10:41:13+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f5597c42a3b281c757d4c758781e40b1c27b91600c1778857410577aeadf4a2a",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:41:29+00:00",
+  "elapsed_seconds": 15.65,
+  "evidence": [
+    "[PASS] 7 moment, secant and derivative identities"
+  ]
+}

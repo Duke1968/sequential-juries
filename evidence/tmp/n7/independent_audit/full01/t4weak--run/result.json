@@ -1,0 +1,23 @@
+{
+  "job": "t4weak/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/t4weak/run.sh",
+  "started": "2026-12-27T16:29:19+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "22a193acfe4a322e796292f87a2635e4d14a5b5e1b91748cefdef9dc092e4d0b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T16:35:43+00:00",
+  "elapsed_seconds": 384.13,
+  "evidence": [
+    "[PASS] 576 secants, 534 positive, 532 direct, 285 centered and exact swap obstruction",
+    "[PASS] sixth promotion panel 0 visits 3455433 direct 1018 depth 37 centered 1291263",
+    "[PASS] sixth promotion panel 1 visits 11964049 direct 2508 depth 38 centered 2027904",
+    "[PASS] sixth promotion panel 2 visits 9697539 direct 3295040 depth 32 centered 0",
+    "[PASS] sixth promotion panel 3 visits 7638743 direct 1791579 depth 33 centered 0"
+  ],
+  "log_sha256": "b051ce8d34f246cba6189be9a7fa2f782c75f56c5bba80859846c3272e62cd21"
+}

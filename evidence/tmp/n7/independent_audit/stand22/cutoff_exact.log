@@ -1,0 +1,5 @@
+[PASS] 3456210 runner(s) 3456120 gap times 10^12 floor 5252551 q 4
+[PASS] 2456310 runner(s) 2356410 gap times 10^12 floor 69914717 q 3
+[PASS] 2356410 runner(s) 2456310 gap times 10^12 floor 1532573 q 3
+[PASS] 3456120 runner(s) 3456210 gap times 10^12 floor 38891 q 5
+[PASS] 20160 exact scores, four necessary orders at every ratio within 10^-10 of 3/2

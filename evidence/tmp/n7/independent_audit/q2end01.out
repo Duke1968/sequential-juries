@@ -1,0 +1,6 @@
+[PASS] rank and algebra (Counter({'q2open': 12, 'q2top': 3, 0: 3, 1: 3}), Counter({0: 3, 2: 3, -2: 1, 4: 1}))
+[PASS] baseline files 29
+[PASS] replay q2third (10, 4118079, 28)
+[PASS] replay q2swap (8, 8536588, 29)
+[PASS] centered (280, {'center': 280, 'derivative': 1400, 'five versus raised': 200, 'cut16': 410, 'rotation': 112, 'cut256': 26})
+[PASS] swapped (84, {'fifth': 12, 'sixth': 24, 'seventh': 24, 'tiny': 24})

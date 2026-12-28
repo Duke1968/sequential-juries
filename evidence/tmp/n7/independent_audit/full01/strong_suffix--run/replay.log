@@ -1,0 +1,4 @@
+[PASS] 420 prefixes, 660 active ties, 177 active ++--, 94 paired, 58 copying equalities
+[PASS] leader 19331 visits 9666 leaves depth 23
+[PASS] trailer 345932 visits 172031 leaves depth 21
+[PASS] active tie 35827664 visits 17913486 leaves depth 30

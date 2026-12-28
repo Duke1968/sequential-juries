@@ -1,0 +1,4 @@
+[PASS] signed one-sided derivatives n=9 cases=192 smallest=0.0794623
+[PASS] signed one-sided derivatives n=11 cases=300 smallest=0.0670049
+[PASS] signed one-sided derivatives n=13 cases=432 smallest=0.0585566
+[PASS] signed one-sided derivatives n=15 cases=588 smallest=0.0510887

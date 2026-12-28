@@ -1,0 +1,12 @@
+# Independent check of the exchange with the unit voter
+
+The close-ratio proof needs two strict comparisons after sorting the last pair. I checked the following points against the source and the fixed-order objective.
+
+1. In the sixth-place case the cutoff for the first suffix ability uses tied histories alone. A split after two voters gives magnitude $m\le1/2$ and $K(m,q)\le3/4$, so the post-$C$ tie magnitude is at least $7/16$. The smaller bound $3/8$ on the trailer-favored history is irrelevant to that cutoff. A universal copier on ties permits sorting and reduces this case to the fifth-place proof.
+2. When the unit voter goes from fifth to third, the comparator's suffix $q,d,e$ need not be sorted. The same fixed order is used on agreement and split. The secants in **step** enclose the differences of gains and transported masses with the indicated old and new denominators. At a crossing the old-only informative width is between zero and the positive part of the threshold displacement, with the reverse sign on a new-only crossing. The endpoint intervals overlap at all subdivision cuts.
+3. For the terminal gain and $s\ge0$, expanding the two squares yields the negative remainder $-Ns(x-y)/(4e)$ when $e>x$. The second subtraction involving the lower endpoint $\ell$ vanishes if $e\le x$ because then $\ell\le x$. For $s<0$, the convex gain lies above its tangent, giving the derivative estimate. This verifies the upper-bound direction in both cases.
+4. In **floorA** the unconditional $15/32$ uses Low when $q\ge5/8$ and Triple otherwise. High and Stopped jointly cover $q\ge9/10$, $d\ge7/10$ at all scales. Every activation tests the worst box endpoint. For agreement magnitude $v$ and split magnitude $m>0$, division of the confirmation and dissent probabilities gives odds at least $v/m$. When $x\ge L$, writing $a=x/2$ yields $(v-a)/m=(1-ta^2)D(-a,y)/D(a,y)\ge1-t(a^2+ay)\ge1-3t/4$. When $y\ge L$, $v+m\ge y$ suffices. Taking the smaller of these two lower bounds, then the larger with $m$, covers both orientations.
+5. I independently rechecked the small-scale obstruction $(10,5200,7400,7470,9999,10000,16250)/10^6$ by joint likelihood and posterior gain. The gain of $0146532$ over $0156432$ is between $7.69$ and $7.70$ times $10^{-10}$. ADO beats both. This comparison explains the need for the small-opening lemmas.
+
+This is a review of the analysis and implementation. The numerical enclosure counts come from the producing verifier. The checks rely on that finite calculation.
+

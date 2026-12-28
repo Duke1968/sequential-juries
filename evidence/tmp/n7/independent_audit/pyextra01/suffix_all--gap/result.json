@@ -1,0 +1,23 @@
+{
+  "job": "suffix_all/gap",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/suffix_all/gap.py",
+  "started": "2026-12-27T13:18:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b5df6e15f44740989691ce77b9d825198a71e873b139c95ee4a0b6a1367e6fc1",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T13:18:20+00:00",
+  "elapsed_seconds": 7.03,
+  "evidence": [
+    "[PASS] 3465 gap over next suffix 2218116 B6 ('345612', '345621') headroom 1868787469",
+    "[PASS] 3564 gap over next suffix 2357885 B6 ('245631',) headroom 351260453",
+    "[PASS] 4563 gap over next suffix 1803636 B6 ('245631',) headroom 234689542",
+    "[PASS] all signed grid checks",
+    "[PASS] counterexample without spacing on a 3:1 history"
+  ],
+  "log_sha256": "2940839cdb02c31f5fde1f5da1e7bf9532769ecbfb62ce59eed40ca879778aa5"
+}

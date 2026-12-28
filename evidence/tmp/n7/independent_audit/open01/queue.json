@@ -1,0 +1,9 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "jobs": [
+    "suffix_all/run",
+    "seven_thirdinc/run"
+  ],
+  "runner": "f6c359aa3b156d8af64eec17a120cf1e028f51f2026efafe5234a1626c4d453f",
+  "checker": "abfb6728256ac5d560e233c7cdb08c82551d4e83eb62f6944658832a0b696103"
+}

@@ -1,0 +1,25 @@
+[PASS] 384 exact comparisons and paired bounds
+[PASS] 0/4/1 visits 2477 accepted 1239 depth 16
+[PASS] 0/4/2 visits 9189 accepted 4595 depth 20
+[PASS] 0/4/3 visits 222127 accepted 111064 depth 32
+[PASS] 0/5/1 visits 50937 accepted 25458 depth 25
+[PASS] 0/5/2 visits 260963 accepted 130482 depth 25
+[PASS] 0/5/3 visits 875031 accepted 437516 depth 37
+[PASS] 0/6/1 visits 88661 accepted 43893 depth 27
+[PASS] 0/6/2 visits 639569 accepted 319785 depth 28
+[PASS] 0/6/3 visits 672875 accepted 336438 depth 26
+[PASS] 0/7/1 visits 35107 accepted 16512 depth 26
+[PASS] 0/7/2 visits 684581 accepted 342061 depth 26
+[PASS] 0/7/3 visits 1000385 accepted 500193 depth 27
+[PASS] 1/4/1 visits 2931 accepted 1466 depth 16
+[PASS] 1/4/2 visits 10063 accepted 5032 depth 18
+[PASS] 1/4/3 visits 220559 accepted 110280 depth 27
+[PASS] 1/5/1 visits 55702 accepted 27840 depth 26
+[PASS] 1/5/2 visits 232867 accepted 116434 depth 26
+[PASS] 1/5/3 visits 885141 accepted 442571 depth 31
+[PASS] 1/6/1 visits 85058 accepted 42159 depth 25
+[PASS] 1/6/2 visits 530071 accepted 265036 depth 26
+[PASS] 1/6/3 visits 651293 accepted 325647 depth 23
+[PASS] 1/7/1 visits 30518 accepted 14428 depth 26
+[PASS] 1/7/2 visits 610410 accepted 304990 depth 27
+[PASS] 1/7/3 visits 1000395 accepted 500198 depth 24

@@ -1,0 +1,5 @@
+[PASS] ordered pair from a biased prior, 2250 positive coefficients
+[PASS] extended q2 pair region, 2250 positive coefficients
+[PASS] q2 upper, 480 conditional secants, 130 copying thresholds, 264 increasing pairs
+[PASS] weak opener lead0 visits1679663 leaves839832 depth28
+[PASS] weak opener lead2 visits7943199 leaves3971600 depth34

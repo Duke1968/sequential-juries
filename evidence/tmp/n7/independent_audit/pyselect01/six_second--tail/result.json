@@ -1,0 +1,19 @@
+{
+  "job": "six_second/tail",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_second/tail.py",
+  "started": "2026-12-27T11:23:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b61159b89f879b993e7a57a9a7edee7a4f9bcbbbe825827e0b6298d20c0d4491",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:23:57+00:00",
+  "elapsed_seconds": 13.45,
+  "evidence": [
+    "[PASS] final reversal fails up to ratio 4^24, 16 exact identities and a ratio-10 witness"
+  ],
+  "log_sha256": "aebdb2ae24a788828b1cea552d13c99d215092ba5d94f1f1fe04eb2b469b16ce"
+}

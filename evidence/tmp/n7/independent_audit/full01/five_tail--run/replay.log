@@ -1,0 +1,3 @@
+[PASS] low rotation 101621 leaves depth 24
+[PASS] high rotation 73316 leaves depth 22
+[PASS] 292 exact rotations including 124 thresholds and three swap counterexamples

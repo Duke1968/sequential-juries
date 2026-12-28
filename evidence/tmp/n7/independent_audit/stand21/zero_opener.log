@@ -1,0 +1,6 @@
+[PASS] opener {'coin': 114, 'rows': 228, 'secant': 204, 'belowU': 20, 'onU': 10, 'diagonal': 36}
+[PASS] compare 198
+[PASS] close (174, 50)
+[PASS] inc (168, 24)
+[PASS] third {'copy': 42, 'rows': 171, 'interpolated': 141, 'quick': 40, 'split': 24, 'offset': 12}
+[PASS] archive 17

@@ -1,0 +1,47 @@
+# Third–sixth exchange and second-ability restriction
+
+**Result.** For $C=a_7/a_6\ge2$, both comparisons apply with strict separation even for a co-maximizer. Normalize by $p=a_6$, use $t=p^2<1/C^2$. No assumption $e\le q$ is needed in the third–sixth exchange.
+
+## Scope
+
+* [Ordered lines 19–23](../ordered/README.md#L19) first obtains $x<y<q$ with $q>11/20$. For $C\ge5/2$ the earlier compulsory opening suffices. If $q<1$, [thirdlast lines 3–5](../thirdlast/README.md#L3) supplies a best completion of this same prefix of type $1ce$ or $c1e$ with $e<c<1$. The former loses by [cmove](../cmove/README.md). The latter loses by [dmove](../dmove/README.md), even below $c=9/16$, where $c$ always copies after dissent by $C$. This excludes every optimizing completion of the prefix. No assumption on the new order of $q,e$ enters the argument.
+* [Three lines 22–29](../three/README.md#L22) uses [smallpair](../smallpair/README.md) **after** ordered. With $H=a_5/p,Q=a_4/p,Y=12/17$, [weakfive/wedge lines 3–7](../weakfive/wedge.md#L3) covers $H\le Y$, [weakfive/fourth lines 3–8](../weakfive/fourth.md#L3) covers $Q\le10/17$. The adverse case is $x<y\le Y<H$, $Q\ge y$, including $y=Q$. Hence when $H>Y$ every maximizing pair has $y>Y$. Further restrictions require the other exchanges in three.
+
+## dmove
+
+References in [README](../dmove/README.md) and [verifier](../dmove/verify.cpp).
+
+1. Lines 3–27. Set $z=q+s,d=1-s$, $0\le s\le1-q$, $2\le C\le5/2$. The opening distribution is fixed. Conditional magnitude $v\le\nu q$ with $\nu=3/4,1/2$ for agreement and split respectively, so $v<z$. The second moment after $z$ is
+   $$v^2+\frac{(z^2-v^2)(1-tv^2)^2}{J},\qquad J=4(1-tv^2)-t^2v^2(z^2-v^2).$$
+   Its derivative $8z(1-tv^2)^3/J^2\ge z(1-tv^2)/2$. Confirmation by $C$ leaves at least $C/2\ge1$. For dissent use $W=4CP(-u,C)$, $W_u=-2-t(C^2-3u^2)$.
+2. Lines 29–65, code 52–58,82–112. With $B=P_0W$, $A=-\dot B$, $\dot k=-s_1=-K_2(iv,z)K_1(-u,C)$, cost of an active fifth gain is $A g(c,k)-Bs_1(c-k)/(2c)$. After its sign $j$, $r=-\dot x_0=js_1K_1(jk,c)$ and $A_1=AP+js_1BP_1$. A copy preserves $B,A,k,s_1$ and permits only confirmation. With the second ballot positive, votes through five have signs $(o,1,i,-i,-ij)$ where $o=1$ on agreement and $-1$ on split. Survive iff $o=-1$ or $j=i$. After that, vote seven is reached iff vote six takes sign $o$ relative to the favorite.
+3. Lines 53–81, code 60–80. $m=(d-x_0)/(2d)$, $\dot d=-1$. The negative sixth derivative equals $m[A_1(d-x_0)/2+B_1(1-m-r)]$. For a live seventh ballot use
+   $$D_y=K_2+orK_1,\qquad D_w=A_1P+B_1(P_2+orP_1),$$
+   at $(ox_0,d)$. Since $u\le7/8$, $0<K_1(-u,C)\le1/2$ by $tC^2<1$ and $3u^2<C^2$. Further $K_2(iv,z)<.75$, $K_1(\pm k,c)\le1/2+.5/1.5^2<.75$, so $|r|\le.375$. Then $D^2D_y\ge1.5-.375(2+2t)>0$. A positive seventh cost requires $D_w>0$, so both factors in line 75 increase with $e$. Replacing $e$ by $c$ and taking positive parts is valid. If $x_0\ge d$, only the high branch is possible since $d>.5$. Here $r\ge0$. The copy ends a split history, and on agreement the remaining cost is at most $(A_1)_+ g(c,x_0)$. This covers $e>d$.
+4. Lines 85–94, code 82–154. $k\ge9/16$, so clamping smaller $c$ to $9/16$ preserves every vote. Straddling $k=1$ includes zero through the copying alternatives (including a terminating fifth ballot). Trims at $k=c,x_0=d$ use active endpoint intersections and the larger of unresolved cost bounds. At equality dissent probability is zero. The derivatives of $k-c,x_0-d,u_1-e$ are $-s_1,1-r,-D_y$ on active pieces and nonzero. Copying sixth followed by seventh uses $\dot x_0=-r<0$ on its high branch. The finite piecewise rational value is continuous. Strict acceptance against $(.08-tv^2/2)z+.42d$ implies $\dot F>.42(z-d)$ off seams. Integration gives strict improvement since $\int_0^{1-q}(z-d)\,ds=0$ and $q<1$.
+
+## smallpair
+
+References in [README](../smallpair/README.md) and [verifier](../smallpair/verify.cpp).
+
+* Lines 13–30. Raise $y$ to $H$ then $x$ to $Q$. For squared inputs, the [one-step moment](../moment/README.md) has slope between $(3-t)/4$ and $(3+tv)/4$ at squared input $v$, and squared-ability derivative at least $(1-tv)/4$ by the $J$ identity. For $X=x^2$, the only negative branch motion is the split. Replacing all mean-value slopes by the lower split slope gives $F_X\ge(3-t)^2/64$. For $Y'=y^2$, both branch magnitudes increase. The negative mass derivative satisfies $|P_{Y'}|(U^2-m^2)\le x/(8y)\le1/8$. The extra slope range is at most $t(1+9/16)/4$. Thus [sixend lines 31–39](../sixend/README.md#L31) gives $F_{Y'}\ge.1875-.16t$. These yield (2). Also $Wk=(C-u)^2$, $W\le4k$, $u\le1/2+3Y/8$, $k\ge k_0=21/34$.
+* Continuation claims in lines 58,66,95. A supporting line $\alpha K+\gamma$ after an active vote has weighted curvature $(\alpha-3ta\gamma)/(2b)$ in signed input $a$. For terminal $K+g(e,K)$ take $\alpha\ge1/2$, $0\le\gamma\le1/4$. This proves convexity of $U_+$ and $U_-$ by taking supporting suprema, subtracting the linear prior for $U_+$. The joins to zero at $d$ are convex by nonnegativity. Both are decreasing, with chord bound $9(d-v)_+/32$ since $U_\pm(0)\le9d/32$. For a descending triple, the next supported function is $v+U_+(v)$ with slopes $\ge1/4$, intercepts in $[0,9/32]$ by convexity and slope one at $d$. The same test proves convexity of the descending gain $G$.
+* Lines 34–76. On $x\ge.61,y\ge.675,H\le.75$ all third dissent paths copy after $C$. Split then confirmation has magnitude before vote three $m<.211$, split excess $<.04t$, and after vote four $k\ge y-(Q-x)/16+.4t$ by the first reciprocal correction at $C=2$. Path weight $<.178$ times $7H/8$ gives (4). On unanimity the descending suffix dominates. Decreasing one ability weakly increases continuation probability and decreases its magnitude, bounding the loss by the immediate gain difference. For $y<Q$ replace $H\to y$ then $Q\to x$. For $y=Q$ the two gain differences telescope. Convexity in ability enlarges the secants to $(.75,Y)$, then $3k_0^2>.75Y$ gives the decreasing endpoint bound $.173$.
+* $G'\le-G/(H-k)$ and $Wk=(C-u)^2$ imply $(WG)'\ge[2(C-u)-H(2+t(C^2-3u^2))]G/(H-k)\ge0$. Thus only the old input is needed. Probability loss $\le(H-y)/(4y)$ follows from $P_2$ at fixed opener. Confirmation contracts gaps by $.64$ since $(1-tk^2)/D\ge.75/(2+1/16)>.36$. Consequently the three-gain coefficient is $\le1+.64^2+.64^4<1.58$. Writing $a=H-y,b=Q-x$, the resulting losses are $<.232a+.113b$ through $t=.1$, $<.170a+.113b$ above it. The corresponding endpoint lower bounds in (2) exceed these strictly.
+* Lines 80–99. Bound only $H,de$ in descending order and the other fixed completion $d,H,e$, using [thirdlast](../thirdlast/README.md). On $3:1$ histories both are bounded by descending. At unanimity $K(k,H)-k\ge(1-t)(H-k)/2$ and $U_+\le[1+(1+t)^2/4]g(d,v)$ give $A_0$. When the favorite leads only a dissent permits later gains. Its probability is at most $(H-k)/(2H)$ and magnitude at least $(H-k)/2$, giving $D_1$ by the chord. At ties use [late/early lines 15–19](../late/early.md#L15) with three voters for $k(23-9k/H)(H-k)/16$. For the other cap, $H$ first adds on confirmation at most $45H(Q-k)_+/64$ by $P(k,H)(H-K)/(H-k)\le5/8$. If $d$ precedes $H$, charge $(Q-k)_+^2$ plus $9H(Q-k)_+/16$ on dissent. Its confirmation continuation is bounded by $D_1$ even on copying. Both fixed lists thus obey (5).
+
+## Arithmetic and replay
+
+* Both kernels use $S=2^{24}$, signed floor by truncation minus the negative-remainder indicator, ceiling by negation, all endpoint products, and signed division by positive intervals. Squaring by interval multiplication may widen the lower endpoint. No inward rounding results. Both drivers enable `-ftrapv` and abort on unresolved depth, arithmetic or split guards.
+* Dmove code 42–58,124–154. Closed roots use floor $.55S$, $v\le\nu$, $c\ge9/16$, $t\in[0,.25]$, $C\in[2,2.5]$. Contract $z+d-1\ge\max(.55,v/\nu)$ and $tC^2\le1$ outward. Evaluate $K(-u,C)$ by first moving $u$ at physical $C,t$, then $C,t$. Enlarged denominator $\ge2-(7/8)(2.5+7/8)/4>0$. Prior and ability endpoint clamps agree with active derivatives. For a dissent lower probability with prior endpoint exceeding ability, clamping the negative extrapolation to zero is safe.
+* Smallpair code 35–71,74–99. Ratio $x/y$ removes the zero denominator on the closed $y=0$ face. Clip $y\le Q\le H$, round $Y$ both ways and $10/17$ down. The analytical exemption rounds lower cuts upward. `mix` maximizes the upper weighted sum at the appropriate probability endpoint. Using $C=2$ gives a lower $k$, checked $\ge.60$. $A_0$ decreases because every positive affine gap is at most its absolute slope times $H-k\le k$. $D_1$ decreases factorwise and the remaining derivative sign is $23-64k/H+27(k/H)^2<0$. Enlarge $H,Q$ except in the subtractive gap correction. Both traversals share the floored midpoint and cover both closed halves.
+
+Repository and three separate seven-voter gates passed. `.venv/bin/python3 -B n7/audit/move7.py --replay tmp/n7/independent_audit/full01` passed 28 identities, the full tally-sign table, rational comparisons, driver and log hashes, and all three chart totals. Source set `a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244`.
+
+| Chart | Nodes | Accepted leaves | Depth |
+|---|---:|---:|---:|
+| Dmove agreement | 1,055 | 528 | 19 |
+| Dmove split | 1,461,501 | 730,751 | 31 |
+| Smallpair | 3,423 | 1,712 | 36 |
+
+The finite interval traversals remain necessary. On each chart nodes equal twice the accepted leaves minus one.

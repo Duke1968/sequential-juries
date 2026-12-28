@@ -1,0 +1,20 @@
+{
+  "job": "copyseven/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/copyseven/run.sh",
+  "started": "2026-12-27T11:47:59+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "ba01022ca3ed9bde48f76c4da05e12168dd812fb6b26596d59a9630f41ef2fc4",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T11:49:14+00:00",
+  "elapsed_seconds": 74.84,
+  "evidence": [
+    "[PASS] 3326 + 2686 + 33 + 38 scalar boxes, depth 29",
+    "[PASS] 1080 exact copying comparisons, 432 at thresholds, and one fixed-suffix counterexample"
+  ],
+  "log_sha256": "11a6098b79df7d50b999389d53bde24ad08fefbc3054e3e23e661c7ad345d661"
+}

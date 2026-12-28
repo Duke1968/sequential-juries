@@ -1,0 +1,17 @@
+{
+  "job": "opening/identities",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/opening/identities.py",
+  "started": "2026-12-27T10:39:29+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3d1271d30018af403827d795a953ec8caa8ed8ef982c9a047f415cdd8291cc24",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:40:08+00:00",
+  "elapsed_seconds": 39.27,
+  "evidence": [
+    "[PASS] opening comparison identities and posterior variance"
+  ]
+}

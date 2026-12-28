@@ -1,0 +1,19 @@
+{
+  "job": "q4suffix/obstruction",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/q4suffix/obstruction.py",
+  "started": "2026-12-27T13:18:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "a15b960ab2a375157eed8ee0f5426b1888588e83afea65b4a68302f1371e72c5",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:18:58+00:00",
+  "elapsed_seconds": 5.25,
+  "evidence": [
+    "[PASS] opening-agreement tie has U < -7/1000 and S < -4/1000"
+  ],
+  "log_sha256": "17decdce16880eea25798b4553cac2a8edc082560627ed4fb28b779a089f8e56"
+}

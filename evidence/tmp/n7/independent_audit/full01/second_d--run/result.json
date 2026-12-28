@@ -1,0 +1,20 @@
+{
+  "job": "second_d/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/second_d/run.sh",
+  "started": "2026-12-27T13:40:16+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "1ac466cecbc8447582ec642ffbecc201f612ba15ad84f4f5c4494e6f9b0d5c5f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:40:39+00:00",
+  "elapsed_seconds": 22.27,
+  "evidence": [
+    "[PASS] second-d 762073 nodes 381037 leaves depth 30",
+    "[PASS] scalar endpoints, 180 exact order comparisons, 94 tree derivatives including 24 with e>d"
+  ],
+  "log_sha256": "bc4fb2063b51be6fd2b3f0e51f3459749f5b5d3513ed96477f2a78f258903f48"
+}

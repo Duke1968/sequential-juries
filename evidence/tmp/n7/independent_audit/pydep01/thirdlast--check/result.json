@@ -1,0 +1,19 @@
+{
+  "job": "thirdlast/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/thirdlast/check.py",
+  "started": "2026-12-27T12:29:11+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8b1174381a03cff6441f0fce308556ce64e4688316c92b5d8af516e14ead0585",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:30:06+00:00",
+  "elapsed_seconds": 55.34,
+  "evidence": [
+    "[PASS] 642 exact profiles, 134 active tied comparisons, two joint-likelihood witnesses"
+  ],
+  "log_sha256": "83ae6f396523cced731ae8085354ddb36ab49b36f615bc85f8cc5fa40cb5474c"
+}

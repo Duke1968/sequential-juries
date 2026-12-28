@@ -1,0 +1,22 @@
+{
+  "job": "pair/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/pair/check.py",
+  "started": "2026-12-27T13:09:30+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bbf863054dae1a1d653dbf583c32fd73c568925b5b5a40303ed513d01d349a1a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T13:09:41+00:00",
+  "elapsed_seconds": 11.3,
+  "evidence": [
+    "[PASS] posterior ratio, curvature identities and exact scalar bounds",
+    "[PASS] 800,000 posterior ratio probes",
+    "[PASS] 504 exact comparisons including 153 equal stopped values before insertion",
+    "[PASS] 5 exhaustive seven-voter tests of the weak-pair rule including all ties"
+  ],
+  "log_sha256": "cd59238b0cedd14198b7a42a8c0e811605d17524830bd48af5fc937cd6ae321b"
+}

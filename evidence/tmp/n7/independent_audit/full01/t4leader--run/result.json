@@ -1,0 +1,20 @@
+{
+  "job": "t4leader/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/t4leader/run.sh",
+  "started": "2026-12-27T14:40:23+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0e615d8ef8519e41febbdcbd7ac835c2f137dbb367734a09196ede208c16f1c4",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T14:40:39+00:00",
+  "elapsed_seconds": 15.89,
+  "evidence": [
+    "[PASS] leader copy visits 681 leaves 341 depth 17",
+    "[PASS] leader active visits 2713 leaves 1357 depth 14"
+  ],
+  "log_sha256": "e07da22e770ae61a3bc2ed6522c53d0f26f3f6abe4e000a32a95df5d87b80e4c"
+}

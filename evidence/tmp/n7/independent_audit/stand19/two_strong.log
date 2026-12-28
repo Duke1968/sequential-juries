@@ -1,0 +1,6 @@
+[PASS] identities K,P, moments, orientation cost, unanimity lower bounds, sharpness
+[PASS] margins reverse2=9/1444 k4=65/2888 k3-forward=11/11552 k3-reverse-high=39/2888 slope-high=281/1444 slope-low=99/5776 C>=2-reverse=3627/27436
+[PASS] cover 5040 ranks, 42 placements, 120 per placement
+[PASS] examples 64 profiles, 384 direct suffix scores, 4 strict failures beyond threshold
+[PASS] selector full {'two_weak': 3, 'cluster': 2, 'high': 3, 'small_four': 2, 'fourth_limit': 1, 'twostrong': 3, 'weakfive': 2, 'separated': 1, 'four': 2, 'three': 1}
+[PASS] replay (12, 'baseline sources and pyextra01/twostrong--check')

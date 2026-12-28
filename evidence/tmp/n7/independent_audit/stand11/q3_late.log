@@ -1,0 +1,5 @@
+[PASS] moment, frozen leading bounds, both insertion orders, copy margins and strict 1/4800 compensation
+[PASS] 114 intermediate representatives, 36 late-sixth and 18 late-fifth eliminations
+[PASS] 36 leading bounds, 144 continuations, tiny c and 33 positive derivative tests
+[PASS] lower range, 24 direct and 24 sorted-prefix tests
+[PASS] 72 high exact conditional secants on both leads and all cuts

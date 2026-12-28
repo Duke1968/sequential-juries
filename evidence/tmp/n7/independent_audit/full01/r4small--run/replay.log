@@ -1,0 +1,13 @@
+[PASS] p0 s0 visits1040433 depth30
+[PASS] p0 s1 visits1195019 depth26
+[PASS] p1 s0 visits2399199 depth43
+[PASS] p1 s1 visits1156233 depth31
+[PASS] p2 s0 visits503261 depth37
+[PASS] p2 s1 visits187009 depth32
+[PASS] p3 s0 visits58719 depth24
+[PASS] p3 s1 visits31527 depth21
+[PASS] p4 s0 visits58777 depth24
+[PASS] p4 s1 visits47301 depth22
+[PASS] 81 full scans against 44 ranks, 46 tied, 21 in two-score region
+[PASS] both representatives needed, unique 2456310 beats all 720 six-lists
+[PASS] second-sixth exchange obstruction and 3456210 optimum

@@ -1,0 +1,4 @@
+[PASS] ranks {'suffix': 180, 2: 60, 1: 60, 0: 60}
+[PASS] symbolic (45, '135')
+[PASS] probes {'weighted': 133, 'direct': 167, 'cancel': 48, 'chord': 48, 'total': 167, 'diagonal': 21, 'switch': 1}
+[PASS] evidence (16, [(72, 48115797, 34, 24), (1, 43617641, 32, 0)])

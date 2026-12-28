@@ -1,0 +1,146 @@
+\section{Where the strongest voter must act early}\label{sec:regions}
+
+The constructions in the preceding two sections leave open all odd sizes from 9 to 25. We give uniform exclusions in two directions. A large separation can make a missed observation too costly. Near equality, a comparison of the marginal values of positions favors moving the strongest voter forward. Write \(C=a_{n-2}\), \(\beta=B/M\) and \(Q=k+1\).
+
+\subsection{A weak lower block of arbitrary internal composition}
+\begin{theorem}\label{thm:weakblock}
+If \(k\ge4\) and \(a_k/M\le9/2^{n+3}\), every optimum is early.
+\end{theorem}
+
+\begin{proof}
+Normalize abilities and magnitudes by \(M\) and write \(b_i=a_{n-i}/M\), so \(b_0=1\). For \(0\le d\le k\) choose \(w\) with \(b_{d+1}\le w\le b_d/2\). Call \(b_0,\ldots,b_d\) the leaders. Define
+\begin{align*}
+ \gamma_d&=\prod_{i=1}^d(1-2^{-i}),&
+ z&=2^{-d}w+\sum_{i=1}^d2^{-i}b_i,\\
+ P&=\frac w4+\frac{w^2}4\left(\frac1{b_d}+\sum_{i=0}^d\frac1{b_i}\right),&
+ D&=2^{-k-1}\gamma_d(1-w)(1-z).
+\end{align*}
+We first prove that \(P<D\) suffices at any odd size.
+
+Fix a late order. Let \(V\) be its unstopped expected normalized magnitude using only the leaders in their original order. Putting these leaders first gives an early score at least \(V\) because there are at most \(Q\) of them. Unstopped continuations are even convex by the ballot argument of Proposition~\ref{lg:positive}. They are 1-Lipschitz since they agree with absolute value outside the range of abilities. A block of weak voters starting at magnitude \(x\) ends at magnitude at most \(\max(x,w)\). Replacing each block by this upper bound preserves the same convexity and Lipschitz properties.
+
+Remove these replacements one at a time. After a leader \(h\ge2w\) with incoming magnitude \(x<h\), confirmation gives at least \(h/2\), while reversal gives at least \(u=(h-x)/2\) with probability at most \(u/h\). The cost is at most \(u(w-u)_+/h\le w^2/(4h)\). For a copy it is zero. Before the first leader compare input \(w\) to zero. Reversal gives at most \(h/2\), the output from zero. With \(L=2+M^2w(h-w)\), the possible increase on confirmation is at most
+\[
+ \frac{h+w}{4h}\bigl(h+w-hL/2\bigr)\le w/4+w^2/(4b_d).
+\]
+The original unstopped value therefore does not exceed \(V+P\).
+
+On unanimity through \(Q\), with probability \(p\) and normalized magnitude \(x\), the order stops before the strongest. Continuing to observe all votes would gain at least \((1-x)^2/2\) conditionally. Indeed the expectation just after the strongest is at least \((1+x^2)/2\) by the posterior martingale and Jensen's inequality. The complement has nonnegative conditional gain as well. To bound \(x\), begin at \(w\), omit weak ballots and use \(f_h(v)=\max(v,(v+h)/2)\) for each nonmaximal leader. Inserting absent leaders and ordering them increasingly can only raise the bound, since \(f_b(f_a(v))\ge f_a(f_b(v))\) for \(a\le b\). Thus \(x\le z\).
+
+A confirmation has probability at least its output magnitude and at least \(1/2\) by \eqref{eq:scaled}. Its input is at least twice its output minus one. Putting \(\delta=1-x\) gives
+\[
+ p\ge q(\delta):=\prod_{r=0}^{k-1}\max(1/2,1-2^r\delta).
+\]
+On each interval between consecutive dyadic breakpoints, \(\delta q(\delta)\) is log-concave. At \(2^{-j}\), \(0\le j\le d\), it equals \(2^{-k}\gamma_j\). Below \(2^{-d}\) use \(q(\delta)\ge q(2^{-d})\) and \(\delta\ge1-z\ge(1-w)2^{-d}\). In either case \(p\delta^2/2\ge D\). Hence the stopped score is at most \(V+P-D\).
+
+For the stated constant put \(h_0=(9/8)2^{-(2k+1)}\). Take the first \(j=0,\ldots,k\) with \(b_{k-j}\ge2^{j+1}h_0\), and set \(d=k-j,\ w=2^jh_0\). Existence follows from \(b_0=1\), and minimality gives the required gap. On the simplex \(1\ge b_1\ge\cdots\ge b_d\ge2w\), \(D-P\) is concave. At a vertex the \(e\) smallest coordinates equal \(2w\) and all others equal one. Then
+\[
+ D/w=(8/9)\gamma_d(1-w)[1-w+(2^e-1)(1-2w)].
+\]
+Use \((g,u,r)=(21/64,9/256,9/128)\) for \(d\le3\) and
+\((4725/16384,9/4096,27/2048)\) otherwise. These bound \(\gamma_d\) below and \(w,(d+2)w\) above, using \(\gamma_d\ge\gamma_4(1-\sum_{i\ge5}2^{-i})\) in the second range. Direct substitution in each triple gives
+\[
+ \tfrac89 g(1-u)^2>(1+r)/4,\qquad
+ \tfrac{16}9 g(1-u)(1-2u)>(2+r)/4.
+\]
+For \(e=0\), \(P/w=[1+(d+2)w]/4\) and the first bound suffices. For \(e\ge1\), \(P/w\le1/4+(e+1)/8+r/4\), whereas \(D/w\ge(8/9)g(1-u)(1-2u)2^e\). The second bound starts the comparison at \(e=1\). The lower bound then doubles while the upper bound rises by \(1/8\). This proves strictness, including \(d=0\).
+\end{proof}
+
+\subsection{Two leading abilities}
+
+The all-size comparisons in \path{minimum_peak/ratios/} give the following refinements of Proposition~\ref{lg:positive}. We state the conditions together since they allow the rest of the jury to vary arbitrarily.
+
+\begin{proposition}\label{thm:leaders}
+For every odd \(n\ge3\) all maximizers are early if \(\beta\le4/5\) and \(C/B\le1/4\), or if \(C/B\le h(M/B)\), where
+\[
+ h(m)=\begin{cases}
+ (2m+3)/25 &1<m\le3/2,\\
+ (14m-9)/50 &3/2<m<11/6,\\
+ 1/3 &m\ge11/6 .
+ \end{cases}
+\]
+In particular \(5C\le B\) suffices at every size.
+\end{proposition}
+\begin{proof}
+The supporting inequalities are in \path{two_leaders.md}, \path{stronger.md} and \path{quarter.md} in the directory above. In \(B\) units the early opening \(1,m\) yields at least \(m/2+1/(8m)\). For the \(h(m)\) test, if voter 1 precedes \(m\), intervening weak voters copy and the all-confirming bound \((1+h)/2\) is strictly below this benchmark. After a first dissent, restart at the dissenting voter as in Proposition~\ref{lg:positive}. If 1 was dropped the list through \(m\) still fits in the first \(Q\) positions. The bounds \(h\le1/3\) and \(5h\le2m-1\) ensure copying after the leaders. In the reverse order the conditional comparison in the first two cited files bounds the contribution of the weak tail against the gain from using \(1,m\). The separate quarter test sharpens the early bound to \(mG\ge m^2/2+1/8+59(C/B)^2/800\) for \(n\ge5\), where \(G\) is the best early expected magnitude in \(B\) units. Its reverse-order estimate uses the convex continuation \(\max(x,1/4)\) after both leaders. The last cited file verifies both endpoint inequalities and treats \(n=3\) separately.
+\end{proof}
+
+\subsection{Finite-size exclusions}
+\begin{theorem}[Computer-assisted]\label{thm:exclusion}
+In each row of Table~\ref{tab:exclusion}, any one applicable column forces every optimum to be early. The last column forces the strongest voter to act exactly at \(Q\).
+\end{theorem}
+\begin{table}[htbp]
+\centering
+\caption{Column \(\beta\) is an upper bound on \(B/M\). An entry \(d\) in column \(r\) means \(a_{r+1}/M\ge1-2^{-d}\) with the first \(r\) voters unrestricted in ability. The last column uses \(r=0\). A dash asserts no bound.}\label{tab:exclusion}
+\begin{tabular}{@{}rcccccc@{}}
+\toprule
+\(n\)&\(\beta\)&\(r=0\)&\(r=1\)&\(r=2\)&\(r=3\)&Exactly \(Q\)\\
+\midrule
+9&\(3/4\)&5&6&7&10&7\\
+11&\(.444\)&5&7&9&---&8\\
+13&\(.387\)&6&7&10&---&8\\
+15&\(.361\)&7&8&11&---&9\\
+17, 19, 21&---&\(k\)&---&---&---&---\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+Here we give the comparisons underlying the interval certificates. All files for this proof are relative to \path{minimum_peak/}. Let \(G\) be the best early value of \((2\rho-1)/M\). In particular \(G\ge1/2+\beta^2/8\). A late word has the form
+\(P,A_1,\ldots,A_k,M,T\) with \(P\) nonempty. Condition after \(P\) and orient its last vote positively. Let \(p\) denote the probability that all \(k\) ballots confirm, \(y\) the resulting magnitude in \(B\) units, and \(q_j\) the probability of first dissent at \(j\). The argument of Proposition~\ref{lg:positive} bounds the late score by
+\[
+             p\beta y+\sum_{j=1}^k q_j H_j ,
+\]
+where \(H_j\) is the unstopped score starting from zero with \(A_j,\ldots,A_k,M,T\). By convexity \(H_j\) decreases weakly with \(j\). Each of these lists places \(M\) by \(Q\), so \(H_j-G\) is at most the gain it forgoes by stopping.
+
+\paragraph{Tail losses.}
+If \(H_j-G\le pC_j\) with \(C_j\ge0\), put \(c_j=\min_{i\le j} C_i\). Since \(\sum_{i\le j}q_i\le1-2^{-j}\), summation by parts bounds the excess over \(G\) by
+\begin{equation}\label{eq:regret}
+ p\left(\beta y-\tfrac12-\tfrac18\beta^2+
+                     \sum_{j=1}^k2^{-j}c_j\right).
+\end{equation}
+For \(\beta\le1/2\) confirmation by \(M\) forces the tail to copy. For dissent, the loss table records remaining length, both oriented counts and a lower endpoint for magnitude. At quota with \(r\ge1\) ballots left and magnitude \(u\in[0,1]\) in \(B\) units, the loss in those units is at most
+\[
+  1-u-\tfrac12(3/4)^{r-1}(1-u^2).
+\]
+Indeed enlarge the remaining strengths to one in the unstopped continuation. The mean of the next magnitude is \((1+u^2)/2\), and the chord of the square between \((1-u)/2\) and \((1+u)/2\) bounds its second moment by \((1+3u^2)/4\). Iterate, using the mean at the last step. At live nodes propagate upper bounds on losses, taking a maximum over larger magnitudes. The current run length \(l\) bounds the pre-\(M\) magnitude by \(\min(y,1-2^{-l})\). Each fresh pre-\(M\) ballot word has probability at most \(2^{j-1}p\), by comparing with the original confirmations. These are the inputs to \path{ratios/regret.md}. Its two integer calculations verify strict negativity of \eqref{eq:regret} for all tail lengths at 11, 13 and 15 with the stated caps.
+
+\paragraph{Nine jurors.}
+The larger ratio requires keeping track of more of the order. Here is the partition of the proof, with files in \path{ratios/} except where indicated.
+\begin{center}\small
+\begin{tabular}{@{}cll@{}}
+\toprule
+Position of \(M\)& Ratio range & Comparison\\
+\midrule
+6 & \((0,.70]\) & \path{prefix6.md}, first five strengths and tail maximum\\
+6 & \([.70,.75]\) & \path{last6.md}, separate sixth and seventh observations of the rival\\
+7 & \((0,2/3]\), \([2/3,3/4]\) & \path{seventh.md}, \path{stage7.md}, condition after two votes\\
+8, 9 & \((0,.75]\) & \path{late9/proof.md}, move the strongest to fifth\\
+\bottomrule
+\end{tabular}
+\end{center}
+For position six write \(A_0,A_1,\ldots,A_4,M,D,E,F\) with \(E>F\) by Lemma~\ref{lem:pair}. In the upper ratio range sort the five \(A_i\) and \(D,E\) in decreasing \(B\) units as \(h_1=1,\ldots,h_7\). Take the early opening \(h_4,h_3,h_2,h_1,M,h_5,h_6\) and complete it arbitrarily. With \(s=B^2\) a lower bound on the second moment just before \(M\) is obtained from \(m=0\) by the four updates
+\[
+                 m\gets m+(h^2-m)(1-sm)/4.
+\]
+At input square \(X\) the exact increment on an active vote is
+\((h^2-X)(1-sX)^2/[4(1-sX)-s^2X(h^2-X)]\).
+Drop the subtraction and apply Jensen to the increasing convex update. All four ballots are active. Evaluating the gains of \(h_5,h_6\) on live histories gives a lower bound \(G_{\rm lo}\) improving \((1+\beta^2m)/2\).
+
+On first dissent at \(j\) use the smaller of a fresh stopping-loss bound and \(W_j-G_{\rm lo}\), where \(W_j\) bounds the unstopped continuation at the actual post-dissent magnitude. Denote that minimum by \(Z_j\). To obtain \(W_j\), increase the input and remaining strengths to upper endpoints and use the zero-scale continuation. Indeed at positive scale the two signed outputs lie inside the zero-scale endpoints and have the same signed mean. Convexity bounds the continuation by the endpoint chord. Starting with an upper bound \(d\) on \(\beta y-G\), work backwards from \(j=4\) to 1, replacing
+\[
+              d\gets\max_{\alpha\in\{\underline p_j,\overline p_j\}}
+                     \{\alpha d+(1-\alpha)Z_j\},
+\]
+where \(p_j\) is the conditional confirmation probability. This retains negative contributions. The complete calculation also uses direct comparisons for small openings. The upper range took 1,773 accepted outer boxes and 97,216,303 nodes in the successful inner traversals. A second grid repeated the same argument with finer rounding.
+
+For position seven, agreement of the first two votes leaves three confirmations to reach quota, disagreement leaves four. In the latter case four successive opposite ballots also miss \(M\). Counting the loss on this event strengthens the comparison. For position eight the strict comparison in \(M\) units is
+\[
+ (P,z,b,c,d,1,e)\ \longrightarrow\
+ (P,z,1,c,d,\max(b,e),\min(b,e)),\qquad |P|=3,
+\]
+for \(z\le4/5\) and \(b,c,d,e\le3/4\). A maximum ninth first moves to eighth by the final-pair lemma. These tests cover the full first row in the ratio column.
+
+\paragraph{Nearly equal abilities.}
+The remaining columns use \path{near_equal/band.md}, \path{one_low.md}, \path{two_low.md} and \path{low_tail.md} in the same directory. At most \(k\) consecutive votes can favor one sign on a live history. In \(M\) units a reversal leaves magnitude at most \(1/2\), and confirmation increases it to at most \((1+x)/2\). Thus the common-band tests with \(d\ge k\) can differentiate the active formulas throughout. For unrestricted lower voters the verifiers separately handle possible copying. At a node of value \(pA+(1-p)B'\) the derivative includes \(p'(A-B')\) as well as the two weighted child derivatives. The comparisons integrate the excess derivative at a selected early slot over that at a late slot along the linear exchange, holding \(M\) fixed as the unit. The exact-position column compares position \(Q\) with both sides. With unrestricted lower voters, all placements are considered after sorting the last two. For example, the three-low case at nine requires \(\binom93-\binom72=63\) placements, since a low penultimate voter cannot precede a high final voter after sorting. On boxes without a decisive derivative comparison the test may instead compare directly with a high-first order.
+\end{proof}

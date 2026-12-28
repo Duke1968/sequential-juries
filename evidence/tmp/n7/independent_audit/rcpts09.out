@@ -1,0 +1,6 @@
+[PASS] 81 independent checker digests and output records
+[PASS] terminal checker, C++ probe, inputs and outputs
+[PASS] repair01 1 changed files, 8 reconciled runs
+[PASS] repair03 3 changed files, 3 reconciled runs
+[PASS] repair04 5 changed files, 3 reconciled runs
+[PASS] 6 changes including the score normalization

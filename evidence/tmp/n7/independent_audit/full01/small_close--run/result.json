@@ -1,0 +1,28 @@
+{
+  "job": "small_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/small_close/run.sh",
+  "started": "2026-12-27T15:50:03+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "6634e2e4fdd42a781f9147e965462c5044f11debc31d806c4764e0bfa330ab61",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 10,
+  "finished": "2026-12-27T15:50:17+00:00",
+  "elapsed_seconds": 14.34,
+  "evidence": [
+    "[PASS] joint tie theorem 1353 boxes depth 20 slack 16",
+    "[PASS] small opening 0, 319 boxes depth 23 slack 224",
+    "[PASS] small opening 1, 1378 boxes depth 17 slack 63",
+    "[PASS] small opening 2, 1204 boxes depth 24 slack 218",
+    "[PASS] small opening 3, 1673 boxes depth 30 slack 59",
+    "[PASS] small opening 4, 8562 boxes depth 35 slack 3",
+    "[PASS] small opening 5, 35847 boxes depth 44 slack 1",
+    "[PASS] small opening 6, 10051 boxes depth 29 slack 6",
+    "[PASS] small opening 7, 10262 boxes depth 27 slack 1",
+    "[PASS] eight opening exclusions 6048 576 864 1152 108 72 1440 168 and 182 joint scores"
+  ],
+  "log_sha256": "3889f22688786f50682fb3974dfd5b56a9152e751a36e124a2fdc3bf8badbda6"
+}

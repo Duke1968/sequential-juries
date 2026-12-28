@@ -1,0 +1,19 @@
+{
+  "job": "low_b/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/low_b/check.py",
+  "started": "2026-12-27T13:02:47+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7f5532d193c69f4b6716be009152e75ccf1965d7132c6ce20c3bad94489d523b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:02:51+00:00",
+  "elapsed_seconds": 3.97,
+  "evidence": [
+    "[PASS] 239 exact low-ratio comparisons, 120 live in a tie, 99 on 17/20 and 3 at the copying cut"
+  ],
+  "log_sha256": "495b811462b4c9efd35e4f098f78fb04a85366149e151bc40cf6057f42a02609"
+}

@@ -1,0 +1,11 @@
+[PASS] n=9 by quota d=5 boxes=16 gradient gap >= 790253098 / 2^35
+[PASS] n=9 at quota d=7 boxes=92 gradient gap >= 1678443 / 2^35
+[PASS] n=11 by quota d=5 boxes=16 gradient gap >= 63710593 / 2^35
+[PASS] n=11 at quota d=8 boxes=96 gradient gap >= 16053211 / 2^35
+[PASS] n=13 by quota d=6 boxes=16 gradient gap >= 523796024 / 2^35
+[PASS] n=13 at quota d=8 boxes=242 gradient gap >= 428780 / 2^35
+[PASS] n=15 by quota d=7 boxes=14 gradient gap >= 160616311 / 2^35
+[PASS] n=15 at quota d=9 boxes=212 gradient gap >= 606472 / 2^35
+[PASS] n=17 by quota d=8 boxes=13 gradient gap >= 96807915 / 2^35
+[PASS] n=19 by quota d=9 boxes=13 gradient gap >= 203686905 / 2^35
+[PASS] n=21 by quota d=10 boxes=13 gradient gap >= 182465605 / 2^35

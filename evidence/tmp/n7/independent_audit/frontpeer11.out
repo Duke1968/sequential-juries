@@ -1,0 +1,5 @@
+[PASS] sources (8, 215335254)
+[PASS] algebra 9
+[PASS] obstruction 3
+[PASS] scales 1024
+[PASS] probes {'direct': 184, 'rows': 185, 'ascending': 79, 'fallback': 14, 'cut': 3}

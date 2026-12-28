@@ -1,0 +1,15 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "jobs": [
+    "early_two/run",
+    "early_lower/run",
+    "third/run",
+    "third_lower/run",
+    "third_close/run",
+    "third_halves/run",
+    "late_close/run",
+    "late_lower/run"
+  ],
+  "runner": "f6c359aa3b156d8af64eec17a120cf1e028f51f2026efafe5234a1626c4d453f",
+  "checker": "2ef4a3c0babd3912aaadb76fb232f83d64672f33736ec779cadd279cc902288c"
+}

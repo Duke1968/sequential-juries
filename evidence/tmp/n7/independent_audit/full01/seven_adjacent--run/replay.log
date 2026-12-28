@@ -1,0 +1,30 @@
+[PASS] residual divided by t^0 in [0,5/3] via 2736 Bernstein coefficients
+[PASS] residual divided by t^1 in [0,2/1] via 2592 Bernstein coefficients
+[PASS] residual divided by t^2 in [0,10/1] via 2448 Bernstein coefficients
+[PASS] 600 exact two-stage moment comparisons, 35 independent rational identities
+[PASS] 3108 C++ interval bounds checked against rational minima
+[PASS] 960 rational profiles, 848 direct, 945 swap, 960 third and 776 fourth moment checks
+[PASS] small opening w0 tail0 nodes914891 depth34 direct423457 swapped27683
+[PASS] small opening w0 tail1 nodes372298 depth33 direct177128 swapped4611
+[PASS] small opening w0 tail2 nodes143172 depth29 direct66166 swapped3399
+[PASS] small opening w1 tail0 nodes3308214 depth36 direct1510133 swapped143822
+[PASS] small opening w1 tail1 nodes2007940 depth33 direct945816 swapped49955
+[PASS] small opening w1 tail2 nodes1008091 depth31 direct458438 swapped40761
+[PASS] small opening w2 tail0 nodes904573 depth26 direct410831 swapped41456
+[PASS] small opening w2 tail1 nodes613213 depth27 direct282911 swapped23696
+[PASS] small opening w2 tail2 nodes336519 depth25 direct144031 swapped24229
+[PASS] small opening w3 tail0 nodes6853671 depth30 direct1269823 swapped2157013
+[PASS] small opening w3 tail1 nodes6222685 depth30 direct1628285 swapped1483058
+[PASS] small opening w3 tail2 nodes3952839 depth34 direct1141283 swapped835137
+[PASS] three high c0 tail0 nodes233 depth9 direct0 swapped117
+[PASS] three high c1 tail0 nodes8899 depth22 direct0 swapped4450
+[PASS] three high c2 tail0 nodes1103601 depth25 direct7753 swapped544048
+[PASS] three high c3 tail0 nodes13236043 depth27 direct116794 swapped6501228
+[PASS] three high c0 tail1 nodes1687945 depth33 direct383325 swapped460648
+[PASS] three high c1 tail1 nodes1017897 depth24 direct99773 swapped409176
+[PASS] three high c2 tail1 nodes4892695 depth25 direct131158 swapped2315190
+[PASS] three high c3 tail1 nodes6319803 depth24 direct58484 swapped3101418
+[PASS] three high c0 tail2 nodes6953887 depth36 direct1729992 swapped1746952
+[PASS] three high c1 tail2 nodes1133543 depth24 direct87369 swapped479403
+[PASS] three high c2 tail2 nodes1785697 depth24 direct16114 swapped876735
+[PASS] three high c3 tail2 nodes1056473 depth22 direct6745 swapped521492

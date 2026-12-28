@@ -1,0 +1,19 @@
+{
+  "job": "six_second/sharp",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_second/sharp.py",
+  "started": "2026-12-27T13:18:46+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bbdecd2ff0bfdf625b949f4075d8237cf7fa5e45375303e13ce740d69d80f384",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:18:52+00:00",
+  "elapsed_seconds": 6.1,
+  "evidence": [
+    "[PASS] six distinct strict winners by 6 x 720 likelihood scans"
+  ],
+  "log_sha256": "cf4f78e4c580941c101a5a27e9048b9cfcbe99a34e4e93e003f178fa0941739e"
+}

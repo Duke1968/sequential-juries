@@ -1,0 +1,21 @@
+{
+  "job": "sorted_three/cap_check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sorted_three/cap_check.py",
+  "started": "2026-12-27T13:03:49+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "71670dd4b6143a49449152bdcfe98108970060766231a253d30b0c872026d965",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T13:03:57+00:00",
+  "elapsed_seconds": 8.46,
+  "evidence": [
+    "[PASS] 7560 permutation bounds, 2520 replacements, 320 active lead derivatives",
+    "[PASS] 1620 unsorted interval bounds",
+    "[PASS] exact failure of intermediate monotonicity with seven informative voters"
+  ],
+  "log_sha256": "d8697594b13601888be3d225369b19dd100c02d11d8be24bc7061a9bdfa03e9c"
+}

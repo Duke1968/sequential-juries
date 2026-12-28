@@ -1,0 +1,7 @@
+[PASS] moment, tangent slopes, secants, reversal and high-z constants
+[PASS] 6 x 720 exact likelihood scans with six distinct strict winners
+[PASS] exact spacing counterexamples with and without an appended copier
+[PASS] complete cut cells including 3/4, 5/6 and half endpoints
+[PASS] 18 high-z prefixes and 108 stopped tails
+[PASS] 24 two-order comparisons with 6 copied fourth histories
+[PASS] direct comparison on all six residual charts

@@ -1,0 +1,19 @@
+{
+  "job": "sorted_three/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sorted_three/check.py",
+  "started": "2026-12-27T13:03:40+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7c1a1d2694409192d69bffbffb29fe419eecc00dc90f0724c2ff14cef35e134f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:03:49+00:00",
+  "elapsed_seconds": 8.98,
+  "evidence": [
+    "[PASS] 5148 exact conditional increases (3000 ties), 1141 derivative bounds, 18 equal-ability checks"
+  ],
+  "log_sha256": "e4a35b7e618e99a96e6f62e58456810485d094e61558c8a64c95f0d7d85e64a5"
+}

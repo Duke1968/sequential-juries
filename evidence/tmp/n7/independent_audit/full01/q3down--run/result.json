@@ -1,0 +1,24 @@
+{
+  "job": "q3down/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q3down/run.sh",
+  "started": "2026-12-27T12:53:47+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2b8a5a35e671e1b19e48df8649b1c7c4aa228254b37555ace09efcb8be00138b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 6,
+  "finished": "2026-12-27T12:59:49+00:00",
+  "elapsed_seconds": 361.45,
+  "evidence": [
+    "[PASS] curvature 1553427 depth34",
+    "[PASS] q3down 480 profiles, 1440 slope checks, 476 exchanges, 4 direct, 0 other, 67 switches, 401 fully informative",
+    "[PASS] slab4 visits877785 exchange306364 direct132529 depth30",
+    "[PASS] slab5 visits2145621 exchange780625 direct292186 depth33",
+    "[PASS] slab6 visits2989399 exchange1073724 direct420976 depth32",
+    "[PASS] slab7 visits2761263 exchange1083484 direct297148 depth31"
+  ],
+  "log_sha256": "8658e3b0b8de06924f62a04868495b09c566c386a898dbdead067e8fe9c8587c"
+}

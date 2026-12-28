@@ -1,0 +1,26 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=12.6cm,y=1cm,font=\footnotesize]
+\definecolor{bronze}{HTML}{A94D1A}
+\fill[navy] (0,0) rectangle (1,.27);
+\foreach \l/\r in {0/.013164965,.028499375/.096117655,.357773105/.360472295}
+  \fill[bronze] ({\l/.408881},0) rectangle ({\r/.408881},.27);
+\foreach \a/\b in {0/0,.1/0.1,.2/0.2,.3/0.3,.408881/0.408881}
+  \draw[black!70] ({\a/.408881},.27) -- ++(0,.09) node[above,text=black] {\(\b\)};
+\node[anchor=west] at (0,1.03) {\textbf{Optimal order as \(a_1\) increases}};
+\fill[bronze] (.64,.95) rectangle ++(.025,.15);
+\node[anchor=west] at (.668,1.025) {\word{2456310}};
+\fill[navy] (.837,.95) rectangle ++(.025,.15);
+\node[anchor=west] at (.866,1.025) {ADO};
+\draw[thin] ({.35/.408881},-.08) rectangle ({.37/.408881},.34);
+\draw[thin,black!50] ({.35/.408881},-.08) -- (.12,-.87)
+ ({.37/.408881},-.08) -- (.96,-.87);
+\begin{scope}[shift={(.12,-1.15)},x=10.584cm]
+\fill[navy] (0,0) rectangle (1,.28);
+\fill[bronze] (.38865525,0) rectangle (.52361475,.28);
+\foreach \a/\b in {0/0.350,.38865525/0.357773,.52361475/0.360472,1/0.370}
+  \draw[black!70] (\a,0) -- ++(0,-.08) node[below,text=black] {\(\b\)};
+\end{scope}
+\end{tikzpicture}
+\caption{The five crossings in Example~\ref{ex:switches}. The enlargement shows the narrow interval near 0.36 where moving rank 2 to the opening improves on ADO. Boundaries denote ties.}\label{fig:switch}
+\end{figure}

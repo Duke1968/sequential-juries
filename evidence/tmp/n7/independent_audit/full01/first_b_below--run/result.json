@@ -1,0 +1,21 @@
+{
+  "job": "first_b_below/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/first_b_below/run.sh",
+  "started": "2026-12-27T15:36:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "dec956b4a545f57ea66022c406d2614a6a82d5f489bf3b1cc887d222e59891fd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T15:53:56+00:00",
+  "elapsed_seconds": 1032.89,
+  "evidence": [
+    "[PASS] first-b-below 220 exact exchanges, 12 fifth-vote threshold equalities, 36 high-ratio endpoints",
+    "[PASS] first-sixth bca 5806072 boxes depth 43",
+    "[PASS] first-sixth high 80625747 boxes depth 46"
+  ],
+  "log_sha256": "edc83a8265687a4d47e73d2d71792165419f779abc2278a689d9fca2eca48877"
+}

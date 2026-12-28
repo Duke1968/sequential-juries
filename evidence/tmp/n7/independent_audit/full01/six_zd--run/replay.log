@@ -1,0 +1,8 @@
+[PASS] 320 conditional, 96 small-third, three exact swap obstructions
+[PASS] small third visits 195410 depth 28
+[PASS] third-sixth 0 1 visits 32629 depth 19
+[PASS] third-sixth 0 2 visits 101715 depth 22
+[PASS] third-sixth 0 3 visits 118115 depth 25
+[PASS] third-sixth 1 1 visits 5502063 depth 28
+[PASS] third-sixth 1 2 visits 6033819 depth 27
+[PASS] third-sixth 1 3 visits 1180235 depth 25

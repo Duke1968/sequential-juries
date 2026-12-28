@@ -1,0 +1,27 @@
+{
+  "job": "six_third_inc/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_third_inc/run.sh",
+  "started": "2026-12-27T17:58:33+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bf3c938b791bd3a5a44258ae38138615aec07b3383085c26ad29188352e99979",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 9,
+  "finished": "2026-12-27T18:12:27+00:00",
+  "elapsed_seconds": 834.73,
+  "evidence": [
+    "[PASS] third position, 192 exact moment and likelihood comparisons",
+    "[PASS] case 0 917565 depth 28 leaves 127785 330998 0",
+    "[PASS] case 1 8045205 depth 36 leaves 3194791 827812 0",
+    "[PASS] case 2 2941029 depth 30 leaves 548755 921760 0",
+    "[PASS] case 3 7964501 depth 33 leaves 3090895 891356 0",
+    "[PASS] case 4 9773141 depth 34 leaves 2386676 2096567 403328",
+    "[PASS] case 5 9221573 depth 32 leaves 3343356 1019408 248023",
+    "[PASS] case 6 23314041 depth 30 leaves 2614298 19158 9023565",
+    "[PASS] case 7 20051783 depth 28 leaves 4511967 16815 5497110"
+  ],
+  "log_sha256": "056b2e2fec48d177f32c82b5b563fd0e127fa92e309fce20301138a60dab2db2"
+}

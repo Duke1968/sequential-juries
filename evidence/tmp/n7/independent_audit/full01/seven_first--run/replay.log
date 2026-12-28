@@ -1,0 +1,24 @@
+[PASS] 384 rational profiles, 371 direct, 288 swap, 299 third and 225 fourth moment checks
+[PASS] fully informative obstruction to a uniform opening exchange
+[PASS] both rounding regression profiles at both dyadic precisions
+[PASS] third quarter 0 tail 0 nodes 4597805 depth 35
+[PASS] third quarter 0 tail 1 nodes 1896348 depth 36
+[PASS] third quarter 0 tail 2 nodes 2247334 depth 36
+[PASS] third quarter 1 tail 0 nodes 41387977 depth 40
+[PASS] third quarter 1 tail 1 nodes 17934812 depth 41
+[PASS] third quarter 1 tail 2 nodes 18591530 depth 41
+[PASS] third quarter 2 tail 0 nodes 21194469 depth 37
+[PASS] third quarter 2 tail 1 nodes 8350882 depth 36
+[PASS] third quarter 2 tail 2 nodes 5511450 depth 35
+[PASS] fourth quarter 0 tail 0 nodes 3445273 depth 32 direct 991060 swap 731541
+[PASS] fourth quarter 0 tail 1 nodes 1998635 depth 33 direct 784027 swap 215291
+[PASS] fourth quarter 0 tail 2 nodes 1084317 depth 34 direct 416005 swap 126064
+[PASS] fourth quarter 1 tail 0 nodes 3972335 depth 32 direct 1042801 swap 943331
+[PASS] fourth quarter 1 tail 1 nodes 1807441 depth 29 direct 741639 swap 162082
+[PASS] fourth quarter 1 tail 2 nodes 723066 depth 28 direct 282941 swap 78504
+[PASS] fourth quarter 2 tail 0 nodes 7587751 depth 34 direct 2704700 swap 1089140
+[PASS] fourth quarter 2 tail 1 nodes 2927833 depth 31 direct 1217197 swap 246720
+[PASS] fourth quarter 2 tail 2 nodes 1232730 depth 30 direct 475358 swap 140914
+[PASS] fourth quarter 3 tail 0 nodes 11541711 depth 31 direct 1251836 swap 4519002
+[PASS] fourth quarter 3 tail 1 nodes 14564709 depth 30 direct 2734984 swap 4547371
+[PASS] fourth quarter 3 tail 2 nodes 6001203 depth 31 direct 1250198 swap 1750356

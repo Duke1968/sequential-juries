@@ -1,0 +1,19 @@
+{
+  "job": "positions/vary_fourth",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/vary_fourth.py",
+  "started": "2026-12-27T13:17:33+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "267333bb3fca7024f48259c878af997a9fee32ca3812c874e12ea1be61ecf150",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:17:46+00:00",
+  "elapsed_seconds": 12.22,
+  "evidence": [
+    "[PASS] 8 full scans varying only ability four, exact checks on all maximizers"
+  ],
+  "log_sha256": "56e5ee2bd0f9dd139e3cc084b0befff7d891c563df184afc021933d48902cdad"
+}

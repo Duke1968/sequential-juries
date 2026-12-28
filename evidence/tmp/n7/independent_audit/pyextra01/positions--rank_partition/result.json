@@ -1,0 +1,20 @@
+{
+  "job": "positions/rank_partition",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/rank_partition.py",
+  "started": "2026-12-27T13:26:10+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "865c635ed94fdc2687f5271d255aaf312ae2e961a2e9de3aa6c172155362c844",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:26:11+00:00",
+  "elapsed_seconds": 1.56,
+  "evidence": [
+    "[PASS] q=2 disjoint 96-way partition, six representatives",
+    "[PASS] q=1 disjoint 400-way partition, 120 representatives"
+  ],
+  "log_sha256": "9d02f25fef1cedaa30e69d48993bfa108a586af58d732e4715b833917d11516c"
+}

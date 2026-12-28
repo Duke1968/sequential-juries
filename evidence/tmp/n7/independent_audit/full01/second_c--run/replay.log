@@ -1,0 +1,2 @@
+[PASS] second-fifth seven-vote exchange, 6544122 + 3715 leaves, depth 44
+[PASS] 180 exact second-fifth comparisons {'regular': 128, 'd=x': 16, 'fifth': 12, 'sixth': 12, 'seventh': 12}

@@ -1,0 +1,18 @@
+{
+  "file": "n7/critical/interval.md",
+  "old": "7bf6e223272981ffb1b9ab65c1819908cf15460ee65a8dc70f8098472f4c7a16",
+  "new": "2e7942daf60efcb4220cec57f78b9d7d4cc69f5918b8d2193e1f08163143b1c1",
+  "base": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "archive": "6113b775a2bbc991cbdadf4a689ece772476fd5b3b459082e5f3467b547748fb",
+  "script": "a2d7ded3d3741f237988ad7a4e67085fbcb6be9a875b65bc2a8d8cb49b2ef451",
+  "jobs": [
+    "critical/interval",
+    "critical/tied",
+    "critical/slopes",
+    "critical/check",
+    "sharp/verify",
+    "descending/coefficients",
+    "core/check_selection",
+    "check_eight:audit"
+  ]
+}

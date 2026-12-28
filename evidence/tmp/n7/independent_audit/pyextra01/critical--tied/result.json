@@ -1,0 +1,19 @@
+{
+  "job": "critical/tied",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/critical/tied.py",
+  "started": "2026-12-27T13:06:06+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "a1011da794f0b3e04df8f39cef56a6bc49d68acc6abc674df42c9dc0f16baae6",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:06:13+00:00",
+  "elapsed_seconds": 7.15,
+  "evidence": [
+    "[PASS] sharp suffix, seven differences, two scalar and twelve first-order bounds"
+  ],
+  "log_sha256": "697ea2ed77ba8e0ae7b43a2f62c26c6cb6bc98ebece8f1750b9f0a8dc1cab5e1"
+}

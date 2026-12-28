@@ -1,0 +1,31 @@
+{
+  "job": "t4zc/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/t4zc/run.sh",
+  "started": "2026-12-27T16:38:36+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "569268d2baf5f63340d53b18f9ed9ed67a910f6acd7199aa3bc518ed37a789be",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T16:45:48+00:00",
+  "elapsed_seconds": 432.26,
+  "evidence": [
+    "[PASS] 936 exact directional secants, 312 promotion bounds, 624 terminal corrections, 312 winning boxes",
+    "[PASS] y=1 z=4 visits 1175 direct 92 centered 496 promotion 0 depth 14",
+    "[PASS] y=1 z=5 visits 2701 direct 41 centered 1310 promotion 0 depth 18",
+    "[PASS] y=1 z=6 visits 4949 direct 12 centered 2463 promotion 0 depth 19",
+    "[PASS] y=1 z=7 visits 3561 direct 0 centered 1781 promotion 0 depth 16",
+    "[PASS] y=2 z=4 visits 13045 direct 175 centered 6237 promotion 111 depth 24",
+    "[PASS] y=2 z=5 visits 45035 direct 76 centered 22034 promotion 408 depth 30",
+    "[PASS] y=2 z=6 visits 65717 direct 22 centered 32836 promotion 1 depth 30",
+    "[PASS] y=2 z=7 visits 24977 direct 0 centered 12489 promotion 0 depth 21",
+    "[PASS] y=3 z=4 visits 134881 direct 61 centered 44834 promotion 22546 depth 28",
+    "[PASS] y=3 z=5 visits 3773773 direct 53 centered 1036172 promotion 850662 depth 41",
+    "[PASS] y=3 z=6 visits 12220215 direct 3 centered 1260008 promotion 4850097 depth 41",
+    "[PASS] y=3 z=7 visits 333031 direct 0 centered 124092 promotion 42424 depth 30"
+  ],
+  "log_sha256": "8e76d95411a3478d228d20bcd89db0f42b876c8238ed7db886314bab4b34ef6d"
+}

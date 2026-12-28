@@ -1,0 +1,2 @@
+[FAIL] index 649 [12582911, 12582913, 12582912, 12582912, 0, 0, 12582912, 12582913, 1, 1, 16777214, 16777216] ['3/4', '3/4', '0', '3/4', '1/16777216', '16777215/16777216']
+[FAIL] ../six_front/../five_positions/fifth.cpp:20:9: runtime error: signed integer overflow: 230285 * 140737488355328 cannot be represented in type 'I' (aka 'long long')

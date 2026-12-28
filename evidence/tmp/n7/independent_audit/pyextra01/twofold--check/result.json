@@ -1,0 +1,20 @@
+{
+  "job": "twofold/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/twofold/check.py",
+  "started": "2026-12-27T13:06:55+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "c509b1ab8858f084d6aadcd9c944461d0e1acc313d47f8388ca5464e6609a823",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:06:56+00:00",
+  "elapsed_seconds": 1.33,
+  "evidence": [
+    "[PASS] adverse triple sort, joint likelihoods and full optimum",
+    "[PASS] 500 exact two-vote comparisons, both copying branches and relaxed counterexample"
+  ],
+  "log_sha256": "6172e8c9d56ad8d313a5b027e57ddce27981a2fe150a62b3846f5a44751dbe21"
+}

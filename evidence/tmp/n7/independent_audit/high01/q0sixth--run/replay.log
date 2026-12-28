@@ -1,0 +1,18 @@
+[PASS] 336 values, 168 first–sixth exchange bounds, 168 secants including 21 fourth-vote crossings
+[PASS] 480 conditional secants, 56 fifth and 27 sixth thresholds, 179 high final voters
+[PASS] w6 x4 visits 1308131 centered 628459 swaps 25607 depth 26
+[PASS] w6 x5 visits 1109951 centered 523469 swaps 31507 depth 26
+[PASS] w6 x6 visits 208549 centered 85040 swaps 19235 depth 23
+[PASS] w5 x4 visits 221457 centered 107795 swaps 2934 depth 21
+[PASS] w5 x5 visits 57455 centered 23470 swaps 5258 depth 19
+[PASS] w4 x4 visits 70023 centered 29926 swaps 5086 depth 21
+[PASS] ordered pair from a biased prior, 2250 positive coefficients
+[PASS] extended q0 pair region, 2250 positive coefficients
+[PASS] m0 c4 visits 151751 depth22
+[PASS] m0 c5 visits 59635 depth20
+[PASS] m0 c6 visits 127593 depth23
+[PASS] m0 c7 visits 53185 depth22
+[PASS] m2 c4 visits 6084849 depth28
+[PASS] m2 c5 visits 2039508 depth25
+[PASS] m2 c6 visits 380113 depth23
+[PASS] m2 c7 visits 50165 depth22

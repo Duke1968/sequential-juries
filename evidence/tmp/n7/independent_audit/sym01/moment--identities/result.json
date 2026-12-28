@@ -1,0 +1,17 @@
+{
+  "job": "moment/identities",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/moment/identities.py",
+  "started": "2026-12-27T10:40:08+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8923a00b217ca6340d50f663bb12b7a1c8887594c35c1d5007351eede88fef6e",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:40:45+00:00",
+  "elapsed_seconds": 37.32,
+  "evidence": [
+    "[PASS] three-observation hand proof identities"
+  ]
+}

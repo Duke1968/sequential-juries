@@ -1,0 +1,19 @@
+{
+  "job": "seven_moment/verify_moment",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/seven_moment/verify_moment.py",
+  "started": "2026-12-27T10:53:48+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "6f9e491931c1147878c82d66c95160d690c5679b53354b5f99eba28abc99f4f5",
+  "exit_code": 0,
+  "products": 3,
+  "finished": "2026-12-27T10:54:16+00:00",
+  "elapsed_seconds": 27.37,
+  "evidence": [
+    "[PASS] residual divided by t^0 in [0,5/3] via 2736 Bernstein coefficients",
+    "[PASS] residual divided by t^1 in [0,2/1] via 2592 Bernstein coefficients",
+    "[PASS] residual divided by t^2 in [0,10/1] via 2448 Bernstein coefficients"
+  ]
+}

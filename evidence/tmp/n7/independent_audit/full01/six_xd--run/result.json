@@ -1,0 +1,31 @@
+{
+  "job": "six_xd/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_xd/run.sh",
+  "started": "2026-12-27T18:54:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e00fc1e884668f5d11739ae9e8d062087eb3b6d86bd7834f5417c8938bdb9870",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T19:10:31+00:00",
+  "elapsed_seconds": 978.09,
+  "evidence": [
+    "[PASS] eight contact profiles, 240 rational tests, 28 uninformative last ballots",
+    "[PASS] rank 0 chart 0 926 visits depth 22 direct 256 local 54 centered 10",
+    "[PASS] rank 0 chart 1 149208 visits depth 25 direct 34519 local 23631 centered 15920",
+    "[PASS] rank 0 chart 2 666996 visits depth 26 direct 29289 local 178566 centered 125485",
+    "[PASS] rank 0 chart 3 4710076 visits depth 31 direct 118308 local 932852 centered 1303783",
+    "[PASS] rank 1 chart 0 593 visits depth 20 direct 59 local 89 centered 63",
+    "[PASS] rank 1 chart 1 172573 visits depth 25 direct 8907 local 39434 centered 37651",
+    "[PASS] rank 1 chart 2 1659011 visits depth 34 direct 3690 local 535264 centered 289677",
+    "[PASS] rank 1 chart 3 37028345 visits depth 43 direct 6699 local 13389552 centered 5108980",
+    "[PASS] rank 2 chart 0 41057 visits depth 23 direct 0 local 8827 centered 10616",
+    "[PASS] rank 2 chart 1 495890 visits depth 26 direct 0 local 163890 centered 83517",
+    "[PASS] rank 2 chart 2 2217630 visits depth 32 direct 9 local 849895 centered 257457",
+    "[PASS] rank 2 chart 3 12363610 visits depth 40 direct 0 local 4885851 centered 1286752"
+  ],
+  "log_sha256": "0fd76191b5fbe807ac16a350c09ccc8428ad34d85c7a42d3479bcd15bc27f5d1"
+}

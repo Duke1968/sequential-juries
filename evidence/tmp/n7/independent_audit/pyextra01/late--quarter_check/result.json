@@ -1,0 +1,18 @@
+{
+  "job": "late/quarter_check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh './n7/audit/late_probe.sh' './.venv/bin/python3' n7/late/quarter_check.py",
+  "started": "2026-12-27T13:02:05+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "411b8682d26e2d48776661c543d63547d4270966e6dca145ab2a731a3151f5ec",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T13:02:25+00:00",
+  "elapsed_seconds": 19.36,
+  "evidence": [
+    "[PASS] 32,000 profiles \u00d7 119 alternative openings, 10 exact full scans at high ratios"
+  ],
+  "log_sha256": "c69f447eb10b4620633e84a594a0157535eabcfcad254758bb840fa43674f646"
+}

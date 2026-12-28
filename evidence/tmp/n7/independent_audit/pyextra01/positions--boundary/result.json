@@ -1,0 +1,19 @@
+{
+  "job": "positions/boundary",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/boundary.py",
+  "started": "2026-12-27T13:10:09+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4a77bc37d74bb357b280198d82fa304d72ae99c0b4a3e0e3a160b0b6d20f28c9",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:10:14+00:00",
+  "elapsed_seconds": 4.95,
+  "evidence": [
+    "[PASS] algebraic lower endpoint, 24 four-vote values, 5,040 orders and six third-position ties"
+  ],
+  "log_sha256": "e66d090f4fa627a9234e0ebb3ea6f006f943c182c0eba8ff6b229f40b15302aa"
+}

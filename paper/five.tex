@@ -1,0 +1,109 @@
+\section{Five jurors and the failure of ADO}\label{sec:five}
+
+\begin{theorem}[Five jurors]\label{thm:five}
+For every \(0<a_1<\cdots<a_5<1\), define
+\[
+ \begin{array}{rclcl}
+ \mathrm{ADO}&=&(a_3,a_4,a_5,a_2,a_1)&=&\word{23410},\\
+ \mathrm{DADO}&=&(a_2,a_4,a_5,a_3,a_1)&=&\word{13420}.
+ \end{array}
+\]
+Then
+\[
+ \max_{\pi\in S_5}\rho(\pi)=
+ \max\{\rho(\mathrm{ADO}),\rho(\mathrm{DADO})\}.
+\]
+Both orders are necessary. The sign of \(\rho(\mathrm{DADO})-\rho(\mathrm{ADO})\) selects an optimum, with either choice valid at zero.
+\end{theorem}
+
+\subsection{What changes when the median voter waits?}
+Write \(I_i\) for the \(i\)th summand of \eqref{eq:gain} divided by two. No stopping occurs before vote three. In both candidate orders the third juror is the strongest, so
+\begin{equation}\label{eq:fiveval}
+ I_1+I_2+I_3=\frac M4+\frac{\mathbb E X_2^2}{4M},
+ \qquad
+ \rho=\tfrac12+\frac M4+\frac{\mathbb E X_2^2}{4M}+I_4+I_5 .
+\end{equation}
+Indeed the mean magnitude after the strongest acts is \(M/2+X_2^2/(2M)\) conditional on the first two votes. The last two terms depend on both the magnitude and the tally. The fifth ballot contributes only after a tie.
+
+\begin{table}[htbp]
+\centering\small
+\caption{DADO minus ADO in units of \(10^{-9}\) of accuracy. Each entry is truncated toward zero separately. The final column truncates the exact sum.}\label{tab:five}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\(100(a_1,a_2,a_3,a_4,a_5)\)& First three & Fourth & Fifth & Total\\
+\midrule
+\((15,16,17,20,25)\)&\(-613343\)&\(572578\)&\(88830\)&\(48064\)\\
+\((15,16,17,20,35)\)&\(-438102\)&\(314428\)&\(63474\)&\(-60200\)\\
+\((38,39,40,52,62)\)&\(-560753\)&\(457074\)&\(107792\)&\(4113\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For instance, in the first row the integer parts of \(10^{12}\rho\) are
+\(582035198253\) for ADO and \(582083263062\) for DADO. This alone disproves Conjecture~1 of \cite{ac22}. To reproduce the comparison, start a history with joint state masses \(A=B'=1/2\). At ability \(h\), clip \(t=(B'-A)/(h(A+B'))\) to \([-1,1]\). The positive child has masses
+\[
+ \left(A\frac{(1-t)(2+h(1+t))}{4},\
+ B'\frac{(1-t)(2-h(1+t))}{4}\right).
+\]
+Subtract from the parent masses for the negative child. At a majority take the mass of the winning state. Each order requires at most 20 leaves. This calculation uses rational arithmetic only. Running it on all \(120\) orders gives unique winners DADO, ADO and DADO in the three rows respectively (\path{examples.py}). Continuity proves the necessity assertion on open sets. These small evaluations are independent of the analytic sufficiency proof.
+
+\subsection{Sorting the advantage over ADO}
+The following proof uses the analytic supplement \emph{Five voters and three comparisons}, supplied as \path{five.pdf}. Letters refer to its indexed estimates. We describe how the estimates fit together and why an unconditional exchange rule would be too strong.
+
+Measure abilities in units of \(M\), write them as \(p<q<r<Y<1\), and put \(t=M^2\). For a word \(\pi\) set
+\[
+ V(\pi)=\frac{\rho(\pi)-1/2}{M},\qquad
+ \Phi(\pi)=\bigl[V(\pi)-V(\mathrm{ADO})\bigr]_+ .
+\]
+A move preserves or increases \(\Phi\) if it increases \(V\) or if the starting word is already bounded by ADO. The second possibility permits a comparison that decreases accuracy on an irrelevant part of the domain.
+
+\begin{lemma}[Centering and exchanges]\label{lem:five}
+Every word can be changed without loss of \(V\) into
+\[
+                   (x,y,1,z,w),\qquad x<y,\quad z>w.
+\]
+For a word of this form each of the following exchanges weakly increases \(\Phi\) under the indicated hypothesis.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Positions & Hypothesis & Estimates in the supplement\\
+\midrule
+2 and 5 & \(y<w\) & N--Q\\
+1 and 5 & \(x<w<\min(y,z)\) & I, V, Z, AE, AR--AS, AU--AZ, BD--BJ\\
+2 and 4 & \(w=p,\ y<z\) & AQ, BP\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{lemma}
+\begin{proof}
+Sort the final pair by Lemma~\ref{lem:pair}. A maximum now fourth moves to third by C. If first it moves to second by D. For a maximum second write the word as \((x,1,h,z,w)\), \(z>w\), and define \(K_t(v,b)=(b+v)/(2+tv(b-v))\),
+\(U=K_t(x/2,1)\), \(u=K_t(-x/2,1)\). These are the posterior magnitudes on agreement and disagreement.
+If \(h\le U\), estimate K rotates \(\max(h,z)\) into the opening with \(x\). If \(h>U\) and \(x<h\), AJ moves \(h\) to second. When \(h>U\) and \(x>h\), AC gives the sorted rotation up to \(z=K_t(u,h)\). Above this cutoff AH exchanges \(x,h\). The inequality \(K_t(h/2,1)<K_t(x/2,1)<h<x\) then permits AJ. Apply D to sort the opening and B to sort the ending.
+
+For the first exchange in the table we have \(x<y<w<z\). The three ranges \(w\le z/2\), \(y\le z/2<w\) and \(z/2<y\) are respectively Q, N and P. The last two use the fifth-vote secant estimate O. For the outside exchange, Q settles \(y\le z/2\). For \(z\le1/2\) use I and V, and for \(1/2<z\le .59\) use Z. In the remaining region the estimates compare an opening derivative to the loss in the continuation.
+
+Here is the integration step for that comparison. Put \(X\in[x,w]\), \(W=x+w-X\) and split \(V\) into the contribution \(F\) specified in BD and a remainder \(R\). A bound
+\[
+ \frac{dV}{dX}\ge J(X,W),\qquad J(X,W)=-J(W,X)
+\]
+suffices, since reflection around \((x+w)/2\) cancels the integral of \(J\). This argument uses the switching observation in Section~\ref{sec:model}. For example, when \(y>z\), AE covers \(t\le1/4\), and AR--AS bound the starting score by ADO for larger \(t\) with \(x+w\le .86z\). Elsewhere in this case BD and AU--AW give
+\[
+ F_X\ge(.069-.0105t)X,\qquad
+ -R_X<(.059-.0105t)W+.010X .
+\]
+Take \(J=(.059-.0105t)(X-W)\). For \(y<z\), put \(b=y/z\). After the direct comparisons BE and AX--AZ, BD and BF--BJ give the same integrated comparison with
+\[
+ J=\bigl(.0725-.014t+(.012-.005t)(1-b)\bigr)(X-W).
+\]
+The estimates divide at \(W=z/2\) and treat separately the branches on which the fourth vote adds information but the last vote cannot.
+
+For the final exchange the hypotheses force \((x,y,z)=(q,r,Y)\). BP compares \word{12430} to the better candidate, using AQ at small scale. Its reflection argument includes the antisymmetric term \((w-z/2)_+-(w-y/2)_+\) and differentiates the probabilities of reaching the relevant histories. These are all the required cases. The supplement proves the cited inequalities by algebra and calculus without interval subdivisions or machine-decided polynomial signs.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:five}]
+Apply Lemma~\ref{lem:five} and then its three exchanges in the stated order whenever their hypotheses hold. The first leaves both pairs sorted with \(y>w\). The second puts the weakest voter last since now \(w<y,z\) and only \(x\) could be smaller. The third puts \(Y\) second. The two remaining assignments to positions one and four give ADO and DADO. Since \(\Phi\) did not decrease, no starting order beats both. Table~\ref{tab:five} and the exhaustive comparisons prove minimality.
+\end{proof}
+
+\begin{remark}
+Even the outside exchange can decrease \(V\). In the limit \(X=W=0\), \(y=z=t=1\), the fifth vote is inactive on all live histories. The opening part has derivative zero by symmetry. The gain on confirmation after a split has value \(3/256\) and logarithmic derivative \(-1/2\) by \eqref{eq:scaled}. The resulting derivative \(-3/512\) persists for small positive \(x<w\) and distinct \(y,z\) close to one at scales near one. The supplement gives the limiting calculation. This explains the positive part in \(\Phi\).
+\end{remark}

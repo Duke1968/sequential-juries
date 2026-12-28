@@ -1,0 +1,6 @@
+[PASS] low b conditional gap 25790 boxes depth 33
+[PASS] low b ratios 10081 boxes depth 23
+[PASS] low b opening 38205 boxes depth 34
+[PASS] four exact counterexamples to stronger opening estimates
+[PASS] 189 low-ratio comparisons, 3 threshold equalities, 104 informative ties
+[PASS] low b 6538 boxes, depth 15, 8670040 cells

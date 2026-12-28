@@ -1,0 +1,5 @@
+# Preserve the byte sequences covered by the proof manifest.
+evidence/** -text
+paper/*.pdf binary
+paper/*.tex -text
+edition-checks/** -text

@@ -1,0 +1,19 @@
+{
+  "job": "positions/counts",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/counts.py",
+  "started": "2026-12-27T11:23:04+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "cf0224bff6c2e37c26edb39fd5b82137b9ce562687a7f2c0da99325b2167b71b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:23:15+00:00",
+  "elapsed_seconds": 10.21,
+  "evidence": [
+    "[PASS] six all-order count witnesses 20 20 15 7 4 1"
+  ],
+  "log_sha256": "f5a717d18c66f0978d77b73fe648e75b9cfbef427a33d45295565f618f403886"
+}

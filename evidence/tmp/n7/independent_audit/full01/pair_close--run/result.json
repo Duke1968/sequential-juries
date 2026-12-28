@@ -1,0 +1,25 @@
+{
+  "job": "pair_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/pair_close/run.sh",
+  "started": "2026-12-27T15:58:49+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b8b43cead3ceaafe2421e2983d92160954f9734ab8d4ee4af81b48eb581e061b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T16:01:12+00:00",
+  "elapsed_seconds": 142.66,
+  "evidence": [
+    "[PASS] unit=0 leaves 551410 depth 28",
+    "[PASS] unit=1 leaves 46883547 depth 37",
+    "[PASS] forward curvature > 6/5 204 boxes depth 21",
+    "[PASS] reverse curvature > 49/50 223 boxes depth 18",
+    "[PASS] signed slope deficit < .023, 34 boxes depth 15",
+    "[PASS] pair-close endpoints and 256 small-opening rectangles",
+    "[PASS] pair-close 240 exact swaps, 39 third-vote equalities, 80 suffix equalities, 71 small openings, 108 sorted suffixes"
+  ],
+  "log_sha256": "4a2bdfcea6939f68c31e242f6b2ab340f6a56d03e415cb6e8b20d0d145f7ca8e"
+}

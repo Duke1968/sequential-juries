@@ -1,0 +1,19 @@
+{
+  "job": "thirdmiddle7/run:diagnostics",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/thirdmiddle7/run.sh diagnostics",
+  "started": "2026-12-27T11:26:27+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4eca99c564882c4aefd5b1517f852be93b7bd30da13846688a2d09fda339c56a",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T11:28:10+00:00",
+  "elapsed_seconds": 103.01,
+  "evidence": [
+    "[PASS] middle 672 exact scores, 336 directional and 336 gradient enclosures",
+    "[PASS] 420 exact conditional third\u2013fourth secants"
+  ],
+  "log_sha256": "c904c731132d43352b0aad88fc61231d06f128a2eb15d383eb25fc1138e26545"
+}

@@ -1,0 +1,4 @@
+[PASS] 627 exact comparisons, 392 e>x, 158 d>y, 159 near equality, 9 copying equalities
+[PASS] limiting cost 1214063981/4294967296 > 9/32, tangent slope 355/4096
+[PASS] fifth contribution curvature 7804 boxes depth 24
+[PASS] first-sixth 4902703 boxes depth 63

@@ -1,0 +1,30 @@
+{
+  "job": "six_thirdx/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "bash n7/six_thirdx/run.sh",
+  "started": "2026-12-27T18:12:27+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7f371908100567ed10d2edd33b1d6e668ba16e628eab6996410e7d951d377752",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 12,
+  "finished": "2026-12-27T18:54:13+00:00",
+  "elapsed_seconds": 2505.54,
+  "evidence": [
+    "[PASS] 312 rational profiles, 1014 terminal secants and four local obstructions",
+    "[PASS] chart 0 nodes 23951805 max 41",
+    "[PASS] chart 1 nodes 27055719 max 30",
+    "[PASS] chart 2 nodes 22361191 max 30",
+    "[PASS] chart 3 nodes 8000009 max 27",
+    "[PASS] chart 4 nodes 15362389 max 32",
+    "[PASS] chart 5 nodes 16599689 max 43",
+    "[PASS] 114 additional exact profiles with d<x<c",
+    "[PASS] tail-c 0 nodes 2884423 max 41",
+    "[PASS] tail-c 1 nodes 29964847 max 38",
+    "[PASS] tail-c 2 nodes 107483883 max 34",
+    "[PASS] tail-c 3 nodes 69873631 max 32"
+  ],
+  "log_sha256": "dbd22b97db8178f5c0140102e55feec0883c53d558e9ea1276b85e0581e036d1"
+}

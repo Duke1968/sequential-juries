@@ -1,0 +1,20 @@
+{
+  "job": "second_d_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/second_d_close/run.sh",
+  "started": "2026-12-27T16:28:38+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "ba01022ca3ed9bde48f76c4da05e12168dd812fb6b26596d59a9630f41ef2fc4",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T16:29:19+00:00",
+  "elapsed_seconds": 40.98,
+  "evidence": [
+    "[PASS] second-d-close 6712639 nodes 3356296 leaves depth 39",
+    "[PASS] second-d-close 560 exact swaps and four-order probes, 560 dual derivatives, 98 active after C confirmation, 125 small fifth voters, 56 with e>d"
+  ],
+  "log_sha256": "91ba40d9635e37ebaf3a66cd653d08299ebeca6842d7852e59011adce7cfbd09"
+}

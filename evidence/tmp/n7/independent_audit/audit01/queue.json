@@ -1,0 +1,8 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "jobs": [
+    "check_eight:audit"
+  ],
+  "runner": "b9ccaabbef32360bfd903e7c7225a990456b866f91341ae3581d51d3d4d4617b",
+  "checker": "48403806a66971a64ce0e0d22c8476493ba30e2ed1c4530333eab814cbccd35b"
+}

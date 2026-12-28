@@ -1,0 +1,19 @@
+{
+  "job": "sixinsertion/slope",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixinsertion/slope.py",
+  "started": "2026-12-27T13:09:01+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "228804de8c2b3f2251e72a3a491ead379fa885ae7e5dbede455832bc0f201b1e",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:09:10+00:00",
+  "elapsed_seconds": 9.3,
+  "evidence": [
+    "[PASS] 6068 first and 1358 second insertions with d > K(b/2,c), 4345 b < c, 356 b < c/2, 185 canonical"
+  ],
+  "log_sha256": "fba501d98b7c48ce0ec3d3140692d8a4b0455ba9a8234015eb7594823b84c91a"
+}

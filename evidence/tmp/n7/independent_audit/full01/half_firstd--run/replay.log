@@ -1,0 +1,14 @@
+[PASS] small visits979573 depth38
+[PASS] sector0 visits14743 leaves7372 depth29
+[PASS] sector1 visits5 leaves3 depth2
+[PASS] sector2 visits193 leaves97 depth22
+[PASS] sector3 visits899 leaves450 depth26
+[PASS] sector4 visits25386 leaves12691 depth33
+[PASS] sector5 visits1108207 leaves554077 depth38
+[PASS] sector6 visits3583716 leaves1791713 depth38
+[PASS] sector7 visits3095826 leaves1547585 depth37
+[PASS] sector8 visits2315073 leaves1156790 depth36
+[PASS] sector9 visits1407642 leaves702650 depth33
+[PASS] sector10 visits810778 leaves403702 depth31
+[PASS] sector11 visits534015 leaves265252 depth30
+[PASS] 8 300 292 exact comparisons for small c, exchange and small y

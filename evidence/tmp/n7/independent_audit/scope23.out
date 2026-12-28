@@ -1,0 +1,8 @@
+[PASS] 65 earlier texts, 70 parts, 163 citation roles, five compatible blocks
+[PASS] 214 stages, 219 primary, 127 additional, 5 controls, 5 retries
+[PASS] scope largeRatio 48 stages 47 drivers 0 open
+[PASS] scope copier 86 stages 87 drivers 0 open
+[PASS] scope suffices 158 stages 210 drivers 0 open
+[PASS] scope ties 171 stages 211 drivers 0 open
+[PASS] scope sharpRegions 174 stages 211 drivers 0 open
+[PASS] separate earlier drivers 8 total pending 0

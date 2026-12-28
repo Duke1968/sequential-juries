@@ -1,0 +1,18 @@
+[PASS] joint 360, b<J 174, b=J 77, b>J 109, negative ties 267, physical b>1/2 98, 72 dual exact profiles
+[PASS] supplemental trailer visits 604722 leaves 295070 depth 29
+[PASS] supplemental tie visits 17986391 leaves 8991647 depth 29
+[PASS] joint slab 0 visits 4099 leaves 1991 depth 17
+[PASS] joint slab 1 visits 14813 leaves 7102 depth 19
+[PASS] joint slab 2 visits 40643 leaves 19592 depth 27
+[PASS] joint slab 3 visits 143241 leaves 70116 depth 29
+[PASS] joint slab 4 visits 446816 leaves 219304 depth 31
+[PASS] joint slab 5 visits 1152763 leaves 566001 depth 33
+[PASS] joint slab 6 visits 2881725 leaves 1413549 depth 37
+[PASS] joint slab 7 visits 8884858 leaves 4361390 depth 41
+[PASS] joint slab 8 visits 12764794 leaves 6232657 depth 42
+[PASS] joint slab 9 visits 9829983 leaves 4757625 depth 36
+[PASS] joint slab 10 visits 11226247 leaves 5414091 depth 37
+[PASS] joint slab 11 visits 20837828 leaves 10119790 depth 43
+[PASS] joint slab 12 visits 39303265 leaves 19191653 depth 48
+[PASS] joint slab 13 visits 11790683 leaves 5814164 depth 47
+[PASS] joint total visits 119321758 leaves 58189025 depth 48

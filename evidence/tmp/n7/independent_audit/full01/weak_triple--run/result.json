@@ -1,0 +1,24 @@
+{
+  "job": "weak_triple/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/weak_triple/run.sh",
+  "started": "2026-12-27T15:49:40+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "49c635cc88dd98b65ab0dea2b42c3f78ad882a0eaac5766bb5d299e56d7253aa",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 6,
+  "finished": "2026-12-27T15:50:03+00:00",
+  "elapsed_seconds": 22.35,
+  "evidence": [
+    "[PASS] sector0 visits5602105 depth41 resolved2798688",
+    "[PASS] sector1 visits2387224 depth36 resolved1191597",
+    "[PASS] sector2 visits408632 depth33 resolved201153",
+    "[PASS] sector3 visits1167425 depth36 resolved582746",
+    "[PASS] sector4 visits996408 depth33 resolved497310",
+    "[PASS] 185 joint comparisons, 175 fully informative, 82 at half strength"
+  ],
+  "log_sha256": "ddb7286d1b349c419a8942e44e9cc20b83fed42086a991e9277d284ffb9b57a1"
+}

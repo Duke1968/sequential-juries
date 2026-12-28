@@ -1,0 +1,26 @@
+{
+  "job": "thirdreverse7/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/thirdreverse7/run.sh",
+  "started": "2026-12-27T11:22:59+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "cb6156e7c04aeb7bc98d931f1b1e8f5804ee5638a2b0dbff1d7a826706d0b4b4",
+  "exit_code": 0,
+  "products": 8,
+  "visits": 50513165,
+  "maximum_depth": 42,
+  "finished": "2026-12-27T11:55:00+00:00",
+  "elapsed_seconds": 1921.16,
+  "evidence": [
+    "[PASS] m0 w4 nodes208623 depth21 sort8708 deriv573",
+    "[PASS] m0 w5 nodes298389 depth22 sort5621 deriv801",
+    "[PASS] m0 w6 nodes846561 depth28 sort35157 deriv2996",
+    "[PASS] m0 w7 nodes26689661 depth42 sort5596959 deriv1105747",
+    "[PASS] m1 w4 nodes95117 depth20 sort4381 deriv65",
+    "[PASS] m1 w5 nodes178805 depth21 sort5111 deriv377",
+    "[PASS] m1 w6 nodes523441 depth26 sort34369 deriv1178",
+    "[PASS] m1 w7 nodes21672568 depth42 sort5877974 deriv61015"
+  ]
+}

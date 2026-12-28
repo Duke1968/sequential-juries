@@ -1,0 +1,3 @@
+[PASS] 10 posterior, curvature, clipping and slope identities
+[PASS] 270 trimmed boxes, 540 exact exchanges at scale zero, interior and one
+[PASS] 24 products, 8856910 visits, 4425317 accepted leaves, depth 37

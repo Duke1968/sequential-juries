@@ -1,0 +1,19 @@
+{
+  "job": "agreeseven/probe",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/agreeseven/probe.py",
+  "started": "2026-12-27T13:09:50+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4ea0b7f18489ca43489b8e100fadb4897b773bbcdd3bca16f92477ae4eb55f15",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:09:52+00:00",
+  "elapsed_seconds": 2.51,
+  "evidence": [
+    "[PASS] 300000 curvature probes, 9432 threshold crossings, all 8780 negative differences crossed the predicted threshold"
+  ],
+  "log_sha256": "2c49d6ba9c62319de26b7bda5d21af976583a79cbb03f8881b6f0c0e5d3d2049"
+}

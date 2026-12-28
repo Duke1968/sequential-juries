@@ -1,0 +1,45 @@
+{
+  "job": "q0down/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q0down/run.sh",
+  "started": "2026-12-27T10:45:09+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "14038f37d416aa84bc0213546bad70ff3f5bb9875c10604bef1b0c0b145fedb6",
+  "exit_code": 0,
+  "products": 14,
+  "visits": 7520147,
+  "maximum_depth": 29,
+  "deferred": {
+    "q0down x6 w7": [
+      "seven_thirdinc/run",
+      "suffix_all/run"
+    ],
+    "q0down x7 w7": [
+      "seven_thirdinc/run",
+      "suffix_all/run"
+    ]
+  },
+  "finished": "2026-12-27T10:51:49+00:00",
+  "elapsed_seconds": 400.26,
+  "evidence": [
+    "[PASS] q0down 180 words, 16 copying thresholds, 196 reversal bounds, 392 directional slopes",
+    "[PASS] q0down x4 w4 visits 61509 depth 20 swap 4 centered 29748",
+    "[PASS] q0down x4 w5 visits 66980 depth 20 swap 108 centered 33137",
+    "[PASS] q0down x4 w6 visits 157725 depth 22 swap 4960 centered 73903",
+    "[PASS] q0down x4 w7 visits 452053 depth 24 swap 47030 centered 178997",
+    "[PASS] q0down x5 w4 visits 412052 depth 26 swap 2436 centered 202340",
+    "[PASS] q0down x5 w5 visits 345046 depth 25 swap 7282 centered 164961",
+    "[PASS] q0down x5 w6 visits 758439 depth 25 swap 39032 centered 340188",
+    "[PASS] q0down x5 w7 visits 620721 depth 25 swap 109714 centered 200647",
+    "[PASS] q0down x6 w4 visits 614521 depth 25 swap 4512 centered 302749",
+    "[PASS] q0down x6 w5 visits 487893 depth 25 swap 12044 centered 231903",
+    "[PASS] q0down x6 w6 visits 1508253 depth 29 swap 137197 centered 616930",
+    "[PASS] q0down x6 w7 visits 0 depth 0 swap 0 centered 0",
+    "[PASS] q0down x7 w4 visits 616643 depth 25 swap 3321 centered 305001",
+    "[PASS] q0down x7 w5 visits 422911 depth 23 swap 4456 centered 207000",
+    "[PASS] q0down x7 w6 visits 995401 depth 27 swap 71165 centered 426536",
+    "[PASS] q0down x7 w7 visits 0 depth 0 swap 0 centered 0"
+  ]
+}

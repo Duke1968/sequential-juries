@@ -1,0 +1,3 @@
+[PASS] residual divided by t^0 in [0,5/3] via 2736 Bernstein coefficients
+[PASS] residual divided by t^1 in [0,2/1] via 2592 Bernstein coefficients
+[PASS] residual divided by t^2 in [0,10/1] via 2448 Bernstein coefficients

@@ -1,0 +1,19 @@
+{
+  "job": "sixsort/verify",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixsort/verify.py",
+  "started": "2026-12-27T10:43:47+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "c749da4fda48584dd3c98136ad2d3311b9a90aba18fe21b863bd8d3cd605c79d",
+  "exit_code": 0,
+  "products": 3,
+  "finished": "2026-12-27T10:44:06+00:00",
+  "elapsed_seconds": 19.34,
+  "evidence": [
+    "[PASS] exact signs, coefficient counts 240 240 9504 15 50 16 20",
+    "[PASS] weak third-voter coefficient counts 10 65 35 36 35 36",
+    "[PASS] 66 dyadic boxes for copying on agreement"
+  ]
+}

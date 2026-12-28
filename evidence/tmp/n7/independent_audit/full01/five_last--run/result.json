@@ -1,0 +1,21 @@
+{
+  "job": "five_last/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/five_last/run.sh",
+  "started": "2026-12-27T17:30:23+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "784a952642f9a49495cb68ad62293fa77a4b2daa89023a861c46e4710028efb2",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T17:33:02+00:00",
+  "elapsed_seconds": 159.74,
+  "evidence": [
+    "[PASS] 58673 visits depth 28",
+    "[PASS] fifth rank exclusion, 105664851 visits depth 41 secant 11400285",
+    "[PASS] six strict witnesses, 720 five-vote scores, 22 optimal extensions with five informative voters"
+  ],
+  "log_sha256": "e75ecca817c757be454f13f352019aedbddf17f410fe44e4ceab5f8c7acd99aa"
+}

@@ -1,0 +1,21 @@
+{
+  "job": "six_inc/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_inc/run.sh",
+  "started": "2026-12-27T17:50:17+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "de1a4c9f566a3788a981fa68e212a489bef11ba6ec2a2b7c95dadd81e9944509",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T17:50:26+00:00",
+  "elapsed_seconds": 8.84,
+  "evidence": [
+    "[PASS] six-observation tail bounds, 1319 leaves depth 17",
+    "[PASS] high 3573 24",
+    "[PASS] 1380 exact opening swaps and four obstructions"
+  ],
+  "log_sha256": "90c8e87a3dcd69a3ac8714c43f3f016a5a52c70bf6abb009f5485ccd181b6fad"
+}

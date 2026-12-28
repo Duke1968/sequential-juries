@@ -1,0 +1,3 @@
+[PASS] 86 stages, 47 ratio drivers, 8 further Python jobs, 24 of 32 additional shell jobs
+[PASS] beyond ratio 134 markers, 179 products, 1449043797 reported or reconstructed visits, 8 pending
+[PASS] partial reconciliation only, remaining six_midcopy/active,six_midcopy/run,six_tail12/run,six_thirdx/run,six_wtail/run,six_xd/run,six_zc/run,six_zd/run

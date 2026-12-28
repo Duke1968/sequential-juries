@@ -1,0 +1,4 @@
+[PASS] fifth residual 3460955 nodes depth 35
+[PASS] second low 76047901 nodes depth 40
+[PASS] 28 full 720-order checks, 17 tied profiles, 9 direct likelihood scans, second-position obstruction
+[PASS] opening comparison, clipped and active paths, divided moment identity

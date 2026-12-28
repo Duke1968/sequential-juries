@@ -1,0 +1,26 @@
+{
+  "job": "five_positions/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/five_positions/run.sh",
+  "started": "2026-12-27T17:20:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "512c2ccda485aa4d3663b73f9bb11f7312c15ea42ebe31819a9be2a0d75c0c59",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 8,
+  "finished": "2026-12-27T17:21:00+00:00",
+  "elapsed_seconds": 8.08,
+  "evidence": [
+    "[PASS] fifth 258378 depth30",
+    "[PASS] rotation herd1 997082 depth27",
+    "[PASS] rotation herd0 279036 depth31",
+    "[PASS] mode0 visits 416175 depth35",
+    "[PASS] mode1 visits 545199 depth34",
+    "[PASS] two-vote identity and 37287 exact slope comparisons",
+    "[PASS] 384 strict second-place comparisons with and without stopping including 96 copying equalities",
+    "[PASS] 16 exact 120-order scans and three local obstructions"
+  ],
+  "log_sha256": "c84c761aa455f0851e3f9a644aa58ff090029674804e456a053ff5d2114c04e4"
+}

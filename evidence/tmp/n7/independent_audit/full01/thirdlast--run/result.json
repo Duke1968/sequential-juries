@@ -1,0 +1,20 @@
+{
+  "job": "thirdlast/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/thirdlast/run.sh",
+  "started": "2026-12-27T11:18:46+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2a1509caac85dcce3cb10b0755b6002522f0aebb19f7ae0db7f70d32050010dd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T11:19:02+00:00",
+  "elapsed_seconds": 15.9,
+  "evidence": [
+    "[PASS] trailer 23771 nodes 11886 leaves depth 20",
+    "[PASS] tied 3535205 nodes 1767603 leaves depth 31"
+  ],
+  "log_sha256": "a18c37b3058c3bf1962968717d46fed0934f91491a049def7adf14087181f3d6"
+}

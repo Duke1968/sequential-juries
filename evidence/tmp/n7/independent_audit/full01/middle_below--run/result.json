@@ -1,0 +1,28 @@
+{
+  "job": "middle_below/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/middle_below/run.sh",
+  "started": "2026-12-27T14:30:38+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "629c40365a4dc23d3840869c173e3813fa56164036d8fe1872dcf7a22988216b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 10,
+  "finished": "2026-12-27T14:32:16+00:00",
+  "elapsed_seconds": 98.15,
+  "evidence": [
+    "[PASS] copying case 1, reversed=0, cumulative 185669 leaves, depth 35",
+    "[PASS] copying case 3, reversed=0, cumulative 255115 leaves, depth 35",
+    "[PASS] copying case 0, reversed=1, cumulative 85739 leaves, depth 36",
+    "[PASS] copying case 3, reversed=1, cumulative 121011 leaves, depth 36",
+    "[PASS] probability and moment coefficients [240, 240, 9504]",
+    "[PASS] active 1371163 leaves depth 41",
+    "[PASS] unit second 3273936 leaves depth 41",
+    "[PASS] 1320 third-voter copy comparisons including both thresholds",
+    "[PASS] 252 active comparisons, 102 suffix sorts, 69 copy equalities and 85 active fifth votes after confirmation",
+    "[PASS] 180 unit-second exchanges, 75 suffix sorts, 30 fifth-copy thresholds after third dissent and C confirmation"
+  ],
+  "log_sha256": "51ca15304d0155a1760abff104943352b14d880d67db453e9ae8135fdf8559c7"
+}

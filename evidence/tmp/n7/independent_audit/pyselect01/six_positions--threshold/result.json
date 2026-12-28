@@ -1,0 +1,19 @@
+{
+  "job": "six_positions/threshold",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_positions/threshold.py",
+  "started": "2026-12-27T11:23:15+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "61e4503b26b72da29d55d17b96837883642f0bb4388c0602cd5d60f0017d87d4",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:23:23+00:00",
+  "elapsed_seconds": 8.49,
+  "evidence": [
+    "[PASS] exact sixth-voter cutoffs bracketed on ten profiles, including a change of optimal prefix"
+  ],
+  "log_sha256": "d2ded352aa641d3b477638108ba68b7413b1c246b880369a36c7f9b52607da3f"
+}

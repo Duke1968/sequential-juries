@@ -1,0 +1,3 @@
+[PASS] 27 identities and both probability tests
+[PASS] 18 strict rational comparisons
+[PASS] 156 exact comparisons, including 12 threshold cases and 12 direct deletions

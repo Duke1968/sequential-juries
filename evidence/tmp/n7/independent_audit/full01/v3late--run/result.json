@@ -1,0 +1,20 @@
+{
+  "job": "v3late/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/v3late/run.sh",
+  "started": "2026-12-27T11:52:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bed8bc454d13e06a7e202f39e063bb5e19aed6fa0266152821f46ca5087e8100",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T11:54:21+00:00",
+  "elapsed_seconds": 98.0,
+  "evidence": [
+    "[PASS] v3late 3840 conditional bounds, 160 likelihood pairs, 135 strict on activity",
+    "[PASS] v3late 2..15 histories 3083181 panels 735 cells 12200160 depth 43"
+  ],
+  "log_sha256": "32619a1dfd4a636c93add01f3ed1d564afe2843d123c4dd8930d287309d6d066"
+}

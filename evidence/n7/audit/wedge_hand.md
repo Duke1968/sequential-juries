@@ -1,0 +1,9 @@
+# Original analytical wedge
+
+[All five sections](../weakfive/wedge.md) hold including equality in (A). [Exact checks](wedge_hand.py) passed via `.venv/bin/python3 -B n7/audit/wedge_hand.py`. No interval dependency.
+
+* **Premises.** [Early positions and unrestricted observation](observation7.md), [moments](moment.md), [suffix](suffix_base.md), [large opening](opening_ratio.md) for $C\ge5/2$. [Late](../late/README.md#L30) uses $z\uparrow y$, then the diagonal. Both budget derivatives are positive. At $j=-k$ set $r=k/b$, so $(1-r)(1+rb^2)^2\le1+r$. The checker verifies both loss splits.
+* **§1.** Equalizing at zero scale gives $M'=b^2/4+3M/4$. Convex $G(1)=0$ gives $G'_+(v)\le-G(v)/(1-v)$ below one. First dissent leaves $3-i$ observations, yielding $\lambda_i$. Confirmation by one clears $h$ since $1+a\ge2h$. All eight tangent margins pass.
+* **§2.** [Sorted slopes](../sixend/README.md#L31) integrate along sorted interpolation. Only unanimity uses descending order. The split correction exceeds $.05t$ above $h/2$, otherwise use $e$. The maximum of $B,(1-q)B+qV$ is separately convex per strip. Six corners suffice including larger $q$ at $.9$.
+* **§§3–4.** [Copy test](../four_rotation/README.md#L44) applies after pair sorting. Otherwise $m\le U$ and $D^2(K_v-K_w)=t(3v-w)(v+w)$ preserve activity through exchange. Secants and curvature cost at most $.041(.31)$ in $F_Y-F_X$. The linear path compares unanimous endpoints only. Their losses cost below $.012,.017$ per squared gap. For substitution integrate the $15/128$ bound across descending rank changes. Even charging the initial split gives $.78(15/128)+.019<.118$.
+* **§5.** Only $+++-$ matters up to reflection. Enumerating strict inversions with equality copying recovers all rows. Below (A) the limiting split margin $(1/2+17H/8-C)/2>0$ persists by continuity.

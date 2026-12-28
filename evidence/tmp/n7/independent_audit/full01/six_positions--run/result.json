@@ -1,0 +1,22 @@
+{
+  "job": "six_positions/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_positions/run.sh",
+  "started": "2026-12-27T17:38:07+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "1b50e9a8c6b8b2499c8eb7d92e54a1569d5f9a53891bb4a90737a96a5dcf77bd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T17:39:49+00:00",
+  "elapsed_seconds": 102.72,
+  "evidence": [
+    "[PASS] fifth residual 3460955 nodes depth 35",
+    "[PASS] second low 76047901 nodes depth 40",
+    "[PASS] 28 full 720-order checks, 17 tied profiles, 9 direct likelihood scans, second-position obstruction",
+    "[PASS] opening comparison, clipped and active paths, divided moment identity"
+  ],
+  "log_sha256": "06886db1d534a83c446f6b5a000954eca05b9bb8ba693958a2815922dccb0df7"
+}

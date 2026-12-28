@@ -1,0 +1,19 @@
+{
+  "job": "five_last/mixed",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/five_last/mixed.py",
+  "started": "2026-12-27T13:18:05+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "48546504b9978bcfd1db817e7076684dfae2df5970ba216901ee2cfd8d27516d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:18:07+00:00",
+  "elapsed_seconds": 2.5,
+  "evidence": [
+    "[PASS] uniform active sets on [45,50], four endpoint gaps and root isolation"
+  ],
+  "log_sha256": "f0e47c414005ed8878a6744ef7af15c5daeb6429169fbedff6ac144a570307ba"
+}

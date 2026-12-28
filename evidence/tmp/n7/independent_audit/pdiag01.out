@@ -1,0 +1,2 @@
+[FAIL] AssertionError check.py 78 {'n': '10', 'a': '(Fraction(581, 3000), Fraction(2387, 7500), Fraction(1057, 3000), Fraction(959, 2500), Fraction(3059, 7500), Fraction(7, 15), Fraction(10493, 15000))', 'c': '1499/1000', 'bits': '32', 'expected': '(3, 4)', 'allowed': '(3, 4)', 'omitted': '600', 'got': "('3456210',)", 'names': "('3456210',)", 'stats': "{'two_weak': 1, 'scored': 6, 'additional_tie_tests': 0, 'informative_lists': 1}"}
+[FAIL] original assertion, score and set agree: True

@@ -1,0 +1,9 @@
+[PASS] q3mid, 450 suffix bounds, 280 boxes, 352 quadratic, 482 swap, 482 prior tests
+[PASS] 1 673523 nodes 32 depth
+[PASS] 0 2036887 nodes 33 depth
+[PASS] 3564120 w27 c2-5 visits 2147879 depth 37 quadratic 357378 swap 6621 center 618007 sort 91934
+[PASS] 3564120 w27 c5-8 visits 2051539 depth 36 quadratic 271208 swap 46984 center 651944 sort 55634
+[PASS] 3564120 w27 c8-16 visits 656793 depth 30 quadratic 15286 swap 43913 center 252627 sort 16571
+[PASS] 3564120 w28 c2-5 visits 399976 depth 32 quadratic 91861 swap 794 center 92660 sort 14670
+[PASS] 3564120 w28 c5-8 visits 1081059 depth 34 quadratic 235399 swap 10794 center 267694 sort 26643
+[PASS] 3564120 w28 c8-16 visits 1477001 depth 33 quadratic 64840 swap 199797 center 417961 sort 55903

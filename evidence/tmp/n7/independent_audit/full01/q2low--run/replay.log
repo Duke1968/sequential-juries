@@ -1,0 +1,11 @@
+[PASS] 240 likelihood boxes, 1440 component checks, 240 strict boxes
+[PASS] q2low 12 0 visits 8329533 depth 33
+[PASS] q2low 12 1 visits 4501021 depth 32
+[PASS] q2low 11 0 visits 1601215 depth 29
+[PASS] q2low 11 1 visits 1335971 depth 27
+[PASS] q2low 10 0 visits 985275 depth 29
+[PASS] q2low 10 1 visits 793182 depth 29
+[PASS] q2low 9 0 visits 1619543 depth 33
+[PASS] q2low 9 1 visits 1124272 depth 31
+[PASS] q2low 8 0 visits 4083079 depth 34
+[PASS] q2low 8 1 visits 2839761 depth 37

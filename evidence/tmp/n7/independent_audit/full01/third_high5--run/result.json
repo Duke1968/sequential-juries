@@ -1,0 +1,25 @@
+{
+  "job": "third_high5/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/third_high5/run.sh",
+  "started": "2026-12-27T17:16:56+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3fdcb9c1fba731e712b2efa89d2588b460c1f3e584733aa89a724cad28bd43cb",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T17:20:01+00:00",
+  "elapsed_seconds": 184.65,
+  "evidence": [
+    "[PASS] third-high5 exact checks, direct 96, alternative 96, conditional 576",
+    "[PASS] low 0 visits 20381473 direct 7948472 alternative 2242265 depth 38",
+    "[PASS] low 1 visits 20660253 direct 8480031 alternative 1850096 depth 35",
+    "[PASS] high 3 visits 3326265 leaves 1663133 depth 34",
+    "[PASS] high 2 visits 2670631 leaves 1335316 depth 34",
+    "[PASS] high 1 visits 1400177 leaves 700089 depth 27",
+    "[PASS] high 0 visits 16333811 leaves 8166906 depth 35"
+  ],
+  "log_sha256": "2b281c7b7e3c5d75ae0c5d1e054a89a4936cc1d6a9265aeaace92cec21b855f2"
+}

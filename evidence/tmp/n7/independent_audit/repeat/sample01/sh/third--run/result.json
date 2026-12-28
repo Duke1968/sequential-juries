@@ -1,0 +1,19 @@
+{
+  "job": "third/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/third/run.sh",
+  "started": "2026-12-27T18:39:52+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e0643709ea4f55cde6228dbc0466e5c1055241adfd3b519c87dc1b3a8375f076",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T18:39:57+00:00",
+  "elapsed_seconds": 4.44,
+  "evidence": [
+    "[PASS] third excluded at ratios 2 to 5/2, 1049400 closed boxes, depth 48",
+    "[PASS] third-position hand bounds and 11,520 independent rational comparisons"
+  ],
+  "log_sha256": "739bac3ae174adb7d656d20f0e7564fcc2465a1f0bfcde90f82824418af7fc3f"
+}

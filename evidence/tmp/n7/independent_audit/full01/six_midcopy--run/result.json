@@ -1,0 +1,22 @@
+{
+  "job": "six_midcopy/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_midcopy/run.sh",
+  "started": "2026-12-27T18:24:39+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "9a6491789bdadef94a5e1ddf895c21a69e390bdd18b4728160cd1eaa93444547",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T18:26:49+00:00",
+  "elapsed_seconds": 129.74,
+  "evidence": [
+    "[PASS] always copies, 4512074 visits depth 31",
+    "[PASS] copies on agreement, 47168577 visits depth 38",
+    "[PASS] 400 exact agreement copiers, including 231 analytical comparisons",
+    "[PASS] sorting alone can lose, alternative strictly wins"
+  ],
+  "log_sha256": "a6217e3bcef26476ed70e6a7e438793b2589c3470964b9bfcd39d15d4cccb09f"
+}

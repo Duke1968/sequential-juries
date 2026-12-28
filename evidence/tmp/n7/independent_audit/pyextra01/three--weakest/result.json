@@ -1,0 +1,19 @@
+{
+  "job": "three/weakest",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/three/weakest.py",
+  "started": "2026-12-27T13:03:31+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "be775f8773354be0723ba153f8ced7ea1982e3064480ed5d25272c719bf7c4b0",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:03:40+00:00",
+  "elapsed_seconds": 8.49,
+  "evidence": [
+    "[PASS] 786 exact quadratic values, junction slopes, 18 distinct interior knots attained"
+  ],
+  "log_sha256": "ac39945e4dde309f5499a8a4962259e19d8d0128ba04d810c90fec0f12751bc0"
+}

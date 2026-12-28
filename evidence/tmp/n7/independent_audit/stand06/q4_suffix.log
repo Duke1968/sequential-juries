@@ -1,0 +1,5 @@
+[PASS] symbolic identities
+[PASS] exact profiles {'total': 570, 'r=a': 84, 'J=c': 46, 'k=a': 46, 'y=x/2': 33, 'z=split': 120, 'z=agree': 120, 'no-r': 33, 'no-R': 120, 'joint': 140, 'paired-active': 61, 'paired-copy': 31}
+[PASS] joint margin probes 140
+[PASS] archive sources 21
+[PASS] q4suffix/obstruction panels, visits, leaves 0 0 0

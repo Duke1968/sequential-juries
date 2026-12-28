@@ -1,0 +1,18 @@
+{
+  "job": "descending/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh './n7/audit/rebuild_probe.sh' './.venv/bin/python3' n7/descending/check.py",
+  "started": "2026-12-27T12:33:04+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bae016875c0766c6c634935ea96b2085de685fae738d4983ab4fbed07592c5b8",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T12:35:37+00:00",
+  "elapsed_seconds": 152.85,
+  "evidence": [
+    "[PASS] 90,000 profiles \u00d7 six suffixes, 27 exact tie tests, 5 full scans"
+  ],
+  "log_sha256": "1fdc9e47e54588d96347e367f4dd8e1009795982f52d922312956dd4f59776af"
+}

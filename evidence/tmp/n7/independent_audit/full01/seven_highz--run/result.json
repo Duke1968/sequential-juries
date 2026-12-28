@@ -1,0 +1,21 @@
+{
+  "job": "seven_highz/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/seven_highz/run.sh",
+  "started": "2026-12-27T11:35:46+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "9b7f594f81b7f55216e832cb90efd0be62eed6d087e99fb457c05f52a6faa2d3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T11:38:26+00:00",
+  "elapsed_seconds": 160.36,
+  "evidence": [
+    "[PASS] seven chart 0, 13180295 nodes, depth 45, 0 by splitting the last ability",
+    "[PASS] seven chart 1, 16888911 nodes, depth 51, 5368822 by splitting the last ability",
+    "[PASS] 192 exact seven-voter comparisons by joint likelihoods"
+  ],
+  "log_sha256": "59ccd5e57590132c21506c04d7822bd14c6576d5deb3f31444331a0ea525b158"
+}

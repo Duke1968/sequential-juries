@@ -1,0 +1,21 @@
+{
+  "job": "sixend/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/sixend/run.sh",
+  "started": "2026-12-27T17:20:47+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e0643709ea4f55cde6228dbc0466e5c1055241adfd3b519c87dc1b3a8375f076",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T17:20:50+00:00",
+  "elapsed_seconds": 3.6,
+  "evidence": [
+    "[PASS] sixth gain derivative cost below .227d on 292286 boxes, depth 44",
+    "[PASS] fifth-gain curvature, sixth-gain derivative and low-ability endpoints",
+    "[PASS] 84 rational first-sixth comparisons, including C=2, small scale and equality at y=1/2"
+  ],
+  "log_sha256": "2a4834e3010a41604fa1d90331c233f46941bb86f35c3fe2d55b60b355f9f739"
+}

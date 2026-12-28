@@ -1,0 +1,19 @@
+[PASS] early-lower idx6 33230 leaves depth 34
+[PASS] early-lower idx5 88814 leaves depth 34
+[PASS] early-lower idx4 165562 leaves depth 34
+[PASS] early-lower idx3 256323 leaves depth 34
+[PASS] early-lower idx2 185653 leaves depth 34
+[PASS] early-lower idx1 127849 leaves depth 34
+[PASS] early-lower idx0 11383 leaves depth 29
+[PASS] C=5/4 to 4/3 total 868814 leaves
+[PASS] early-six fifths idx6 132336 leaves depth 36
+[PASS] early-six fifths idx1 553968 leaves depth 36
+[PASS] early-six fifths idx0 43001 leaves depth 31
+[PASS] early-six fifths idx5 473075 leaves depth 36
+[PASS] early-six fifths idx4 1091683 leaves depth 36
+[PASS] early-six fifths idx3 1709505 leaves depth 36
+[PASS] early-six fifths idx2 907649 leaves depth 36
+[PASS] C=6/5 to 5/4 total 4911217 leaves
+[PASS] strongest first from 9/8, 809117 leaves depth 37
+[PASS] opening 56 from 9/8, 10398281 leaves depth 42
+[PASS] early-lower 31 profiles x 1440, 49 mixed continuations, unrestricted obstruction

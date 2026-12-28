@@ -1,0 +1,19 @@
+{
+  "job": "weak_threshold/separation",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/weak_threshold/separation.sh",
+  "started": "2026-12-27T12:10:18+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4032e5921a98291c7cf7fd763cd282828292492f44cd0b1befba4592b99c6adb",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:11:56+00:00",
+  "elapsed_seconds": 98.43,
+  "evidence": [
+    "[PASS] four-vote separation, 9904324 visits, 4952162 leaves, depth 43"
+  ],
+  "log_sha256": "a9d85d141de4fa97d565091bf2633e85e721d070882f54b1520d48884cfa28cb"
+}

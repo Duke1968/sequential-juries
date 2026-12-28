@@ -1,0 +1,71 @@
+\section{The information in a vote}\label{sec:model}
+
+Let \(S\) be uniform on \(\{-1,1\}\). Conditional on \(S\), signals are independent. A voter of ability \(h\) has density \((1+Shs)/2\) on \(-1\le s\le1\). Throughout,
+\[
+ 0<a_1<\cdots<a_n=M<1,\qquad n=2k+1,\qquad B=a_{n-1}.
+\]
+Unless explicitly stated, positions start at one and a digit \(j\) in a rank word denotes \(a_{j+1}\). Thus \word{120} is the three-voter ADO. We also write orders as lists of abilities. Fix the order before any signals are drawn. Each juror announces the more probable state given all previous ballots and the juror's own signal. Stop at time \(\tau\) when one state first receives \(Q=k+1\) votes.
+
+\subsection{Posterior recursion and stopping}
+Let \(X\) be the public conditional mean of \(S\) and \(x=|X|\). The private posterior has the sign of \(X+hs\). If \(x\ge h\) the voter copies the public favorite and the mean stays fixed. Equality changes only a null event. Otherwise integrating the densities on either side of the cut \(-X/h\) and applying Bayes' rule gives, for \(e=\pm1\),
+\begin{equation}\label{eq:transition}
+ D_e=2+X(eh-X),\qquad
+ p_e=\Pr(e\mid X,h)=\frac{(h+eX)D_e}{4h},\qquad
+ X_e=\frac{X+eh}{D_e}.
+\end{equation}
+Here \(X_e\) is the mean after the public ballot. In particular \(eX_e>0\) on every active branch. The posterior magnitude stays strictly below the largest ability so far on every realized history. Indeed the new magnitude on a vote for a side with incoming signed bias \(r\in(-h,h)\) is
+\[
+ K(r,h)=\frac{h+r}{2+r(h-r)},\qquad
+ h-K(r,h)=\frac{(h-r)(1+hr)}{2+r(h-r)}>0.
+\]
+
+\begin{lemma}[Stopped information]\label{lem:gain}
+For ordered abilities \(h_1,\dots,h_n\) and public means \(X_i\) with \(X_0=0\),
+\begin{equation}\label{eq:gain}
+ 2\rho-1=\mathbb E|X_\tau|
+ =\sum_{i=1}^n\mathbb E\left[\mathbf1_{\{\tau\ge i\}}
+      \frac{(h_i-|X_{i-1}|)_+^2}{2h_i}\right].
+\end{equation}
+Continuing to observe ballots past the stopping time can only increase the expected absolute mean.
+\end{lemma}
+\begin{proof}
+The decisive vote names both the majority choice and the new public favorite. Its conditional probability of being correct is \((1+|X_\tau|)/2\). At an active node,
+\(\sum_e p_e|X_e|=(h^2+X^2)/(2h)\) by \eqref{eq:transition}. Subtract \(x\) and telescope on live histories. A copy contributes zero. The final assertion follows since the signed mean is a martingale and its absolute value a submartingale.
+\end{proof}
+
+For exact evaluation let \(V_{ij}(X)\) be the expected terminal magnitude with \(i\) positive and \(j\) negative votes already cast. At quota set \(V_{ij}=|X|\). Otherwise average the two children at \(X_e\) with weights \(p_e\), increasing the corresponding count and omitting zero-mass children. The next voter has index \(i+j+1\). This recursion also gives a finite optimization formulation. For a permutation matrix \(z\) set \(h_i=\sum_j z_{ij}a_j\) and maximize \(V_{00}(0)\). Equivalently assign distinct real coordinates to voters and take their increasing order. The objective is constant within each order cell. Its dependence on \emph{abilities} is continuous and piecewise rational, since at a switching surface the vanishing branch has bounded payoff and the surviving posterior converges to the copy value. Every strict win consequently holds on a neighborhood. Along a straight exchange of two positive abilities there are finitely many rational pieces, with any identically active equality assigned to copying. Thus one may integrate derivative inequalities across switches.
+
+\paragraph{Scale convention.}
+If abilities are \(\lambda h\) and the mean is \(\lambda v\), the normalized update is
+\begin{equation}\label{eq:scaled}
+ D_e=2+\lambda^2v(eh-v),\qquad
+ p_e=\frac{(h+ev)D_e}{4h},\qquad v_e=\frac{v+eh}{D_e}.
+\end{equation}
+The normalized score \((2\rho-1)/\lambda\) has a continuous extension to \(\lambda=0\) for fixed positive normalized abilities. The active update there is the midpoint \((v+eh)/2\). We call this the zero-scale calculation. In particular it compares leading coefficients of accuracies whose unscaled limits are all \(1/2\).
+
+\subsection{The last pair}
+The following weak form of the final-pair comparison in \cite[Theorem~1]{ac22} is useful because ties can persist on whole regions.
+
+\begin{lemma}\label{lem:pair}
+At any fixed prefix the last two voters may be put in decreasing ability order without reducing accuracy.
+\end{lemma}
+\begin{proof}
+On a live history one side trails by one. Let \(r\) be the signed bias for that side, and \(u>v\) the remaining abilities. Relative to declaring the leader, the change in conditional correctness is the mass of two trailing-side votes times their final signed bias. Write this product as \(L_{uv}\) in order \(u,v\). It vanishes for either order when \(r\le-u\). Only \(uv\) can give both votes when \(-u<r\le-v\). At \(r\ge v\) the weaker voter copies in either comparison on the branch of interest.
+
+For \(|r|<v\) put \(D_z=2+r(z-r)\) and \(p(r,z)=(z+r)D_z/(4z)\). If \(K(r,u)\le v\), substituting \(L_{uv}=p(r,u)(v+K(r,u))^2/(4v)\) and its reversal gives
+\[
+ L_{uv}-L_{vu}=\frac{(u-v)(1-r^2)^2}{16uvD_uD_v}\,J(r).
+\]
+Writing \(s=|r|\), the polynomial is
+\begin{align*}
+ J(r)&=(u^2+v^2)(2-r^2)+2uv(1-r^2)-(u+v)r(2-r^2-uv)-2r^2\\
+ &\ge J(s)=[u(u-s)+v(v-s)](2-s^2)+2(1-s^2)(uv-s^2)\\
+ &\hspace{39mm}{}+s[uv(u+v)-2s^3]>0.
+\end{align*}
+If \(K(r,u)>v\), let \(z_0=(v(2-r^2)-r)/(1-rv)\). Then \(v<z_0<u\) and \(K(r,z_0)=v\). For \(z\ge z_0\), \(L_{zv}=(z+r)^2/(4z)\). Direct differentiation gives
+\[
+ \frac{d}{dz}\left[\frac{16zvD_v}{v-r}(L_{zv}-L_{vz})\right]
+ =2D_v[z(2-r^2-vr)-v+r]>0,
+\]
+since the bracket at \(z=v\) is \((v+r)(1-vr)>0\). Apply the preceding comparison at \(z_0\) and average over histories.
+\end{proof}

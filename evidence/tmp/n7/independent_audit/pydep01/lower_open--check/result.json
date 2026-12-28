@@ -1,0 +1,19 @@
+{
+  "job": "lower_open/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/lower_open/check.py",
+  "started": "2026-12-27T12:25:00+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "92205df19f520a1ae09f05c430d5f112d22deb3b996071e624c48f680c5c6aeb",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:25:24+00:00",
+  "elapsed_seconds": 24.34,
+  "evidence": [
+    "[PASS] 123/50 opening scalar inequalities and 16 independent rational scans of 5,040 orders"
+  ],
+  "log_sha256": "2763f41faa4021d3bfc64322aa8675fd1675f911bcd3a20bb45abf6429221e3e"
+}

@@ -1,0 +1,19 @@
+{
+  "job": "sixpair/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixpair/check.py",
+  "started": "2026-12-27T13:08:45+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "c1de5c987560c9b793b6d1bced0c0ac668ddc7149253fe76d0b6ca0f322c2c7f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:08:48+00:00",
+  "elapsed_seconds": 3.03,
+  "evidence": [
+    "[PASS] 1500 weak-pair exchanges by direct stopped values, 500 at a copying threshold"
+  ],
+  "log_sha256": "b1f70628ab2f9a8035a2c84a44880e65368e43114fcb87e6045e293bb3c50566"
+}

@@ -1,0 +1,20 @@
+[PASS] 351 routes, 351 bound comparisons, 0 open
+[PASS] moment/identities 1 expected results
+[PASS] opening/identities 1 expected results
+[PASS] 2 fresh executions with identical ordered markers
+[PASS] 8989 closed/open cells, 186480 order enclosures, 9 tied profiles, eight interior and four C=3/2 strict witnesses
+[PASS] 6 posterior identities, 377 cells (293 boundary), 844 tally checks, 210 interleavings, 2 shortlist ties
+[PASS] placement, moment identities and majority loss
+[PASS] opening law, position indexing and error bounds
+[PASS] minority coefficient bounds for all 41 nearby positions
+[PASS] transfer of the strict gap
+[PASS] 22 independent moment, endpoint and terminal identities
+[PASS] All margin transitions and 9/10 live ADO branches retained through five
+[PASS] 22640 cap transitions, including tied caps, exhaustion and ordered suffixes
+[PASS] Cell alignment, ratio endpoints, terminal signs and seven lower-fifth rectangles
+[PASS] pair comparison, clipping secants, moment difference, 8/15 limit
+[PASS] exact integrated likelihoods for both prefix examples
+[PASS] short 52080 coefficients, 49392 positive
+[PASS] full 172938 coefficients, 171220 positive
+[PASS] swap 317053 coefficients, 313907 positive
+[PASS] clipped, exact rational intervals, 4814 leaves, depth 16

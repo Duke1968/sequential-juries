@@ -1,0 +1,18 @@
+{
+  "job": "third_below/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/third_below/run.sh",
+  "started": "2026-12-27T10:50:31+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8ccc9fcc36465e518176fd1dc185be2fd96f7e9efdcb4f28ac9c741ee857e231",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:52:19+00:00",
+  "elapsed_seconds": 108.23,
+  "evidence": [
+    "[PASS] 25920 third-position comparisons, 153 direct likelihood checks, exact obstruction to extending both comparisons",
+    "[PASS] third excluded at ratios 7/4 to 2, 16506189 closed boxes, depth 57"
+  ]
+}

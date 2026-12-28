@@ -1,0 +1,24 @@
+{
+  "job": "q2middle/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2middle/run.sh",
+  "started": "2026-12-27T14:40:39+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5b99617de24b23393cbe55388373cdaf4e5ac035040ff15f4e5a7431a10ea9d7",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 6,
+  "finished": "2026-12-27T14:48:09+00:00",
+  "elapsed_seconds": 450.06,
+  "evidence": [
+    "[PASS] ordered pair from a biased prior, 2250 positive coefficients",
+    "[PASS] q2middle 280 boxes, 1120 secants, 416 active reversals, 280 centered, 144 copies, 87 truncated",
+    "[PASS] q2 y4 visits 405123 swap 71329 center 131233 depth 31",
+    "[PASS] q2 y5 visits 1058141 swap 169484 center 359587 depth 29",
+    "[PASS] q2 y6 visits 1444521 swap 239666 center 482595 depth 29",
+    "[PASS] q2 y7 visits 1451703 swap 250903 center 474949 depth 27"
+  ],
+  "log_sha256": "7652153e26a624e02bf363c1e0962b0569dc70be6a60a4ceede93d46fdbe41ff"
+}

@@ -1,0 +1,21 @@
+{
+  "job": "dmove/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/dmove/run.sh",
+  "started": "2026-12-27T12:22:59+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "1ac466cecbc8447582ec642ffbecc201f612ba15ad84f4f5c4494e6f9b0d5c5f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T12:24:36+00:00",
+  "elapsed_seconds": 97.14,
+  "evidence": [
+    "[PASS] dmove 1 1055 nodes 528 leaves depth 19",
+    "[PASS] dmove 0 1461501 nodes 730751 leaves depth 31",
+    "[PASS] 240 rational tree derivatives including 32 with e>d and 120 exact seven-voter exchanges"
+  ],
+  "log_sha256": "928daffa8e6fe2bf86c4f49ea0ffdd00f9766f3058bd2cabd9127a44bc038e03"
+}

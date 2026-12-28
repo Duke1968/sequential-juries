@@ -1,0 +1,10 @@
+[PASS] 33 quadratic pieces, 5 isolated roots, strict tie tests, 6 global scans
+[PASS] 37 and 46 distinct thresholds, 387 exact scores and all junctions
+[PASS] algebraic lower endpoint, 24 four-vote values, 5,040 orders and six third-position ties
+[PASS] scalar root, derivatives and rational endpoint signs
+[PASS] 42 central classes, four copying patterns and six directional signs
+[PASS] unique 3456120 at ratio 2.465197359983933, 5,040 competitors and both state likelihoods
+[PASS] sharp suffix, seven differences, two scalar and twelve first-order bounds
+[PASS] sharp suffix envelope, five derivative signs and lower endpoint
+[PASS] algebraic endpoints, exact winners on both sides and 18 interpolation checks
+[PASS] n=7 position ranks and scale slope over 256 scale ranges, broader ranks over 192, all votes active

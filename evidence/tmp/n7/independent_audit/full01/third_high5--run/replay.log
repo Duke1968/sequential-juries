@@ -1,0 +1,7 @@
+[PASS] third-high5 exact checks, direct 96, alternative 96, conditional 576
+[PASS] low 0 visits 20381473 direct 7948472 alternative 2242265 depth 38
+[PASS] low 1 visits 20660253 direct 8480031 alternative 1850096 depth 35
+[PASS] high 3 visits 3326265 leaves 1663133 depth 34
+[PASS] high 2 visits 2670631 leaves 1335316 depth 34
+[PASS] high 1 visits 1400177 leaves 700089 depth 27
+[PASS] high 0 visits 16333811 leaves 8166906 depth 35

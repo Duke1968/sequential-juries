@@ -1,0 +1,19 @@
+{
+  "job": "thirdlate7/run:diagnostics",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/thirdlate7/run.sh diagnostics",
+  "started": "2026-12-27T11:25:16+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b6c128872d7b3277d9c3a2cfae75d2f01500c412ea881099e151cc557e5b1ad2",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T11:26:27+00:00",
+  "elapsed_seconds": 71.26,
+  "evidence": [
+    "[PASS] late 672 exact scores, 336 directional and 336 gradient enclosures",
+    "[PASS] two strict exchange obstructions with strictly better alternatives"
+  ],
+  "log_sha256": "21fcf8172d7fce9a4e090d6d593896c2811578a0116d41d70dfb39229d082ddc"
+}

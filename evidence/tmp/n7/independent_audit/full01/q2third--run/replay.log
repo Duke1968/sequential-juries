@@ -1,0 +1,11 @@
+[PASS] q2third 108 centered wins, 36 integrated bounds, 6 zero terminal pairs
+[PASS] q2third low m0 w4 visits 334810 depth 24 centered 166623
+[PASS] q2third low m0 w5 visits 329313 depth 23 centered 164468
+[PASS] q2third low m0 w6 visits 828130 depth 26 centered 414066
+[PASS] q2third low m1 w4 visits 1948076 depth 28 centered 972986
+[PASS] q2third low m1 w5 visits 306722 depth 24 centered 153340
+[PASS] q2third low m1 w6 visits 106430 depth 21 centered 53216
+[PASS] q2third high j0 visits 7631 depth 16 rotate 233 centered 3583
+[PASS] q2third high j1 visits 7631 depth 16 rotate 233 centered 3583
+[PASS] q2third high j2 visits 7631 depth 16 rotate 233 centered 3583
+[PASS] q2third high j3 visits 241705 depth 25 rotate 11459 centered 109394

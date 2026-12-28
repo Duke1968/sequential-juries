@@ -1,0 +1,20 @@
+{
+  "job": "five_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/five_close/run.sh",
+  "started": "2026-12-27T17:30:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f53a46ac43d4f426ddeb899315a5aa00ec16998ee78755f2fade62592c0186ff",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T17:30:23+00:00",
+  "elapsed_seconds": 9.44,
+  "evidence": [
+    "[PASS] derivative 1714118 boxes, depth 34",
+    "[PASS] 52 five-voter scans, 6240 state likelihoods, 41 exchanges"
+  ],
+  "log_sha256": "d704561173076b25bb0dc2f734b8268278f024c3f2ecbbfb1a6e2ba3ededa6f8"
+}

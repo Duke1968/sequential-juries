@@ -1,0 +1,21 @@
+{
+  "job": "opening/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/opening/check.py",
+  "started": "2026-12-27T12:20:15+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0e426114fad59088fdc92e14127203e66068ef5d4dd768f47e339fc505755812",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T12:20:39+00:00",
+  "elapsed_seconds": 24.39,
+  "evidence": [
+    "[PASS] Two exact first-pair counterexamples, each via two independent oracles",
+    "[PASS] Exact premature reinsertion counterexample and valid tail deferral",
+    "[PASS] 140 exact prefix comparisons, 320 four-vote swaps and 140 prepending tests"
+  ],
+  "log_sha256": "16c18c754f498f9ec3de41bbe39e473441ca6ad8ed0d96793b51b0500c045c7b"
+}

@@ -1,0 +1,21 @@
+{
+  "job": "seven_fourinc/run:96",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/seven_fourinc/run.sh 96",
+  "started": "2026-12-27T16:53:33+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "862c1697262dc862d6de6aebb9d9c3660c47f505e4f3b00c8e85a55d1eda913b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T17:05:08+00:00",
+  "elapsed_seconds": 694.86,
+  "evidence": [
+    "[PASS] 330 rational secants and enclosures, 330 strict swaps, 315 fixed rivals",
+    "[PASS] exact seven-informative obstruction to unrestricted first-pair reversal",
+    "[PASS] 7/3/1 visits 43617641 depth 32 swaps 19204543 direct 2604278"
+  ],
+  "log_sha256": "b8599f113099fd57b750f7f6537a26506a7fe74f11ea4181d8c0698d6b11b601"
+}

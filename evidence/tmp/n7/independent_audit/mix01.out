@@ -1,0 +1,2 @@
+[PASS] exact masks, two constant scores, four gaps, strict derivatives and root bracket
+[FAIL] ('unresolved sign', '4', -70979523227643932617687225757545075659181214555, -69594525720975388691885724391959930549950617516)

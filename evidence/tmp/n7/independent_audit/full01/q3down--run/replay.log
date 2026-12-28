@@ -1,0 +1,6 @@
+[PASS] curvature 1553427 depth34
+[PASS] q3down 480 profiles, 1440 slope checks, 476 exchanges, 4 direct, 0 other, 67 switches, 401 fully informative
+[PASS] slab4 visits877785 exchange306364 direct132529 depth30
+[PASS] slab5 visits2145621 exchange780625 direct292186 depth33
+[PASS] slab6 visits2989399 exchange1073724 direct420976 depth32
+[PASS] slab7 visits2761263 exchange1083484 direct297148 depth31

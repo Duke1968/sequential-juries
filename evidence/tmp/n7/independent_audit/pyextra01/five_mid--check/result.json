@@ -1,0 +1,19 @@
+{
+  "job": "five_mid/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/five_mid/check.py",
+  "started": "2026-12-27T13:17:51+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "fdaf422675b7c6c2aeab02c23fc419d3c2cfb910fc477bf0099998c54f586b7a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:17:58+00:00",
+  "elapsed_seconds": 7.62,
+  "evidence": [
+    "[PASS] local slope 405 and second-third 216"
+  ],
+  "log_sha256": "8fca1d9aef93e3ae263ea00ab4f8075080123c26a703932695da6a59fadef222"
+}

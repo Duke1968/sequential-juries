@@ -1,0 +1,77 @@
+% Compile main.tex twice with pdfLaTeX. All references are embedded.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.09in,headheight=15pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{booktabs,tabularx,array,enumitem,needspace}
+\usepackage{xcolor,fancyhdr,titlesec,caption}
+\usepackage{xurl}
+\definecolor{navy}{HTML}{173C54}
+\definecolor{teal}{HTML}{105D62}
+\usepackage[unicode,colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+ pdfauthor={Donglei Du},pdftitle={Optimal voting orders for honest sequential juries},
+ bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\usepackage{tikz}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1pt plus .5pt}
+\setlist{itemsep=2pt,topsep=4pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=*}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\word}[1]{\textnormal{\texttt{#1}}}
+\newcommand{\doi}[1]{\mbox{\href{https://doi.org/#1}{\textsc{doi}~\nolinkurl{#1}}}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\scshape Donglei Du}
+\fancyhead[R]{\small\itshape Optimal voting orders for honest sequential juries}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\titleformat{\section}{\Large\bfseries\color{navy}}{\thesection}{.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{navy}}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{15pt plus 4pt minus 3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 2pt minus 2pt}{4pt}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\raggedbottom
+\allowdisplaybreaks[1]
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\title{\vspace{-2.3em}\color{navy}\bfseries Optimal voting orders for honest sequential juries}
+\author{Donglei Du\\[0.4em]
+\small Faculty of Management, University of New Brunswick\\
+\small Fredericton, NB E3B 5A3, Canada\\[0.2em]
+\small \href{mailto:ddu@unb.ca}{ddu@unb.ca}\quad ORCID: 0000-0003-0111-8572}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-2.5em}
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+\smallskip
+\noindent\textbf{Keywords.} Sequential majority voting, Condorcet jury theorem, information aggregation, voting order, computer-assisted proof.
+\par\noindent\textbf{Proofs and code.} \url{https://github.com/Duke1968/sequential-juries}
+
+\input{intro}
+\input{model}
+\input{five}
+\input{seven}
+\input{sharp}
+\input{structure}
+\input{finite}
+\input{large}
+\input{regions}
+\input{end}
+\end{document}

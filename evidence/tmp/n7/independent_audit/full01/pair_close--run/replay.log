@@ -1,0 +1,7 @@
+[PASS] unit=0 leaves 551410 depth 28
+[PASS] unit=1 leaves 46883547 depth 37
+[PASS] forward curvature > 6/5 204 boxes depth 21
+[PASS] reverse curvature > 49/50 223 boxes depth 18
+[PASS] signed slope deficit < .023, 34 boxes depth 15
+[PASS] pair-close endpoints and 256 small-opening rectangles
+[PASS] pair-close 240 exact swaps, 39 third-vote equalities, 80 suffix equalities, 71 small openings, 108 sorted suffixes

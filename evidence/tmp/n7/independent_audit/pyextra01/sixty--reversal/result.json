@@ -1,0 +1,19 @@
+{
+  "job": "sixty/reversal",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixty/reversal.py",
+  "started": "2026-12-27T13:20:49+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d9e162a6b92af4b5792af54e4a28be4a884f332b617258f299f5dc68abb83460",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:20:54+00:00",
+  "elapsed_seconds": 4.68,
+  "evidence": [
+    "[PASS] 3 profiles, 2160 six-vote likelihoods, 15120 seven-vote scores"
+  ],
+  "log_sha256": "1a308b200db982025f55991860d3899c9d27918a4cb68b60b11caa9e28ebdf55"
+}

@@ -1,0 +1,20 @@
+{
+  "job": "small_open/pair",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/small_open/pair.sh",
+  "started": "2026-12-27T10:56:00+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b9a8ac3ac8e252e831df2e7cc1f3c95cf14d9d923d367d2130484fd9096e22b7",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T10:56:55+00:00",
+  "elapsed_seconds": 55.51,
+  "evidence": [
+    "[PASS] small pair 17/32, 21869 leaves, depth 37",
+    "[PASS] second voter above one half, 3891 leaves, depth 24"
+  ],
+  "log_sha256": "760deb31b8108272b85bb97493dfd7be80154f83bd5efb557deb5f43fa0df6f5"
+}

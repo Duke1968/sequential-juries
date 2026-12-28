@@ -1,0 +1,9 @@
+[PASS] 192 rational profiles, 384 value bounds, 192 directional secants including 24 threshold crossings
+[PASS] m0 j4 visits 76431 leaves 38088 depth 21
+[PASS] m0 j5 visits 124508 leaves 62159 depth 21
+[PASS] m0 j6 visits 104670 leaves 52323 depth 20
+[PASS] m0 j7 visits 44593 leaves 22297 depth 18
+[PASS] m1 j4 visits 50472 leaves 25131 depth 20
+[PASS] m1 j5 visits 87873 leaves 43864 depth 20
+[PASS] m1 j6 visits 79524 leaves 39754 depth 19
+[PASS] m1 j7 visits 34789 leaves 17395 depth 17

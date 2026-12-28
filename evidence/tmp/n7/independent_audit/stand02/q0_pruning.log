@@ -1,0 +1,7 @@
+[PASS] ranks 120, 180 = 60 + 30 + 30 + 60, both gradient maps
+[PASS] 20 derivative, secant and one-step moment identities
+[PASS] opening score bound and three divided differences
+[PASS] q0open 20,818,554 visits, 0 trimmed children
+[PASS] q0fifth 7,815,729 visits, 1,995 trimmed children
+[PASS] q0fourth 2,745,626 visits, 0 trimmed children
+[PASS] q0first 8,952,664 visits, 0 trimmed children

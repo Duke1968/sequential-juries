@@ -1,0 +1,31 @@
+{
+  "job": "six_wtail/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_wtail/run.sh",
+  "started": "2026-12-27T18:06:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e966fbd336798ae13381a24fcbaf2561040a4ffc54b1c178e2cd70b5384b1497",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T18:18:25+00:00",
+  "elapsed_seconds": 732.31,
+  "evidence": [
+    "[PASS] exact obstructions to both single comparisons",
+    "[PASS] 192 exact likelihood comparisons across all eight charts",
+    "[PASS] 60 exact copy profiles, both boundaries and one obstruction",
+    "[PASS] copy visits6612847 depth32",
+    "[PASS] m0 visits1364317 depth23",
+    "[PASS] m2 visits5821391 depth30",
+    "[PASS] chart3 calls13021243 depth32",
+    "[PASS] chart4 calls5799423 depth37",
+    "[PASS] chart5 calls17117681 depth39",
+    "[PASS] chart0 calls248436399 depth40",
+    "[PASS] chart1 calls86970743 depth37",
+    "[PASS] chart2 calls305655991 depth40",
+    "[PASS] chart6 calls77009853 depth41"
+  ],
+  "log_sha256": "905c6b0eed434dde6a4598e77915cc57abdf97311f79c96a7499375c0dd059b6"
+}

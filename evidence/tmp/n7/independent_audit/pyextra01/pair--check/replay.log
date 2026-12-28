@@ -1,0 +1,4 @@
+[PASS] posterior ratio, curvature identities and exact scalar bounds
+[PASS] 800,000 posterior ratio probes
+[PASS] 504 exact comparisons including 153 equal stopped values before insertion
+[PASS] 5 exhaustive seven-voter tests of the weak-pair rule including all ties

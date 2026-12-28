@@ -1,0 +1,19 @@
+{
+  "job": "four_close/switches",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/four_close/switches.py",
+  "started": "2026-12-27T13:23:09+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "476fc57a08f376575814ee0295541bb7532ea5d572cdf0d0918f1d04cfecddd1",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:23:19+00:00",
+  "elapsed_seconds": 10.02,
+  "evidence": [
+    "[PASS] 33 quadratic pieces, 5 isolated roots, strict tie tests, 6 global scans"
+  ],
+  "log_sha256": "0618ff7c2792fd70764c8fc55ce3db47bf1469ab83f727b4f95ba24fe3dc558d"
+}

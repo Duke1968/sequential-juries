@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "./tmp/n7/independent_audit/replay-pteeqyfz/n7/between/check.py", line 8, in <module>
+    from probe import batch
+  File "./tmp/n7/independent_audit/replay-pteeqyfz/n7/search/probe.py", line 6, in <module>
+    lib=CDLL(str(Path(__file__).parent/'.build'/'probe.so'))
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ctypes/__init__.py", line 433, in __init__
+    self._handle = self._load_library(name, mode, handle, winmode)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ctypes/__init__.py", line 475, in _load_library
+    return _dlopen(name, mode)
+OSError: dlopen(./tmp/n7/independent_audit/replay-pteeqyfz/n7/search/.build/probe.so, 0x0006): tried: './tmp/n7/independent_audit/replay-pteeqyfz/n7/search/.build/probe.so' (no such file), '/System/Volumes/Preboot/Cryptexes/OS./tmp/n7/independent_audit/replay-pteeqyfz/n7/search/.build/probe.so' (no such file), './tmp/n7/independent_audit/replay-pteeqyfz/n7/search/.build/probe.so' (no such file)

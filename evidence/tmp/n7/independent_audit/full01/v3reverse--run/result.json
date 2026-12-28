@@ -1,0 +1,25 @@
+{
+  "job": "v3reverse/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/v3reverse/run.sh",
+  "started": "2026-12-27T12:11:57+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "97822deecd7ff561309a2094e351cfda301c7f66b94e601ea198c149a67a19b2",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T12:16:19+00:00",
+  "elapsed_seconds": 262.02,
+  "evidence": [
+    "[PASS] v3reverse 181 exact gaps and secants, 4 third copies on agreement",
+    "[PASS] v3reverse sorting 2..15 histories 3871430 panels 859 cells 17549408 depth 43",
+    "[PASS] v3reverse mode 0 visits 963004 accepted 481506 depth 25",
+    "[PASS] v3reverse mode 1 visits 255219 accepted 127577 depth 30",
+    "[PASS] v3reverse mode 2 visits 41317 accepted 20635 depth 25",
+    "[PASS] v3reverse mode 3 visits 37597 accepted 18657 depth 23",
+    "[PASS] v3reverse mode 4 visits 1395771 accepted 697039 depth 26"
+  ],
+  "log_sha256": "0b30b5733007f416159b53d6e103b0964039041a30c2afd8993325d6d15fac1a"
+}

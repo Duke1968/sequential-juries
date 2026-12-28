@@ -1,0 +1,17 @@
+[PASS] v3promote 248 likelihood comparisons, 744 secant tests
+[PASS] 0 4 0 987 visits 415 center 23 direct 56 secant 14 depth
+[PASS] 0 7 0 107573 visits 26912 center 0 direct 26875 secant 27 depth
+[PASS] 0 6 0 94163 visits 21414 center 2 direct 25666 secant 28 depth
+[PASS] 0 5 0 10071 visits 3491 center 9 direct 1536 secant 21 depth
+[PASS] 1 4 0 7013 visits 2410 center 40 direct 1057 secant 20 depth
+[PASS] 1 7 0 1118565 visits 218406 center 0 direct 340877 secant 31 depth
+[PASS] 1 6 0 1595815 visits 262329 center 1 direct 535578 secant 32 depth
+[PASS] 1 5 0 142507 visits 34855 center 20 direct 36379 secant 29 depth
+[PASS] 2 4 0 38751 visits 11239 center 20 direct 8117 secant 22 depth
+[PASS] 2 7 0 2679711 visits 425058 center 0 direct 914798 secant 32 depth
+[PASS] 2 6 0 7556073 visits 910254 center 0 direct 2867783 secant 33 depth
+[PASS] 2 5 0 1871439 visits 276107 center 7 direct 659606 secant 35 depth
+[PASS] 3 4 0 141247 visits 34963 center 3 direct 35658 secant 25 depth
+[PASS] 3 7 0 3474107 visits 406028 center 0 direct 1331026 secant 30 depth
+[PASS] 3 6 0 21330827 visits 1373962 center 0 direct 9291452 secant 38 depth
+[PASS] 3 5 0 25720655 visits 1769619 center 0 direct 11090709 secant 44 depth

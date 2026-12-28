@@ -1,0 +1,5 @@
+[PASS] 324 informative ties, 129 boundary ties and two exact prefix examples
+[PASS] suffix short coefficients 52080
+[PASS] suffix full coefficients 172938
+[PASS] suffix swap coefficients 317053
+[PASS] informative tie 4991 leaves, depth 16

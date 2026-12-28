@@ -1,0 +1,3 @@
+[PASS] dmove 1 1055 nodes 528 leaves depth 19
+[PASS] dmove 0 1461501 nodes 730751 leaves depth 31
+[PASS] 240 rational tree derivatives including 32 with e>d and 120 exact seven-voter exchanges

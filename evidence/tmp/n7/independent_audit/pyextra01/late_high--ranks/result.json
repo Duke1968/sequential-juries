@@ -1,0 +1,19 @@
+{
+  "job": "late_high/ranks",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/late_high/ranks.py",
+  "started": "2026-12-27T13:03:57+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "945cafd7e9f93dde3331b8dbfcc41c48b9037acf110b865ac425911d7e0e1bc8",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:04:13+00:00",
+  "elapsed_seconds": 15.06,
+  "evidence": [
+    "[PASS] 114 ranks, 63 full scans, 27 tied, 36 unique, 54 tied outsiders"
+  ],
+  "log_sha256": "ddcfca57bca218163bf0f685958728c8e8e0e6cd4dd964552a2704296ca4266d"
+}

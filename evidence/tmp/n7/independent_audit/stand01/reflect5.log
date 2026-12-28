@@ -1,0 +1,11 @@
+[PASS] derivative
+[PASS] half
+[PASS] split
+[PASS] reserve
+[PASS] agreement
+[PASS] split_four
+[PASS] split_five
+[PASS] large_endpoints
+[PASS] finish
+[PASS] interfaces
+[PASS] 345 checks, 326 rational intervals, max depth 3

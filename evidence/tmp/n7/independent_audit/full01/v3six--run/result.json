@@ -1,0 +1,24 @@
+{
+  "job": "v3six/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/v3six/run.sh",
+  "started": "2026-12-27T12:45:12+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d7c6050a0e29d034acdf9214d49b301e01087350b7affb335a3df1afeaa7f245",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 6,
+  "finished": "2026-12-27T12:49:29+00:00",
+  "elapsed_seconds": 257.04,
+  "evidence": [
+    "[PASS] v3six 494 exchanges, 6 direct, 0 other, 286 fully informative, one obstruction",
+    "[PASS] curvature 1553427 depth34",
+    "[PASS] slab0 visits323107 exchange53297 direct108257 depth24",
+    "[PASS] slab1 visits287695 exchange88849 direct54999 depth31",
+    "[PASS] slab2 visits1406637 exchange461670 direct241649 depth34",
+    "[PASS] slab3 visits2214871 exchange722999 direct384437 depth33"
+  ],
+  "log_sha256": "45366ebb77bd9c195197e5f188bd09a7a29e2c69f62b43c25dec7a24b029aca5"
+}

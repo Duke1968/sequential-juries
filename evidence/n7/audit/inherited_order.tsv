@@ -1,0 +1,71 @@
+number	part	block	source	scope	prerequisites	sha256
+1	A	sort5	abbreviated/common/README.md	result		ce16aa061c8e57abf7aa9c63d78813875aede338c654edb28db6e5f089826ea5
+2	B	sort5	abbreviated/last/README.md	result	A	1e58dac33bcec58c849fe7f7e092dbf97970e1d3a6d1b13cba831a3c1376b4b8
+3	C.agreement	sort5	abbreviated/middle/agreement.md	result	A	6c7a45b22ab335b28376beff9b9d7081bfd6bf3b9fda9f45a0d25b3225d15a81
+4	C.largew	sort5	abbreviated/middle/largew.md	result	A	230faf948c2434af1885a48c90e78e150fd481c794c74a44bd0d6ac116db580c
+5	C.smallw	sort5	abbreviated/middle/smallw.md	result	A	485af5069fe7771446ac55110498418c6aece74638594274fcdaff999733eb1b
+6	D	sort5	abbreviated/opening/README.md	result	A	59b3c5a385703f64d054477950d146912570b9a4fc955cbc85f84d719f23aed2
+7	F	sort5	abbreviated/bitonic/small.md	result	A	9813fe87d93165b58d66658881205ddc9d7de8accdda9a946212aea9ffae6355
+8	O	open5	abbreviated/bitonic/fifth-secant.md	result	A	ec425d6f8866b2010035515d395d3ac51572477620c3b5b34a3ff11542249050
+9	AR	exchange5	abbreviated/exchange/direct.md	result	A F	47127b23196dcc9207f6302d4dbc070405f8575b7fb311174016dd6f7b9d5369
+10	AX	exchange5	abbreviated/active/outer.md	result	A F	9b50bc7957fbc739e30b4181c4070442cda56a0f8954b7d136f666e83b07add7
+11	C	sort5	abbreviated/middle/README.md	result	A C.agreement C.largew C.smallw	ca1d1fdaaea22d0fdea2f0ed7aef42ce5633a0499ad5714fcd68b61a0528d65e
+12	I.path	exchange5	abbreviated/exchange/small-z.md	1–57	A F	a6b42984f44f41402d509467c579db9798c18fb5be4d683202f1d13474365cb4
+13	K	rotation5	abbreviated/low/README.md	result	A F	dc7f3540e0e18a2bb07e98b4d406808bc4dc16204d47ee1adb09e585117a6737
+14	N	open5	abbreviated/bitonic/straddling.md	result	A D F O	a6700f293e271d0cb2c6cbc59f537a286234b76cbdb2832baeaddce595125f29
+15	Q	open5	abbreviated/exchange/reserve.md	result	A F	1812d44888e09e95016d00e963bcbbc3afa987b5e962f7674d62cdd5d2a42aa6
+16	R	open5	abbreviated/bitonic/reserve.md	result	A F	f97ab1e19d87d92320889ba93f014f8f9747a39f3d237a4e6ce362c1f255c011
+17	AS	exchange5	abbreviated/exchange/direct-mid.md	result	A AR F	a651f10a54f27c3af6f79bf5e99a771923998e97cf28cec5dbc86cf0c779d75d
+18	AY	exchange5	abbreviated/active/direct.md	result	A AR	78a2b280852072b593c0a945eb0e39c487f6fd63201f4b3b1d2bea4565ccc229
+19	BA	reflect5	abbreviated/bitonic/wider-reserve.md	result	A F R	e1da7369af3827f9c30c5575a6966d1d35c021e7b72e259f97ce34ee75a9daeb
+20	L	rotation5	abbreviated/rotation/agreement.md	result	A K	47721cab1c9fda2da6e958410b4408b456cafeb023e02ff311f1ae94efb84780
+21	P	open5	abbreviated/bitonic/high-fifth.md	result	A D N O	d84f5a8ef925db94ac5c2858d924610de184ceea958e812e4cda4ec29f166e81
+22	V	exchange5	abbreviated/exchange/inactive.md	result	A I.path	7794171ea79b05413c95865282f92f0e68cf98046e6f5edbb265247560af5e0d
+23	X	reflect5	abbreviated/bitonic/inactive.md	result	A F N R	cdba543657e1b03777644c6cd5f18d9cf6b26b19f6baed0e7db60a75c2f74171
+24	AF	reflect5	abbreviated/bitonic/halfw.md	result	A F R X	4e2df02d5fa5ca4c8eb4d2bf96b6a4642afdd53bdba1a7326dc92d9505e3ae23
+25	AZ	exchange5	abbreviated/active/direct-mid.md	result	A AR AS AY	ae46283ec8c1e7d5a259b17c09475a3110e4b48f360fe59d17fccb96fde06356
+26	BE	exchange5	abbreviated/active/weak-first.md	result	A AR AY R	3cc9264e55e990168c22b55179d653845c375310ecebb04d5afae63e141c21cd
+27	I	exchange5	abbreviated/exchange/small-z.md	result	A I.path V	a6b42984f44f41402d509467c579db9798c18fb5be4d683202f1d13474365cb4
+28	S	rotation5	abbreviated/active/agreement.md	result	A L	961fd9c8d758a90b192676fd9badab4e1f62a1b89592df406f3c0d465bf26da5
+29	U	rotation5	abbreviated/rotation/split.md	result	A L	27b038acb35e937c0fd826900e3b7caf8af1928b209c1cff84d6faed97349c68
+30	AA	rotation5	abbreviated/rotation/large.md	result	A L U	176b9a6ebb0643c0f123b1af78776e9054e63b9aaccbafc8acb77b23369b1800
+31	AC.center	rotation5	abbreviated/active/center.md	result	A S	1a5ec7a6c0e5c9b2656ac61ebd34abbc56e8c8256f2f4d92535e4f906ff3bb62
+32	AQ.fullw.setup	reflect5	abbreviated/bitonic/fullw.md	1–82	A AF R X	3685d0c46dedfe025745ee257f01b07950f6b9c0989a9933cb598dd634d299bd
+33	BD	exchange5	abbreviated/active/marginal.md	result	A I I.path	96e2c45dea4a82f0d2e37438c3716918575cd9173995a5595d10cc0a71dc46d9
+34	AC.split.setup	rotation5	abbreviated/active/split.md	1–136	A AC.center S U	67b824982d2edb7023b94107c91b56937b7d1a48ff331a5905196e9c87757499
+35	AG	rotation5	abbreviated/rotation/general.md	result	A AA L U	12c54058008a58553d4961a62c330322c551ec3d6bc83d5dc54e3146038d93cb
+36	AQ.split-endpoints	reflect5	abbreviated/bitonic/split-endpoints.md	result	A AF AQ.fullw.setup	ca9c8addc8cb383ff5ebeecf3a9659756518b28dc172b527569d8b48f11d4609
+37	Z	exchange5	abbreviated/exchange/transition.md	result	A BD Q V	fda8f7cbc65a122b6fbdfb60fe580194bebad0d88d5a410c7c620a52b18a619f
+38	AC.quartic	rotation5	abbreviated/active/quartic.md	result	A AC.split.setup U	b8bc99a05b5a8616ce4821fb0924cf27524571c6b7c541dab8e663c5ef7eb89d
+39	AE	exchange5	abbreviated/exchange/scale.md	result	A BD I O Q V Z	1b9bff1a4211d679560a0ee305bca7fea50dd9f43ccb73459c29a4d1e090e833
+40	AI	rotation5	abbreviated/rotation/moments.md	result	A AG	0701bd27e67f19158d37ea915a43ebf3b0bd3b49712367c6a68babb3b1e45936
+41	AN	rotation5	abbreviated/rotation/residual.md	result	A AG	2f66f29ca2c3bd591ff62a967d3b7650a94ca2d93d2cb506377ff08a8636e6a1
+42	AQ.fullw	reflect5	abbreviated/bitonic/fullw.md	result	A AF AQ.fullw.setup AQ.split-endpoints R X	3685d0c46dedfe025745ee257f01b07950f6b9c0989a9933cb598dd634d299bd
+43	AC.split	rotation5	abbreviated/active/split.md	result	A AC.center AC.quartic AC.split.setup S U	67b824982d2edb7023b94107c91b56937b7d1a48ff331a5905196e9c87757499
+44	AJ.setup	rotation5	abbreviated/rotation/assembly.md	1–22	A AA AG AI U	36b290a61f9df2683edcdcfde3253c4d2b9bd5f843209b87caf161fa87d80c3b
+45	AM	rotation5	abbreviated/active/remainder.md	result	A AI	18f7d26965510d944a43daee7ca6a16d2e5ab97523a5b0f0d2f070ceaa1bc2f8
+46	AO	rotation5	abbreviated/rotation/final.md	result	A AI	679858d74896c7e6aa2017096b06ca281f5aee9fdfbbb009584292f1871ef32d
+47	AU.joint	exchange5	abbreviated/exchange/joint.md	result	A AE BD I.path	5df1e75f3218b0f7549df800a8c0c9cc5edef98aeafaac12ad4fdf890e1ef006
+48	BB	reflect5	abbreviated/bitonic/agreement-all.md	result	A AQ.fullw X	afe0d8e0cfba47bbf374f461e8c15ae030d59974fbaea3a09a62d0c374934b53
+49	BM	reflect5	abbreviated/bitonic/agree-fifth.md	result	A AQ.fullw	c3e471ccca3698b34756f57df4b45b556f5673b6941a042d56647f582e4c71cc
+50	AH.unrestricted.setup	rotation5	abbreviated/active/unrestricted.md	1–199	A AC.center AC.split AG S	136196a1b1f9ae4e020e3c3e3d2bdae9d3f0d48654613d60bb908b989636e3db
+51	AK	rotation5	abbreviated/rotation/taylor.md	result	A AI AJ.setup	c467068487f3effbaf50b9e1c6822b49f19ac26b7ba126fb0b0c57f84d77e812
+52	AL	rotation5	abbreviated/rotation/positive-tail.md	result	A AI AJ.setup	3dd7d2c7d3be403a5da2acc46904eeb1ba77c947bcd71bb83570fec7fbc73157
+53	AU.agree-cost	exchange5	abbreviated/exchange/agree-cost.md	result	A AE AU.joint I.path V	ab62b1d82b7d0761abd0d93849351dba13000d8f46a0f0266b061d81c456a5b4
+54	AW	exchange5	abbreviated/exchange/lowA.md	result	A AU.joint BD	af0c1c9c2ebfb77b0aa34b3e0e9aad2a63f0da6a9b213165380f62d13aa5c84e
+55	BC	reflect5	abbreviated/bitonic/four-all.md	result	A AF BA BB X	78e4acd81444069e6cfe831f579ed51e36a5c514f03b340e3b5a3042cb9703cc
+56	BF	exchange5	abbreviated/active/confirm.md	result	A AU.joint	91ff27fb139d6c39f35a86b9d173d6ede5a7e99b5b8867949c941ecc3c445f9f
+57	BI	exchange5	abbreviated/active/no-fifth.md	result	A AU.joint AX BD	e7579b8cf4aab5f37f1d1eb976fdc9e812c0ef4a94f1f9442ba4dbe9313dcbbc
+58	BK	reflect5	abbreviated/bitonic/w-small-gains.md	result	A AQ.split-endpoints BB	3ccfa236ca20d37048114c4202674f4f3bcb79cba6ac86906deebbbda55f67d5
+59	BN	reflect5	abbreviated/bitonic/endpoint-confirm.md	result	A AQ.split-endpoints BB X	b8bc4ba9e946e122193ff54ca3d28f592751909a460a858506be3e9ca6ab11b6
+60	AH.scalar	rotation5	abbreviated/active/scalar.md	result	A AH.unrestricted.setup	9f0ac8bdb4677f3482c476e8ff5c6f7320d70fd8b27660414ca6ccb07fa36049
+61	AP	rotation5	abbreviated/rotation/negative-tail.md	result	A AL	f4ef32d0d7d5d793bd354a40512ac10c8b0ec4479581f80bb56b0681671f1b0d
+62	AV	exchange5	abbreviated/exchange/highA.md	result	A AU.agree-cost AU.joint	9639d5384876756ecc64fffb9a7a0a90cee1362a626e739a633aaed8bc9ce6e5
+63	BG	exchange5	abbreviated/active/agree-cost.md	result	A AU.agree-cost AY I	f1cf80c9f4a3f6be909c9301648ed6697227fafaa89ef8cf2c1ca8856fca8410
+64	BJ	exchange5	abbreviated/active/lowA.md	result	A AU.joint BD BF	ea05f46b1c4fa9e965f00da81230d7acc68a9e9121890c2369807631121b7b84
+65	BL	reflect5	abbreviated/bitonic/w-small-all.md	result	A AF BA BC BK R X	d4c331cc8e1a67c704da5846d2b52c97eaba0ac122833504ebae4cf3d86509a7
+66	BO	reflect5	abbreviated/bitonic/endpoint-dissent.md	result	A BN	05d93ea1dd7cb8942ab5505640f09fd1a77396a78c9065a396dd29f0b0f865a1
+67	AH.unrestricted	rotation5	abbreviated/active/unrestricted.md	result	A AC.center AC.split AG AH.scalar AH.unrestricted.setup S	136196a1b1f9ae4e020e3c3e3d2bdae9d3f0d48654613d60bb908b989636e3db
+68	AJ	rotation5	abbreviated/rotation/assembly.md	result	A AA AG AI AJ.setup AK AL AM AN AO AP U	36b290a61f9df2683edcdcfde3253c4d2b9bd5f843209b87caf161fa87d80c3b
+69	BH	exchange5	abbreviated/active/highA.md	result	A AU.joint AV BD BF BG	98119dc69f3f6681202ea1a359338417cfb1e05d649b373466caca5919e1803f
+70	BP	reflect5	abbreviated/bitonic/unrestricted.md	result	A AF AQ.fullw BA BB BC BK BL BM BN BO R X	a392c6ac36a237d5abcf1f1db71204bb3509211ebc1236aa69bebdc2fc48d905

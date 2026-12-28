@@ -1,0 +1,12 @@
+[PASS] 30 regional tests, three exact checks
+[PASS] 182 single moves and a winning early rival
+[PASS] all ten ninth- and eighth-position traversals
+[PASS] one_low across every required placement
+[PASS] two_low across every required placement
+[PASS] prefix6 in ratios
+[PASS] prior position-seven proof, kernel checks and zero-scale evaluator
+[PASS] prefix6_audit in ratios
+[PASS] verify in stage8/high
+[PASS] stage7 in ratios
+[PASS] position six up to 3/4 and exact signed-history checks
+[PASS] symbolic diagnostics and signed one-sided checks

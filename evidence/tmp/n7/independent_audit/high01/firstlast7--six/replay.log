@@ -1,0 +1,5 @@
+[PASS] firstlast7 six 384 exact secants, 24 constructed thresholds
+[PASS] firstlast7 six x4 visits 29115451 depth 35
+[PASS] firstlast7 six x5 visits 26254647 depth 35
+[PASS] firstlast7 six x6 visits 4861331 depth 35
+[PASS] firstlast7 six x7 visits 39167 depth 24

@@ -1,0 +1,8 @@
+[PASS] three strict, fully informative exchange obstructions
+[PASS] exact extension comparisons 300
+[PASS] exchange extension 0 visits 3515659 depth 30
+[PASS] exchange extension 1 visits 1987939 depth 30
+[PASS] exchange extension 2 visits 4563556 depth 31
+[PASS] score and bound checks 488, including 112 with x>c
+[PASS] low successor 0 visits 71487467 leaves 35743734 depth 48
+[PASS] low successor 1 visits 34108463 leaves 17054232 depth 35

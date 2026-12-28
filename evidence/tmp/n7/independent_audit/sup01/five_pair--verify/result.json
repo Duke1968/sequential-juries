@@ -1,0 +1,19 @@
+{
+  "job": "five_pair/verify",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/five_pair/verify.py",
+  "started": "2026-12-27T10:51:25+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "77da94fcb321b716b29e6f397e35919d86a12ad25ccfafb6015f9d94ab02b9ed",
+  "exit_code": 0,
+  "products": 3,
+  "finished": "2026-12-27T10:52:38+00:00",
+  "elapsed_seconds": 73.25,
+  "evidence": [
+    "[PASS] small third ability, 770 rational boxes, depth 16",
+    "[PASS] large third ability, 4739 rational boxes, depth 16",
+    "[PASS] above opener third ability, 47306 rational boxes, depth 23"
+  ]
+}

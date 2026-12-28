@@ -1,0 +1,19 @@
+{
+  "job": "sixcopy/probe",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixcopy/probe.py",
+  "started": "2026-12-27T13:08:50+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4e43df608984a83787b553713165bc4754ddbf0189cd25ea034ffed09dd8cd14",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:08:56+00:00",
+  "elapsed_seconds": 5.85,
+  "evidence": [
+    "[PASS] 200000 opening diagnostics, including equality at copying thresholds"
+  ],
+  "log_sha256": "a7cc5870518048987ebea4fe7fcff88e69713693c9267d6dbf19d64ff00fb650"
+}

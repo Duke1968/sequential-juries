@@ -1,0 +1,21 @@
+{
+  "job": "five_tail/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/five_tail/run.sh",
+  "started": "2026-12-27T17:25:08+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "1465658398b7c0d69e86c2b46c1c6fa07f5b1ff943773fb18e1f2e267d5d55b0",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T17:25:12+00:00",
+  "elapsed_seconds": 3.74,
+  "evidence": [
+    "[PASS] low rotation 101621 leaves depth 24",
+    "[PASS] high rotation 73316 leaves depth 22",
+    "[PASS] 292 exact rotations including 124 thresholds and three swap counterexamples"
+  ],
+  "log_sha256": "ef033dc7937b94a9892ac4d55c4263a36d8cda6679192e1aec289cebc79c93a8"
+}

@@ -1,0 +1,4 @@
+[PASS] exact zero-scale equality, parity and degree
+[PASS] high 88806 controls, 84886 positive
+[PASS] low 88806 controls, 82080 positive
+[PASS] last vote activity and opening screen factorization

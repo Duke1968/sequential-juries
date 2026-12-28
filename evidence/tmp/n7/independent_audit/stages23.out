@@ -1,0 +1,5 @@
+[PASS] 214 stages, 219 driver assignments and 127 auxiliary diagnostics
+[PASS] ledger largeRatio 47 drivers, 0 pending, 0 execution only
+[PASS] ledger copier 87 drivers, 0 pending, 0 execution only
+[PASS] ledger suffices 210 drivers, 0 pending, 0 execution only
+[PASS] ledger ties 211 drivers, 0 pending, 0 execution only

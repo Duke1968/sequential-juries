@@ -1,0 +1,20 @@
+{
+  "job": "single/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/single/check.py",
+  "started": "2026-12-27T13:09:41+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2a33802c67e1daba87357ad51ba282f51bd6debbe0912b6fe24964aadd1c385f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:09:50+00:00",
+  "elapsed_seconds": 8.74,
+  "evidence": [
+    "[PASS] all 720 strong trees and node minimum by state likelihoods, 40 fair-ballot identities",
+    "[PASS] 15 exhaustive 5,040-order scans including ties, m equality and all ratio cutoffs"
+  ],
+  "log_sha256": "5b82d5f8c260a98117f64403f0eded011a7819190ca9d36ae39a57be2dab817a"
+}

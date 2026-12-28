@@ -1,0 +1,21 @@
+{
+  "job": "ranks/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/ranks/check.py",
+  "started": "2026-12-27T13:06:45+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "524cb3b2cd851c7297efa03be52cc413ff35de821d95e5eb109d34ea61d71e1d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T13:06:48+00:00",
+  "elapsed_seconds": 2.58,
+  "evidence": [
+    "[PASS] 554 exact conditional fourth-voter mixtures, 356 adverse histories, 76 copying final voters",
+    "[PASS] 122 exact third-position swaps, 100 with d <= 2a, 31 informative sixth voters",
+    "[PASS] 41 exact initial-triple exclusions, 34 with U >= b, 17 with d <= 2a"
+  ],
+  "log_sha256": "4907fcc03d4bb3206a185d0714a9b2b5a1ea965b4e761201d9f5a484033e7a93"
+}

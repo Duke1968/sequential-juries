@@ -1,0 +1,25 @@
+{
+  "job": "six_all/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_all/run.sh",
+  "started": "2026-12-27T17:33:02+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "222d53a49900cc727726fee5dc650ccc24fcb5412131af1b3e1738830b465d9d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T17:35:03+00:00",
+  "elapsed_seconds": 120.96,
+  "evidence": [
+    "[PASS] block0 orders235 visits3291915 leaves1645958 tests18769189 depth42",
+    "[PASS] block1 orders1 visits4890827 leaves2445414 tests6393504 depth35",
+    "[PASS] block2 orders1 visits67065749 leaves33532875 tests74468903 depth42",
+    "[PASS] block3 orders1 visits9195713 leaves4597857 tests10458449 depth42",
+    "[PASS] block4 orders1 visits17067637 leaves8533819 tests17269224 depth42",
+    "[PASS] block5 orders1 visits2376863 leaves1188432 tests2395018 depth42",
+    "[PASS] 30 full rank and truncation scans, 96 global maximizers, 11 interleavings with an interior copier, all four lengths"
+  ],
+  "log_sha256": "7860682c3a9c0421b2cb0117f4aaece61c2612f3421de13661b3aa24ca25c89b"
+}

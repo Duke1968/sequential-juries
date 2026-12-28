@@ -1,0 +1,19 @@
+{
+  "job": "six_positions/edge",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_positions/edge.py",
+  "started": "2026-12-27T13:05:22+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "eae0c1b1c9508ddb2d21d5b5d4e88ae281a3df59063de8d8f6b1cfbb3cdc6394",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:05:30+00:00",
+  "elapsed_seconds": 8.2,
+  "evidence": [
+    "[PASS] 17 x 720 exact scores, 8 x 5040 exact scores, 2 six-active winners and all ties"
+  ],
+  "log_sha256": "d323ed8c8336108b5620679e2d008ac5a0af10e1ac800c3ce32f7bc7f8a878f7"
+}

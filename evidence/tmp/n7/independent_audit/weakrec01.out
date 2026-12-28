@@ -1,0 +1,8 @@
+[PASS] symbols moment increments, support derivatives, all 7 opening partials
+[PASS] ranks 13
+[PASS] panels 30
+[PASS] comparisons {'ww': 192, 'xy': 48, 'yx': 48, 'both': 24, 'face': 16}
+[PASS] derivatives (164, 108)
+[PASS] baseline sources 44
+[PASS] full01/u7yx:high 12
+[PASS] full01/u7yx:both 12

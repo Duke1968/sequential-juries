@@ -1,0 +1,16 @@
+{
+  "job": "descending/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/descending/check.py",
+  "started": "2026-12-27T12:25:24+00:00",
+  "python": "3.14.11",
+  "result": "FAIL",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "6236964e8adcce67ae4458292dfcc41047573416b31046217116130847596b87",
+  "exit_code": 1,
+  "error": "failure in replay log",
+  "finished": "2026-12-27T12:26:15+00:00",
+  "elapsed_seconds": 50.19,
+  "evidence": [],
+  "log_sha256": "72afbc3e32aed76047b3ca584e40f25f0d0104e3f2064b818327843adde6e948"
+}

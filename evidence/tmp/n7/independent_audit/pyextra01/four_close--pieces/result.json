@@ -1,0 +1,19 @@
+{
+  "job": "four_close/pieces",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/four_close/pieces.py",
+  "started": "2026-12-27T13:22:55+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bc49fd11327229a9f723c2b765333b82d46712f1def4913d6c691ba34015a499",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:23:09+00:00",
+  "elapsed_seconds": 13.91,
+  "evidence": [
+    "[PASS] 37 and 46 distinct thresholds, 387 exact scores and all junctions"
+  ],
+  "log_sha256": "a078134748f09dfb9dad41f4f7940c32b9882d4723af172ff9c903d8cf0bb10c"
+}

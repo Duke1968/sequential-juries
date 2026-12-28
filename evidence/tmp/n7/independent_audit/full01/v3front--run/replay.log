@@ -1,0 +1,10 @@
+[PASS] ordered pair from a biased prior, 2250 positive coefficients
+[PASS] y4 visits1083 leaves542 depth15
+[PASS] y5 visits11357 leaves5679 depth20
+[PASS] y6 visits14115 leaves7058 depth19
+[PASS] y7 visits15247 leaves7624 depth19
+[PASS] copy0 visits5410 direct0 center2677 depth18
+[PASS] copy1 visits7922 direct397 center3500 depth19
+[PASS] copy2 visits40040 direct1 center19883 depth21
+[PASS] copy3 visits75032 direct8488 center28800 depth25
+[PASS] v3front 544 exchange bounds, 136 copy comparisons, 80 shared thresholds, 251 fully informative, one obstruction

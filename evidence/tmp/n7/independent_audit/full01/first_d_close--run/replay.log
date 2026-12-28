@@ -1,0 +1,11 @@
+[PASS] first-sixth part 0 , 8327 boxes depth 25
+[PASS] first-sixth part 1 , 256321 boxes depth 35
+[PASS] first-sixth part 2 , 506813 boxes depth 34
+[PASS] first-sixth part 3 , 7223262 boxes depth 64
+[PASS] first-sixth part 4a, 4810387 boxes depth 57
+[PASS] first-sixth part 4b, 4120387 boxes depth 55
+[PASS] first-sixth part 4c, 3529989 boxes depth 52
+[PASS] first-sixth part 4d, 3137337 boxes depth 51
+[PASS] first-sixth part 5 , 9451393 boxes depth 51
+[PASS] first-sixth part 6 , 6176371 boxes depth 43
+[PASS] 396 rational exchanges, 7 extra active, 7 exact thresholds, 162 near equal, H″ limit −9/256

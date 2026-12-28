@@ -1,0 +1,13 @@
+[PASS] 936 exact directional secants, 312 promotion bounds, 624 terminal corrections, 312 winning boxes
+[PASS] y=1 z=4 visits 1175 direct 92 centered 496 promotion 0 depth 14
+[PASS] y=1 z=5 visits 2701 direct 41 centered 1310 promotion 0 depth 18
+[PASS] y=1 z=6 visits 4949 direct 12 centered 2463 promotion 0 depth 19
+[PASS] y=1 z=7 visits 3561 direct 0 centered 1781 promotion 0 depth 16
+[PASS] y=2 z=4 visits 13045 direct 175 centered 6237 promotion 111 depth 24
+[PASS] y=2 z=5 visits 45035 direct 76 centered 22034 promotion 408 depth 30
+[PASS] y=2 z=6 visits 65717 direct 22 centered 32836 promotion 1 depth 30
+[PASS] y=2 z=7 visits 24977 direct 0 centered 12489 promotion 0 depth 21
+[PASS] y=3 z=4 visits 134881 direct 61 centered 44834 promotion 22546 depth 28
+[PASS] y=3 z=5 visits 3773773 direct 53 centered 1036172 promotion 850662 depth 41
+[PASS] y=3 z=6 visits 12220215 direct 3 centered 1260008 promotion 4850097 depth 41
+[PASS] y=3 z=7 visits 333031 direct 0 centered 124092 promotion 42424 depth 30

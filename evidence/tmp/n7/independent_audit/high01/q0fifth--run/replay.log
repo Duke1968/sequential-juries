@@ -1,0 +1,17 @@
+[PASS] 384 values, 192 exchange bounds, 192 secants with 24 fourth-vote thresholds and one obstruction
+[PASS] w4 a7 visits 933 centered 49 swaps 418 depth 11
+[PASS] w5 a7 visits 1145 centered 80 swaps 493 depth 12
+[PASS] w6 a7 visits 1759 centered 47 swaps 833 depth 13
+[PASS] w7 a7 visits 2641 centered 24 swaps 1297 depth 15
+[PASS] w4 a6 visits 9519 centered 2831 swaps 1929 depth 16
+[PASS] w5 a6 visits 11719 centered 2922 swaps 2938 depth 17
+[PASS] w6 a6 visits 25991 centered 5817 swaps 7179 depth 20
+[PASS] w7 a6 visits 83961 centered 14511 swaps 27470 depth 25
+[PASS] w4 a5 visits 65173 centered 17047 swaps 15540 depth 19
+[PASS] w5 a5 visits 99975 centered 27535 swaps 22453 depth 20
+[PASS] w6 a5 visits 230989 centered 60473 swaps 55022 depth 23
+[PASS] w7 a5 visits 1034437 centered 252040 swaps 265179 depth 30
+[PASS] w4 a4 visits 380497 centered 124597 swaps 64852 depth 22
+[PASS] w5 a4 visits 338952 centered 139128 swaps 30151 depth 22
+[PASS] w6 a4 visits 765611 centered 269339 swaps 113467 depth 25
+[PASS] w7 a4 visits 4762427 centered 1322717 swaps 1058497 depth 35

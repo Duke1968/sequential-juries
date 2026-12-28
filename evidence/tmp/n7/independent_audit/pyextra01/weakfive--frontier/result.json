@@ -1,0 +1,19 @@
+{
+  "job": "weakfive/frontier",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weakfive/frontier.py",
+  "started": "2026-12-27T13:07:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "585ab4f9975c6f669a236b23547e7464b2e888eb1f39f1d9f9a548c339741957",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:07:24+00:00",
+  "elapsed_seconds": 10.29,
+  "evidence": [
+    "[PASS] 13 full-order scans on and below 8a7=4a6+19a5"
+  ],
+  "log_sha256": "b0c4d67403cfcc08c589c3d42d8a2aec447746e185005751b0b518d0a4378663"
+}

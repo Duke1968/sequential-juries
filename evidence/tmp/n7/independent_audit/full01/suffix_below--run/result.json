@@ -1,0 +1,21 @@
+{
+  "job": "suffix_below/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/suffix_below/run.sh",
+  "started": "2026-12-27T14:50:50+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7a0d9953adba548920988f7fa0f504e802a8b74ee3b9d6aef6e547757352e86d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T14:51:58+00:00",
+  "elapsed_seconds": 67.45,
+  "evidence": [
+    "[PASS] trailer 112305 nodes 56153 leaves depth 25",
+    "[PASS] tied 30203271 nodes 15101636 leaves depth 33",
+    "[PASS] 452 profiles, 248 informative acb, 10 active ++--, 2 ++-- equalities, 186 active +--+, 144 direct likelihood scores"
+  ],
+  "log_sha256": "21c12bc76acf28f7958e39ef2ed714c16e8b2b1c142cf4ee9b7597c09adb48db"
+}

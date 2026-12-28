@@ -1,0 +1,21 @@
+{
+  "job": "third_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/third_close/run.sh",
+  "started": "2026-12-27T11:13:42+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "1ac466cecbc8447582ec642ffbecc201f612ba15ad84f4f5c4494e6f9b0d5c5f",
+  "exit_code": 0,
+  "products": 4,
+  "finished": "2026-12-27T11:16:21+00:00",
+  "elapsed_seconds": 158.95,
+  "evidence": [
+    "[PASS] third-close through domain 0 visits 23189595 leaves 11594798 depth 44",
+    "[PASS] third-close through domain 1 visits 41281638 leaves 20640820 depth 44",
+    "[PASS] third-close through domain 2 visits 46697311 leaves 23348657 depth 44",
+    "[PASS] third excluded at ratios 13/8 to 7/4, 23348657 closed boxes, depth 44",
+    "[PASS] third-close 20160 third-place comparisons, 59 joint-likelihood checks"
+  ]
+}

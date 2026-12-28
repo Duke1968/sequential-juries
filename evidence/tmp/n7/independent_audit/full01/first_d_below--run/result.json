@@ -1,0 +1,22 @@
+{
+  "job": "first_d_below/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/first_d_below/run.sh",
+  "started": "2026-12-27T15:17:18+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "91202b1bac687c5e8335c4860d3dec2b2d1007968fcec6282cb2826f013ebf73",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T15:18:58+00:00",
+  "elapsed_seconds": 99.33,
+  "evidence": [
+    "[PASS] 627 exact comparisons, 392 e>x, 158 d>y, 159 near equality, 9 copying equalities",
+    "[PASS] limiting cost 1214063981/4294967296 > 9/32, tangent slope 355/4096",
+    "[PASS] fifth contribution curvature 7804 boxes depth 24",
+    "[PASS] first-sixth 4902703 boxes depth 63"
+  ],
+  "log_sha256": "da827ebd69070ac0f410c810c147cb158caf3cb8c5943e616acc0f32ef3f193a"
+}

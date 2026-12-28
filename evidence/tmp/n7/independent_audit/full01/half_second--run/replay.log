@@ -1,0 +1,15 @@
+[PASS] small slab9 visits21 leaves11 depth7
+[PASS] small slab10 visits159 leaves80 depth12
+[PASS] small slab11 visits279 leaves140 depth13
+[PASS] small slab12 visits579 leaves290 depth14
+[PASS] small slab13 visits1323 leaves662 depth15
+[PASS] small slab14 visits2667 leaves1334 depth16
+[PASS] small slab15 visits6437 leaves3219 depth17
+[PASS] exchange slab9 visits213797 leaves106897 depth29
+[PASS] exchange slab10 visits1145634 leaves572813 depth32
+[PASS] exchange slab11 visits1348623 leaves674301 depth32
+[PASS] exchange slab12 visits1545491 leaves772728 depth32
+[PASS] exchange slab13 visits1724639 leaves862298 depth32
+[PASS] exchange slab14 visits1934474 leaves967195 depth33
+[PASS] exchange slab15 visits2159411 leaves1079642 depth34
+[PASS] 636 exchanges, 307 direct improvements, 873 copying comparisons including 162 threshold equalities

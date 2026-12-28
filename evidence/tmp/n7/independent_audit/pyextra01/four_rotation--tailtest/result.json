@@ -1,0 +1,22 @@
+{
+  "job": "four_rotation/tailtest",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/four_rotation/tailtest.py",
+  "started": "2026-12-27T13:05:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2ef5771f434de9f0f64884d71cd607eadd0f9501ba055b6e2169eaa91115f858",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T13:05:48+00:00",
+  "elapsed_seconds": 5.01,
+  "evidence": [
+    "[PASS] 3456 benchmark gap, early cost and least posterior lower bounds in units 1e-10 11280473 45461831 3013794578",
+    "[PASS] 3465 benchmark gap, early cost and least posterior lower bounds in units 1e-10 234010 1641980 205787853",
+    "[PASS] 3564 benchmark gap, early cost and least posterior lower bounds in units 1e-10 20873 105929 26996720",
+    "[PASS] 4563 benchmark gap, early cost and least posterior lower bounds in units 1e-10 71 550 3582664"
+  ],
+  "log_sha256": "3d4c544f29dde7c858da84b8a58ec52a61105f42ec4cc9bff2374fd231ab1267"
+}

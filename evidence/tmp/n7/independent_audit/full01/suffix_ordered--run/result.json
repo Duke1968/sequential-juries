@@ -1,0 +1,21 @@
+{
+  "job": "suffix_ordered/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/suffix_ordered/run.sh",
+  "started": "2026-12-27T15:00:57+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7a0d9953adba548920988f7fa0f504e802a8b74ee3b9d6aef6e547757352e86d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T15:02:32+00:00",
+  "elapsed_seconds": 95.23,
+  "evidence": [
+    "[PASS] trailer 313871 nodes 155881 leaves depth 38",
+    "[PASS] tied 80958675 nodes 40479338 leaves depth 39",
+    "[PASS] 550 orders, 356 informative acb, 44 exact copying thresholds, 492 independent scores"
+  ],
+  "log_sha256": "4d4f20cf063daac22981e17a0ba02d92625a2d935f68f21d11b937518767f634"
+}

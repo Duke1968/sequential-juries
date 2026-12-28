@@ -1,0 +1,23 @@
+{
+  "job": "q4thirdinc/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4thirdinc/run.sh",
+  "started": "2026-12-27T14:48:10+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "ffaa8b88d97faaa48a3c0dfd87c85fb199ac8076c357c63d9aeb5d20567d51ec",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T14:50:50+00:00",
+  "elapsed_seconds": 160.74,
+  "evidence": [
+    "[PASS] decreasing opening scans 54, excluded 2592, exact swaps 144",
+    "[PASS] decreasing opening direct case 0 visits 3187675 depth 34",
+    "[PASS] decreasing opening direct case 1 visits 10587813 depth 36",
+    "[PASS] decreasing opening exchange lead 0 visits 7050768 depth 35",
+    "[PASS] decreasing opening exchange lead 2 visits 4370172 depth 32"
+  ],
+  "log_sha256": "e8e65f6d2660e9d684f9d0c536944f25bbf152c5ee13e53fe7c5801aa8c246f9"
+}

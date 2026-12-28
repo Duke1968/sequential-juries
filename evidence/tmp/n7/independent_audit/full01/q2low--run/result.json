@@ -1,0 +1,29 @@
+{
+  "job": "q2low/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2low/run.sh",
+  "started": "2026-12-27T14:23:20+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f5f9dc04969e626f45aaae03dd3d1d5e8f62b4d7da5d65ef70dea4cef13e862e",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 11,
+  "finished": "2026-12-27T14:26:59+00:00",
+  "elapsed_seconds": 219.53,
+  "evidence": [
+    "[PASS] 240 likelihood boxes, 1440 component checks, 240 strict boxes",
+    "[PASS] q2low 12 0 visits 8329533 depth 33",
+    "[PASS] q2low 12 1 visits 4501021 depth 32",
+    "[PASS] q2low 11 0 visits 1601215 depth 29",
+    "[PASS] q2low 11 1 visits 1335971 depth 27",
+    "[PASS] q2low 10 0 visits 985275 depth 29",
+    "[PASS] q2low 10 1 visits 793182 depth 29",
+    "[PASS] q2low 9 0 visits 1619543 depth 33",
+    "[PASS] q2low 9 1 visits 1124272 depth 31",
+    "[PASS] q2low 8 0 visits 4083079 depth 34",
+    "[PASS] q2low 8 1 visits 2839761 depth 37"
+  ],
+  "log_sha256": "e2370a2dc74e8d4aa61835bc462f8d54a9e73a80327d293ac7e3d86b8f077e78"
+}

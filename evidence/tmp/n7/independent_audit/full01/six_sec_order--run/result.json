@@ -1,0 +1,20 @@
+{
+  "job": "six_sec_order/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_sec_order/run.sh",
+  "started": "2026-12-27T17:40:25+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e36cd7432bc7ef6612f59be45c58b59051f0f5bd5d649893a859d33c54b1a660",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T17:46:09+00:00",
+  "elapsed_seconds": 344.39,
+  "evidence": [
+    "[PASS] 216 rational profiles, 26 with fourth-vote copying, 91 positive reversal bounds, one local obstruction",
+    "[PASS] two strong successors, 47132353 nodes, depth 34"
+  ],
+  "log_sha256": "3ecf56c51ca1128e6cfdf5adadba0e73c7a4e52db10334f0406c462a7cd6958c"
+}

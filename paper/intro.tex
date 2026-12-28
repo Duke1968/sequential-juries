@@ -1,0 +1,39 @@
+\section{Introduction}\label{sec:intro}
+
+Suppose a committee can choose who speaks first, but each member can announce only a binary vote. A good early signal helps later voters interpret their evidence. It can also lead them to disregard that evidence altogether. The strongest juror therefore faces a scheduling problem. Voting early may silence others. Voting late risks a verdict before that juror speaks.
+
+Alpern and Chen \cite{ac17,ac22} study this problem with independent private signals conditional on the state and public, honest votes. With three jurors their median voter theorem places the middle ability first, the strongest second and the weakest last \cite[Theorem~2]{ac22}. For \(n=2k+1\) jurors of increasing abilities \(a_1,\ldots,a_n\), their ascending--descending order (ADO) is
+\[
+ (a_{k+1},a_{k+2},\ldots,a_n,a_k,a_{k-1},\ldots,a_1).
+\]
+They conjectured that this order always maximizes the probability of a correct majority \cite[Conjecture~1]{ac22}. It puts the strongest juror in position \(Q=k+1\), the earliest time at which a majority can form.
+
+\paragraph{The first failure.}
+Take five abilities \((.15,.16,.17,.20,.25)\). The order
+\((.16,.20,.25,.17,.15)\) improves on ADO by about \(0.0000481\).
+Saving the median voter for fourth changes how often the weakest voter can contribute at a tied tally. The improvement from this last ballot is essential. Raising only the largest ability to \(.35\) reverses the comparison. Section~\ref{sec:five} gives both calculations and a complete rule for choosing between these two orders.
+
+\paragraph{The structural question.}
+Call a set of rank orders \emph{sufficient} if, at every admissible profile, it contains at least one maximizer. A strict win somewhere forces that word into every sufficient set. Thus a minimal list can be much shorter than the list of possible maximizers, which includes ties. We obtain the following progression.
+\begin{center}
+\begin{tabular}{@{}rcll@{}}
+\toprule
+Jurors & Minimum list size & Strongest in the list & Basis\\
+\midrule
+3 & 1 & second & Alpern--Chen \cite{ac22}\\
+5 & 2 & third & analytic exchanges, Section~\ref{sec:five}\\
+7 & 8 & third or fourth & interval proof, Section~\ref{sec:seven}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The lists suggest a common pattern. The weakest voter comes last, the opening rises to the strongest voter by \(Q\), and the upper half including the median forms a single block that decreases after its peak. Section~\ref{sec:structure} shows that each of four precise restrictions can fail even when all the others hold. These restrictions are extrapolations from the small cases. The original conjecture is the single order ADO. For seven voters, Section~\ref{sec:sharp} gives the sharp ability ratio guaranteeing ADO and an example where varying only the weakest ability changes the winner five times.
+
+\paragraph{How late can the strongest voter be required to vote?}
+Call an order \emph{early} if it puts \(M=a_n\) by \(Q\), and \emph{late} otherwise. Write \(\rho\) for accuracy. Let \(n_{\min}\) denote the smallest odd \(n\ge3\) admitting a strict profile with
+\begin{equation}\label{eq:minimum}
+ \max_{\pi\ \mathrm{late}}\rho(\pi)>\max_{\pi\ \mathrm{early}}\rho(\pi).
+\end{equation}
+A tie across the two classes leaves an early optimum. Sections~\ref{sec:finite} and~\ref{sec:large} prove that the strict inequality holds for some profile at \(n=27\) and at every odd \(n\ge2001\). The small-jury results then give \(9\le n_{\min}\le27\). The finite construction uses a search over ability classes. The infinite family uses explicit comparisons of the marginal values of positions. Both exploit the possibility that a slight increase in ability is worth more just after \(Q\) than anywhere before it. Section~\ref{sec:regions} proves complementary exclusions, including a uniform restriction on the second-largest ability at nine.
+
+\paragraph{Relation to social learning.}
+In observational learning an agent can rationally set aside private information after observing earlier actions \cite{banerjee}. With collective preferences, forward-looking incentives can also generate herding \cite{ak}. Here an individual chooses the state most likely to be correct at the time of voting. The designer chooses a fixed permutation. This distinction makes it possible to compare orders by the information in each public ballot, while charging the designer for lost observations once the majority forms. A continuation that adapts the order to earlier votes appears only as a bound in a proof.

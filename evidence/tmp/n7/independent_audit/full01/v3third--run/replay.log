@@ -1,0 +1,17 @@
+[PASS] 288 exact opening comparisons, 36 fourth-vote thresholds
+[PASS] x,w 4,4 visits 553199 leaves 276600 depth 29
+[PASS] x,w 4,5 visits 166805 leaves 83403 depth 24
+[PASS] x,w 4,6 visits 56925 leaves 28463 depth 21
+[PASS] x,w 4,7 visits 42565 leaves 21283 depth 22
+[PASS] x,w 5,4 visits 555617 leaves 277809 depth 26
+[PASS] x,w 5,5 visits 187367 leaves 93684 depth 24
+[PASS] x,w 5,6 visits 72659 leaves 36330 depth 21
+[PASS] x,w 5,7 visits 50469 leaves 25235 depth 19
+[PASS] x,w 6,4 visits 423735 leaves 211868 depth 28
+[PASS] x,w 6,5 visits 132571 leaves 66286 depth 24
+[PASS] x,w 6,6 visits 61389 leaves 30695 depth 22
+[PASS] x,w 6,7 visits 34519 leaves 17260 depth 18
+[PASS] x,w 7,4 visits 399305 leaves 199653 depth 29
+[PASS] x,w 7,5 visits 117609 leaves 58805 depth 29
+[PASS] x,w 7,6 visits 54869 leaves 27435 depth 22
+[PASS] x,w 7,7 visits 21923 leaves 10962 depth 19

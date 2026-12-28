@@ -1,0 +1,23 @@
+{
+  "job": "q2weak/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2weak/run.sh",
+  "started": "2026-12-27T14:32:55+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d3ae8fd24f923a9448ed1eeced11c7f48490adf12f3570c0299d9049f40f012b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T14:34:14+00:00",
+  "elapsed_seconds": 78.87,
+  "evidence": [
+    "[PASS] ordered pair from a biased prior, 2250 positive coefficients",
+    "[PASS] extended q2 pair region, 2250 positive coefficients",
+    "[PASS] q2 upper, 480 conditional secants, 130 copying thresholds, 264 increasing pairs",
+    "[PASS] weak opener lead0 visits1679663 leaves839832 depth28",
+    "[PASS] weak opener lead2 visits7943199 leaves3971600 depth34"
+  ],
+  "log_sha256": "2f0c2fb43c8e9d7010c6508e8f307f66ed3154345e365d2ca1a2e069ac4aaf24"
+}

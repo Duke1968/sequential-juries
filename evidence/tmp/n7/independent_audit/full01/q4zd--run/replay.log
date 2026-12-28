@@ -1,0 +1,3 @@
+[PASS] 700 conditional secants, 400 fifth and 100 sixth threshold cases
+[PASS] sector0 visits1324531 covered662266 depth34
+[PASS] sector1 visits724377 covered362189 depth35

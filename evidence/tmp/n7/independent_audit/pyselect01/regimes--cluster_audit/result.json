@@ -1,0 +1,19 @@
+{
+  "job": "regimes/cluster_audit",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/regimes/cluster_audit.py",
+  "started": "2026-12-27T11:21:59+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "66efda675c0388dba8ed0f01842a5280fd0812f3cf0b3c62cc398b68a8be01c2",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:22:20+00:00",
+  "elapsed_seconds": 21.42,
+  "evidence": [
+    "[PASS] Independent exact state weights, 28 derivatives and 28 mixed derivatives including t=0,1"
+  ],
+  "log_sha256": "01425fc90b716c2691dbc0d65905caf6a6dd5ab2ddafd89b755a413a89f49a62"
+}

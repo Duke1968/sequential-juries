@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "--batch",
+    "stand23",
+    "--peer-reviews"
+  ],
+  "commands": {
+    "acb_point_review": [
+      "-B",
+      "n7/audit/acb_point_review.py",
+      "$ROOT/tmp/n7/independent_audit"
+    ],
+    "fourth_peer": [
+      "-B",
+      "n7/audit/fourth_peer.py"
+    ]
+  },
+  "helpers": {
+    "zero_opener.py": "12e015df667c48402f7c626059939ed35339930795061d23dcf9c09252a0ea9a"
+  },
+  "interpreter": "3.14.11 (v3.14.11:28de0e370c6, Dec  8 2026, 09:29:26) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "runner": "3e8f52595c9f21e0f5155fbf7ac5fe5886e21a29f15ed253380291ec6814a27e"
+}

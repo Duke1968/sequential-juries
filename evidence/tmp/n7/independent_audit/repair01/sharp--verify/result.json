@@ -1,0 +1,20 @@
+{
+  "job": "sharp/verify",
+  "source_sha256": "6113b775a2bbc991cbdadf4a689ece772476fd5b3b459082e5f3467b547748fb",
+  "command": "'./.venv/bin/python3' -B n7/sharp/verify.py",
+  "started": "2026-12-27T11:58:13+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5ab6159fd0e7fe3beee2cd268c1f522b863706a94c4f5594e6bce03bfde2fef2",
+  "exit_code": 0,
+  "products": 3,
+  "finished": "2026-12-27T11:59:33+00:00",
+  "elapsed_seconds": 80.2,
+  "evidence": [
+    "[PASS] scalar root, derivatives and rational endpoint signs",
+    "[PASS] 42 central classes, four copying patterns and six directional signs",
+    "[PASS] unique 3456120 at ratio 2.465197359983933, 5,040 competitors and both state likelihoods"
+  ],
+  "log_sha256": "4cba373a7d9af657e4a9b6c399036df17dc167080f0dde11bba52e19a8b58d37"
+}

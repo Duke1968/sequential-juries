@@ -1,0 +1,4 @@
+[PASS] 699 exact comparisons, 403 strict exchanges, 132 with x>b, 65 copy equalities, 130 adjacent inputs
+[PASS] first-sixth panel 0 visits 24611409 leaves 12298246 depth 34
+[PASS] first-sixth panel 1 visits 20837102 leaves 10417392 depth 38
+[PASS] first-sixth panel 2 visits 51080377 leaves 25519721 depth 55

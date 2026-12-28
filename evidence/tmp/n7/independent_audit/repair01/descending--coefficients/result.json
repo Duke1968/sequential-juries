@@ -1,0 +1,18 @@
+{
+  "job": "descending/coefficients",
+  "source_sha256": "6113b775a2bbc991cbdadf4a689ece772476fd5b3b459082e5f3467b547748fb",
+  "command": "'./.venv/bin/python3' -B n7/descending/coefficients.py",
+  "started": "2026-12-27T11:59:34+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "28cd305726e7fadcecece42e036a5e38a115d58eb014d57c06881c4415958911",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T12:01:22+00:00",
+  "elapsed_seconds": 108.21,
+  "evidence": [
+    "[PASS] descending suffix at 5/2, seven rational differences and two univariate bounds"
+  ],
+  "log_sha256": "9ee2cdebb61bd3b45096b4891a2adcf647e4c57affe58a519548122f78ad776a"
+}

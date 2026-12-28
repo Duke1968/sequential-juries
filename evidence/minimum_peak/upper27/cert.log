@@ -1,0 +1,2 @@
+[PASS] target 123455666666666511111111111 lower floor 9806616989/10^10; rival upper ceiling 9806616898/10^10
+[PASS] covered 10440746316000, prunes 114185, full leaves 1, history scans 117848344, Bellman grids 45601, margin floor 914/10^11

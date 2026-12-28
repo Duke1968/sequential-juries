@@ -1,0 +1,18 @@
+{
+  "job": "critical/slopes",
+  "source_sha256": "6113b775a2bbc991cbdadf4a689ece772476fd5b3b459082e5f3467b547748fb",
+  "command": "'./.venv/bin/python3' -B n7/critical/slopes.py",
+  "started": "2026-12-27T11:56:24+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "18818bb01915c89dc5afb7eedc37a0b4c4856c2f92e7807dc636648bc46b8986",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T11:56:51+00:00",
+  "elapsed_seconds": 26.56,
+  "evidence": [
+    "[PASS] sharp suffix envelope, five derivative signs and lower endpoint"
+  ],
+  "log_sha256": "76f585b4892c226cc0618c91675427ace848bbe8d491d861446649c0e629b899"
+}

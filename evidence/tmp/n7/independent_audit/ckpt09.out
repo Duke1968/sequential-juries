@@ -1,0 +1,7 @@
+[PASS] 2770 files including manifest, 42 unfinished jobs explicitly identified
+[PASS] extracted checkpoint receipts.py
+[PASS] extracted checkpoint bind.py
+[PASS] extracted checkpoint extra_roles.py
+[PASS] extracted checkpoint stage_status.py
+[PASS] extracted checkpoint ratio_closure.py
+[PASS] checkpoint SHA256 33fca0aeefa6a74b4a61f6560e512489022e52913a46cb3f1e962ffbc8307d18

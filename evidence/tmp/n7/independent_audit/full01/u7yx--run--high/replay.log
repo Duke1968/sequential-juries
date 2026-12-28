@@ -1,0 +1,13 @@
+[PASS] mode 0 visits 465685 swaps 20871 center 211954 direct 18 depth 30
+[PASS] mode 1 visits 124065 swaps 403 center 61476 direct 154 depth 26
+[PASS] mode 2 visits 106959 swaps 3412 center 49598 direct 470 depth 25
+[PASS] mode 3 visits 51519 swaps 355 center 24725 direct 680 depth 22
+[PASS] mode 4 visits 659201 swaps 55684 center 273917 direct 0 depth 29
+[PASS] mode 5 visits 217599 swaps 16826 center 91974 direct 0 depth 25
+[PASS] mode 6 visits 53749 swaps 3035 center 21003 direct 2837 depth 22
+[PASS] mode 7 visits 34593 swaps 1156 center 13531 direct 2610 depth 22
+[PASS] mode 8 visits 164487 swaps 29579 center 52665 direct 0 depth 23
+[PASS] mode 9 visits 99209 swaps 18082 center 31523 direct 0 depth 22
+[PASS] mode 10 visits 58505 swaps 7861 center 21268 direct 124 depth 23
+[PASS] mode 11 visits 33421 swaps 3763 center 12890 direct 58 depth 20
+[PASS] 360 boxes, 1080 secants, 360 swaps, 715 direct and 662 center tests

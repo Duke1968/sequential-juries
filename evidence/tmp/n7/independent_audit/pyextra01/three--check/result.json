@@ -1,0 +1,19 @@
+{
+  "job": "three/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/three/check.py",
+  "started": "2026-12-27T13:02:51+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5d4b0bfbec656f008ed3ecf21877da5a7fae54a677f0cce0d988d0609b2f4b8c",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:03:31+00:00",
+  "elapsed_seconds": 40.42,
+  "evidence": [
+    "[PASS] 37 unrestricted 5040-order scans, 444 dual exact scores, 3 strict witnesses and 3 calls including all ties"
+  ],
+  "log_sha256": "81f38a9027dcd18213eeeb54e7d9772405e97fa601aef7f0b253b37dc8d731d2"
+}

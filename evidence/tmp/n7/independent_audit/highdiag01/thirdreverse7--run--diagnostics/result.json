@@ -1,0 +1,18 @@
+{
+  "job": "thirdreverse7/run:diagnostics",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/thirdreverse7/run.sh diagnostics",
+  "started": "2026-12-27T11:28:10+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "cb6156e7c04aeb7bc98d931f1b1e8f5804ee5638a2b0dbff1d7a826706d0b4b4",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T11:29:09+00:00",
+  "elapsed_seconds": 59.18,
+  "evidence": [
+    "[PASS] reverse 672 exact scores, 336 directional and 336 gradient enclosures"
+  ],
+  "log_sha256": "fdaa54d6f61300c6cdf39c50196f644223c3686eb703ae332d9ae455f17a5ac3"
+}

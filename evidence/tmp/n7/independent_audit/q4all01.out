@@ -1,0 +1,7 @@
+[PASS] polynomial identities and weak-third rank partition
+[PASS] opener probes, swaps, direct wins 144 144 144
+[PASS] high second probes 198 {'split': 36, 'agree': 32, 'J=w': 21, 'r=a': 30, 'live': 46}
+[PASS] archive sources 25
+[PASS] q4opener panels, visits, accepted 48 22729058 11364461
+[PASS] t4y panels, visits, accepted 2 16901976 8439194
+[PASS] q4y panels, visits, accepted 4 112226592 56068548

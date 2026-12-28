@@ -1,0 +1,19 @@
+{
+  "job": "critical/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/critical/check.py",
+  "started": "2026-12-27T13:06:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5783fc0572ba1f623ec4cdc3f63501595298c115a8e486bcac62e3da5096c384",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:06:43+00:00",
+  "elapsed_seconds": 29.6,
+  "evidence": [
+    "[PASS] both root endpoints against 5,040 permutations, eight near-limit profiles and 28 tie tests"
+  ],
+  "log_sha256": "102272439ea54b69042276f2e8cde4b2c84d602e04db095433edd45cb613f46c"
+}

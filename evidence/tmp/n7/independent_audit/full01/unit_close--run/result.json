@@ -1,0 +1,27 @@
+{
+  "job": "unit_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/unit_close/run.sh",
+  "started": "2026-12-27T16:05:24+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7902b93abd8b152d674b7105c6872f3a183a25be33a4f90bdbea451317680757",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 9,
+  "finished": "2026-12-27T16:24:07+00:00",
+  "elapsed_seconds": 1122.47,
+  "evidence": [
+    "[PASS] sixth ag=1 boxes=38255 depth=30",
+    "[PASS] sixth ag=0 boxes=270118 depth=25",
+    "[PASS] unit fifth, part=0 boxes=988178 depth=40",
+    "[PASS] unit fifth, part=1 boxes=478531 depth=40",
+    "[PASS] unit fifth, part=2 boxes=777966 depth=47",
+    "[PASS] unit fifth, part=3 boxes=842774 depth=34",
+    "[PASS] unit fifth, part=4 boxes=866947 depth=34",
+    "[PASS] unit fifth, part=5 boxes=1376885 depth=35",
+    "[PASS] 650 conditional sixth comparisons, 247 joint fifth comparisons, two unrestricted counterexamples"
+  ],
+  "log_sha256": "e5600d4a4001ea350586ad81bddd1a9d3ee2b4ab850596a065efbb615bb0c388"
+}

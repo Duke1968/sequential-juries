@@ -1,0 +1,19 @@
+{
+  "job": "sixstrong/trio",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixstrong/trio.py",
+  "started": "2026-12-27T13:06:51+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "ae5f703fc0a0d3c45da3922200050aa8bc562dfc1c150b298fa14b4a1a2b8f8b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:06:55+00:00",
+  "elapsed_seconds": 3.91,
+  "evidence": [
+    "[PASS] 2052 453 457 exact comparisons by opening position, 2841 b < 2c, 1508 c > b, 98 canonical k=6, 1490 slope extension"
+  ],
+  "log_sha256": "44e900880cc93b3931fd4ff582ad2495ecff7e64db53b93de437b6302fee8a56"
+}

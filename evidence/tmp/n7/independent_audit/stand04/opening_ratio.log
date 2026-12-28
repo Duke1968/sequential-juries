@@ -1,0 +1,6 @@
+[PASS] C >= 123/50 slot 1 gap at least 3818628 / 10^9
+[PASS] C >= 123/50 slot 2 gap at least 3290848 / 10^9
+[PASS] C >= 123/50 inactive gap at least 16626594 / 10^9, 5472 total controls
+[PASS] C >= 5/2 slot 1 gap at least 4050038 / 10^9
+[PASS] C >= 5/2 slot 2 gap at least 25603015 / 10^9
+[PASS] C >= 5/2 inactive gap at least 29476883 / 10^9, 2772 total controls

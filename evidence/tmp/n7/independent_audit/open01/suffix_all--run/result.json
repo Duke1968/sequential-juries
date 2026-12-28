@@ -1,0 +1,21 @@
+{
+  "job": "suffix_all/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/suffix_all/run.sh",
+  "started": "2026-12-27T10:41:33+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "9776d36f723c2c68f2f7798bf865e120cc08276ffe2eeb151e68cf2188d63cd0",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:42:09+00:00",
+  "elapsed_seconds": 36.2,
+  "evidence": [
+    "[PASS] 324 informative ties, 129 boundary ties and two exact prefix examples",
+    "[PASS] suffix short coefficients 52080",
+    "[PASS] suffix full coefficients 172938",
+    "[PASS] suffix swap coefficients 317053",
+    "[PASS] informative tie 4991 leaves, depth 16"
+  ]
+}

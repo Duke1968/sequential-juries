@@ -1,0 +1,9 @@
+# Compact-interior weak boundary
+
+[Sequence reduction](../weak_threshold/sequences.md) and [uniform comparison](../weak_threshold/uniform.md) pass, conditional on the cited earlier certificates. No quantitative radius follows.
+
+* [Copier coverage](../six_positions/seven.md) forces universal informativeness of positions in any counterexample. [Deletion](../four_rotation/tails.md#L14) costs at most $3e/4$ by convexity and the signed posterior martingale. [Rotation](five_open.md) gives $x<y<z$ at the limit. Intervening weak votes would copy. Multiple weak openers suppress gain bounded away from zero on unanimity.
+* [Insertion](../weak_search/insertion.md#L24) and [separation](../weak_threshold/separation.md) leave only $b\to U$. [Four orders](../four_close/README.md) bounds the limiting ratio by $13/8$. [Zero opener](five_end.md#L226) excludes 3465. [Closed boxes](../five_last/last.cpp#L107) include zero and the ratio seam. Divided differences retain strictness since the two strong abilities remain distinct. [Sorting](suffix_base.md) then leaves precisely the disputed form. Dissent after the opposing weak opener forces $0<b-I<e[2-I(b+I)]$.
+* [Curvature](../weak_threshold/curvature.md) follows by three iterations of [moment convexity](moment.md) and [observation](observation7.md). [Expansion](../weak_threshold/expansion.md) differentiates on fixed active neighborhoods before $b$. The squared positive part joins continuously with its derivative. The last pair uses $G_v\ge-1$ and $G_f,G_{g_0}\le1/4$ even as $\eta\to0$. The strong-first bound uses $2\pi$ and monotone $\Gamma_\eta$. Integrating the uniform derivative error gives $(1-s)o(1)$, preserving strict improvement for $\sigma=1$.
+
+[Independent checker](weak_uniform.py) passed 1,680 comparisons (519 strong-first, 1,161 raised-opener) and 12 exhaustive scans by terminal likelihood bounds with exact refinement.

@@ -1,0 +1,14 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "jobs": [
+    "weakfive/fourth_bounds",
+    "weakfive/fourth_below",
+    "sixcopy/check",
+    "sixmiddle/verify",
+    "five_pair/verify",
+    "six_midcopy/pair",
+    "seven_moment/verify_moment"
+  ],
+  "runner": "f6c359aa3b156d8af64eec17a120cf1e028f51f2026efafe5234a1626c4d453f",
+  "checker": "e442c8bd5858a5c8399891b34dd46b5a0e907432cba872ca1ee2d05726edcdee"
+}

@@ -1,0 +1,19 @@
+{
+  "job": "sixty/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixty/check.py",
+  "started": "2026-12-27T13:20:29+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "10c38edada5d6ab99fc8a4e3024056696bddc76e68d668849c555a0ff4386b37",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:20:49+00:00",
+  "elapsed_seconds": 20.4,
+  "evidence": [
+    "[PASS] 58 unrestricted scans against 60 ranks including 24 tied profiles"
+  ],
+  "log_sha256": "120bfeb22e19d6e9904217691fa04264f88c632102df3cb5186de77030d42e14"
+}

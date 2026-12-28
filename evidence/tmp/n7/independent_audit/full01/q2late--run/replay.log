@@ -1,0 +1,18 @@
+[PASS] 3840 suffix bounds, 144 sorting checks (118 active), 192 direct values and slopes (61 copies on agreement), one obstruction
+[PASS] q2late sorting 2..15 histories 2824232 panels 561 cells 7840032 depth 43
+[PASS] q2late center s0 j8 visits 130787 accepted 65394 depth 22
+[PASS] q2late center s0 j9 visits 105011 accepted 52506 depth 21
+[PASS] q2late center s0 j10 visits 69607 accepted 34804 depth 20
+[PASS] q2late center s0 j11 visits 42951 accepted 21476 depth 18
+[PASS] q2late center s0 j12 visits 25327 accepted 12664 depth 17
+[PASS] q2late center s0 j13 visits 13875 accepted 6938 depth 15
+[PASS] q2late center s0 j14 visits 7657 accepted 3829 depth 14
+[PASS] q2late center s0 j15 visits 4425 accepted 2213 depth 13
+[PASS] q2late center s1 j8 visits 119727 accepted 59864 depth 23
+[PASS] q2late center s1 j9 visits 96919 accepted 48460 depth 22
+[PASS] q2late center s1 j10 visits 65865 accepted 32933 depth 20
+[PASS] q2late center s1 j11 visits 42737 accepted 21369 depth 19
+[PASS] q2late center s1 j12 visits 25311 accepted 12656 depth 17
+[PASS] q2late center s1 j13 visits 14947 accepted 7474 depth 15
+[PASS] q2late center s1 j14 visits 9237 accepted 4619 depth 14
+[PASS] q2late center s1 j15 visits 5957 accepted 2979 depth 14

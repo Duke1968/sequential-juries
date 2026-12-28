@@ -1,0 +1,20 @@
+{
+  "job": "six_front/active",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_front/active.sh",
+  "started": "2026-12-27T17:54:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3b66240b9a206fdb0b66ea875f63f5c78f136445feb1126c335dfab509a18710",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T17:54:33+00:00",
+  "elapsed_seconds": 20.27,
+  "evidence": [
+    "[PASS] active mode0 1473121 nodes, depth 32",
+    "[PASS] active mode1 2581739 nodes, depth 34"
+  ],
+  "log_sha256": "cb1af013223c4e3f2a8ea5e7215ba24359a8259db2060a56835576b878008659"
+}

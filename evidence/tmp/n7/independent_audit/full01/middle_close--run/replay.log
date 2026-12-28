@@ -1,0 +1,16 @@
+[PASS] 1320 third-voter copy comparisons including both thresholds
+[PASS] 648 decreasing-pair cases, 72 second and 216 third copying equalities
+[PASS] scalar estimates and exact negative secant example
+[PASS] 180 unit-second exchanges, 67 suffix sorts, 38 fifth-copy thresholds after third dissent and C confirmation
+[PASS] probability and moment coefficients [240, 240, 9504]
+[PASS] copying case 1, reversed=0, cumulative 2942408 leaves, depth 50
+[PASS] copying case 3, reversed=0, cumulative 4098940 leaves, depth 52
+[PASS] copying case 0, reversed=1, cumulative 1265253 leaves, depth 51
+[PASS] copying case 3, reversed=1, cumulative 1827725 leaves, depth 51
+[PASS] unit subdomain 2,0 cumulative 832014 leaves depth 28
+[PASS] unit subdomain 2,1 cumulative 2598742 leaves depth 33
+[PASS] unit subdomain 1,0 cumulative 3657774 leaves depth 33
+[PASS] unit subdomain 1,1 cumulative 13006780 leaves depth 41
+[PASS] unit subdomain 0,0 cumulative 13590540 leaves depth 41
+[PASS] unit subdomain 0,1 cumulative 22357669 leaves depth 41
+[PASS] unit second 22357669 leaves depth 41

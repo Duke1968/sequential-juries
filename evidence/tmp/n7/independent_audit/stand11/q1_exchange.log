@@ -1,0 +1,5 @@
+[PASS] 400 admissible predecessor words, 40 + 60 + 60 cuts, 120 increasing openings ending in 0
+[PASS] exact failure of unconditional first-last exchange and strict alternative
+[PASS] q1four 40 rank gradients, 4 copy crossings, 28 first-last improvements
+[PASS] q1open 60 rank gradients, 4 copy crossings, reversal secants
+[PASS] q1down 60 rank gradients, 4 copy crossings, reversal secants

@@ -1,0 +1,19 @@
+{
+  "job": "weak_threshold/nonunanimous",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weak_threshold/nonunanimous.py",
+  "started": "2026-12-27T13:21:00+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b7e442eb3a71144de221449f029ab51f3f3d6bea292c9b99249271b525ae0fde",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:21:03+00:00",
+  "elapsed_seconds": 2.69,
+  "evidence": [
+    "[PASS] 160 opener exchanges, 220 active and 20 copying sixth votes on the emerging branch"
+  ],
+  "log_sha256": "d797f2e9947b667ebf2cc62d0646dff6a7a9587f9e14fc685c7ffc5bf9e9eb4f"
+}

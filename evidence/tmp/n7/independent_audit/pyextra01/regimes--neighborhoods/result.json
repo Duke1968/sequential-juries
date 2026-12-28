@@ -1,0 +1,19 @@
+{
+  "job": "regimes/neighborhoods",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/regimes/neighborhoods.py",
+  "started": "2026-12-27T13:05:35+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e713c17fc3501da0ce96ef6711f62c11b77304bfaa4ab486a888fd46dbadb9a7",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:05:37+00:00",
+  "elapsed_seconds": 2.03,
+  "evidence": [
+    "[PASS] 8 certified winning neighborhoods, all 5040 rivals including the winner checked at each center"
+  ],
+  "log_sha256": "be06b3f66a8448f7b532d750684a60f287144c1f3e4888d7d467cf1155df50f7"
+}

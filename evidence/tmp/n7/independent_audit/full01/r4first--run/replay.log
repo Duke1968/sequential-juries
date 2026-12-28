@@ -1,0 +1,17 @@
+[PASS] unique 2456310, descending exchanges 1934 strict sorts 260 copy thresholds 214 other exchanges 412
+[PASS] curvature visits 2409 leaves 1205 depth 22
+[PASS] descending visits 13702361 leaves 6851187 depth 36
+[PASS] distance visits91892 leaves45385 depth66
+[PASS] sorting visits 41512 leaves 20778 depth 11 cells 8309807
+[PASS] other slab 4 visits 131905 leaves 65580 depth 32
+[PASS] other slab 5 visits 4555419 leaves 2275021 depth 36
+[PASS] other slab 6 visits 12433803 leaves 6211430 depth 38
+[PASS] other slab 7 visits 14209696 leaves 7099841 depth 36
+[PASS] other slab 8 visits 10633679 leaves 5313634 depth 36
+[PASS] other slab 9 visits 6946922 leaves 3471517 depth 36
+[PASS] other slab 10 visits 5646870 leaves 2822242 depth 35
+[PASS] other slab 11 visits 10492112 leaves 5245270 depth 33
+[PASS] other slab 12 visits 21507047 leaves 10752859 depth 33
+[PASS] other slab 13 visits 29745101 leaves 14871790 depth 34
+[PASS] other slab 14 visits 28951618 leaves 14474912 depth 35
+[PASS] other slab 15 visits 23079274 leaves 11538658 depth 35

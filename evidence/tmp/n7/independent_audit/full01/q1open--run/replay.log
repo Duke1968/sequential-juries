@@ -1,0 +1,9 @@
+[PASS] q1open 280 exact likelihood differences, gradient secants and opening lower bounds
+[PASS] q1open m1 j4 visits 451051 max 25 center 158483 reversal 67043
+[PASS] q1open m1 j5 visits 1740907 max 29 center 557872 reversal 312582
+[PASS] q1open m1 j6 visits 2475433 max 30 center 743580 reversal 494137
+[PASS] q1open m1 j7 visits 1944813 max 30 center 592500 reversal 379907
+[PASS] q1open m0 j4 visits 2722987 max 29 center 937391 reversal 424103
+[PASS] q1open m0 j5 visits 6028043 max 29 center 1489687 reversal 1524335
+[PASS] q1open m0 j6 visits 4383613 max 28 center 954296 reversal 1237511
+[PASS] q1open m0 j7 visits 2635643 max 30 center 605144 reversal 712678

@@ -1,0 +1,19 @@
+{
+  "job": "positions/opening_check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/opening_check.py",
+  "started": "2026-12-27T13:21:17+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b3f54dba78c8b4a5ef997bff5793c3212744bf0c91f645fa3e0d7f76794bff9b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:21:55+00:00",
+  "elapsed_seconds": 38.4,
+  "evidence": [
+    "[PASS] 65 full scans, 13 tied profiles, 42676 removed words, 5616 skipped prefix visits"
+  ],
+  "log_sha256": "dfcbb7078058572674d072160575ea68fd171895c749b1839e53ec5a6596e206"
+}

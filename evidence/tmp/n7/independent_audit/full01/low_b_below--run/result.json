@@ -1,0 +1,24 @@
+{
+  "job": "low_b_below/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/low_b_below/run.sh",
+  "started": "2026-12-27T15:45:29+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0707d156c2b24cc6f9e1d6e6c1649babe2286395e22a81ad2d4af6a510b3cb38",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 6,
+  "finished": "2026-12-27T15:45:38+00:00",
+  "elapsed_seconds": 8.75,
+  "evidence": [
+    "[PASS] low b conditional gap 25790 boxes depth 33",
+    "[PASS] low b ratios 10081 boxes depth 23",
+    "[PASS] low b opening 38205 boxes depth 34",
+    "[PASS] four exact counterexamples to stronger opening estimates",
+    "[PASS] 189 low-ratio comparisons, 3 threshold equalities, 104 informative ties",
+    "[PASS] low b 6538 boxes, depth 15, 8670040 cells"
+  ],
+  "log_sha256": "264e7b6fb24b892782cd5d21e2f11519677121a02d3672f321677520a33efb32"
+}

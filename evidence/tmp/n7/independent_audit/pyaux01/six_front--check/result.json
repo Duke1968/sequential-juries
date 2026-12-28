@@ -1,0 +1,19 @@
+{
+  "job": "six_front/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_front/check.py",
+  "started": "2026-12-27T13:10:49+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e8e5546bd5b96d76c8475a6c30757d74d76fd51a8bea3f0d0d49e60465dd3da0",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T13:10:53+00:00",
+  "elapsed_seconds": 3.63,
+  "evidence": [
+    "[PASS] two-ballot normalization at 12 exact inputs",
+    "[PASS] first-six 572 exact improvements and two local obstructions"
+  ],
+  "log_sha256": "6828874e33a6147fdadfd6eddfcf88e5deb94bf711f12968b36701417e4f2397"
+}

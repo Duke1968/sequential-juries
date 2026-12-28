@@ -1,0 +1,20 @@
+{
+  "job": "positions/high_scan",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/high_scan.py",
+  "started": "2026-12-27T13:26:50+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "601143a0d590c0ad3ac6e63e6695ee7f0a55557edc8f3c5437c32613d682d896",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:30:32+00:00",
+  "elapsed_seconds": 221.77,
+  "evidence": [
+    "[PASS] q=0, 124 complete scans, 32 with 3 scores, 0 tied",
+    "[PASS] q=1, 112 complete scans, 24 with 3 scores, 0 tied"
+  ],
+  "log_sha256": "c0094310d7d97df76a04c9c2a1d553f3ebaff5c2ed5c03659d165bbab7840fda"
+}

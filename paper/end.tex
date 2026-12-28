@@ -1,0 +1,92 @@
+\paragraph{Further simultaneous bounds.}
+Table~\ref{tab:joint} gives additional data for the two leading ratios. These implications use the endpoint and first-dissent estimates in \path{minimum_peak/ratios/regions.md}. The integer checks and the accompanying exact comparisons use the same normalized score as in Theorem~\ref{thm:exclusion}.
+\begin{table}[htbp]
+\centering\small
+\caption{Sufficient conditions for every optimum to be early. If \(100B/M\) is at most the column heading and \(100C/B\) is at most the entry, the condition holds. Blank cells are omitted.}\label{tab:joint}
+\begin{tabular}{@{}rrrrrrrrrr@{}}
+\toprule
+\(n\)&40&45&50&55&60&65&70&75&80\\\midrule
+9&&&&59&55&48&42&33&25\\
+11&&&66&56&49&43&38&33&25\\
+13&&64&58&54&47&41&37&33&25\\
+15&65&60&54&50&45&40&36&33&25\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two order-specific consequences are useful. At every odd size from nine, \(B/M\le3/5\) excludes the last two positions (\path{minimum_peak/ratios/penultimate.md}). At nine, if the voter in position five has ability at least \(63M/64\), a maximum eighth or ninth can be moved to seventh or earlier without loss. After sorting the final pair, write the last four strengths in \(M\) units as \(b,c,1,e\). If \(\min(b,c)\le3/8\), replace these by
+\(\max(b,c),1,\max(\min(b,c),e),\min(b,c,e)\).
+Otherwise exchange positions five and eight. The weak and strict comparisons are respectively in \path{minimum_peak/stage8/proof.md} and \path{minimum_peak/stage8/high/high.md}. Care is necessary with a single exchange. For the ordered strengths
+\[
+ \tfrac12(10^{-7},10^{-5},1/2000,1/50,.520,.510,1,.999,.998)
+\]
+swapping fifth and seventh loses more than \(.003169\) in accuracy. Sorting the last five decreasingly instead gains more than \(.031006\) by exact recursion (\path{minimum_peak/ratios/swap.md}).
+
+\section{What remains open}\label{sec:open}
+\begin{corollary}
+The smallest odd jury size at which every optimal order can be forced to place the strongest voter after the quota satisfies
+\(9\le n_{\min}\le27\).
+\end{corollary}
+\begin{proof}
+At three the final-pair lemma suffices. At five and seven Theorems~\ref{thm:five} and~\ref{sev:main} supply an early maximizer at every strict profile. Theorem~\ref{fin:late} supplies a strict comparison with the best early order at 27.
+\end{proof}
+
+There is no assumed monotonicity in jury size. At nine a counterexample would require \(B/M>3/4\). It would have to admit a maximizing word with the maximum sixth, seventh, or eighth with fifth ability below \(63M/64\). Finding a late maximizer alone would leave the possibility of an early tie. Conversely, a proof that each late order loses to some other order would suffice even if the improving permutation differed across profiles.
+
+The numerical evidence illustrates the limitations of local tests. Searches over a block of equal leading abilities and up to three other positive normalized strengths tested \(114696,35850,10764,3150\) scenarios at sizes \(9,11,13,15\), respectively. None gave a positive advantage for a late derivative over the best early one in the selected patterns. At 25, two further searches found \(19951\) of \(98304\) and \(33859\) of \(146240\) favorable local comparisons. In both searches every such candidate failed a separate test moving the first voter later. The screens use floating point and restricted families (\path{minimum_peak/search/}). They impose no lower bound on \(n_{\min}\). The open problem is to control the best early competitor globally when the top abilities nearly coincide but the remaining abilities are dispersed.
+
+\section*{Proof materials and reproducibility}
+\phantomsection\addcontentsline{toc}{section}{Proof materials and reproducibility}
+The analytic supplement \path{five.pdf} and the certificates form part of the proofs. The
+\href{https://github.com/Duke1968/sequential-juries/releases/tag/v1.0.0}{GitHub release \texttt{v1.0.0}}
+archives the manuscript, supplement, verification code and supporting files for this edition.
+All proof paths in the text are relative to the \path{evidence/} directory in the
+\href{https://github.com/Duke1968/sequential-juries/tree/v1.0.0/evidence}{repository}
+or the extracted \path{research-materials.zip}. To reconstruct the same directory from the arXiv ancillary files, run
+\begin{center}
+\small\verb|python3 restore.py evidence|
+\end{center}
+with a new destination. The script verifies a digest for each file. Run the checks from \path{evidence/}. The
+\href{https://github.com/Duke1968/sequential-juries/blob/v1.0.0/guide.md}{reproduction guide}
+lists dependencies and full replay commands.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Claim & Starting point\\\midrule
+Five & \path{examples.py} checks finite witnesses. The analytic comparisons are in the supplement.\\
+Seven & \path{n7/EIGHT_ORDERS.md} maps the proof. \path{n7/audit/CONCLUSION.md} identifies the final audit and corrections.\\
+Sharp ratios & \path{n7/critical/README.md} and \path{n7/sharp/verify.py} give the inequalities and scalar test.\\
+Four properties & \path{weakest_last/verify.py} and \path{properties_2_4/audit.py} check the enumeration and reconcile the pattern results.\\
+Finite upper bounds & \path{minimum_peak/replay.py} runs both integer searches and derivative checks. See \path{minimum_peak/upper27/certificate.md}.\\
+Infinite family & \path{peak_bound/} gives detailed estimates. \path{peak_bound/check.py} checks auxiliary arithmetic.\\
+Regional exclusions & \path{minimum_peak/README.md} maps the proof cases to the extended, wide and frontier options of the replay script.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The computer-assisted results depend on the stated reductions, the implementations, and integer arithmetic with the specified overflow checks. The historical audit retained failed runs and their replacements. Its checks are computational cross-checks, with no claim of formal verification in a proof assistant.
+
+\paragraph{Use of AI tools.}
+OpenAI Codex assisted with developing mathematical arguments, constructing counterexamples, writing and testing verification programs, and drafting the manuscript and supplementary material.
+
+\begin{thebibliography}{9}
+\bibitem{ak}
+S.~N. Ali and N. Kartik.
+Herding with collective preferences.
+\emph{Economic Theory} \textbf{51} (2012), 601--626.
+\doi{10.1007/s00199-011-0609-7}.
+\bibitem{ac17}
+S. Alpern and B. Chen.
+The importance of voting order for jury decisions by sequential majority voting.
+\emph{European Journal of Operational Research} \textbf{258} (2017), 1072--1081.
+\doi{10.1016/j.ejor.2016.09.053}.
+\bibitem{ac22}
+S. Alpern and B. Chen.
+Optimizing voting order on sequential juries: a median voter theorem and beyond.
+\emph{Social Choice and Welfare} \textbf{58} (2022), 527--565.
+\doi{10.1007/s00355-021-01370-7}.
+\bibitem{banerjee}
+A.~V. Banerjee.
+A simple model of herd behavior.
+\emph{Quarterly Journal of Economics} \textbf{107} (1992), 797--817.
+\doi{10.2307/2118364}.
+\end{thebibliography}

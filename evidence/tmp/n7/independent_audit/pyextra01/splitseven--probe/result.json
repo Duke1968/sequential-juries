@@ -1,0 +1,19 @@
+{
+  "job": "splitseven/probe",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/splitseven/probe.py",
+  "started": "2026-12-27T13:09:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f0aa6be78439bbf936d9da0488d0e941398e435bf4c3099ec9a196a3ee86d33f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:09:55+00:00",
+  "elapsed_seconds": 2.46,
+  "evidence": [
+    "[PASS] 320000 numerical split probes, minimum sampled slope 0.6915"
+  ],
+  "log_sha256": "28db2b773243638b5592198b172015b879d834d68cdbf6253a9a34c109478343"
+}

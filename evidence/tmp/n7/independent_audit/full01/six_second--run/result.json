@@ -1,0 +1,27 @@
+{
+  "job": "six_second/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_second/run.sh",
+  "started": "2026-12-27T17:46:09+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e7110d59395b0f1f4471ca496755bac540e7d47f1fc5104d54388ca2768b390a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 9,
+  "finished": "2026-12-27T17:50:04+00:00",
+  "elapsed_seconds": 235.0,
+  "evidence": [
+    "[PASS] active comparison 1 1557218 visits depth 30",
+    "[PASS] active comparison 2 1302080 visits depth 27",
+    "[PASS] active comparison 3 300391 visits depth 26",
+    "[PASS] active comparison 4 33599799 visits depth 34",
+    "[PASS] active comparison 5 5166260 visits depth 30",
+    "[PASS] active comparison 6 157237937 visits depth 45",
+    "[PASS] 26172 closed-grid coverage checks including chart boundaries",
+    "[PASS] 192 active rational profiles, 16 full six-voter scans",
+    "[PASS] two rational obstructions to simple exchanges"
+  ],
+  "log_sha256": "362d7ff2f278ac3f564cfc0a909b932ef8e7dfcecd10c011d7d670da95079505"
+}

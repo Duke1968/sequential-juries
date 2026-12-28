@@ -1,0 +1,19 @@
+{
+  "job": "weakfive/joint_scan",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weakfive/joint_scan.py",
+  "started": "2026-12-27T13:17:09+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2fb485783a250f2a72cd9ded930e1c38375a0d56c8bfc6ea66b479dfd9eb02c3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:17:33+00:00",
+  "elapsed_seconds": 23.97,
+  "evidence": [
+    "[PASS] three fixed ratios, 48 full equality scans, 24 strict comparisons"
+  ],
+  "log_sha256": "ea73661d59c0362e27c293912ed06e18bcff2de352fe54a84f9172d38a2ee8b1"
+}

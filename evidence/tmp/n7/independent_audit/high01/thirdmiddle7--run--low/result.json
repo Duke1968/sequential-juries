@@ -1,0 +1,24 @@
+{
+  "job": "thirdmiddle7/run:low",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/thirdmiddle7/run.sh low",
+  "started": "2026-12-27T11:15:46+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4eca99c564882c4aefd5b1517f852be93b7bd30da13846688a2d09fda339c56a",
+  "exit_code": 0,
+  "products": 6,
+  "visits": 3272362,
+  "maximum_depth": 26,
+  "finished": "2026-12-27T11:18:25+00:00",
+  "elapsed_seconds": 159.04,
+  "evidence": [
+    "[PASS] m0 w4 nodes44371 depth21 exchange0",
+    "[PASS] m0 w5 nodes145031 depth22 exchange0",
+    "[PASS] m0 w6 nodes1547517 depth26 exchange159",
+    "[PASS] m1 w4 nodes25807 depth20 exchange0",
+    "[PASS] m1 w5 nodes122517 depth22 exchange0",
+    "[PASS] m1 w6 nodes1387119 depth26 exchange158"
+  ]
+}

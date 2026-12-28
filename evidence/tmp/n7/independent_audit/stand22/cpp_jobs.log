@@ -1,0 +1,2 @@
+[PASS] 199 dry shell expansions, 375 compiler calls, 340 translation units
+[PASS] 357 preprocessed inputs, 8 outside these drivers, 1 compile calls without visible dispatch

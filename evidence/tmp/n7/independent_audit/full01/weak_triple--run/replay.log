@@ -1,0 +1,6 @@
+[PASS] sector0 visits5602105 depth41 resolved2798688
+[PASS] sector1 visits2387224 depth36 resolved1191597
+[PASS] sector2 visits408632 depth33 resolved201153
+[PASS] sector3 visits1167425 depth36 resolved582746
+[PASS] sector4 visits996408 depth33 resolved497310
+[PASS] 185 joint comparisons, 175 fully informative, 82 at half strength

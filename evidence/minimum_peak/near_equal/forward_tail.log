@@ -1,0 +1,4 @@
+[PASS] n=9 placements=63 finite comparisons=1211 direct=4
+[PASS] n=11 placements=46 finite comparisons=1344 direct=1
+[PASS] n=13 placements=67 finite comparisons=2415 direct=1
+[PASS] n=15 placements=92 finite comparisons=3948 direct=1

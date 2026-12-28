@@ -1,0 +1,19 @@
+{
+  "job": "sixinsertion/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixinsertion/check.py",
+  "started": "2026-12-27T13:08:58+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "89905cb6949022a34f25808fdaad269b2d5ba33b3c04e5efcfd8e0d68bb85bde",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:09:01+00:00",
+  "elapsed_seconds": 2.69,
+  "evidence": [
+    "[PASS] 693 first and 155 second insertions, 100 outside prior slope test, 25 canonical, 446 with d > 2a"
+  ],
+  "log_sha256": "fed0c5926f0ec2bacd9b688c58396da9d7dbc31d978b65a62b3dba670acd0108"
+}

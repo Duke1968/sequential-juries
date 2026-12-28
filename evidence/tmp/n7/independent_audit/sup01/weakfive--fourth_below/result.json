@@ -1,0 +1,18 @@
+{
+  "job": "weakfive/fourth_below",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weakfive/fourth_below.py",
+  "started": "2026-12-27T10:50:05+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d68366b3431241721f734b6fa61562530076f34a2629440bdcf07553e1b9bc2a",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T10:50:22+00:00",
+  "elapsed_seconds": 16.78,
+  "evidence": [
+    "[PASS] cross-scale bound obstruction checked exactly",
+    "[PASS] fourth-ability extension 413 rational boxes, depth 15"
+  ]
+}

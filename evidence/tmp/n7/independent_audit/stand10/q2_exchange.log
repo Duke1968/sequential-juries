@@ -1,0 +1,4 @@
+[PASS] conditional derivatives, active secants, pair tangent, 25 opening coefficients and slab weights
+[PASS] exact failed plain swap, two third-vote seams, 108 conditional probes including copied fourth and live fifth
+[PASS] disjoint h10 removals 9+12+3. Three fourth and nine third survive these cuts
+[PASS] 72 rational profiles checked against prescribed rivals

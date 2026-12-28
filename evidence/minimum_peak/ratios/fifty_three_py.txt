@@ -1,0 +1,4 @@
+[PASS] n=9 t=0 ratio=53/100 gap > 305119/10^7
+[PASS] n=9 t=1 ratio=53/100 gap > 325189/10^7
+[PASS] n=9 t=2 ratio=53/100 gap > 337989/10^7
+[PASS] n=9 t=3 ratio=53/100 gap > 29645/10^7

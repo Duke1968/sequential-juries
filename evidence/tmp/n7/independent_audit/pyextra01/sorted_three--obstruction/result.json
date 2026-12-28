@@ -1,0 +1,20 @@
+{
+  "job": "sorted_three/obstruction",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sorted_three/obstruction.py",
+  "started": "2026-12-27T13:18:20+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f6fd949ae6dcd6e9bb4edc60aeba4b637a19a66c74c4f9277468aadf3b19935b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:18:46+00:00",
+  "elapsed_seconds": 25.77,
+  "evidence": [
+    "[PASS] strongest-first beats B6 and loses by opening exchange",
+    "[PASS] 5040 arbitrary six-lists and 5040 seven-voter orders, unique winner 2456310"
+  ],
+  "log_sha256": "10f3111f8a09a2a8db7ec03b2f7c83df713b0377f5c0b3b1f8448758c550cd9e"
+}

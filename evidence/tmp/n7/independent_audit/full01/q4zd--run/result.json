@@ -1,0 +1,21 @@
+{
+  "job": "q4zd/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4zd/run.sh",
+  "started": "2026-12-27T14:51:58+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "087a2a7af7d8990d09515471a9c64161dfd903939cf0b773cd62aa6a32c97809",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T14:52:28+00:00",
+  "elapsed_seconds": 30.45,
+  "evidence": [
+    "[PASS] 700 conditional secants, 400 fifth and 100 sixth threshold cases",
+    "[PASS] sector0 visits1324531 covered662266 depth34",
+    "[PASS] sector1 visits724377 covered362189 depth35"
+  ],
+  "log_sha256": "3743045ef4642eef9f070a80e12cb6686014e5094a0632ea7c7157cc07e7e911"
+}

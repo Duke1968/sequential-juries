@@ -1,0 +1,19 @@
+{
+  "job": "single/witnesses",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/single/witnesses.py",
+  "started": "2026-12-27T13:23:19+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "983e9acfe436c0db802bdd39046ae0b60ffe1c615cf54eb1087e2eceb286b0bd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:23:21+00:00",
+  "elapsed_seconds": 2.35,
+  "evidence": [
+    "[PASS] three unique maxima at 13/8 among 720 six-lists with common strongest three"
+  ],
+  "log_sha256": "16ac425925aad8e87bdbcdb5fb08dcbd77e33595a8c1f9c349041ccfe5f40bc7"
+}

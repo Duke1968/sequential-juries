@@ -1,0 +1,27 @@
+{
+  "job": "q2swap/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2swap/run.sh",
+  "started": "2026-12-27T16:06:21+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "ae43031d247632b9fb13bbe5ed43b043d46108cf864c685d5dde824180e94e4a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 9,
+  "finished": "2026-12-27T16:07:51+00:00",
+  "elapsed_seconds": 89.3,
+  "evidence": [
+    "[PASS] 320 exact exchanges and normalized lower bounds",
+    "[PASS] 8 1744085 depth29",
+    "[PASS] 9 1639823 depth27",
+    "[PASS] 10 1554737 depth27",
+    "[PASS] 11 1098373 depth26",
+    "[PASS] 12 1024509 depth26",
+    "[PASS] 13 963239 depth25",
+    "[PASS] 14 458849 depth24",
+    "[PASS] 15 52973 depth19"
+  ],
+  "log_sha256": "b50af13bbcbda31c9b72ce56edbf27605f1d1580e239d54d9277166f889cbc98"
+}

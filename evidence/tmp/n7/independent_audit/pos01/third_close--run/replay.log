@@ -1,0 +1,5 @@
+[PASS] third-close through domain 0 visits 23189595 leaves 11594798 depth 44
+[PASS] third-close through domain 1 visits 41281638 leaves 20640820 depth 44
+[PASS] third-close through domain 2 visits 46697311 leaves 23348657 depth 44
+[PASS] third excluded at ratios 13/8 to 7/4, 23348657 closed boxes, depth 44
+[PASS] third-close 20160 third-place comparisons, 59 joint-likelihood checks

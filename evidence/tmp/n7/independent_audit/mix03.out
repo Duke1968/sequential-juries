@@ -1,0 +1,5 @@
+[PASS] exact masks, two constant scores, four gaps, strict derivatives and root bracket
+[PASS] 5040 orders, 7 co-maximizers, gap to other trees at least 13864130 / 10^12
+[PASS] two rational near-root recovery tests with supplied representatives
+[PASS] SHA256 of primitive quadratic 992887400db0206fe31d04d581e9928485bb20b11be259ce55a842088938b607
+[PASS] mixed winners 2456310 3456012 3456021 3456102 3456120 3456201 3456210

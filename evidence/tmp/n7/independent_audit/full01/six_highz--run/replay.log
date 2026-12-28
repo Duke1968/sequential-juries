@@ -1,0 +1,3 @@
+[PASS] high chart 0, 21872839 nodes, depth 41, 6717 by direct comparison
+[PASS] high chart 1, 35771915 nodes, depth 42, 95657 by direct comparison
+[PASS] 120 exact likelihood comparisons, insertion and sorting bounds

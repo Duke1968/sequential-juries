@@ -1,0 +1,4 @@
+[PASS] always copies, 4512074 visits depth 31
+[PASS] copies on agreement, 47168577 visits depth 38
+[PASS] 400 exact agreement copiers, including 231 analytical comparisons
+[PASS] sorting alone can lose, alternative strictly wins

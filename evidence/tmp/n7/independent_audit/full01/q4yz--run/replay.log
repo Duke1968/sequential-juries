@@ -1,0 +1,4 @@
+[PASS] ordered pair from a biased prior, 2250 positive coefficients
+[PASS] active visits 216759 accepted 107867 depth 27
+[PASS] copy visits 396506 accepted 197483 depth 32
+[PASS] 432 exact secants, 135 exact copying comparisons and bounds

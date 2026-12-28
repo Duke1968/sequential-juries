@@ -1,0 +1,24 @@
+[PASS] exact rational bounds combining the two opening histories
+[PASS] strong third voter, 203 rational boxes
+[PASS] 30 exact comparisons on b=9/20
+[PASS] 42 exact comparisons on b=1/2 in the widened region
+[PASS] exact rotation obstruction, 36 rivals, all seven informative
+[PASS] 1710 conditional rational comparisons on chart, clipping and zero-gain boundaries
+[PASS] 648 whole-order rational comparisons including u=z, u=.3, P=.7, z=.375
+[PASS] m3 chart0 1687531 nodes depth 30
+[PASS] m1 chart0 6565 nodes depth 29
+[PASS] m1 chart1 25191 nodes depth 27
+[PASS] m1 chart2 47209 nodes depth 24
+[PASS] m1 chart3 34397 nodes depth 21
+[PASS] m-1 chart0 139813 nodes depth 31
+[PASS] widened m3 171491 nodes depth 23
+[PASS] widened m1 12331 nodes depth 32
+[PASS] widened m-1 84545 nodes depth 33
+[PASS] extra 0 22143 nodes depth 27
+[PASS] extra 1 44043 nodes depth 24
+[PASS] extra 2 101313 nodes depth 38
+[PASS] extra 3 42629 nodes depth 23
+[PASS] extra 4 82529 nodes depth 25
+[PASS] extra 5 48339 nodes depth 21
+[PASS] extra 6 231771 nodes depth 46
+[PASS] extra 7 515937 nodes depth 26

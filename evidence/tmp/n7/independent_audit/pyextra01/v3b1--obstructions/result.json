@@ -1,0 +1,20 @@
+{
+  "job": "v3b1/obstructions",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/v3b1/obstructions.py",
+  "started": "2026-12-27T13:18:58+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3eb30be8b097a5fa13fd444d0c198a9865add55ae756b66e617efc8ec1431483",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:19:06+00:00",
+  "elapsed_seconds": 7.96,
+  "evidence": [
+    "[PASS] 3564120 uniquely best of 144, 2356410 uniquely best of 5040",
+    "[PASS] 4563120 uniquely best of 144, 2456310 uniquely best of 5040"
+  ],
+  "log_sha256": "b80e5b5107337f676fa6e310674003fd0c314722ed21fa109376602730423d24"
+}

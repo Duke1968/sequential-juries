@@ -1,0 +1,5 @@
+[PASS] q4thirda lower-band-mass visits 5644820 leaves 2822424 depth 47
+[PASS] q4thirda mass visits 2139274 leaves 1069651 depth 38
+[PASS] q4thirda trailer visits 505550 leaves 251676 depth 29
+[PASS] q4thirda tie visits 62669404 leaves 31334716 depth 31
+[PASS] lower-w obstruction and 4513 exact profiles, 3285 informative, 1342 copying thresholds

@@ -1,0 +1,22 @@
+{
+  "job": "v3third/mass",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/v3third/mass.sh",
+  "started": "2026-12-27T17:20:50+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "cb03c700d4136679457553523bb6dc652497edbf1c718388f00206d062143e04",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T17:20:52+00:00",
+  "elapsed_seconds": 1.58,
+  "evidence": [
+    "[PASS] mass 0 visits 129745 accepted 64550 depth 39",
+    "[PASS] mass 1 visits 50090 accepted 25059 depth 16",
+    "[PASS] trailer visits 378393 accepted 189204 depth 24",
+    "[PASS] 4563021 beats 4563120 and 4563210, loses to 3456210"
+  ],
+  "log_sha256": "f820f8f6cf6be7ee438cd71cf4a49fb000e285f52d4c5c065a24b61a419b2804"
+}

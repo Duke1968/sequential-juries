@@ -1,0 +1,18 @@
+{
+  "job": "sixcopy/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixcopy/check.py",
+  "started": "2026-12-27T10:50:22+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5c345b48e98e34ec3c05a3f67f341a134a849982d012b4262eeb61b4de70056c",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T10:50:49+00:00",
+  "elapsed_seconds": 27.21,
+  "evidence": [
+    "[PASS] checked coefficient counts 0 324 500 1014 405 1792 2023 4356 2023 4356 1350 3200",
+    "[PASS] checked coefficient counts 1 324 500 1014 405 1792 2023 4356 2023 4356 1350 3200"
+  ]
+}

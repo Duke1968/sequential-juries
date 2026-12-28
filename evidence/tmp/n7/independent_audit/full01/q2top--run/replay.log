@@ -1,0 +1,14 @@
+[PASS] q2top 192 exact conditional differences and slopes
+[PASS] q2top 192 exact conditional exchange lower bounds
+[PASS] q2top low m2 j0 visits 22774 max 29
+[PASS] q2top low m0 j0 visits 11022 max 19
+[PASS] q2top low m2 j1 visits 6292 max 20
+[PASS] q2top low m0 j1 visits 12376 max 16
+[PASS] q2top low m2 j2 visits 34742 max 32
+[PASS] q2top low m0 j2 visits 66318 max 20
+[PASS] q2top low m2 j3 visits 41242 max 28
+[PASS] q2top low m0 j3 visits 357394 max 23
+[PASS] q2top low m2 j4 visits 179422 max 23
+[PASS] q2top low m0 j4 visits 324094 max 22
+[PASS] q2top high m2 visits 4660255 max 33
+[PASS] q2top high m0 visits 670097 max 24

@@ -1,0 +1,18 @@
+{
+  "job": "pushfive7/run:diagnostics",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/pushfive7/run.sh diagnostics",
+  "started": "2026-12-27T11:29:10+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f10f59daa8976f707c63217681be7dabe42b109f171b74dde91ee59c36631129",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T11:31:54+00:00",
+  "elapsed_seconds": 164.18,
+  "evidence": [
+    "[PASS] pushfive7 420 likelihood comparisons, 1260 secant bounds, 840 values and 420 centered gradients"
+  ],
+  "log_sha256": "71296a1b96fb34bcf66bbc947bd9d3acf04420e89203edf8a44d810e40a79c43"
+}

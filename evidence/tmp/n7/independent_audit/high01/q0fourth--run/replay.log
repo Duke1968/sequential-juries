@@ -1,0 +1,11 @@
+[PASS] 336 values, 168 fourth–last exchange bounds, 168 secants including 21 fourth-vote crossings, one obstruction
+[PASS] w7 c7 visits 2477 centered 93 swaps 1146 depth 19
+[PASS] w6 c6 visits 42321 centered 15219 swaps 5942 depth 23
+[PASS] w6 c7 visits 53849 centered 19541 swaps 7384 depth 21
+[PASS] w5 c5 visits 153051 centered 75752 swaps 774 depth 23
+[PASS] w5 c6 visits 217673 centered 107464 swaps 1373 depth 23
+[PASS] w5 c7 visits 124069 centered 61703 swaps 332 depth 22
+[PASS] w4 c4 visits 435069 centered 217535 swaps 0 depth 28
+[PASS] w4 c5 visits 835181 centered 417591 swaps 0 depth 26
+[PASS] w4 c6 visits 594379 centered 297190 swaps 0 depth 26
+[PASS] w4 c7 visits 287557 centered 143779 swaps 0 depth 24

@@ -1,0 +1,31 @@
+{
+  "job": "q2sixlow/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2sixlow/run.sh",
+  "started": "2026-12-27T15:39:02+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8ac73ba829bbe9c5eea8a240ba1fb803647b9202c1b94e2a047048c726ca805b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T15:44:58+00:00",
+  "elapsed_seconds": 355.29,
+  "evidence": [
+    "[PASS] 196 likelihood boxes, 308 gradient secants, 196 direct wins",
+    "[PASS] q2sixlow 6 1 0 visits 53660 depth 25",
+    "[PASS] q2sixlow 6 0 0 visits 21446 depth 23",
+    "[PASS] q2sixlow 4 1 0 visits 616130 depth 23",
+    "[PASS] q2sixlow 4 0 0 visits 197098 depth 22",
+    "[PASS] q2sixlow 5 1 0 visits 1025212 depth 26",
+    "[PASS] q2sixlow 5 0 0 visits 359349 depth 24",
+    "[PASS] q2sixlow 6 1 1 visits 1413664 depth 28",
+    "[PASS] q2sixlow 6 0 1 visits 1437613 depth 30",
+    "[PASS] q2sixlow 4 1 1 visits 1036188 depth 26",
+    "[PASS] q2sixlow 4 0 1 visits 1018584 depth 28",
+    "[PASS] q2sixlow 5 1 1 visits 611067 depth 23",
+    "[PASS] q2sixlow 5 0 1 visits 565140 depth 25"
+  ],
+  "log_sha256": "a90dc3b3ae8f84da6dbc1b7d26e834280fe965cb88e55ecdc6b58da69bc2815c"
+}

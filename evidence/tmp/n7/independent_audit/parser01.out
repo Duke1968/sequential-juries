@@ -1,0 +1,3 @@
+[PASS] reproduced 4 incorrect manual selections on original target
+[PASS] full transcript 69919d637a875069060f2415cf3fce69ba5df748b96d3ca10a3fef7daad0fc7c (14, 22969144, 41, 0)
+[PASS] 12 rejected inputs, 14 exact individual transcripts, zero revised compiler warnings

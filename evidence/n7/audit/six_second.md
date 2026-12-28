@@ -1,0 +1,9 @@
+# Six-list exclusion of strongest second
+
+Append a [sufficiently weak seventh](../single/README.md). [Five informative or fewer](../five_positions/README.md#L18) excludes any copier among $x1zwcd$, including $z\le K(-x/2,1)$. [Early exclusion](../early_lower/sixths.md) forces $\max(x,z,w,c,d)>5/6$. [Middle](../six_positions/second.cpp) includes both threshold equalities. Hence $z>U=K(x/2,1)$ and $w>K(-U,z)$ by dissent after agreement.
+
+* [High third](../six_highz/verify.cpp), $z\ge5/6$, $H=\max(w,c,d)\le3/4$. [Moment](moment.md) costs use $L\le1/4$, $H'_b\le13/16$ on $X\le1/4$. For $x>15/16,z<7/8$ subtract at most $21/40+29/64<1$. Else the two costs sum below one. Insertion adds at least $m_bm_qH^2/16$. Up to $H=1/32$ all old tail ballots copy. Two slabs split at $5/8$ maximize unstopped gains over six permutations. Fourth dissent gives margins $0,2,-2$ after split, dissent after agreement, unanimity respectively.
+* [High middle](../six_sec_order/verify.cpp), $z,w\ge3/4$. Convex tangents at $u_\pm^2$ and $\sum q_iF_i-G=(1+z)L(a^2)$ give **before**. Only unanimity permits fourth clipping. Its confirmation stops. Dissent has zero mass at equality. [Weighted continuation](six_tail.md) preserves sixth gains after fifth copying. For $c<d$, reversal costs at most $(c^2-y^2)_+/(8d)$ at live magnitude $y$. If $y\ge c$ and favorite leads, it restores at least $(d-y)_+^2/(2d)$.
+* [Remaining six charts](../six_second/direct.cpp) use shared cuts, sorted endpoints and [stopped bounds](../six_positions/bounds.md). Signed traps, outward $2^{26}$ grids ($2^{24}$ high middle) and guards checked. [Restoring a copier](../six_second/README.md#L33) cannot delay strongest to fifth without losing positive unanimous-history gain.
+
+[Independent checker](six_second.py) via `.venv/bin/python3 -B n7/audit/six_second.py` passed 4,320 exact likelihoods, spacing examples, identities and point probes. [Full01 traversals](runs.tsv) queued at review.

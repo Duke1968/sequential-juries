@@ -1,0 +1,11 @@
+[PASS] case 0 positive 314 empty 0 depth 23 slack 15828297
+[PASS] case 1 positive 980 empty 0 depth 17 slack 208386
+[PASS] case 2 positive 1229 empty 0 depth 24 slack 15353623
+[PASS] case 3 positive 1699 empty 0 depth 30 slack 790604
+[PASS] case 4 positive 9126 empty 0 depth 35 slack 82146
+[PASS] case 5 positive 35999 empty 0 depth 44 slack 148448
+[PASS] case 6 positive 5890 empty 0 depth 28 slack 236604
+[PASS] case 7 positive 10345 empty 0 depth 27 slack 687595
+[PASS] case 8 positive 20559 empty 0 depth 41 slack 76258
+[PASS] case 9 positive 2677 empty 0 depth 24 slack 387891
+[PASS] case 10 positive 1353 empty 46 depth 20 slack 1497261

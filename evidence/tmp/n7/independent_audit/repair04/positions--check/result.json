@@ -1,0 +1,18 @@
+{
+  "job": "positions/check",
+  "source_sha256": "95628eadb52bdfc7fbcf48d7674bf3f1e7bb5ccfb0334f9bfe6c88a60a37fadf",
+  "command": "'./.venv/bin/python3' -B n7/positions/check.py",
+  "started": "2026-12-27T13:18:32+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "70368cd45025e78dc3d6ff4e035867ab27e1cdf930e874ed586ff6fc7aae15f5",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T13:19:27+00:00",
+  "elapsed_seconds": 54.81,
+  "evidence": [
+    "[PASS] 83 full position scans including ties at two precisions, 179280 late-order comparisons, 207 direct likelihood checks"
+  ],
+  "log_sha256": "e1c4509c95de304cc6991454a269ff51ef399fb153ebd60a9ee622ed5d722b73"
+}

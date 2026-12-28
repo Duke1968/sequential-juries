@@ -1,0 +1,21 @@
+{
+  "job": "fortyfour/rivals",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/fortyfour/rivals.py",
+  "started": "2026-12-27T13:19:06+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "aa10213a0028ab0abbd1cc44d8ac749ce5995f361c19132ba88eb1fcb5cda4cf",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T13:19:18+00:00",
+  "elapsed_seconds": 11.67,
+  "evidence": [
+    "[PASS] 2456130 comparison 1 unique winner 2456310 B7>B6",
+    "[PASS] 2456130 comparison 2 unique winner 2456310 B7>B6",
+    "[PASS] 2456130 comparison 3 unique winner 3456120 B7>B6"
+  ],
+  "log_sha256": "c4bbbe03135ba778eb1a627b6bca3d44c04848635a47920e6148ec16fe12e004"
+}

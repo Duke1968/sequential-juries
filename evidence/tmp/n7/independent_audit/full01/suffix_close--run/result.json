@@ -1,0 +1,25 @@
+{
+  "job": "suffix_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/suffix_close/run.sh",
+  "started": "2026-12-27T16:10:37+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3a7a36274ebf355aa8090fe63dac30610caec3af635b061d668e2e949e8dcc9c",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T16:12:45+00:00",
+  "elapsed_seconds": 127.96,
+  "evidence": [
+    "[PASS] large sixth ability 171 boxes depth 14",
+    "[PASS] small sixth ability 1 boxes depth 0",
+    "[PASS] suffix check 2 leaves 2895 depth 23",
+    "[PASS] suffix check 3 leaves 439 depth 17",
+    "[PASS] suffix check 0 leaves 225910 depth 29",
+    "[PASS] suffix check 1 leaves 53932936 depth 32",
+    "[PASS] 2661 six-suffix comparisons, 2162 strict exclusions, 837 threshold equalities, 942 state scores, 24 low active ties, 8 terminal copies"
+  ],
+  "log_sha256": "7daa85ded7db6f7bdd43c5abf0b79f4b9fb4ede233009c7e3b33fd3a1057a51c"
+}

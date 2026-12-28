@@ -1,0 +1,22 @@
+{
+  "job": "half_firstb/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/half_firstb/run.sh",
+  "started": "2026-12-27T12:11:09+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "62ccc54ed394c78a4ef8b22ef03bc2b6fb25d267b7b81e4c20fb7c994e6d7cf3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T12:22:59+00:00",
+  "elapsed_seconds": 710.66,
+  "evidence": [
+    "[PASS] 699 exact comparisons, 403 strict exchanges, 132 with x>b, 65 copy equalities, 130 adjacent inputs",
+    "[PASS] first-sixth panel 0 visits 24611409 leaves 12298246 depth 34",
+    "[PASS] first-sixth panel 1 visits 20837102 leaves 10417392 depth 38",
+    "[PASS] first-sixth panel 2 visits 51080377 leaves 25519721 depth 55"
+  ],
+  "log_sha256": "fbe65ba168975915af36b9a8bbd432f206aeb0a45b2741ff83564d7048f52901"
+}

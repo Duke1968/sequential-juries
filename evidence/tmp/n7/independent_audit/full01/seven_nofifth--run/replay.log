@@ -1,0 +1,36 @@
+[PASS] Two all-informative obstructions, best third and fourth exchanges and rank rescue
+[PASS] exact projection and endpoint checks 5992 copy bins 9692 active bins
+[PASS] 150 score enclosures via gains and joint likelihoods, 146 easy acceptances
+[PASS] 1080 conditional bounds, 540 agreement comparisons, 538 strict full-order exchanges
+[PASS] exact paired-path secants on 222 histories
+[PASS] 108 boundary comparisons via gains and joint likelihoods
+[PASS] four exact, fully informative obstructions below the opening cutoff
+[PASS] direct 0 visits8175 depth15
+[PASS] direct 1 visits23059 depth20
+[PASS] direct 2 visits202899 depth25
+[PASS] direct 3 visits334147 depth29
+[PASS] direct 4 visits817647 depth30
+[PASS] direct 5 visits311291 depth26
+[PASS] direct 6 visits169005 depth21
+[PASS] direct 7 visits17841 depth19
+[PASS] i0 nodes295367 depth26
+[PASS] i1 nodes241591 depth29
+[PASS] i2 nodes1082927 depth28
+[PASS] i3 nodes558005 depth29
+[PASS] i4 nodes6498143 depth34
+[PASS] i5 nodes1532895 depth30
+[PASS] region0 count2077 depth24
+[PASS] region1 count4903 depth17
+[PASS] region2 count86351 depth24
+[PASS] effects0 visits479515 depth29
+[PASS] effects1 visits4028629 depth34
+[PASS] effects2 visits6367023 depth31
+[PASS] effects3 visits4424587 depth33
+[PASS] effects4 visits17428049 depth36
+[PASS] effects5 visits10394145 depth36
+[PASS] combine0 visits213629 depth24
+[PASS] combine1 visits2517869 depth37
+[PASS] combine2 visits290543 depth33
+[PASS] combine3 visits141289 depth32
+[PASS] combine4 visits470387 depth32
+[PASS] combine5 visits85595 depth30

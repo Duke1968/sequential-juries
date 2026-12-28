@@ -1,0 +1,18 @@
+{
+  "job": "six_thirdw/proof",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_thirdw/proof.py",
+  "started": "2026-12-27T10:42:22+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0fad5d6ff9843f04d3cd15a477a2626bc92d941a056b1a096677983c897acb77",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T10:43:01+00:00",
+  "elapsed_seconds": 38.94,
+  "evidence": [
+    "[PASS] orientation, r in [1/2,1], t in [0,1]",
+    "[PASS] ordered two-vote second moment convexity, 11970 positive coefficients"
+  ]
+}

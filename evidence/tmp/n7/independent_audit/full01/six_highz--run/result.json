@@ -1,0 +1,21 @@
+{
+  "job": "six_highz/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_highz/run.sh",
+  "started": "2026-12-27T17:39:50+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3d81eebd844527fd5d793806e18ea612d1d85345a752115389a10d73522332e7",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T17:40:25+00:00",
+  "elapsed_seconds": 35.43,
+  "evidence": [
+    "[PASS] high chart 0, 21872839 nodes, depth 41, 6717 by direct comparison",
+    "[PASS] high chart 1, 35771915 nodes, depth 42, 95657 by direct comparison",
+    "[PASS] 120 exact likelihood comparisons, insertion and sorting bounds"
+  ],
+  "log_sha256": "74cffce0d366f43d2c1baf3ee21c9d27d0503437d29dddf62e5e94a6153e58e1"
+}

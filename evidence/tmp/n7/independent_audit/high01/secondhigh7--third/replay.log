@@ -1,0 +1,6 @@
+[PASS] three exact failures without w < d, outside example beaten by 3456210
+[PASS] secondhigh7 third 720 exact seven-vote comparisons
+[PASS] secondhigh7 third j7 visits 2382605 max 29
+[PASS] secondhigh7 third j6 visits 458429 max 27
+[PASS] secondhigh7 third j5 visits 99739 max 20
+[PASS] secondhigh7 third j4 visits 15881 max 15

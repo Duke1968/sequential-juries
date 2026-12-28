@@ -1,0 +1,19 @@
+{
+  "job": "sixlead/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixlead/check.py",
+  "started": "2026-12-27T13:08:48+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7edc0194144ec6c3f670f9c47eefe7b56afe3aa59a26634253524e21fa9788d3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:08:50+00:00",
+  "elapsed_seconds": 1.68,
+  "evidence": [
+    "[PASS] 6 endpoint margins, 1232 exact first-pair comparisons, 341 active cases with only first >= .65, 284 with both below .65"
+  ],
+  "log_sha256": "c855b6514ce65716090c7270ae2ad57304db64b9362c8b0f59fc33c6a1b79470"
+}

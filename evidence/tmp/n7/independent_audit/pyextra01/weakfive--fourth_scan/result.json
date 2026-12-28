@@ -1,0 +1,19 @@
+{
+  "job": "weakfive/fourth_scan",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weakfive/fourth_scan.py",
+  "started": "2026-12-27T13:16:31+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "638bc36796317f5b2251774976769dba619eb7640788d463500105eee98a7316",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:17:09+00:00",
+  "elapsed_seconds": 37.63,
+  "evidence": [
+    "[PASS] fourth-ability rule below two, 40 complete scans, 15 sharpness comparisons"
+  ],
+  "log_sha256": "c4d2919fc13a8f09da90838b3308e875f036f655595dfcfa13085db891c4037e"
+}

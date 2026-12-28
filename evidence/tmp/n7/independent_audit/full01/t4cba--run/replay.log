@@ -1,0 +1,7 @@
+[PASS] descending swap, 106 rational bounds, 3 fifth-ballot threshold equalities
+[PASS] cba slab 26 visits 430741 leaves 215371 depth 26
+[PASS] cba slab 27 visits 753403 leaves 376702 depth 27
+[PASS] cba slab 28 visits 1347857 leaves 673929 depth 29
+[PASS] cba slab 29 visits 2182681 leaves 1091341 depth 32
+[PASS] cba slab 30 visits 4083965 leaves 2041983 depth 34
+[PASS] cba slab 31 visits 8352645 leaves 4176323 depth 41

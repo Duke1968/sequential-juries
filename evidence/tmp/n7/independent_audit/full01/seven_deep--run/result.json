@@ -1,0 +1,28 @@
+{
+  "job": "seven_deep/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/seven_deep/run.sh",
+  "started": "2026-12-27T11:13:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f5011b93d55c7f075d32ef2b4a08a70c5530b4fcefcba21f48ce3fde1e9f0a10",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 10,
+  "finished": "2026-12-27T11:35:46+00:00",
+  "elapsed_seconds": 1322.65,
+  "evidence": [
+    "[PASS] 600 enclosures against integrated signal tails, 120 old-score checks, copying boundaries and two exact counterexamples",
+    "[PASS] n7 strongest second agreement copying, 345087625 nodes, depth 43",
+    "[PASS] leaves 92640945 + 235611 + 70223504 + 9443753 strict, 0 discarded",
+    "[PASS] 600 enclosures against integrated signal tails, 120 old-score checks, copying boundaries and two exact counterexamples",
+    "[PASS] n7 strongest second extension, 101174449 nodes, depth 41",
+    "[PASS] leaves 13065397 + 425 + 33549693 + 3971710 strict, 0 discarded",
+    "[PASS] middle chart 0, 16015531 visits depth 41",
+    "[PASS] middle chart 4, 8087097 visits depth 39",
+    "[PASS] middle chart 3, 20207268 visits depth 40",
+    "[PASS] large opening chart, 61392824 visits depth 44"
+  ],
+  "log_sha256": "975619a42715b6861bd71f27aa844330a300237474b23783221816d3d0b9b1a6"
+}

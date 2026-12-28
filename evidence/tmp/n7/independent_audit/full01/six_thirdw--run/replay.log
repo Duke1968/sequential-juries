@@ -1,0 +1,8 @@
+[PASS] orientation, r in [1/2,1], t in [0,1]
+[PASS] ordered two-vote second moment convexity, 11970 positive coefficients
+[PASS] 40 profiles in four charts, 40 exact copying thresholds
+[PASS] exact 235641 > 456231 > 345621 witness
+[PASS] chart 0 calls 71993 depth 23 by comparison 2784 4005 64 26259 2885
+[PASS] chart 1 calls 117057 depth 28 by comparison 2706 3740 44 47413 4626
+[PASS] chart 2 calls 28125882 depth 39 by comparison 1040262 8697432 2141388 466569 1701480
+[PASS] chart 3 calls 220221453 depth 42 by comparison 7714601 69075484 17435400 2982505 12793617

@@ -1,0 +1,22 @@
+{
+  "job": "q4thirddirect/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4thirddirect/run.sh",
+  "started": "2026-12-27T12:50:28+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3880a0fe07993710a279f5e005e9722823c386815368447ae0e8a6bd07f3efa5",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T12:53:47+00:00",
+  "elapsed_seconds": 198.72,
+  "evidence": [
+    "[PASS] likelihood intervals 500, direct comparisons 114",
+    "[PASS] third direct chart 0 visits 8628534 leaves 4311561 depth 45",
+    "[PASS] third direct chart 1 visits 20669641 leaves 10334457 depth 37",
+    "[PASS] third direct chart 2 visits 2606173 leaves 1302926 depth 28"
+  ],
+  "log_sha256": "c07f87ce1709878b302bd12d3230c32647c47931720209fe9b2b92cad761114c"
+}

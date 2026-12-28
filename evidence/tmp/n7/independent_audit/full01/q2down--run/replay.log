@@ -1,0 +1,17 @@
+[PASS] q2down 90 exact secants and 86 direct wins
+[PASS] down 0 0 visits 2320103 exchange 856469 center 303583 direct 0 depth 32
+[PASS] down 1 0 visits 3329481 exchange 1431030 center 233711 direct 0 depth 28
+[PASS] down 2 0 visits 3128645 exchange 1226152 center 338171 direct 0 depth 34
+[PASS] down 3 0 visits 723979 exchange 230317 center 131673 direct 0 depth 28
+[PASS] down 4 0 visits 594099 exchange 183737 center 113313 direct 0 depth 31
+[PASS] down 5 0 visits 321655 exchange 96986 center 63842 direct 0 depth 28
+[PASS] down 6 0 visits 7215 exchange 227 center 3365 direct 16 depth 20
+[PASS] down 7 0 visits 4371 exchange 166 center 2004 direct 16 depth 21
+[PASS] down 0 1 visits 590351 exchange 100314 center 194862 direct 0 depth 28
+[PASS] down 1 1 visits 521689 exchange 92824 center 168021 direct 0 depth 26
+[PASS] down 2 1 visits 940767 exchange 73390 center 396989 direct 5 depth 31
+[PASS] down 3 1 visits 470973 exchange 16772 center 218715 direct 0 depth 28
+[PASS] down 4 1 visits 471143 exchange 9763 center 225702 direct 107 depth 29
+[PASS] down 5 1 visits 320353 exchange 5431 center 154616 direct 130 depth 28
+[PASS] down 6 1 visits 144793 exchange 357 center 71019 direct 1021 depth 28
+[PASS] down 7 1 visits 137723 exchange 309 center 67360 direct 1193 depth 25

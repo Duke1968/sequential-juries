@@ -1,0 +1,19 @@
+{
+  "job": "core/pair_check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/core/pair_check.py",
+  "started": "2026-12-27T11:22:44+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "fdd81348d694d8286e40de24bb65c2ecc4761bd42bb9fd9454645d381ffa8190",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:23:04+00:00",
+  "elapsed_seconds": 20.52,
+  "evidence": [
+    "[PASS] 13 full scans, 5 tied profiles, 5040 exact likelihoods, 2334 strict pair comparisons and 186 equalities"
+  ],
+  "log_sha256": "0e42772d7fbf57cd7044be98f000a172e05833de8826e70dcecfc1391b44f21a"
+}

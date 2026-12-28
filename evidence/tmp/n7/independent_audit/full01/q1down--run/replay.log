@@ -1,0 +1,17 @@
+[PASS] q2open 128 exact secant boxes, 256 gradients, 8 fourth-copy switches
+[PASS] x4 w4 visits 172882 depth 23 swap 26 centered 85399
+[PASS] x4 w5 visits 92597 depth 20 swap 226 centered 45973
+[PASS] x4 w6 visits 290543 depth 22 swap 8321 centered 136951
+[PASS] x4 w7 visits 2526601 depth 33 swap 538304 centered 724997
+[PASS] x5 w4 visits 697499 depth 25 swap 6878 centered 340794
+[PASS] x5 w5 visits 405797 depth 23 swap 10490 centered 192200
+[PASS] x5 w6 visits 1050059 depth 24 swap 56011 centered 469019
+[PASS] x5 w7 visits 2044005 depth 29 swap 502273 centered 519730
+[PASS] x6 w4 visits 843285 depth 25 swap 14817 centered 406826
+[PASS] x6 w5 visits 487637 depth 23 swap 17687 centered 226132
+[PASS] x6 w6 visits 1516805 depth 25 swap 159619 centered 598784
+[PASS] x6 w7 visits 0 depth 0 swap 0 centered 0
+[PASS] x7 w4 visits 657441 depth 24 swap 11732 centered 316989
+[PASS] x7 w5 visits 347689 depth 21 swap 7038 centered 166807
+[PASS] x7 w6 visits 775355 depth 26 swap 80118 centered 307560
+[PASS] x7 w7 visits 0 depth 0 swap 0 centered 0

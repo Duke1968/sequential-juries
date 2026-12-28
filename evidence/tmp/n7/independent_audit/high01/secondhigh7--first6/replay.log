@@ -1,0 +1,5 @@
+[PASS] first6 252 exact midpoint, derivative, sorting and exchange checks
+[PASS] first6 j7 visits 11070565 max 39 promotion 948931 sorting 1976558 centers 2609794
+[PASS] first6 j6 visits 833575 max 27 promotion 3794 sorting 70010 centers 342984
+[PASS] first6 j5 visits 158913 max 22 promotion 1156 sorting 4990 centers 73311
+[PASS] first6 j4 visits 54181 max 20 promotion 463 sorting 1190 centers 25438

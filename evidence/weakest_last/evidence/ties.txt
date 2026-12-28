@@ -1,0 +1,1 @@
+[PASS] 4 relevant sign pairs, 3 tied contrasts, all 6 suffix differences exact

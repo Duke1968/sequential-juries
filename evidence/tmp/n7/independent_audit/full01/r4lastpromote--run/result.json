@@ -1,0 +1,31 @@
+{
+  "job": "r4lastpromote/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/r4lastpromote/run.sh",
+  "started": "2026-12-27T15:50:17+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b3dd91118099e0b96bd40010d268add6e76116bb7a9e12884138a35766d1e884",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T15:53:10+00:00",
+  "elapsed_seconds": 172.68,
+  "evidence": [
+    "[PASS] 600 exact promotions, 120 independent joint-likelihood checks",
+    "[PASS] last promotion slab 4 visits 133057 leaves 66223 depth 34",
+    "[PASS] last promotion slab 5 visits 6232129 leaves 3112115 depth 37",
+    "[PASS] last promotion slab 6 visits 7194943 leaves 3595390 depth 34",
+    "[PASS] last promotion slab 7 visits 3297904 leaves 1648476 depth 33",
+    "[PASS] last promotion slab 8 visits 1672050 leaves 835412 depth 31",
+    "[PASS] last promotion slab 9 visits 793444 leaves 396576 depth 28",
+    "[PASS] last promotion slab 10 visits 1823129 leaves 911521 depth 28",
+    "[PASS] last promotion slab 11 visits 5304686 leaves 2652320 depth 31",
+    "[PASS] last promotion slab 12 visits 9604106 leaves 4802038 depth 31",
+    "[PASS] last promotion slab 13 visits 6403014 leaves 3201507 depth 28",
+    "[PASS] last promotion slab 14 visits 2482864 leaves 1241435 depth 26",
+    "[PASS] last promotion slab 15 visits 1310518 leaves 655262 depth 24"
+  ],
+  "log_sha256": "142b9744f13bb3ade6d00f25c9cab6fc262676586d30963f652bba8a713073cb"
+}

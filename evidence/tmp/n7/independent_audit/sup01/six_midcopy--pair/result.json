@@ -1,0 +1,17 @@
+{
+  "job": "six_midcopy/pair",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/six_midcopy/pair.py",
+  "started": "2026-12-27T10:52:39+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7a7b0a4a096efa1140ff1b42971a542de3ce3ace728c63955aec11c5acc2a66c",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:53:48+00:00",
+  "elapsed_seconds": 69.53,
+  "evidence": [
+    "[PASS] ordered pair from a biased prior, 2250 positive coefficients"
+  ]
+}

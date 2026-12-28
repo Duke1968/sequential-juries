@@ -1,0 +1,27 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "jobs": [
+    "midcopy7/run",
+    "midactive7/run",
+    "q0down/run",
+    "q0open/run",
+    "secondhigh7/run",
+    "secondhigh7/third",
+    "secondhigh7/first6",
+    "firstlast7/run",
+    "firstlast7/six",
+    "pushsix7/run",
+    "pushfive7/run",
+    "q0fifth/run",
+    "q0fourth/run",
+    "q0first/run",
+    "q0sixth/run",
+    "thirdlate7/run",
+    "thirdmiddle7/run:low",
+    "thirdmiddle7/run:high",
+    "thirdmiddle7/run:extend",
+    "thirdreverse7/run"
+  ],
+  "runner": "bd806d8ae8b5c7eab4f7740024f16891aec5aaf38d02a1163dee8adaf0f71c49",
+  "checker": "d22791ce3bfacda37a39f521776b184c3eaa2275c9e48fea184bcbd97d410837"
+}

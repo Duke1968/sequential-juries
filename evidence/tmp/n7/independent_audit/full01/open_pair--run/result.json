@@ -1,0 +1,25 @@
+{
+  "job": "open_pair/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/open_pair/run.sh",
+  "started": "2026-12-27T14:19:29+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "91dab6da09cc52202faea9b3ca3bb696830aa5c3747c511da75e895a91d1b278",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T14:20:08+00:00",
+  "elapsed_seconds": 38.32,
+  "evidence": [
+    "[PASS] 640 rational opening comparisons, 208 adverse secants, three exact obstructions",
+    "[PASS] agreement scalar bounds, 400 rational Jensen tests, 260 above the suffix cutoff",
+    "[PASS] forward curvature > 33/25 169 boxes depth 18",
+    "[PASS] reverse curvature > 1 23 boxes depth 7",
+    "[PASS] z=1 net gap 554 boxes depth 15",
+    "[PASS] Y=1 net gap 2486 boxes depth 21",
+    "[PASS] 400 exact opening comparisons, 81 equality tests, 241 tail sorts"
+  ],
+  "log_sha256": "8df82d0214c5d548d49b830a42dc08e0cbda98f64b23535955f4599fce4838d8"
+}

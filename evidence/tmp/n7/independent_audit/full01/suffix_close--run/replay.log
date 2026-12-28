@@ -1,0 +1,7 @@
+[PASS] large sixth ability 171 boxes depth 14
+[PASS] small sixth ability 1 boxes depth 0
+[PASS] suffix check 2 leaves 2895 depth 23
+[PASS] suffix check 3 leaves 439 depth 17
+[PASS] suffix check 0 leaves 225910 depth 29
+[PASS] suffix check 1 leaves 53932936 depth 32
+[PASS] 2661 six-suffix comparisons, 2162 strict exclusions, 837 threshold equalities, 942 state scores, 24 low active ties, 8 terminal copies

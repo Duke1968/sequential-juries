@@ -1,0 +1,134 @@
+\section{Seven jurors as the ability ratios vary}\label{sec:sharp}
+
+Three questions lead to different thresholds. When is the strongest voter forced into position four? When does ADO necessarily win? When can the last three voters be permuted freely? Throughout this section write
+\[
+ p=a_6,\qquad C=M/p,\qquad Y=a_5/p,\qquad X=a_4/p,\qquad t=p^2.
+\]
+The paths below are relative to \path{n7/}. Table~\ref{tab:shrink} summarizes successive restrictions. Each row gives a sufficient list on its entire half-line. A smaller list may work at a particular ratio.\par
+\begin{table}[htbp]
+\centering\small
+\caption{Universal lists as the strongest separates from the second strongest. Indices refer to Table~\ref{sev:witness}.}\label{tab:shrink}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Range & Rows to evaluate & Further restriction\\\midrule
+\(C\ge3/2\)&1, 2, 3, 4&Strongest fourth\\
+\(C\ge13/8\)&1, 2, 3, 4&Opening \word{3456}, \word{2456} or \word{2356}\\
+\(C\ge2\)&1, 2, 4&Opening \word{3456} or \word{2456}\\
+\(C\ge2.46\)&1, 4&Opening \word{3456}\\
+\(C\ge C_*\)&1&ADO always optimal\\
+\(C\ge23/8\)&1&Exactly six optimal orders\\
+\bottomrule
+\end{tabular}
+\end{table}
+The first line follows from Theorem~\ref{sev:main}. The next three use the opening comparisons in \path{four_close/README.md}, \path{three/README.md} and \path{lower_open/README.md}, respectively. All four rows are indispensable even at \(C=3/2\) by the strict witnesses in \path{audit/sharp_regions.md}. All three remaining rows are indispensable on \(C\ge2\). If \(q=4\), rows 1 and 2 alone suffice when \(16B\le13M,\ 16a_3\le3M\), or when \(3a_5\le2M,\ 64a_3\le9M\) (\path{r4small/README.md}).
+
+\subsection{The sharp ratio for ADO}
+\begin{theorem}\label{thm:sharp}
+The least number \(C_*\) such that \(C\ge C_*\) guarantees optimality of ADO satisfies
+\[
+       2.465197359983933846<C_*<2.465197359983933847.
+\]
+For every \(2.46\le C<C_*\) there is a strict profile with unique optimum \word{3456120}. For fixed \(a_2,\ldots,a_7\) with \(C\ge2.46\), the set of \(a_1\) for which ADO loses is empty or one open interval with closure in \((a_3/2,a_2)\). The two ends of a nonempty interval are roots of polynomials of degree at most two over the field of the fixed abilities.
+\end{theorem}
+\begin{proof}
+We give the reduction to a scalar equation. The detailed coefficient inequalities are in \path{critical/README.md}, with the limiting construction in \path{sharp/README.md}. Work first on \(2.46\le C\le2.5\). In units of \(p\) let
+\[
+ K(v,h)=\frac{v+h}{2+tv(h-v)},\qquad
+ P(v,h)=\frac{(h+v)[2+tv(h-v)]}{4h}.
+\]
+After the compulsory opening \(X,Y,1,C\), only the histories \(+++-\) and \(+--+\), together with their reflections, can distinguish the two endings. Indeed confirmation by \(C\) forces copying. When vote three opposes vote two the magnitude is at most \(1/2\), and dissent by \(C\) leaves at least \(.98\). If the largest suffix ability exceeds \(.98\), the magnitude before that dissent is below \(.4\), improving the lower bound beyond one. Put
+\begin{align*}
+ U&=K(X/2,Y),& V&=K(-X/2,Y),&
+ u&=K(U,1),& s&=K(V,1),\\
+ k'&=K(-u,C),& l&=K(-s,C),&
+ R&=\frac{P(-X/2,Y)P(V,1)P(-s,C)}
+          {P(X/2,Y)P(U,1)P(-u,C)}.&&
+\end{align*}
+The first history favors the trailer at magnitude \(k'\). The second has tied counts and magnitude \(l\). Their mass ratio, second to first, is \(R\).
+
+Let \(a<b<c<X\) be the suffix abilities. Compare \(cba\) with \(bca\). For \(l\ge b\), descending order dominates by the terminal comparison. Otherwise divide the advantage of \(cba\) by \(p(c-b)\) and the first history's mass including reflection. For \(a/c\le1/2\) the direct bound in \path{critical/README.md}, Section~3, is positive. For \(a/c\ge1/2\), Sections~2--4 bound the quotient below by \(f+.005(1-l/c)\). The argument bounds the tied loss by a function of the form \(L+(Aw+B'/w)/4\), \(w=a/c\), then decreases \(b\) to \(l\) and \(c\) to \(l\) in the lower bound. At this limiting pair put
+\[
+ h=k'/l,\quad T=tl^2,\quad z=K_T(K_T(h,1),1),\qquad
+ K_T(v,b)=\frac{b+v}{2+Tv(b-v)},\quad \alpha=(1-T)/2.
+\]
+The resulting expression is
+\[
+ f=\frac{(1-h)(3+h+Th(1-h))(1-Th^2)^2}{8(2+Th(1-h))^2}
+ -R\alpha\left(\frac{(1+\alpha)z}{4}-\frac14-\frac{(z-1/2)^2}{8z}\right).
+\]
+
+The coefficient checks in \path{critical/tied.py} and \path{critical/slopes.py} use exact rational arithmetic. The first cancels the ability gap, expands through degree four, and bounds the residual numerator and its derivatives over a positive denominator. The second bounds derivatives on the single rectangle \(2.459\le C\le2.5,\ .91\le X,Y\le1,\ 0\le t\le.09\) containing the adverse case. For \(\partial_i=\partial_X,\partial_X+\partial_Y\) they give
+\[
+ l_t>.83,\qquad -f_t>.04,\qquad
+ -l_t\partial_i f-f_t(1-\partial_i l)>.007,\qquad
+ l_tf_C-f_tl_C>.014.
+\]
+First increase \(t\) until \(l=X\). Then raise \(X\) to \(Y\), then both to one, maintaining \(l=X\). The endpoint bounds of Section~5 of \path{critical/README.md} ensure existence along this path. The displayed derivatives make \(f\) strictly decrease to a function \(\phi(C)\) at \(X=Y=l=1\), and make \(\phi\) strictly increasing. On that locus
+\[
+ C=C(t)=\frac{2+s-ts^2}{1+ts}.
+\]
+Thus \(C_*=C(t_*)\), where \(t_*\) is the unique zero of \(\phi(C(t))\) in \([.0824,.08241]\). Substitution gives opposite signs at \(.08240407537319882183\) and \(.08240407537319882184\), with \(C(t)\) decreasing there (\path{sharp/verify.py}). This proves the enclosure and covers equality. For \(C\ge2.5\) the direct proof in \path{descending/README.md} applies.
+
+For sharpness, at the prescribed \(C<C_*\) in the indicated range let \(t_0\) solve \(l=1\) at \(X=Y=1\). Evaluate \(z_0=z\) there. Set \(p=\sqrt{t_0-\epsilon}\) and use
+\[
+   p\,(z_0,1-4\epsilon^2,1-3\epsilon^2,1-2\epsilon^2,1-\epsilon^2,1,C).
+\]
+For small \(\epsilon>0\) the gap \(1-l\) has order \(\epsilon\), so both suffix voters remain informative on the tied branch of the comparison. The divided difference tends to \(\phi(C)<0\). The strict suffix tests in Section~6 exclude other tied completions. Finally \path{critical/interval.md} proves that the negative set in \(w\) is a single interval whenever nonempty. It uses strict concavity of the tied loss on the relevant pieces, the slope bound on the confirmation correction and positivity at the two outer endpoints. The quadratic formula for the endpoints follows from \eqref{eq:knots} below.
+\end{proof}
+
+\subsection{Exactly six ties and the position of the strongest}
+\begin{proposition}\label{thm:six}
+Consider the assertion that the maximizing orders are exactly the six completions of \word{3456} for \emph{every} admissible choice of the remaining abilities and scale. Each row gives a necessary and sufficient condition under the specified fixed ratios.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule Fixed & Range & Condition\\\midrule
+\(C,Y\)&\(C>1\)&\(8C\ge4+19Y\)\\
+\(C,Y,X\)&\(C\ge13/8\)&\(8C\ge4+2Y+17X\)\\
+\(C,X\)&\(C\ge13/8\)&\(8C\ge6+17X\)\\
+\(Y\)&all \(C>1\)&\(Y\le4/19\)\\
+\(C\)&\(C>1\)&\(C\ge23/8\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proposition}
+\begin{proof}
+For the first two rows the binding history is \(+++-\). At zero scale its magnitude after \(X,Y,1,C\) is \(C/2-1/4-Y/8-X/16\). Requiring this to reach \(X\) gives the second inequality. If it falls short, let the lower three strengths tend to \(X\) from below and the scale tend to zero. A further vote for the trailer can still leave the two final voters informative, so the last-pair comparison is strict. Taking \(X\) close to \(Y\) also gives necessity in the first row. Conversely the bounds on the other histories and the elimination of competing openings are proved for fixed \(C,Y\) in \path{frontier/README.md} and \path{weakfive/frontier.md}, and for fixed \(C,Y,X\) in \path{weakfive/joint.md} and \path{positions/threshold.md}. The latter proof includes a rational certificate. The final three rows follow by taking the supremum over \(Y<1\), the infimum over \(C>1\), and the supremum over \(Y<1\), respectively. Each displayed weak inequality includes its boundary.
+\end{proof}
+
+The weaker condition \(C\ge2,\ 8C\ge4+17Y\) already forces opening \word{3456} and makes ADO optimal (\path{weakfive/wedge.md}). In the other direction, put
+\[
+ c(t)=\frac{2(t^2-5t+40)}{(8+t)(8-5t)}
+\]
+and let \(J_t(b)\) be the expected squared normalized bias after \(1,1,b\). Define \(C_0=c(t_0)\) by the unique zero on \([0,.07]\) of
+\[
+ 1+J_t(c(t))-c(t)-J_t(1)/c(t).
+\]
+Then \(C_0\simeq1.2842033102\). For every \(1<C<C_0\), fixing all abilities except \(a_4\) can give a transition from a compulsory fourth position to a compulsory third position, with both optimal in between. To see the source of the transition, at \(C=c(t)\) the unanimous magnitude after \(1,1,C\) equals one. The displayed difference compares the four-observation orders \(1,1,C,1\) and \(1,1,1,C\) on the informative side. The strict perturbation and small-tail argument in \path{positions/boundary.md} and \path{positions/vary_fourth.md} give opposite signs at the two endpoints. Continuity supplies a tie. Consequently the infimum of universal fourth-position cutoffs lies in \([C_0,3/2]\).
+
+\paragraph{When the weakest voters cease to affect the value.}
+Fix the strongest \(7-r\) voters, \(r=1,2\), and let \(B_j\) be the maximum on this reduced jury when one stops at \(j\) matching votes or exhaustion. Use the final posterior favorite in either case. Let \(m\) be the least posterior magnitude at any nonempty positive-mass node over all reduced orders at quota four. A sufficient condition for the seven-voter maximum to equal \(B_4\) is
+\[
+ a_r\le m,\qquad
+ \left(\tfrac12+\sum_{i=r+1}^7\frac{3}{8a_i}\right)
+       \sum_{i=1}^r a_i < B_4-B_3 .
+\]
+The strict gap and insertion tests in \path{single/README.md} and \path{pair/README.md} show that the right side is positive. An appended low voter then always copies. The second inequality excludes a gain from leading with low voters that would offset the loss of an observation. In the one-voter case the entire maximizing set is constant for sufficiently small \(a_1\). For three low voters, \path{weak_threshold/uniform.md} gives an independent reduction uniform on compact subsets of the strict top-four domain.
+
+\subsection{One change in scale, five changes in the weakest ability}
+
+If \(a_1/M\ge.996\), fix all ratios \(a_i/M\) and vary \(t'=M^2\). There is a single crossing in \((1/3,3/4)\), from \word{2456310} to ADO, with just those orders tied at the crossing. For \(a_1/M\ge.99\) and \(t'\ge1/4\) the same two suffice. The position derivative bounds in \path{regimes/cluster.md} sort every pair except positions one and five. On the narrower band the scale derivative of their marginal-value difference exceeds \(1/250\) in units \((\rho-1/2)/M\). Integrating along the exchange gives strict monotonicity of the normalized advantage. Its signs at \(1/3\) and \(3/4\) give the claim.
+
+Now fix the strongest six and vary \(w=a_1\). For every representative ending in zero, let \(L\) be accuracy through vote six, choosing the posterior favorite at exhaustion. Let \(m_u\) be the unconditional mass of a live tie with physical bias magnitude \(u\) after that vote. Equation~\eqref{eq:gain} gives
+\begin{equation}\label{eq:knots}
+                     4w\rho(w)=4wL+\sum_u m_u(w-u)_+^2 .
+\end{equation}
+Across the four representatives the sharp maximum number of distinct interior knots is 37 for \(13/8\le C<7/4\), and 36 over \(C\ge7/4\). For the three representatives at \(C\ge2\) it is 18. The counts and attaining examples are in \path{four_close/pieces.md}, \path{four/README.md} and \path{three/README.md}. Knots and changes of optimizer count different events.
+
+\begin{example}\label{ex:switches}
+Take \((a_2,\ldots,a_7)=10^{-6}(408881,417452,437863,438177,458592,745212)\), so \(C=13/8\). As \(w\) increases, the unique optimum alternates five times between \word{2456310} and ADO, starting with the former. Each crossing lies strictly between \(b\) and \(b+10^{-8}\) for one of
+\[
+ b=.01316496,\quad .02849937,\quad .09611765,\quad .35777310,\quad .36047229.
+\]
+The computation in \path{four_close/switches.py} compares the quadratics on 33 pieces, checking endpoints and interior minima. Both leading words beat the other two throughout. The terminal strictness test in \path{four_close/switches.md} excludes further tied completions at every crossing. Thus at fixed upper abilities the ADO region can have three connected components.
+\end{example}
+\input{switches}

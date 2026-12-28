@@ -1,0 +1,19 @@
+{
+  "job": "late_all/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/late_all/check.py",
+  "started": "2026-12-27T13:17:46+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "72ec47d40beb55d0c5898d2dd1d3ab3b666ef9c3b82d45c9c5ab47c32e845891",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:17:51+00:00",
+  "elapsed_seconds": 5.1,
+  "evidence": [
+    "[PASS] exact scalar bounds, 270 sixth comparisons and seventh swaps, 10 deferrals"
+  ],
+  "log_sha256": "093bb3b89ea6270868f736bcbd6631ff271ee0cf8a43429bbe428dee4a22263f"
+}

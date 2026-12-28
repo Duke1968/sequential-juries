@@ -1,0 +1,3 @@
+[PASS] 2 off-tree boxes require wider products, including the original trap
+[PASS] 1595 asymmetric and boundary boxes, 3 baseline sources
+[PASS] {'third mass': 6380, 'fourth mass': 11165, 'continuation': 11165, 'old gain': 10716, 'reversal': 1049, 'accepted': 1595, 'fourth copy': 978, 'fifth tie': 169, 'sixth tie': 168, 'fourth tie': 84}

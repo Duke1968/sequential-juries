@@ -1,0 +1,21 @@
+{
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "flags": [
+    "c++",
+    "-std=c++17",
+    "-O2",
+    "-ftrapv",
+    "-fsanitize=undefined",
+    "-fno-sanitize-recover=all",
+    "-isystem",
+    "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+  ],
+  "boxes": 532,
+  "comparisons": 6384,
+  "probe": "8ab14d78ffbdb191545ff6cf86a0baf6f5e4254fec9407f40edb8feae8206d43",
+  "input": "cff207e213f120bb70e25e22b7c6edbba7f58d7974f7217c26d4bd77a2509ead",
+  "output": "4668ef80ab84ef98fbb87adb9362d7571039f9de1f22543153b4f915f6b242bd",
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "checker": "69c8cc970e176a7fc9c2c00c591ac6cfb9ab25117a44ff66bb8271310d947ad1",
+  "identities": 11
+}

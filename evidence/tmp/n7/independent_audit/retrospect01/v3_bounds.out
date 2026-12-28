@@ -1,0 +1,9 @@
+[PASS] rank and algebra (['3564120', '4563120'], Counter({'v3b1': 22, 'q3top': 12, 'q3mid': 6}), 7168)
+[PASS] baseline files 36
+[PASS] replay v3bsmall (4, 856490, 43)
+[PASS] replay v3b0 (8, 6030005, 35)
+[PASS] replay v3b1 (22, 14046673, 49)
+[PASS] conditional {'first equality': 38, 'second equality': 70, 'bound': 828}
+[PASS] kernels {'secant': 2604, 'forced copy': 448, 'truncated win': 256, 'v3bsmall': 336, 'sorted': 462, 'v3b0': 140, 'v3b1': 140, 'swap24': 56}
+[PASS] exchange14 (24, 13)
+[PASS] examples 2

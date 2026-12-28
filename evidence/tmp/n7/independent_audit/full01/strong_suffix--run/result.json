@@ -1,0 +1,22 @@
+{
+  "job": "strong_suffix/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/strong_suffix/run.sh",
+  "started": "2026-12-27T15:44:58+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "38bb83fded116835429e3455a4ee0f5770db3e8dbc0fed84aa99fec5a7383ed2",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T15:45:29+00:00",
+  "elapsed_seconds": 31.5,
+  "evidence": [
+    "[PASS] 420 prefixes, 660 active ties, 177 active ++--, 94 paired, 58 copying equalities",
+    "[PASS] leader 19331 visits 9666 leaves depth 23",
+    "[PASS] trailer 345932 visits 172031 leaves depth 21",
+    "[PASS] active tie 35827664 visits 17913486 leaves depth 30"
+  ],
+  "log_sha256": "36d8fea2734bd9079185c3b578b16b2a15c642bccf1b958540e8a1c9dbfe130b"
+}

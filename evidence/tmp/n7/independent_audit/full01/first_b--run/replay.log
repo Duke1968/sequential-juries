@@ -1,0 +1,6 @@
+[PASS] 166 exact first-sixth comparisons, including 37 with x<a, and two exact obstructions
+[PASS] 135 exact comparisons, 56 at b/c=.85, 2 tie crossings and one exact obstruction at b/c>.8
+[PASS] fifth contribution curvature 518 boxes depth 17
+[PASS] first-sixth (b,c,a) 1721885 boxes depth 41
+[PASS] fifth contribution curvature 518 boxes depth 17
+[PASS] first-sixth (b/c >= .85, x>b) 4672998 boxes depth 43

@@ -1,0 +1,17 @@
+[PASS] mode2 half0 3770 leaves depth23
+[PASS] mode2 half1 4296 leaves depth19
+[PASS] mode1 half0 313581 leaves depth25
+[PASS] mode1 half1 68108 leaves depth25
+[PASS] mode0 half0 90718 leaves depth30
+[PASS] mode0 half1 159339 leaves depth32
+[PASS] slice0 leaves 36 depth 10
+[PASS] slice1 leaves 47 depth 10
+[PASS] slice2 leaves 144 depth 15
+[PASS] slice3 leaves 189 depth 15
+[PASS] slice4 leaves 275 depth 15
+[PASS] slice5 leaves 763 depth 15
+[PASS] slice6 leaves 1746 depth 16
+[PASS] slice7 leaves 2459 depth 16
+[PASS] leaves 2459 depth 16
+[PASS] 361 sixth-position exchanges, 241 thresholds, two failures of stronger local claims
+[PASS] 392 fifth-position exchanges, 240 boundary cases and 150 relaxed pairs

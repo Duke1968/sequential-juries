@@ -1,0 +1,19 @@
+{
+  "job": "four/knots",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/four/knots.py",
+  "started": "2026-12-27T13:24:40+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "bc6824a25247f9a9f1e6bef80110971d55375b3f9ccab5af014612f294d906c1",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:24:45+00:00",
+  "elapsed_seconds": 4.55,
+  "evidence": [
+    "[PASS] 36 distinct interior copying thresholds, 148 exact values, continuous values and slopes"
+  ],
+  "log_sha256": "056d588841fa74b9cd880ece127ae55c58a6fb010f1cbb9b9e40cf6d994e334e"
+}

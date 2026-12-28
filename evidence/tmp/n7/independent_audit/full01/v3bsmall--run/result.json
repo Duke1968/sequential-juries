@@ -1,0 +1,23 @@
+{
+  "job": "v3bsmall/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/v3bsmall/run.sh",
+  "started": "2026-12-27T17:24:42+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "855d9d0e72bf490c42b4ae8862267ac8cf54e6376fffcb9671450925d23d8916",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T17:25:08+00:00",
+  "elapsed_seconds": 26.76,
+  "evidence": [
+    "[PASS] 138 likelihood boxes and 552 directional secants",
+    "[PASS] mode 0 high 0 visits 126298 accepted 59121 depth 43",
+    "[PASS] mode 1 high 0 visits 52334 accepted 24214 depth 41",
+    "[PASS] mode 0 high 1 visits 483651 accepted 237478 depth 34",
+    "[PASS] mode 1 high 1 visits 194207 accepted 95167 depth 33"
+  ],
+  "log_sha256": "b1787f897f8ee126f24115ca0553bd60e5c35e5459ce03814ee1f8821f591e5c"
+}

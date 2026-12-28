@@ -1,0 +1,10 @@
+[PASS] copying case 1, reversed=0, cumulative 185669 leaves, depth 35
+[PASS] copying case 3, reversed=0, cumulative 255115 leaves, depth 35
+[PASS] copying case 0, reversed=1, cumulative 85739 leaves, depth 36
+[PASS] copying case 3, reversed=1, cumulative 121011 leaves, depth 36
+[PASS] probability and moment coefficients [240, 240, 9504]
+[PASS] active 1371163 leaves depth 41
+[PASS] unit second 3273936 leaves depth 41
+[PASS] 1320 third-voter copy comparisons including both thresholds
+[PASS] 252 active comparisons, 102 suffix sorts, 69 copy equalities and 85 active fifth votes after confirmation
+[PASS] 180 unit-second exchanges, 75 suffix sorts, 30 fifth-copy thresholds after third dissent and C confirmation

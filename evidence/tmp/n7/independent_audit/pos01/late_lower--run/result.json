@@ -1,0 +1,25 @@
+{
+  "job": "late_lower/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/late_lower/run.sh",
+  "started": "2026-12-27T11:40:34+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7c8d3e9edb11264a2dec28217837c338bc9cf1a32b816b2619acc554eeb8031a",
+  "exit_code": 0,
+  "products": 8,
+  "finished": "2026-12-27T12:14:30+00:00",
+  "elapsed_seconds": 2035.93,
+  "evidence": [
+    "[PASS] sixth C\u22656/5, 15291 visited, 7646 accepted, depth 29, min gap 2",
+    "[PASS] fifth part 0, 8311 visited, 4156 accepted, depth 21",
+    "[PASS] fifth part 1, 16049 visited, 8025 accepted, depth 21",
+    "[PASS] fifth part 2, 44949 visited, 22475 accepted, depth 21",
+    "[PASS] fifth part 3, 62363 visited, 31182 accepted, depth 21",
+    "[PASS] fifth part 4, 60605 visited, 30303 accepted, depth 21",
+    "[PASS] fifth part 5, 68845 visited, 34423 accepted, depth 21",
+    "[PASS] fifth part 6, 117547 visited, 58774 accepted, depth 23",
+    "[PASS] 192 exact comparisons, two strict obstructions to the five-ballot estimate"
+  ]
+}

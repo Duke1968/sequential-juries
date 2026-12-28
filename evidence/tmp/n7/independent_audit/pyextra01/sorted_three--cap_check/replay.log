@@ -1,0 +1,3 @@
+[PASS] 7560 permutation bounds, 2520 replacements, 320 active lead derivatives
+[PASS] 1620 unsorted interval bounds
+[PASS] exact failure of intermediate monotonicity with seven informative voters

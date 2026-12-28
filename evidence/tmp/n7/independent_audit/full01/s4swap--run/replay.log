@@ -1,0 +1,13 @@
+[PASS] 600 paired likelihood checks including 420 secant bounds
+[PASS] second-fourth swap failure below 27/32 with strict fourth-place improvement
+[PASS] low 108 visits9352681 depth36
+[PASS] second-fourth panel27 suffix0 visits884727 depth30
+[PASS] second-fourth panel27 suffix1 visits1582443 depth31
+[PASS] second-fourth panel28 suffix0 visits355193 depth26
+[PASS] second-fourth panel28 suffix1 visits627141 depth26
+[PASS] second-fourth panel29 suffix0 visits137433 depth26
+[PASS] second-fourth panel29 suffix1 visits222929 depth23
+[PASS] second-fourth panel30 suffix0 visits51803 depth25
+[PASS] second-fourth panel30 suffix1 visits63487 depth22
+[PASS] second-fourth panel31 suffix0 visits16909 depth24
+[PASS] second-fourth panel31 suffix1 visits17483 depth20

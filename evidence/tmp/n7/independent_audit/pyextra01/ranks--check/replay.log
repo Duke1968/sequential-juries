@@ -1,0 +1,3 @@
+[PASS] 554 exact conditional fourth-voter mixtures, 356 adverse histories, 76 copying final voters
+[PASS] 122 exact third-position swaps, 100 with d <= 2a, 31 informative sixth voters
+[PASS] 41 exact initial-triple exclusions, 34 with U >= b, 17 with d <= 2a

@@ -1,0 +1,5 @@
+[PASS] second chart 0, 829361 nodes, depth 36
+[PASS] second chart 1, 2446513 nodes, depth 37
+[PASS] second chart 2, 2250797 nodes, depth 32
+[PASS] weak-tail insertion, 450 exact comparisons
+[PASS] 642 independent packet checks covering through-four, fifth dissent and unstopped tail extrema

@@ -1,0 +1,19 @@
+{
+  "job": "five/six_check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/five/six_check.py",
+  "started": "2026-12-27T13:06:44+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4ac0f0bed0b4eae41d4cf146f64b71ac28c91d4b58d0cadf5a577c0166d5ae88",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:06:45+00:00",
+  "elapsed_seconds": 0.95,
+  "evidence": [
+    "[PASS] 160 exact conditional comparisons, 55 mixtures, 10 positive trailer cases and two strict suffix reversals"
+  ],
+  "log_sha256": "77ec18beb0cea4a45a8dd7b89ed63f5eec58bd6ac4a90ea622a25b482895248a"
+}

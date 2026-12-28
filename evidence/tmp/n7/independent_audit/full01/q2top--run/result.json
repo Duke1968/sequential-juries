@@ -1,0 +1,32 @@
+{
+  "job": "q2top/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2top/run.sh",
+  "started": "2026-12-27T15:57:33+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0a2214346573d61da9c1c45956ad7790eb69b5c356466edf5600e795d3f1b809",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 14,
+  "finished": "2026-12-27T15:58:06+00:00",
+  "elapsed_seconds": 32.7,
+  "evidence": [
+    "[PASS] q2top 192 exact conditional differences and slopes",
+    "[PASS] q2top 192 exact conditional exchange lower bounds",
+    "[PASS] q2top low m2 j0 visits 22774 max 29",
+    "[PASS] q2top low m0 j0 visits 11022 max 19",
+    "[PASS] q2top low m2 j1 visits 6292 max 20",
+    "[PASS] q2top low m0 j1 visits 12376 max 16",
+    "[PASS] q2top low m2 j2 visits 34742 max 32",
+    "[PASS] q2top low m0 j2 visits 66318 max 20",
+    "[PASS] q2top low m2 j3 visits 41242 max 28",
+    "[PASS] q2top low m0 j3 visits 357394 max 23",
+    "[PASS] q2top low m2 j4 visits 179422 max 23",
+    "[PASS] q2top low m0 j4 visits 324094 max 22",
+    "[PASS] q2top high m2 visits 4660255 max 33",
+    "[PASS] q2top high m0 visits 670097 max 24"
+  ],
+  "log_sha256": "c017f3e9ba942d52a33023d92a61dea375db0c7d79fdcc634659a2059685feeb"
+}

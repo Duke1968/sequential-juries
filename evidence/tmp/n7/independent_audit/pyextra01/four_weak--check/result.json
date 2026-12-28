@@ -1,0 +1,19 @@
+{
+  "job": "four_weak/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/four_weak/check.py",
+  "started": "2026-12-27T13:19:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "c0048cfac1da5d4f8740be0a90b877196911f78bcd09a5dd3ba0ca73213f3588",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:20:28+00:00",
+  "elapsed_seconds": 36.8,
+  "evidence": [
+    "[PASS] 130 full scans, 6 ranks, 81 with ties, 49 only seven-informative winners"
+  ],
+  "log_sha256": "069c4df6e4a3190d1c9a39443b4ad8ae92141a460fce477e45075129e97c0162"
+}

@@ -1,0 +1,17 @@
+{
+  "job": "weakfive/joint",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weakfive/joint.py",
+  "started": "2026-12-27T10:44:19+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "cf2d6b7b8bb37d291fd327f1e3111749a48b41976bb9ccd6a9a89df51f3ea079",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:44:30+00:00",
+  "elapsed_seconds": 11.61,
+  "evidence": [
+    "[PASS] joint ratio 6251 rational boxes, depth 22"
+  ]
+}

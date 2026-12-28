@@ -1,0 +1,10 @@
+[PASS] identities curvature, secants, signed gain derivatives, normalized moments
+[PASS] constants three scale bands, small second, extra path
+[PASS] tally 10
+[PASS] ranks ['2356410', '2456130', '2456310', '3456120', '3456210']
+[PASS] direct {'e>x': 545, 'k=c': 526, 'first_d': 181, 'first_d_below': 256, 'first_d_close': 265, 'e>d': 420, 'second_d': 378, 'second_d_below': 501, 'second_d_close': 537}
+[PASS] baseline sources 33
+[PASS] full01/first_d 2
+[PASS] full01/second_d 2
+[PASS] full01/first_d_below 4
+[PASS] full01/second_d_below 3

@@ -1,0 +1,14 @@
+[PASS] 2881 files including manifest, 18 unfinished jobs explicitly identified
+[PASS] extracted verification gate scripts/verify.py
+[PASS] extracted verification gate n7/core/verify.py
+[PASS] extracted verification gate n7/positions/last_high.py
+[PASS] extracted verification gate n7/positions/rank_partition.py
+[PASS] extracted checkpoint receipts.py
+[PASS] extracted checkpoint deferred.py
+[PASS] extracted checkpoint obligations.py
+[PASS] extracted checkpoint bind.py
+[PASS] extracted checkpoint reconcile.py
+[PASS] extracted checkpoint extra_roles.py
+[PASS] extracted checkpoint stage_status.py
+[PASS] extracted checkpoint ratio_closure.py
+[PASS] checkpoint SHA256 28ba50af452346bf8945385284f84388a31612746678282c0bcd688ce3a599ec

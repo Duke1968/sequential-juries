@@ -1,0 +1,20 @@
+{
+  "job": "q4credit/tie",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4credit/tie.sh",
+  "started": "2026-12-27T15:15:01+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0c1bb4a4964cd2dc70ecfa9cf519e8d642307c97c57611daea204894bfa2cb11",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T15:18:19+00:00",
+  "elapsed_seconds": 198.49,
+  "evidence": [
+    "[PASS] q4suffix trailer visits 271599 leaves 133662 depth 24",
+    "[PASS] q4suffix tie visits 153548650 leaves 76771308 depth 32"
+  ],
+  "log_sha256": "8626cc4db9592e3a3dfb88e4860471fab85f782c46d00922475087cac583f209"
+}

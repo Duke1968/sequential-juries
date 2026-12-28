@@ -1,0 +1,19 @@
+{
+  "job": "late/split",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/late/split.py",
+  "started": "2026-12-27T12:24:17+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7006e5e350ae45939e28a17e35ef60fe2d3faf63c60ec51b1521e9d676b45222",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:24:35+00:00",
+  "elapsed_seconds": 17.85,
+  "evidence": [
+    "[PASS] 64 exact split-history tests at and approaching the 21/8 threshold"
+  ],
+  "log_sha256": "9e72f1266a0c658ed9d60c17460be16eb66bb57212e43ebc366edac6bbcf7dd8"
+}

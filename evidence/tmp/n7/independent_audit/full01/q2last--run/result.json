@@ -1,0 +1,28 @@
+{
+  "job": "q2last/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q2last/run.sh",
+  "started": "2026-12-27T13:59:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "82b625bb588d4535c354ca3a405df8d8fb25f5f227395a8011a1d9302cb96a4b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 10,
+  "finished": "2026-12-27T14:02:34+00:00",
+  "elapsed_seconds": 162.7,
+  "evidence": [
+    "[PASS] q2last band 0 likelihood boxes 126",
+    "[PASS] q2last band 1 likelihood boxes 126",
+    "[PASS] q2last 13 visits 2673651 depth 33",
+    "[PASS] q2last 12 visits 609417 depth 28",
+    "[PASS] q2last 11 visits 185509 depth 24",
+    "[PASS] q2last 10 visits 96808 depth 24",
+    "[PASS] q2last 9 visits 121534 depth 28",
+    "[PASS] q2last 8 visits 305242 depth 31",
+    "[PASS] q2last 15 visits 396259 depth 34",
+    "[PASS] q2last 14 visits 137913 depth 25"
+  ],
+  "log_sha256": "6f53d742ea66d523b195b834a1447bea5f16dcd47c7de685f992fba85b65be18"
+}

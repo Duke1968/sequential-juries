@@ -1,0 +1,458 @@
+\section{Seven jurors}\label{sec:seven}
+
+With seven jurors the quota is four. A family of fixed orders is \emph{sufficient} on a set of profiles if at
+each profile some member maximizes reliability. Each word specifies
+only the ranks of the jurors. A vote is \emph{informative} if on some
+positive-probability history before the majority is reached its voter can
+cast either ballot with positive probability. A voter who fails this test
+is a \emph{copier}. Different voters may pass the test on different histories.
+
+\begin{theorem}[Seven jurors, computer-assisted]\label{sev:main}
+For every real $0<a_1<\cdots<a_7=M<1$ in the honest sequential model,
+\[
+ \max_{\pi\in S_7}\rho(\pi)=\max_{1\le i\le8}\rho(\pi_i),
+\]
+where Table~\ref{sev:witness} gives the eight rank words. Every sufficient
+family contains these eight, even on the open region $2a_3<M<2a_4$.
+Every maximizer with seven informative votes belongs to the table.
+
+In every maximizing order, including tied orders with copiers, the
+strongest juror votes third or fourth. If $2M\ge3B$, where $B=a_6$,
+the strongest votes fourth.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{rclrr}
+\toprule
+$i$ & $\pi_i$ & $D(a_1,\ldots,a_7)$ & $D$ & $\lfloor10^{15}\Delta_i\rfloor$\\
+\midrule
+1 & \word{3456210} & $(1,2,3,4,5,6,7)$ & 10 & 33756894600\\
+2 & \word{2456310} & $(1,2,3,4,5,6,7)$ & 13 & 12285071198\\
+3 & \word{2356410} & $(1,4,5,10,11,12,13)$ & 52 & 5862897570\\
+4 & \word{3456120} & $(18,19,20,30,49,52,53)$ & 57 & 467677098\\
+5 & \word{3465210} & $(2,3,4,12,14,15,16)$ & 62 & 643112246\\
+6 & \word{3564210} & $(10,13,14,104,105,106,118)$ & 1237 & 534694587\\
+7 & \word{4563210} & $(4,5,6,1076,1077,1088,1367)$ & 4222 & 1381540\\
+8 & \word{3465120} & $(56,57,58,137,177,178,192)$ & 1127 & 2780705\\
+\bottomrule
+\end{tabular}
+\caption{Each digit $j$ represents $a_{j+1}$. At the indicated profile,
+$\Delta_i$ is the reliability of $\pi_i$ minus the best reliability
+among all $5{,}039$ other orders.}\label{sev:witness}
+\end{table}
+
+\subsection{Exact witnesses and the stopped score}
+
+To verify necessity independently of any reductions, maintain the two
+state-conditional likelihoods of each public history, initially $P=Q=1$.
+For ability $m/d$, put $v=d(Q-P)$ and $r=m(P+Q)$. The signal cutoff for
+a positive ballot is $v/r$. When $|v|<r$, multiply the likelihood in
+state $\sigma=\pm1$ along the positive branch by
+\[
+ \frac{(r-v)(2dr+\sigma m(r+v))}{4dr^2}
+\]
+and along the negative branch by its complement. At $|v|\ge r$ only the
+ballot opposite the sign of $v$ has positive probability. Stop at the
+fourth ballot for either side and sum half the likelihood of the opposite
+state over the leaves to obtain $1-\rho$. The rational calculation in
+\path{n7/audit/likelihood.py} evaluates all $40{,}320$ scores in
+Table~\ref{sev:witness}. All eight margins are positive and all eight
+profiles satisfy $2a_3<M<2a_4$.
+For an explicit radius, let \(d=\|a'-a\|_\infty\le a_1/2\) with both
+profiles admissible. The perturbation bound of
+\path{n7/regimes/neighborhoods.md} gives
+\[
+ |\rho(\pi;a')-\rho(\pi;a)|\le
+ d\left(\frac74+\sum_{j=1}^7\frac{3(7-j)+4}{8a_j}\right).
+\]
+If twice this bound is smaller than the corresponding margin, the
+winner persists throughout the neighborhood, including across copying
+thresholds.
+
+For the upper bound it is convenient to divide both posterior magnitude
+and ability by $M$. In these units write $x,h$ for the resulting quantities
+and $t=M^2$. When $x<h$, the probability and new magnitude for a ballot
+$\epsilon=\pm1$ relative to the public favorite are
+\[
+ D_\epsilon=2+t\epsilon x(h-\epsilon x),\qquad
+ p_\epsilon=\frac{(h+\epsilon x)D_\epsilon}{4h},\qquad
+ x_\epsilon=\frac{h+\epsilon x}{D_\epsilon}.
+\]
+At $x\ge h$ copying leaves $x$ unchanged. Hence the expected increase in
+$x$ is $(h-x)_+^2/(2h)$. The decisive ballot names the new posterior
+favorite. Telescoping gives the normalized score
+\begin{equation}\label{sev:score}
+ \frac{4}{M}(\rho-1/2)=
+ \sum_{H\ \mathrm{live}}\Pr(H)\,\frac{(h(H)-x(H))_+^2}{h(H)},
+\end{equation}
+where $h(H)$ is the next ability. The same formula holds for shorter
+lists with quota four if at exhaustion we choose the posterior favorite.
+In particular, extension at the end can only help.
+
+\subsection{Information, position and terminal comparisons}
+
+We give the reductions behind the sufficiency proof. The ancillary
+files cited below contain the individual inequalities and their
+certificates. Throughout, fix \emph{an arbitrary} maximizing incumbent.
+A competitor may use fewer informative voters, even when all seven
+voters of the incumbent are informative.
+
+\begin{lemma}\label{sev:short}
+If the incumbent has $r<7$ informative voters, they are the $r$ strongest,
+where $4\le r\le6$. Their relative order occurs as the informative
+subsequence of a maximizing row among $1,2,3,5,6,7$.
+\end{lemma}
+
+\begin{proof}
+Delete copiers while retaining quota four. Each deletion preserves the
+posterior on the old live tree and can only delay stopping. By
+\eqref{sev:score} the shorter list, and every extension by the deleted
+voters, must still attain the maximum. Any new live nodes have zero
+gain. A list shorter than four can be improved by \emph{prepending}
+any unused voter. Indeed the expected final magnitude as a function of
+initial signed bias, without early stopping, is even, convex and strictly
+increasing in magnitude. The one-vote operator preserves these properties
+by the supporting-line argument of \path{n7/opening/README.md}. Prepending
+replaces zero by a strictly positive magnitude, with no earlier stop
+possible.
+
+The rank separation step requires additional comparisons. In particular,
+for six informative voters with a deferred voter of ability $b$, the
+last three retained voters must all exceed $b$ if $b$ is not the
+weakest. The last retained voter must observe after a split of the
+first four and must exceed $2b$. The remaining cases with the weakest
+among the first three are excluded by the rank comparisons in
+\path{n7/six_all/README.md}. The position inputs at this step use the
+restricted arguments in \path{n7/early_lower/sixths.md} and
+\path{n7/late_lower/fifth.md}.
+
+For clarity, let $V_j$ maximize stopped reliability on the $j$ strongest.
+Then $V_4\le V_5\le V_6\le V_7$. Rank separation gives $V_6=V_7$ for
+the incumbent under consideration. Conversely equality guarantees a
+copier by appending rank 0 to a winning six-list. The six-list
+comparisons in \path{n7/six_positions/seven.md} give $V_6$ on the six
+indicated rows with their final digit removed. In a winning list with
+six informative voters and the strongest fourth, the opening pair
+increases through two of ranks $2,3,4$, followed by ranks $5,6$, the
+unused intermediate rank and rank 1. With the strongest third the
+first four positions contain the top four, the first pair increases,
+and the tail is \word{21}. The four- and five-voter possibilities
+extend to these same lists. Extension cannot introduce positive gain
+once the shorter list attains $V_7$.
+\end{proof}
+
+\paragraph{The exact transition from five to six observations.}
+Fix the top five and vary \(z=a_2\) in \((0,a_3)\).
+For each of the six five-letter prefixes \(s\) of rows \(1,2,3,5,6,7\),
+let \(W_s\) denote reliability at quota or exhaustion, and \(p_r(s)\)
+the unconditional probability of being live with physical magnitude \(r\)
+after vote five. The five-voter reduction at quota four
+(\path{n7/five_last/README.md}) and the six-list comparison yield
+\[
+ V_5=\max_s W_s,\qquad
+ V_6(z)=\max_s\left[W_s+\sum_r p_r(s)\frac{(z-r)_+^2}{4z}\right].
+\]
+Each bracket increases strictly once a term is positive. Consequently
+\(V_6(z)=V_5\) up to a cutoff, beyond which \(V_6\) increases strictly.
+For a fixed prefix, on each interval between consecutive knots \(r\),
+let \(A,B',C\) be the sums of \(p_r,p_rr,p_rr^2\) over active terms.
+At a crossing with \(A>0\), put \(D=B'+2(V_5-W_s)\). The upper root
+\((D+\sqrt{D^2-AC})/A\) is the endpoint. Take the minimum of these
+endpoints over prefixes, using \(a_3\) if no crossing occurs.
+A losing five-letter prefix can set the cutoff
+(\path{n7/six_positions/threshold.md}).
+
+\paragraph{Terminal reductions.}
+Lemma~\ref{lem:pair} excludes an increasing final pair when the sixth
+voter is informative. Indeed some live history then has signed bias
+strictly between minus and plus the smaller ability, giving strict
+improvement there. The complete comparison with three remaining
+voters is in \path{n7/suffix/README.md}.
+
+With three abilities $b<c<d$ remaining, only $dcb,cdb,bdc$ need be
+considered. On a $3$--$1$ tally, descending order dominates, strictly
+against either alternative if its fifth voter observes. On a $2$--$2$
+tally the descending order dominates each alternative when its fifth
+voter copies. Thus a surviving alternative with informative fifth voter
+requires a tied history below that voter's threshold. For strongest
+fourth the further comparisons in \path{n7/positions/final_three.md}
+exclude $bdc$. This last restriction is specific to the position of
+the strongest.
+
+\paragraph{Excluding positions.}
+We summarize the strict position comparisons in
+\path{n7/positions/README.md}, using units of $M$. For the strongest
+sixth the same rotation works over the whole domain,
+\[
+ (u,v,z,b,c,1,d)\ \longmapsto\
+ (u,v,z,1,c,\max(b,d),\min(b,d)).
+\]
+Let $P$ be the probability that the first two ballots agree.
+Then $P\ge1/2$ by the one-step probabilities. After a split the
+magnitude is at most $1/2$ and the margin toward the favorite after
+the third ballot is one. After agreement the magnitude is at most
+$3/4$ and the next margin is three or $-1$. For each range of $b$,
+\path{n7/seven_latest/certificate.md} bounds the rotation's gain in
+expected final magnitude strictly above $-H$ on a split and $H$
+on agreement, with a common $H>0$ on the possible branches.
+The gain thus exceeds $(2P-1)H\ge0$. Last-pair sorting reduces
+seventh to sixth.
+
+At fifth write $(u,v,z,b,1,c,d)$ with $c>d$. For $M/B\ge6/5$
+use ADO, row 1, by the comparison of
+\path{n7/late_lower/fifth.md}. Otherwise, if $b\le9/16$ or
+$(b\le3/4,z\le3/8)$, promote $\max(z,b)$ to third, put the
+strongest fourth and sort the rest in descending order. In the
+residual region a magnitude at most $1/4$ after opening agreement
+allows a better five-vote prefix. This hypothetical magnitude is
+determined by $u,v,t$. In all remaining cases put the strongest
+fourth, retaining the first three. Sort the tail for $b\le3/4$
+and use $(b,c,d)$ for $b>3/4$. These strict inequalities are
+certified in \path{n7/seven_nofifth/README.md}.
+
+For the strongest first, the alternatives are a shorter list
+and an exchange of the first two voters
+(\path{n7/seven_first/README.md}). For second, the reductions in
+\path{n7/seven_highfour/README.md} force the third and fourth
+abilities $z,w$ above $5/6,5/8$ respectively. The final comparison
+bounds the gain of exchanging the second and third divided by $1-z$,
+or gives strict improvement by a fixed prefix among
+\word{3456}, \word{345621}, \word{346521}, \word{245631}.
+
+Finally \path{n7/third_halves/README.md} excludes third at
+$2M\ge3B$, including equality. The last region requiring a separate
+comparison there is $3/2\le M/B\le13/8$ with $a_5/B\ge7/8$.
+Once fourth place is forced, none of the first three can be a copier,
+since deferring one would give a maximizer with the strongest third.
+
+\subsection{Exhaustion by the number of weak voters}
+
+\begin{proof}[Proof of sufficiency in Theorem~\ref{sev:main}]
+Let $q=\#\{i:2a_i\le M\}$. Call these voters weak and all others high.
+The table below gives sufficient row indices and contains every fully
+informative maximizer. Intersect each entry with $\{1,2,3,4\}$ whenever
+$2M\ge3B$.
+\[
+\begin{array}{c|l}
+q & \text{row indices}\\ \hline
+0,1&1,2,3,5,6,7,8\\
+2&1,2,3,5,6,7\\
+3&1,2,3,4,5,6,7,8\\
+4&1,2,3,4,5,8\\
+5&1,2,3,4\\
+6&1,2,3
+\end{array}
+\]
+For $q=4$ delete rows 5 and 8 also if $16B\le13M$ or $3a_5\le2M$.
+The regional maximum reductions are assembled in
+\path{n7/audit/selector.md}. Lemma~\ref{sev:short} already settles
+the eight-row assertion for copiers. We detail the strict exclusions
+for a seven-informative incumbent, following \path{n7/EIGHT_ORDERS.md}
+and \path{n7/audit/strict_incumbent.md}. Letters in chronological
+tuples again denote abilities divided by $M$.
+
+\paragraph{Zero or one weak voter.}
+The opening pair increases, and a sole weak voter is last. With the
+strongest fourth write $(u,v,z,1,c,d,e)$. Here $e<\min(c,d)$.
+For the strongest third write $(u,v,1,w,c,d,e)$ with $d>e$. At $q=0$
+this latter case has 180 words before successively excluding $c<e$,
+$w<e$ and $u<e$, removing $60,30,30$ respectively. Hence $e$ has
+rank 0. The following disjoint counts apply each column's tests
+from top to bottom.
+\[
+\begin{array}{lrr|lrr}
+\multicolumn{3}{c|}{\text{Strongest fourth}}&
+\multicolumn{3}{c}{\text{Strongest third}}\\
+& q=0&q=1&&q=0&q=1\\ \hline
+\text{initial}&120&60&\text{initial}&60&60\\
+v>z&80&40&w<d,\ c<d&20&20\\
+c<d&20&10&w<c,\ d<c&20&20\\
+z<d&4&1&u<\min(c,d)&8&8\\
+u<e&7&0&c<u<d&3&3\\
+z<c&3&3&d<u<c&3&3\\
+u<d&3&3&c<d,\ w<v&2&2\\ \hline
+\text{left}&3&3&\text{left}&4&4
+\end{array}
+\]
+In the fourth-position case $e,d,z$ now have ranks $0,1,5$, respectively,
+giving rows 1--3. In the third-position case $w,u>\max(c,d)$ so that
+$c,d$ occupy ranks 1 and 2 in some order. Only $w>v$ permits $c<d$,
+giving rows 5--8. See \path{n7/audit/high_four.md} and
+\path{n7/audit/high_third.md} for the comparisons.
+
+\paragraph{Two weak voters.}
+At $8M\ge13B$ the four-row reduction in \path{n7/four_close/README.md}
+and the exclusion of \word{3456120} in \path{n7/q2late/README.md}
+give rows 1--3. Otherwise the opening restrictions in
+\path{n7/positions/two_weak.md} reduce the count from 216 to 96 by
+excluding $48+24$ weak openings at third and $24+8+16$ at fourth.
+Write $i,j,k,l$ for the distinct ranks $2,3,4,5$ in some order.
+At fourth, $ijk6$ with $i<j$ can end in $l10$ or $1l0$. Removing
+the latter 12, the eight with $j>k$ in the former, and \word{2346510}
+leaves rows 1--3. At third, $ij6k$ can end in $l10,1l0,0l1$. Remove
+the latter 48, the 12 remaining with $i>j$, then the three with
+$i<j<k$ and $i<l$ and the six with $k<j$ and $\min(i,k)<l$.
+These leave rows 5--7.
+
+\paragraph{Three weak voters.}
+For $8M\ge13B$ use the same four-row reduction. Otherwise
+$B/M>8/13$. At third the remaining prefixes are \word{3465},
+\word{3564}, \word{4563} with endings \word{210}, \word{120}.
+The latter ending loses on the last two prefixes. At fourth the
+all-high opening gives rows 1 and 4. A weak opener leaves
+$(u,v,z,1,c,d,e)$ with $u\le1/2$, $1/2<v<z$, $c>1/2$ and
+$e<d\le1/2$. Of nine words, four with $u<d,c<z$ and two with
+$u<d,z<c$ lose. The case $d<u,z<c$ excludes \word{2346510}.
+The last two are rows 2 and 3. The proofs in
+\path{n7/v3quarter/README.md} split the $u<d$ comparisons at $d=1/4$.
+We describe one of these certificates below.
+
+\paragraph{Four to six weak voters.}
+For $q=4$ the reductions in \path{n7/four_weak/README.md} and
+\path{n7/nineteen/README.md} give, in the branch $8M<13B$,
+successive counts $60,44,19$. The last comparisons exclude
+\word{2465310}, \word{2465130}, ten words starting with $ij46$ or
+$ij56$ for $ij\in\{01,02,12,03,13\}$ and ending in descending order,
+and \word{2346510}. This leaves the six stated rows.
+The third-position exclusions in \path{n7/r4third/README.md}
+give the additional inequalities. For $q\ge5$ the reduction in
+\path{n7/half_four/README.md} gives rows 1--4. For $q=6$ we have
+$M\ge2B$ and \path{n7/three/README.md} gives rows 1--3.
+This exhausts the strict domain, assigning equality at $M/2$ to
+the weak class throughout.
+\end{proof}
+
+\subsection{How a certificate covers a continuous region}\label{sev:cert}
+
+Consider the two incumbents \word{0346521} and \word{1346520}
+with $d\le1/4$ in the three-weak case. They have the common form
+$A=(u,v,z,1,c,d,e)$ with
+\[
+ 0<u<d\le1/4,\qquad 0<e<d,\qquad 1/2<v<z<c,\qquad c>8/13.
+\]
+This formulation leaves the order of $u,e$ free. The certificate
+\path{n7/v3quarter/verify.cpp} uses the following rivals, written
+without their common final ability $e$.
+\[
+\begin{array}{ll}
+ (u,v,c,1,z,d), & (v,z,c,1,d,u),\\
+ (u,z,c,1,v,d), & (d,z,c,1,v,u).
+\end{array}
+\]
+A positive lower bound for the advantage of any one fixed rival
+suffices on each box. Selecting a different rival after seeing the
+ballots would invalidate this argument. Likewise, in comparisons that
+use a weighted sum of advantages, the weights are common across
+histories so the sum bounds a combination of unconditional scores.
+
+For the last three rivals a first bound drops their seventh gain
+and raises the incumbent's final ability to $d$. This reduces the
+comparison to six variables $(u,v,z,c,d,t)$. For a fixed first six
+let $G(h)$ denote the total seventh contribution to \eqref{sev:score}.
+It is convex and nondecreasing in $h$, with $G(0)=0$. If a rival $R$
+ends its six-list at $f\le d$, put $\lambda=e/d$. The correction to
+the lower bound satisfies
+\[
+ G_A(d)-G_A(e)+G_R(e)
+    \ \ge\ (1-\lambda)G_A(d)+G_R(\lambda f).
+\]
+On a subinterval of $[0,1]$ take the right endpoint in the first term
+and the left in the second. This retains a valid lower bound even
+when the final ability exceeds the rival's sixth.
+
+The direct test evaluates bounds on the stopped gains. The centered
+test fixes a rival at the rounded midpoint $p$, then encloses the
+variation of the score difference $F$ across the box $X$. With
+$J_i$ enclosing the piecewise derivatives, its basic lower bound is
+\[
+ \underline{F(p)}+
+ \sum_i \inf\bigl(J_i(X_i-p_i)\bigr).
+\]
+The continuation after a copying fifth ballot has zero gain for the
+decreasing tails used here. At clipping interfaces the bounds include
+the limiting branches, and both occurrences of $d$ in the modified
+incumbent vary together. The exchange of $z,c$ instead retains the
+true seventh ability on both sides. Factoring $c-z>0$ by divided
+differences avoids a vanishing margin at coincident ranks. The
+recursions including their derivative and clipping bounds are given
+in \path{n7/v3promote/method.md} and \path{n7/t4zc/README.md}.
+
+The integer enclosures use mesh $2^{-26}$ and outward rounding.
+Begin with $u$ in closed eighths numbered $0,1$ from zero and $z$
+in eighths $4,5,6,7$, with $v\in[1/2,1]$, $d\in[0,1/4]$,
+$t\in[0,1]$ and $c\in[8/13,1]$ rounded down at the lower end.
+Intersect with $u\le d$ and $v\le z\le c$. Bisect undecided boxes
+with shared endpoints, requiring every terminal box to pass.
+The eight initial products give $4{,}596{,}620$ visits through depth
+33. The $128$ direct, $964{,}641$ centered and $1{,}333{,}545$ secant
+acceptances account for all leaves, since twice their sum minus eight
+equals the visit count. This is one panel of the proof. The rank
+enumerations specify which other panels must be covered.
+
+The audit in \path{n7/audit/CONCLUSION.md} and
+\path{n7/audit/stages-bind23.tsv} tracks 214 stages. The replay
+record \path{n7/audit/evidence-bind23.tsv} covers 199 shell jobs,
+147 Python jobs and five controls. The proof uses the corrected
+derivative, clipping and strictness arguments catalogued in
+\path{n7/audit/revisions.tsv}. The finite witness and rank tests
+alone do not establish the continuous inequalities. These rely on
+the mathematical reductions, symbolic checks, integer arithmetic
+and the recorded compiler and runtime. The audit retains only
+digests for eight historical launcher or reader versions. It
+includes the mathematical sources, outcomes and the replay driver
+\path{n7/audit/repeat.py}.
+
+\subsection{Recovering every tied order}\label{sev:ties}
+
+For each maximizing row with copiers, extract its informative
+subsequence $P=(p_1,\ldots,p_r)$ in physical abilities, removing
+duplicate subsequences. Lemma~\ref{sev:short} ensures that none is
+missing. Keep every fully informative winning row separately.
+
+\begin{proposition}\label{sev:slots}
+For a given $P$, distribute $7-r$ slots in blocks of lengths $m_j$
+immediately after $p_j$. Grow the stopped tree of $P$ alone.
+At a history of length $j$ let $I_\sigma$ consist of the indices that
+voted for side $\sigma$. The following tests recover precisely the
+winning orders with informative subsequence $P$.
+\begin{enumerate}
+\item At every live history with $j<r$ and physical magnitude
+$x<p_{j+1}$, require
+$\sum_{i\in I_\sigma}(1+m_i)\le3$ for both sides.
+\item For slot $s$ in block $j$, replace $m_j$ by $s-1$ in these
+two counts. Its threshold is the minimum magnitude over histories
+of length $j$ where both counts remain below four, or one if none.
+Assign the $7-r$ weakest abilities bijectively to slots with
+ability at most threshold.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The first voter necessarily observes. Each subsequent copy repeats
+the most recent ballot, which names the posterior favorite even if it
+was itself a copy. The second test therefore enforces copying on
+exactly the histories reaching each slot. Since counts only increase,
+the first test prevents every loss of a positive gain in
+\eqref{sev:score}. Conversely a missed positive gain strictly lowers
+the score, and an inserted voter observing anywhere would change $P$.
+For thresholds $b_1\le\cdots\le b_{7-r}$, feasibility is equivalent to
+$a_i\le b_i$ for every $i\le7-r$. Filling the most restrictive slots
+first gives exactly
+\[
+ \prod_{i=1}^{7-r}
+ \bigl(\#\{j\le7-r:a_j\le b_i\}-i+1\bigr)
+\]
+assignments when feasible. See \path{n7/six_all/slots.md}.
+\end{proof}
+
+Both types of maximizer can coexist. Fix
+$(a_2,\ldots,a_7)=(461,491,607,635,658,1000)/4500$.
+At a unique $a_1$ in $(2120500,2120501)/10^8$ the only winners
+are \word{2356410} and \word{2456310}. The former's last ballot
+copies throughout the interval. The latter's seventh gain is strictly
+increasing and the scores cross. The quadratic isolation and the
+bounds excluding all other words are in \path{n7/audit/mixed_roots.md}.
+This explains why the strict reductions must apply to each fully
+informative incumbent even when another optimum contains a copier.

@@ -1,0 +1,23 @@
+{
+  "job": "secondhigh7/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/secondhigh7/run.sh",
+  "started": "2026-12-27T10:39:16+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "4261639adfa267f1147b9b316430ea818b45f26df901c192eadd45808ed1019d",
+  "exit_code": 0,
+  "products": 4,
+  "visits": 23674802,
+  "maximum_depth": 40,
+  "finished": "2026-12-27T10:41:53+00:00",
+  "elapsed_seconds": 157.8,
+  "evidence": [
+    "[PASS] secondhigh7 840 exact seven-vote and 2520 conditional comparisons",
+    "[PASS] secondhigh7 j7 visits 23266433 max 40",
+    "[PASS] secondhigh7 j6 visits 373819 max 28",
+    "[PASS] secondhigh7 j5 visits 31919 max 20",
+    "[PASS] secondhigh7 j4 visits 2631 max 15"
+  ]
+}

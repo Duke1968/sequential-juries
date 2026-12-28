@@ -1,0 +1,21 @@
+{
+  "job": "u7bca/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/u7bca/run.sh",
+  "started": "2026-12-27T11:19:02+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3212d61dbd4feab804579a4d37fd55ce053a74680ad5e778bd63b60a7fc102c8",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T11:24:54+00:00",
+  "elapsed_seconds": 352.41,
+  "evidence": [
+    "[PASS] 252 exact likelihood comparisons, 56 fifth-vote thresholds",
+    "[PASS] z panel 6 visits 10741677 maximum depth 30",
+    "[PASS] z panel 7 visits 14466897 maximum depth 30"
+  ],
+  "log_sha256": "e9c4a722761c6511ad7dfa8c1668b9d7141d98a87c7c9bda6ef7d8d55c9a01a9"
+}

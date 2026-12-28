@@ -1,0 +1,19 @@
+[PASS] 864 secant bounds, 428 strict exchanges, 426 direct checks
+[PASS] 3 exact obstructions to an unconditional opening exchange
+[PASS] chart0 visits2575 depth15 direct0 four1288 cpu0.0
+[PASS] chart1 visits2414975 depth27 direct83548 four1123940 cpu21.7
+[PASS] chart2 visits9456455 depth31 direct492430 four4232949 cpu105.2
+[PASS] chart3 visits72091 depth22 direct0 four36046 cpu106.1
+[PASS] chart4 visits7930035 depth27 direct353898 four3611120 cpu210.3
+[PASS] chart5 visits10860801 depth29 direct807288 four4623113 cpu355.7
+[PASS] chart6 visits9799559 depth31 direct143537 four4756243 cpu517.0
+[PASS] chart7 visits84182725 depth32 direct6539285 four35552078 cpu2110.5
+[PASS] chart8 visits42240575 depth30 direct5530821 four15589467 cpu2858.6
+[PASS] chart9 visits76005571 depth31 direct917999 four37084787 cpu4294.5
+[PASS] chart10.0 visits33772679 depth30 direct4515162 four12371178 cpu5082.2
+[PASS] chart10.1 visits53609049 depth31 direct2940899 four23863626 cpu6352.6
+[PASS] chart10.2 visits4598153 depth28 direct36313 four2262764 cpu6451.6
+[PASS] chart10.3 visits5385505 depth29 direct20642 four2672111 cpu6563.4
+[PASS] chart10.4 visits6611819 depth29 direct13298 four3292612 cpu6711.7
+[PASS] chart10.5 visits8733077 depth29 direct9717 four4356822 cpu6898.9
+[PASS] chart11 visits32584903 depth28 direct3839405 four12453047 cpu7564.1

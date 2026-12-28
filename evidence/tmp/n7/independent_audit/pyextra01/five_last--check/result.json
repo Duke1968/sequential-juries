@@ -1,0 +1,19 @@
+{
+  "job": "five_last/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/five_last/check.py",
+  "started": "2026-12-27T13:17:59+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5bd55c1fec38857a7fef525cd3b4041cb59d1a566e5fe801c97f758924449c27",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:18:05+00:00",
+  "elapsed_seconds": 6.33,
+  "evidence": [
+    "[PASS] all 120 ranks covered, 33 exact five-vote scans, 9 final copying equalities"
+  ],
+  "log_sha256": "d1bb902a9674ca9f97c4cfcda9d6c487272fe3d5652e1bedb087f3ab1daaffd8"
+}

@@ -1,0 +1,29 @@
+[PASS] 600 moment and containment checks, 600 exchanges, 590 prefix comparisons
+[PASS] 1160 box containments and raw secant lower endpoints, 967 strict exchanges, 920 direct wins
+[PASS] chart0 visits5709763 depth29 swaps2854859 prefix23 cpu98.3
+[PASS] chart1 visits5535861 depth29 swaps2767931 prefix0 cpu197.8
+[PASS] chart2 visits2677233 depth29 swaps1317232 prefix21385 cpu238.0
+[PASS] chart3 visits4852897 depth28 swaps2426449 prefix0 cpu329.5
+[PASS] chart4 visits5542153 depth29 swaps2761074 prefix10003 cpu427.5
+[PASS] chart5 visits4602387 depth29 swaps2182412 prefix118782 cpu487.1
+[PASS] chart6 visits3842643 depth28 swaps1921322 prefix0 cpu558.4
+[PASS] chart7 visits4958105 depth29 swaps2460964 prefix18089 cpu638.3
+[PASS] chart8 visits4019163 depth32 swaps1940729 prefix68853 cpu686.6
+[PASS] chart9 visits6739547 depth29 swaps3362471 prefix7303 cpu802.0
+[PASS] chart10 visits6084373 depth29 swaps3042187 prefix0 cpu901.0
+[PASS] chart11 visits2570377 depth29 swaps1283068 prefix2121 cpu935.6
+[PASS] chart12 visits8375669 depth30 swaps4185074 prefix2761 cpu1086.0
+[PASS] chart13 visits9248429 depth29 swaps4500902 prefix123313 cpu1235.9
+[PASS] chart14 visits6800243 depth29 swaps2953735 prefix446387 cpu1324.5
+[PASS] chart15 visits6537435 depth30 swaps3268718 prefix0 cpu1446.7
+[PASS] chart16 visits8540915 depth32 swaps4170944 prefix99514 cpu1592.4
+[PASS] chart17 visits6936253 depth35 swaps3152231 prefix315896 cpu1681.7
+[PASS] chart18 visits9460201 depth30 swaps4623115 prefix106986 cpu1838.6
+[PASS] chart19 visits7785313 depth29 swaps3892657 prefix0 cpu1963.6
+[PASS] chart20 visits3318337 depth29 swaps1650913 prefix8256 cpu2010.6
+[PASS] chart21 visits13126041 depth30 swaps6538413 prefix24608 cpu2258.5
+[PASS] chart22 visits11903063 depth29 swaps5793366 prefix158166 cpu2450.9
+[PASS] chart23 visits7959751 depth29 swaps3383231 prefix596645 cpu2548.3
+[PASS] chart24 visits3179769 depth28 swaps1589885 prefix0 cpu2605.2
+[PASS] chart25 visits4390013 depth31 swaps2096465 prefix98542 cpu2673.1
+[PASS] chart26 visits4268331 depth34 swaps1656994 prefix477172 cpu2724.1

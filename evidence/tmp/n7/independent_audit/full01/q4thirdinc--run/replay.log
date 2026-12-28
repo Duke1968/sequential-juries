@@ -1,0 +1,5 @@
+[PASS] decreasing opening scans 54, excluded 2592, exact swaps 144
+[PASS] decreasing opening direct case 0 visits 3187675 depth 34
+[PASS] decreasing opening direct case 1 visits 10587813 depth 36
+[PASS] decreasing opening exchange lead 0 visits 7050768 depth 35
+[PASS] decreasing opening exchange lead 2 visits 4370172 depth 32

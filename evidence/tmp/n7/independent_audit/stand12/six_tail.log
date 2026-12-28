@@ -1,0 +1,6 @@
+[PASS] signed active and clipped reversal, moment, weighted branch and terminal secants
+[PASS] strongest third: 60 increasing openers, 20, 6, three representatives
+[PASS] 3 copier ties, 2 failed shortcuts and 6 exact seam comparisons
+[PASS] 360 conditional reversal bounds at both 3-1 signs and ties
+[PASS] 20 terminal secants, 20 direct, 12 first-last, 18 third-fourth positives
+[PASS] through-w insertion, 17 tangent and 16 moment bounds

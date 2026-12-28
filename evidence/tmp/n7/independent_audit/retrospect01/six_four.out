@@ -1,0 +1,12 @@
+[PASS] rank and algebra (120, 60, 30, 10, ['235641', '245631', '345621']) ((17, 6, 18), 2250, 144)
+[PASS] baseline files 35
+[PASS] replay six_last 7
+[PASS] replay six_inc 3
+[PASS] replay six_fourinc 4
+[PASS] replay six_midcopy 4
+[PASS] replay six_midcopy/active 3
+[PASS] exact {'last': 144, 'tie': 44, 'opening': 144}
+[PASS] last_bounds 80
+[PASS] high_bounds 320
+[PASS] exchange {'opening': 60, 'opening rank': 60, 'opening local': 60, 'active': 72, 'active rank': 70, 'active local': 72}
+[PASS] copying {'cases': 32, 'rank': 32, 'local': 32, 'test4': 24}

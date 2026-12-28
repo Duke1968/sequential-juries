@@ -1,0 +1,29 @@
+{
+  "job": "first_d_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/first_d_close/run.sh",
+  "started": "2026-12-27T16:19:10+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8cbf1a2d2b26e55c3f6e41612e24dc6e0d1b0a7e15796c2362759ae9b92305b1",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 11,
+  "finished": "2026-12-27T16:28:28+00:00",
+  "elapsed_seconds": 558.75,
+  "evidence": [
+    "[PASS] first-sixth part 0 , 8327 boxes depth 25",
+    "[PASS] first-sixth part 1 , 256321 boxes depth 35",
+    "[PASS] first-sixth part 2 , 506813 boxes depth 34",
+    "[PASS] first-sixth part 3 , 7223262 boxes depth 64",
+    "[PASS] first-sixth part 4a, 4810387 boxes depth 57",
+    "[PASS] first-sixth part 4b, 4120387 boxes depth 55",
+    "[PASS] first-sixth part 4c, 3529989 boxes depth 52",
+    "[PASS] first-sixth part 4d, 3137337 boxes depth 51",
+    "[PASS] first-sixth part 5 , 9451393 boxes depth 51",
+    "[PASS] first-sixth part 6 , 6176371 boxes depth 43",
+    "[PASS] 396 rational exchanges, 7 extra active, 7 exact thresholds, 162 near equal, H\u2033 limit \u22129/256"
+  ],
+  "log_sha256": "e13ea3dca17129f9fc3306246e1eb0ee97d37190dc74899e9b9b52428a4d3532"
+}

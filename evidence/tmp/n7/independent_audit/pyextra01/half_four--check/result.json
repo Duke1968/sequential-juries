@@ -1,0 +1,19 @@
+{
+  "job": "half_four/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/half_four/check.py",
+  "started": "2026-12-27T13:04:13+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e5fffd08c1e69b8d1f97f6164fab6ad55e089c7c10e41c74ed2f72d68054c8cc",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:05:22+00:00",
+  "elapsed_seconds": 69.52,
+  "evidence": [
+    "[PASS] 70 full scans, 29 ties, 4 distinct unique representatives, three selectors"
+  ],
+  "log_sha256": "9d98b66ee300e045cde82a03fb2c887e992535aef52019b5d91bbf470e45b88f"
+}

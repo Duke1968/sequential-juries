@@ -1,0 +1,19 @@
+{
+  "job": "weak_threshold/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/weak_threshold/check.py",
+  "started": "2026-12-27T13:20:54+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "6560dd4cdbedcf215746774a4c989e5c8010483b6ec213e72ad523ba9b3b8bcd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:21:00+00:00",
+  "elapsed_seconds": 6.4,
+  "evidence": [
+    "[PASS] 348 strict threshold exchanges by joint likelihood and gains, 13 full scans including exact copying boundaries"
+  ],
+  "log_sha256": "5bb48a1c4bf30beb11990c6dfd26ddeba8d6e8fd0907e38c189054bb37700152"
+}

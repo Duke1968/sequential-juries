@@ -1,0 +1,19 @@
+{
+  "job": "moment/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/moment/check.py",
+  "started": "2026-12-27T13:05:37+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "cc46ea23e2d56e7e0969876451ee80b4ff3a7846a306cc6053297c0d67386d21",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:05:41+00:00",
+  "elapsed_seconds": 3.69,
+  "evidence": [
+    "[PASS] 1.2 million triples against 5 rival orders, 3.6 million swaps and 2,590 exact comparisons"
+  ],
+  "log_sha256": "fa66e9c05d543236bef1719c9e5db336852cdced508026e32fc5287696da3403"
+}

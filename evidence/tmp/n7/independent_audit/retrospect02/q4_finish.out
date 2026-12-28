@@ -1,0 +1,5 @@
+[PASS] shared high-swap formula, endpoint derivatives, clipped moment bounds
+[PASS] weak promotion, monotone slopes and fifth clipping penalty
+[PASS] moving-threshold secants and fixed and repeated terminal derivatives
+[PASS] 19 orders, 6 survivors, all four weak panels and quota masks
+[PASS] joint likelihood thresholds, sixth copying with a live seventh, exchange obstruction

@@ -1,0 +1,10 @@
+[PASS] rank and algebra (16, 24, 6)
+[PASS] baseline files 23
+[PASS] replay five_positions 8
+[PASS] replay five_inc 2
+[PASS] replay five_third 2
+[PASS] direct {'inc': 192, 'third': 288, 'fifth': 288}
+[PASS] position (51, 40)
+[PASS] terminal 200
+[PASS] third (104, [11, 98])
+[PASS] inc 40

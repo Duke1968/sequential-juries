@@ -1,0 +1,3 @@
+[PASS] 1433 n7 inputs, 10 revisions, 103 dependency declarations, 8 unavailable historical harness digests
+[PASS] repair04 5 changed files, 3 reconciled runs
+[PASS] 355 records reclassified from transcripts, 68 passes re-parsed, 18 pending

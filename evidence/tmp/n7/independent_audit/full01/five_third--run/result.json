@@ -1,0 +1,20 @@
+{
+  "job": "five_third/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/five_third/run.sh",
+  "started": "2026-12-27T17:24:32+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2a7c653a2dd540587f07d3aa719f7ca65c1b56600d96822cdf6e7d027e349b63",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T17:24:42+00:00",
+  "elapsed_seconds": 9.9,
+  "evidence": [
+    "[PASS] third-fourth swap: 18171 split and 3725595 general nodes",
+    "[PASS] 72 likelihood comparisons and the agreement obstruction"
+  ],
+  "log_sha256": "1e1d4a360579e17251df248755b8fb50d48793a5aa94308e04a3b1498a697b1c"
+}

@@ -1,0 +1,19 @@
+{
+  "job": "midseven/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/midseven/run.sh",
+  "started": "2026-12-27T11:38:26+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2a1509caac85dcce3cb10b0755b6002522f0aebb19f7ae0db7f70d32050010dd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:39:33+00:00",
+  "elapsed_seconds": 66.32,
+  "evidence": [
+    "[PASS] middle 715797 nodes 357899 leaves depth 42"
+  ],
+  "log_sha256": "369fb6d67a2545043107e1902f74a3867624c8c943441cb4ba8e296266e7375b"
+}

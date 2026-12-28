@@ -1,0 +1,16 @@
+[PASS] m0 w4 nodes1724849 depth27 side0 sw5 0 sw6 0 center 862425
+[PASS] m0 w5 nodes353245 depth24 side0 sw5 22 sw6 1698 center 174903
+[PASS] m0 w6 nodes98351 depth22 side0 sw5 147 sw6 12200 center 36829
+[PASS] m0 w7 nodes9391 depth19 side0 sw5 1 sw6 3610 center 1085
+[PASS] m1 w4 nodes760701 depth25 side0 sw5 0 sw6 0 center 380351
+[PASS] m1 w5 nodes256495 depth23 side0 sw5 3 sw6 1465 center 126780
+[PASS] m1 w6 nodes103617 depth22 side0 sw5 137 sw6 13172 center 38500
+[PASS] m1 w7 nodes11671 depth19 side0 sw5 1 sw6 4366 center 1469
+[PASS] m0 w4 nodes840041 depth24 side1 sw5 0 sw6 0 center 420021
+[PASS] m0 w5 nodes616585 depth23 side1 sw5 814 sw6 0 center 307479
+[PASS] m0 w6 nodes1012235 depth26 side1 sw5 68369 sw6 0 center 437749
+[PASS] m0 w7 nodes1404211 depth27 side1 sw5 265667 sw6 0 center 436439
+[PASS] m1 w4 nodes485149 depth23 side1 sw5 0 sw6 0 center 242575
+[PASS] m1 w5 nodes548899 depth24 side1 sw5 507 sw6 0 center 273943
+[PASS] m1 w6 nodes937817 depth26 side1 sw5 62599 sw6 0 center 406310
+[PASS] m1 w7 nodes1361105 depth26 side1 sw5 264563 sw6 0 center 415990

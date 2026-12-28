@@ -1,0 +1,19 @@
+{
+  "job": "regimes/identities",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/regimes/identities.py",
+  "started": "2026-12-27T12:22:39+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5b3568c6f82ad51d98e222a777cf9745e1a880733b04d8eb47a722a3ad9f2a60",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:23:46+00:00",
+  "elapsed_seconds": 67.19,
+  "evidence": [
+    "[PASS] Posterior second moment, derivatives, pair comparison and scalar margins"
+  ],
+  "log_sha256": "cd9c78d3cb51dfef29b7852a8a28b5f6ffc34b7c9010771b36ce1f12892744f2"
+}

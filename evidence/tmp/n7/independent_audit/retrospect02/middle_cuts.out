@@ -1,0 +1,10 @@
+[PASS] identities secants, hinges, support, slope
+[PASS] constants support and derivative constants
+[PASS] polynomials [[(240, 0), (240, 0), (9504, 528)], [(240, 0), (240, 0), (9504, 528)]]
+[PASS] copies (80, 80)
+[PASS] lower_active (288, 0)
+[PASS] lower_unit (180, 0)
+[PASS] close_unit (180, 16)
+[PASS] baseline sources 26
+[PASS] full01/middle_below 10
+[PASS] full01/middle_close 16

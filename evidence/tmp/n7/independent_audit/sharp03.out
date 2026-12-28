@@ -1,0 +1,4 @@
+[PASS] both algebraic-root bracketing profiles, 10080 two-state enclosures
+[PASS] sharp witness global margin and strict runner-up
+[PASS] 11 distinct witness profiles from both eight-order lists, 55440 enclosures
+[PASS] all 5040 reference scores enclosed, 16 threshold equalities on that profile

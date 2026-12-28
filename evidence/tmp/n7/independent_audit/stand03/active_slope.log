@@ -1,0 +1,5 @@
+[PASS] 3-2 slope at equal abilities 27 positive, 1 zero controls
+[PASS] monotone posterior contribution 15 positive, 0 zero controls
+[PASS] moment derivative in prior square 24 positive, 6 zero controls
+[PASS] moment derivative in ability square 16 positive, 20 zero controls
+[PASS] 11 posterior, secant, hinge and loss identities

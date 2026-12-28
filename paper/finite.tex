@@ -1,0 +1,456 @@
+\section{A strict counterexample at twenty-seven voters}
+\label{sec:finite}
+
+Call a position \emph{early} if it is at most \(k+1\). The proof separates two
+questions. Which order of ability classes maximizes reliability? Within a
+block of equally able voters, which position benefits most from a small
+increase in ability? At 27 voters the answers force the strongest voter
+past the quota.
+
+\begin{theorem}\label{fin:late}
+For \(n=27\) there is a strict rational ability profile and a fixed
+order \(\pi_*\) such that, for every early order \(\pi\),
+\[
+  \rho(\pi_*)-\rho(\pi)>2^{-271}.
+\]
+In particular every optimal order places the strongest voter in position
+15 or later.
+\end{theorem}
+
+We give the profile first. Write \(\eta=2^{-128}\). The actual abilities
+are \(\eta h\), with \(h\) as in Table~\ref{fin:profile}. The subscripts
+enumerate voters within a class. The rows, read downwards and in order of
+increasing subscript, list the voters in increasing order of ability.
+Thus \(M=\eta(1+\eta)\).
+
+\begin{table}[htbp]
+\centering
+\caption{The strict profile and its six limiting classes.}
+\label{fin:profile}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Voters & Range & \(h\) & Limiting class\\
+\midrule
+\(L_i\) & \(1\le i\le12\) & \(36/256+i\eta^2\) & \(L\)\\
+\(C\) & & \(47/256\) & \(C\)\\
+\(D\) & & \(89/256\) & \(D\)\\
+\(E\) & & \(165/256\) & \(E\)\\
+\(F_i\) & \(1\le i\le3\) & \(250/256+i\eta^2\) & \(F\)\\
+\(H_i\) & \(1\le i\le8\) & \(1+i\eta^2\) & \(H\)\\
+\(S\) & & \(1+\eta\) & \(H\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The proposed order is
+\[
+ \pi_*=(L_1,C,D,E,F_1,F_2,H_1,\ldots,H_8,S,F_3,L_2,\ldots,L_{12}).
+\]
+Its strongest voter \(S\) acts in position 15. In zero-based ranks the
+same order is
+\[
+ (0,12,13,14,15,16,18,19,\ldots,25,26,17,1,2,\ldots,11).
+\]
+
+\subsection{A uniform scale estimate}
+
+For this section write the actual ability as \(\lambda h\) and the
+posterior magnitude as \(x=\lambda u\). This choice of units permits
+\(h\) slightly above one. Write \(V_\lambda(\pi,h)\) for the expected
+terminal \(u\), using \(h\) also for the vector of abilities in these
+units. Thus \(2\rho-1=\lambda V_\lambda\) for \(\lambda>0\).
+At zero scale, a voter \(h\) facing \(u<h\) confirms with probability
+\((h+u)/(2h)\). The two new magnitudes are \((h+u)/2\) and
+\((h-u)/2\). The voter copies for \(u\ge h\).
+
+\begin{lemma}\label{fin:scale}
+Suppose \(c\le h_i,\widetilde h_i\le2\), where \(0<c\le1\), and
+\(0\le\lambda<1/2\). For \(L_0=2/c\) and every fixed order,
+\[
+ \left|V_\lambda(\pi,h)-V_0(\pi,\widetilde h)\right|
+ \le n(2+8L_0)\lambda^2
+       + L_0\sum_i|h_i-\widetilde h_i|.
+\]
+\end{lemma}
+\begin{proof}
+At each live history orient the tally by the current posterior favorite.
+All zero-scale continuation values are \(L_0\)-Lipschitz in \(u\) on
+\([0,2]\). Indeed the payoff at stopping is \(u\). In the active region,
+varying the confirmation probability contributes at most
+\(2/(2h)\le 1/c\) to the Lipschitz constant. Varying the child arguments
+contributes at most \(L_0/2\). The copy region inherits the child
+constant, and at equality the confirmation branch has mass one and
+leaves the magnitude unchanged. This proves the claim by induction.
+The same argument with the current \(h\) variable works because
+\(u/(2h^2)\le 1/(2h)\) on the active region. Changing one ability
+at a time gives the last term in the bound.
+
+At fixed \(u<h\), put \(D_e=2+e\lambda^2 u(h-eu)\) for \(e=\pm1\).
+The two branch probabilities and magnitudes are
+\[
+ p_e=\frac{(h+eu)D_e}{4h},
+ \qquad u_e=\frac{h+eu}{D_e}.
+\]
+Since \(hD_e-(h+eu)=(h-eu)(1+e\lambda^2uh)\ge0\), the child magnitudes
+stay in \([0,2]\). The confirmation probability changes from zero scale
+by \(\lambda^2u(h^2-u^2)/(4h)\le\lambda^2\). Each argument changes by
+\(u_e|D_e-2|/2\le8\lambda^2\). Copying is unchanged. Applying these
+bounds to the zero-scale child functions adds at most
+\((2+8L_0)\lambda^2\) per ballot to the maximum continuation error.
+\end{proof}
+
+\subsection{Exact evaluation of a fixed order}
+
+The following method gives an independent way to evaluate the proposed
+order and its marginal gains. It uses the disjoint ranges of the two
+posterior updates.
+
+\begin{lemma}\label{fin:fold}
+At zero scale the value of any suffix of length \(m\), as a function of
+the incoming magnitude, is continuous and piecewise polynomial of degree
+at most \(m+1\). At most \(m\) positive breakpoints suffice
+simultaneously for all live tallies. For rational abilities, the score
+of a fixed order and its one-sided derivative in a prescribed rational
+direction can be evaluated exactly in \(O(n^5)\) arithmetic operations
+with \(O(n^3)\) storage.
+\end{lemma}
+\begin{proof}
+Use \(y\) for the number of the first \(j\) ballots favoring the present
+favorite. At a confirmation the new count is \(y+1\). At a reversal it
+is \(j-y+1\). A stopped child has value \(u\). If \(P,N\) are the
+respective child functions, the parent function below the copy threshold
+is
+\[
+ \frac{h+u}{2h}P\left(\frac{h+u}{2}\right)
+ +\frac{h-u}{2h}N\left(\frac{h-u}{2}\right).
+\]
+Above it the value is \(P(u)\), with agreement at equality. Given a
+common set \(\mathcal C\) of positive child breakpoints, take
+\[
+ \{h\}\ \cup\ \{b\in\mathcal C:b>h\}\
+ \cup\ \{|2b-h|:b\in\mathcal C,\ b\le h\}
+\]
+and discard zero. A child breakpoint below \(h\) lies in one of the
+two half intervals cut at \(h/2\). It therefore contributes at most
+one positive preimage. Higher breakpoints pass through the copy branch.
+This proves the count and degree bounds by induction from the linear
+terminal value.
+
+For exact arithmetic take \(h_i=A_i/D\) with positive integers
+\(A_i,D\), and work in the coordinate \(X=Du\), measuring values in the
+same units. Starting with \(d_0=1\), use
+\(d_m=2^{m+1}A_i d_{m-1}\) as the common denominator when voter \(i\)
+starts the suffix. A child numerator monomial \(bX^j\) contributes
+\[
+ b\,2^{m-j}(A_i\pm X)^{j+1}
+\]
+on its active branch. A copied numerator is multiplied by
+\(2^{m+1}A_i\). Thus all permutations have the same score denominator
+\(D\,2^{n(n+3)/2}\prod_i A_i\) before cancellation. Each piece takes
+\(O(m^2)\) operations by binomial expansion. There are \(O(n)\) layers,
+\(O(n)\) tallies and \(O(n)\) pieces per tally, and two layers suffice
+in memory. The integers have polynomial bit length. For example, a
+bound on both the denominator and the sum of absolute coefficients
+increases by a factor of at most
+\(2^{m+2}(1+\max_i A_i)^{m+1}\) per layer.
+
+For the derivative replace \(A_i\) by \(A_i+\delta b_i\) with
+\(\delta\downarrow0\). On a sufficiently small right neighborhood every
+breakpoint is affine in \(\delta\). The recursion uses only finitely many
+comparisons, additions and absolute values to construct the partition.
+Lexicographic comparison of constant and linear coefficients orders the
+breakpoints and their midpoints, including pieces that open at zero
+width. Merge persistent duplicates and use the copy rule at persistent
+equality. Carry the constant and linear coefficients through the
+numerator and denominator arithmetic and apply the quotient rule at
+\(X=0\). The same polynomial bit bound follows by including
+\(\max_i|b_i|\) in the coefficient estimate.
+\end{proof}
+
+The implementation in \path{minimum_peak/search/folding/exact.py}
+also compares the result with direct rational recursion on 140 instances
+of sizes 3 through 11. The lemma evaluates a given order. The proof
+that no other class order wins requires a separate comparison.
+
+\subsection{Exhausting the class orders}
+
+Set the abilities in the third column of Table~\ref{fin:profile}
+to their limits as \(\eta\downarrow0\). A class word specifies the order
+up to relabeling within the six classes. Define
+\[
+       w_*=LCDE\,F^2 H^9 F L^{11}.
+\]
+Here exponents denote repetitions. Let \(g_j\) be the derivative of the
+zero-scale value of \(w_*\) with respect to the normalized ability of
+the voter in position \(j\), evaluated at the limiting profile.
+
+\begin{lemma}[Integer certificate]\label{fin:cert}
+At zero scale the word \(w_*\) exceeds every other class word in score
+by more than \(9\cdot10^{-9}\). Its tree has no equality at a copy
+threshold and no zero terminal posterior. Furthermore,
+\[
+              g_{15}-\max_{7\le j\le14}g_j>2^{-12}.
+\]
+\end{lemma}
+\begin{proof}
+We describe the exhaustive computation in
+\path{minimum_peak/upper27/deficit.cpp}. Its objective is to minimize
+the expected terminal deficit \(1-u\). This is nonnegative for the
+limiting profile. At a live history let \(a,b\) denote the votes still
+needed by the favorite and its opponent. Confirmation changes the quotas
+to \((a-1,b)\), reversal to \((b-1,a)\). Either zero quota stops the
+process. With \(\ell\) ballots left the quotas sum to \(\ell+1\).
+At the initial tie choose either orientation by symmetry.
+
+\paragraph{A bound on every continuation.}
+Given the remaining class counts and quotas, allow the choice of the
+next class to depend on all previous ballots. Minimizing deficit with
+this freedom gives a lower bound for every fixed completion. A table
+of piecewise linear functions bounds this minimum from below on
+\(0\le u\le1\). Use grid points \(i/256\), endpoint heights in units of
+\(2^{-41}\), and the exact terminal function \(1-u\).
+
+Consider one possible next ability \(h=H/256\). For \(0\le i\le H\)
+let \(A_i,B_i\) be twice the heights of the confirmation and reversal
+child bounds at \((H+i)/512\) and \((H-i)/512\), respectively.
+These are integers since the arguments are nodes or half-nodes. The
+mixture at the parent node, in height units, is
+\[
+       R_i=\frac{(H+i)A_i+(H-i)B_i}{4H}.
+\]
+On the cell ending at node \(i\) both child arguments stay in single
+grid cells. Write \(v\in[0,1]\) for the fractional coordinate on the
+parent cell. The chord joining \(R_{i-1}\) to \(R_i\) exceeds the
+mixture of the two child interpolants by the signed amount
+\[
+       \frac{v(1-v)}{4H}
+         \big[(A_i-B_i)-(A_{i-1}-B_{i-1})\big].
+\]
+This follows by multiplying the affine probabilities by the affine
+child interpolants. Subtract the positive part of the bracket divided
+by \(16H\) from both endpoints and round down. Before division the computation
+checks that the integer correction is at most each corresponding
+numerator. Both adjusted endpoints are therefore nonnegative.
+A copy cell inherits the confirmation bound and both formulas agree at
+\(u=h\). Taking the minimum over incident cells and available next voters
+at each node can only lower the chords. This proves validity by
+induction, without any convexity assumption on the stopped value.
+
+\paragraph{Fixed prefixes.}
+A node of the search specifies a common prefix of classes for every
+history. Its live histories record their own masses, magnitudes and
+quotas. Extend the prefix once by each available class, using that
+class on every live history. The posterior mesh \(2^{-35}\) is exact
+because the inputs have denominator \(2^8\) and at most 27 halvings
+occur. Use mass units \(2^{-60}\). If a parent has integer mass \(p\)
+and the reversal probability is \(r\), put \(q=\lfloor pr\rfloor\).
+On active branches allocate the integer masses shown here.
+\[
+ \begin{array}{lcc}
+ &\text{confirmation}&\text{reversal}\\
+ \text{upper bound for }w_* &p-q&q+1\\
+ \text{lower bound for competitors}&p-q-1&q .
+ \end{array}
+\]
+Zero lower masses are discarded. A copy passes the entire mass to its
+child. These bounds hold separately for each child, including the case
+of an integral product \(pr\).
+
+Evaluate \(w_*\) to stopping with upper masses. For any competing prefix,
+add the accumulated lower deficits from stopped histories and the sum
+over live histories of each lower mass times the interpolated
+continuation bound, rounded down. If this sum exceeds the upper bound
+for \(w_*\), the whole prefix loses. Count its completions by the
+multinomial coefficient of its remaining class counts. Otherwise keep
+extending the common prefix. This use of a common next class enforces
+the fixed-order requirement.
+
+The grid numerators are below \(2^{54}\). Each upper split adds only
+one mass unit, so total mass stays below \(2^{60}+2^{27}\) units.
+Probability products are below \(2^{97}\) and accumulated deficits
+below \(2^{102}\). Signed 128-bit integers suffice for the large
+products. The search prunes 114,185 prefixes, leaves \(w_*\) as the
+sole survivor, and accounts for
+\[
+          \frac{27!}{12!\,3!\,9!}=10{,}440{,}746{,}316{,}000
+\]
+class words. The smallest pruning margin exceeds \(9/10^9\).
+A separate search uses signed posteriors and upper bounds on score.
+The code in {\small\path{minimum_peak/upper27/cert.cpp}} gives the same count and
+survivor, with the margin rounded down to \(914/10^{11}\).
+
+\paragraph{Marginal gains.}
+The rational tree calculation checks all threshold and terminal
+signs of \(w_*\) in {\small\path{minimum_peak/upper27/exact.py}}.
+On an active
+branch let \(z\) denote the signed incoming posterior in normalized
+units, \(p=(h+z)/(2h)\), and \(U,W\) the child scores at
+\((z+h)/2,(z-h)/2\). With primes denoting input derivatives, the
+contribution to the derivative with respect to the current ability,
+conditional on this history, is
+\[
+       -\frac{z}{2h^2}(U-W)+\frac{pU'-(1-p)W'}{2}.
+\]
+Weight these contributions by the probabilities of reaching the
+histories. The minimum difference \(g_{15}-g_j\) for \(7\le j\le14\),
+rounded down in billionths, is 408,126. The independent computation
+using Lemma~\ref{fin:fold} gives the same bound.
+\end{proof}
+
+\subsection{Separating the voters}
+
+\begin{proof}[Proof of Theorem~\ref{fin:late}]
+First keep the scale at zero and raise the normalized ability of \(S\)
+from 1 to \(1+\eta\). Against orders whose class word differs from
+\(w_*\), the advantage of \(\pi_*\) remains above
+\(9\cdot10^{-9}-32\eta\) by Lemmas~\ref{fin:scale} and \ref{fin:cert},
+taking \(c=1/8\).
+
+For an early competitor of class word \(w_*\), the voter \(S\) must
+occupy one of positions 7 through 14. The mesh \(2^{-35}\) and the
+strict inequalities in Lemma~\ref{fin:cert} give clearance at least
+\(2^{-35}\) from all copy thresholds and from terminal zero.
+Under a perturbation of one unit voter by \(s\in[0,\eta]\), a matched
+path has posterior displacement at most \(s\) by induction. The
+perturbed voter has unchanged incoming posterior. Thus no branch changes
+its active or copying status and the terminal sign stays fixed.
+
+Each path contributes a product of at most 27 ballot probabilities
+and one terminal magnitude. Each factor is at most two, and its first
+and second derivatives in \(s\) have magnitude at most 16. Indeed,
+the changed ballot has probability \((1\pm z/(1+s))/2\) when active.
+Later posteriors are affine on the path with slope of magnitude at most
+one, and all normalized abilities exceed \(1/8\). The product rule
+bounds the second derivative of the whole score in magnitude by
+\[
+            2^{27}\,28^2\,16^2\,2^{28}<2^{74}.
+\]
+Hence the advantage of marking position 15 instead of any early unit
+position exceeds \(2^{-12}\eta-2^{75}\eta^2\).
+
+Finally make the remaining perturbations in Table~\ref{fin:profile}
+and set \(\lambda=\eta\). Each further ability change is at most
+\(12\eta^2\) in normalized units. Lemma~\ref{fin:scale} bounds the
+change of each score by
+\[
+             27(2+8\cdot16+12\cdot16)\eta^2<2^{14}\eta^2.
+\]
+Both comparisons therefore leave a normalized advantage above
+\(2^{-14}\eta\). Multiplication by \(\eta/2\) proves the asserted
+reliability gap.
+\end{proof}
+
+\begin{remark}\label{fin:other}
+Separate examples at \(n=29,31,33\) place the strongest in positions
+16, 17 and 18, respectively, and also beat every early order.
+Only 19, 20 and 21 voters have positive limiting ability in these
+examples. The certificates are in {\small\path{minimum_peak/upper29/}},
+{\small\path{minimum_peak/upper31/}} and {\small\path{minimum_peak/upper33/}}.
+They retain
+the original quota after deleting the remaining voters in the limit.
+For an arbitrary competitor, postponing stopping until the retained
+votes reach quota or the full sequence ends gives an upper bound by
+the submartingale property of the absolute posterior. The constructed
+orders put the deleted voters last, so stopping at the retained quota or
+exhaustion of the retained sequence gives a lower bound. Deletion
+preserves an early placement of the strongest. The scale estimates
+in the respective certificates control the effect of the deleted
+voters on the posterior. The 27-voter proof uses all voters directly
+and needs no monotonicity in jury size.
+\end{remark}
+
+\subsection{A local obstruction at twenty-five voters}
+
+One approach to a lower bound on the first counterexample would improve
+any late order by moving its strongest voter forward. Even allowing
+several additional classes of nearby competitors leaves a strict
+obstruction.
+
+\begin{proposition}\label{fin:local}
+At \(n=25\) there is a strict rational profile and a trial order with
+its strongest voter in position 14 that beats all 2,638 distinct
+alternatives in the following union.
+\begin{enumerate}
+\item A transposition or a removal and reinsertion spanning at most
+nine positions, measured by the absolute difference of the two indices.
+\item Any move of either kind, of any span, that places the strongest
+voter in an early position.
+\item Any permutation within five consecutive positions, or any pair of
+adjacent transpositions.
+\end{enumerate}
+The identity is excluded. A different early order beats the trial order.
+\end{proposition}
+
+\begin{proof}
+Here \(i\) labels the voter in trial position \(i\), independently of
+ability rank. Set \(\lambda=2^{-30}\) and give this voter ability
+\(\lambda h_i\), where
+\[
+\begin{aligned}
+ h_i&=b_i/256+\bigl(16r_i+1024\,\mathbf 1_{\{i=14\}}\bigr)/2^{26},\\
+ b&=(57,70,132,256^{\times11},216,222,198,57^{\times8}),\\
+ r&=(8,0,0,0,1,2,3,4,5,6,7,8,9,10,0,0,0,4,6,7,5,3,2,1,0).
+\end{aligned}
+\]
+The vector entries marked by \(\times\) are repeated. The abilities
+are distinct, with \(h_{14}\) largest. An improving early order, written
+in trial labels, is
+\[
+ (2,3,17,15,16,4,5,\ldots,10,14,11,12,13,1,18,\ldots,25).
+\]
+The transposition of positions 5 and 15 also improves the trial order.
+
+The first two families give 611 distinct alternatives. For a fixed
+span \(d>1\) there are \(3(25-d)\) single moves, and at span one there
+are 24. Beyond span nine one adds the four exchanges of voter 14 with
+positions 1 through 4, the four direct insertions there, and the
+moves of an earlier voter \(i\le13\) to \(j\ge14\) with \(j-i>9\).
+The windows give \(21\cdot120-20\cdot24-1=2039\) nonidentity
+permutations, since the overlap at each successive window fixes
+the new endpoint. Pairs of adjacent swaps with starting indices
+at distance at least four add \(20+\cdots+1=210\) permutations.
+Exactly the 222 single moves of span at most four have already
+appeared in the first two families.
+
+The two programs use different arithmetic. The backward calculation is
+in {\small\path{minimum_peak/exchange25/local25.cpp}}. Its independent
+forward check is in {\small\path{minimum_peak/exchange25/local25_audit.cpp}}.
+Posterior
+magnitudes at zero scale are exact multiples of \(2^{-51}\).
+Backward averaging rounds down at each node to units of \(2^{-60}\),
+losing at most 25 units per score. A separate forward calculation
+splits integer path masses in units of \(2^{-72}\), flooring one
+child and assigning the balance to the other. Since child values lie
+in \([0,2]\), this costs at most two units per split. Flooring leaf
+contributions costs one unit each. The total error per score is below
+\(3\cdot2^{25}\) forward units. All products fit in signed 128-bit
+arithmetic.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Gap in units of \(2^{-60}\) & Backward & Forward, truncated\\
+\midrule
+Trial over best of 2,638 & \(1{,}457{,}591\) & \(1{,}457{,}590\)\\
+Early order over trial & \(2{,}101{,}635{,}110{,}741{,}541\) & \(2{,}101{,}635{,}110{,}741{,}564\)\\
+Span-ten swap over trial & \(871{,}893{,}607{,}334{,}194\) & \(871{,}893{,}607{,}334{,}196\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The smallest gap exceeds the two forward error allowances of 49,152
+displayed units in total, one truncation unit and the scale adjustment
+of 4,100 units from Lemma~\ref{fin:scale} with \(c=1/5\).
+\end{proof}
+
+Thus a proof by a single improving move from every late order must
+allow moves outside these families. The example leaves open whether
+every strict profile of size 25 has an early optimum.
+An independent example in \path{minimum_peak/exchange25/exchange25.md}
+already obstructs all single transpositions and reinsertions that put
+the strongest voter in an early position (182 tests before removing
+duplicate orders). A direct shortening
+of the 27-voter construction also fails. Deleting one ordinary high
+voter and one low voter leaves a competitor that improves the
+zero-scale score by more than \(24\cdot10^{-6}\) simply by moving the
+first voter to the end (\path{minimum_peak/search/pruned25.py}).

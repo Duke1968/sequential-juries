@@ -1,0 +1,31 @@
+{
+  "job": "seven_halffifth/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/seven_halffifth/run.sh",
+  "started": "2026-12-27T13:39:56+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "519f5bac10d368e82eb0f17f1669f85b9ed043718e8526a59bea72dbad150bf6",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T13:40:16+00:00",
+  "elapsed_seconds": 20.75,
+  "evidence": [
+    "[PASS] 315 exact second-moment checks",
+    "[PASS] 264 strict exact rotation comparisons by gains and joint probabilities",
+    "[PASS] exact obstruction to the unrestricted rotation, all voters informative",
+    "[PASS] chart0 margin2 calls30173 depth27",
+    "[PASS] chart0 margin0 calls529427 depth30",
+    "[PASS] chart1 margin2 calls51017 depth25",
+    "[PASS] chart1 margin0 calls276583 depth28",
+    "[PASS] chart2 margin2 calls55225 depth25",
+    "[PASS] chart2 margin0 calls454501 depth27",
+    "[PASS] chart3 margin2 calls32541 depth21",
+    "[PASS] chart3 margin0 calls628355 depth28",
+    "[PASS] chart4 margin2 calls11101 depth22",
+    "[PASS] chart4 margin0 calls378715 depth26"
+  ],
+  "log_sha256": "e3da8531904483b595f6e2a75ad409f2992c1c9de45b2e6937b1aeb526c4af0c"
+}

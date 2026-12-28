@@ -1,0 +1,19 @@
+[PASS] 98 likelihood boxes, 136 gradient secants, 98 direct wins
+[PASS] 96 exact upper profiles, 60 suffix and 63 middle exchanges
+[PASS] suffix 0 365617 nodes 27 depth
+[PASS] suffix 1 705767 nodes 32 depth
+[PASS] suffix 2 132849 nodes 25 depth
+[PASS] w4 mode0 visits 6009 depth 15
+[PASS] w4 mode1 visits 365720 depth 24
+[PASS] w5 mode0 visits 9135 depth 16
+[PASS] w5 mode1 visits 227204 depth 22
+[PASS] w6 mode0 visits 1215 depth 15
+[PASS] w6 mode1 visits 520031 depth 25
+[PASS] 8 visits 105299 depth 27
+[PASS] 9 visits 176149 depth 29
+[PASS] 10 visits 215649 depth 28
+[PASS] 11 visits 198119 depth 27
+[PASS] 12 visits 179583 depth 27
+[PASS] 13 visits 143723 depth 27
+[PASS] 14 visits 101945 depth 26
+[PASS] 15 visits 46409 depth 25

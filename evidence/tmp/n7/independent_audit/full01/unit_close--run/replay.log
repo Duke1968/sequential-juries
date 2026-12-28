@@ -1,0 +1,9 @@
+[PASS] sixth ag=1 boxes=38255 depth=30
+[PASS] sixth ag=0 boxes=270118 depth=25
+[PASS] unit fifth, part=0 boxes=988178 depth=40
+[PASS] unit fifth, part=1 boxes=478531 depth=40
+[PASS] unit fifth, part=2 boxes=777966 depth=47
+[PASS] unit fifth, part=3 boxes=842774 depth=34
+[PASS] unit fifth, part=4 boxes=866947 depth=34
+[PASS] unit fifth, part=5 boxes=1376885 depth=35
+[PASS] 650 conditional sixth comparisons, 247 joint fifth comparisons, two unrestricted counterexamples

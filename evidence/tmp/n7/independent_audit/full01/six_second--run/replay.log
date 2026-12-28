@@ -1,0 +1,9 @@
+[PASS] active comparison 1 1557218 visits depth 30
+[PASS] active comparison 2 1302080 visits depth 27
+[PASS] active comparison 3 300391 visits depth 26
+[PASS] active comparison 4 33599799 visits depth 34
+[PASS] active comparison 5 5166260 visits depth 30
+[PASS] active comparison 6 157237937 visits depth 45
+[PASS] 26172 closed-grid coverage checks including chart boundaries
+[PASS] 192 active rational profiles, 16 full six-voter scans
+[PASS] two rational obstructions to simple exchanges

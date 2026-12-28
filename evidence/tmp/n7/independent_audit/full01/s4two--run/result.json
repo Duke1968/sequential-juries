@@ -1,0 +1,21 @@
+{
+  "job": "s4two/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/s4two/run.sh",
+  "started": "2026-12-27T15:56:16+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7119dc9b73885c61a3fc169ad16896dbfbc634b966c6824746df012f5fa44dfc",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T15:58:49+00:00",
+  "elapsed_seconds": 152.56,
+  "evidence": [
+    "[PASS] 480 exact secant bounds, 480 positive bounds, 473 direct decisions",
+    "[PASS] opening reversal or direct, visits 2330440 depth 25 swap 850225 direct 315001",
+    "[PASS] opening reversal or direct, visits 13382466 depth 29 swap 3247410 direct 3443829"
+  ],
+  "log_sha256": "178d00690976d328b64deea64e49983f9736b90c9a5b76c1650e68750af04261"
+}

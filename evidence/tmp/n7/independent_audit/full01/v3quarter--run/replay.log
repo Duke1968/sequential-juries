@@ -1,0 +1,9 @@
+[PASS] 192 mode 1 examples, 87 weakest openers, 576 exact secants
+[PASS] weak 0 4 3789 visits 1575 center 55 direct 265 secant 18 depth
+[PASS] weak 0 7 593051 visits 153292 center 0 direct 143234 secant 29 depth
+[PASS] weak 0 6 633065 visits 181491 center 6 direct 135036 secant 31 depth
+[PASS] weak 0 5 44631 visits 16889 center 32 direct 5395 secant 26 depth
+[PASS] weak 1 4 5097 visits 1797 center 19 direct 733 secant 18 depth
+[PASS] weak 1 7 1249377 visits 228834 center 0 direct 395855 secant 31 depth
+[PASS] weak 1 6 1945157 visits 348058 center 1 direct 624520 secant 33 depth
+[PASS] weak 1 5 122453 visits 32705 center 15 direct 28507 secant 27 depth

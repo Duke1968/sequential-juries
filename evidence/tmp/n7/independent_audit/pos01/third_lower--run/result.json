@@ -1,0 +1,20 @@
+{
+  "job": "third_lower/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/third_lower/run.sh",
+  "started": "2026-12-27T11:12:09+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "80998dabbc6bfb0fa56e18a71646d32d07a02b9ba609d34d8f0890b29f9e94a6",
+  "exit_code": 0,
+  "products": 3,
+  "finished": "2026-12-27T11:13:42+00:00",
+  "elapsed_seconds": 92.84,
+  "evidence": [
+    "[PASS] through domain 0 visits 6964867 leaves 3482434 depth 41",
+    "[PASS] through domain 1 visits 15500060 leaves 7750031 depth 41",
+    "[PASS] through domain 2 visits 17072897 leaves 8536450 depth 45",
+    "[PASS] 25920 third-position exclusions, 36 best-rival likelihood comparisons"
+  ]
+}

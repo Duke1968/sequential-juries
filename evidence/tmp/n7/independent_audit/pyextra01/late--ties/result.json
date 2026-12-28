@@ -1,0 +1,19 @@
+{
+  "job": "late/ties",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/late/ties.py",
+  "started": "2026-12-27T13:02:35+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "82fd47e87d1ae378b9e98c45487c076ddec004300b80ebda504e243bea71b6ef",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:02:37+00:00",
+  "elapsed_seconds": 1.76,
+  "evidence": [
+    "[PASS] 24 rational threshold tests of the 6, 3, 2 and 1 optimal suffixes"
+  ],
+  "log_sha256": "a2ecbe93e52fa0191a200a40bcf8428120bdd889c5030e007167a99f2feb838b"
+}

@@ -1,0 +1,22 @@
+{
+  "job": "suffix/verify",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/suffix/verify.py",
+  "started": "2026-12-27T12:20:40+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "95eca2a1a782fffb400ff1fb150bc0ee65066b58bb4512eba7418b979494871d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T12:22:38+00:00",
+  "elapsed_seconds": 118.36,
+  "evidence": [
+    "[PASS] Two-vote factorizations, copying derivative and four propagation derivatives",
+    "[PASS] Three strict fixed-prefix optima and positive rational gap bounds, all six suffixes each",
+    "[PASS] 1715 exact conditional comparisons including all copying equalities on the eighths grid",
+    "[PASS] 2282 exact conditional checks for the weighted sufficient criterion and sharpness"
+  ],
+  "log_sha256": "25822fc02c398cb013ecd7bcd9cad522a5267bd709474e40420d0ca5bf36c520"
+}

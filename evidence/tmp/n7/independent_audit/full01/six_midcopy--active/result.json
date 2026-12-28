@@ -1,0 +1,21 @@
+{
+  "job": "six_midcopy/active",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_midcopy/active.sh",
+  "started": "2026-12-27T18:26:49+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d4b1ef50ccfdad9783754c2bc0de93e801cdd8d01d4a5a777a9e992f6ab73e2d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T18:31:40+00:00",
+  "elapsed_seconds": 290.94,
+  "evidence": [
+    "[PASS] ordered pair from a biased prior, 2250 positive coefficients",
+    "[PASS] active third exchange or rank comparison, 33449315 visits depth 36",
+    "[PASS] 240 exact active profiles including 99 with d>z"
+  ],
+  "log_sha256": "9dc6394fc5f570c864ab8c44821341f98de3b63408c8713fa0e2dde5a25ffef6"
+}

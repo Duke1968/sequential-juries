@@ -1,0 +1,22 @@
+{
+  "job": "six_fourinc/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_fourinc/run.sh",
+  "started": "2026-12-27T17:50:26+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "c249be42642cf564fdfa884c4c21544fa2c4b2e58bbcdb68c1476d9bce1e1654",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T17:54:13+00:00",
+  "elapsed_seconds": 226.8,
+  "evidence": [
+    "[PASS] d>=3x/2, 4381119 visits depth 34",
+    "[PASS] copied second, 484843 visits depth 24",
+    "[PASS] high last 29119829 visits depth 32",
+    "[PASS] 270 exact decreasing openings, both knot surfaces and a failed local exchange"
+  ],
+  "log_sha256": "a28062e9031de0bcc7aff2bf7e9a7577b670016184c2f93d6fee607fb8d9ec20"
+}

@@ -1,0 +1,3 @@
+[PASS] trailer 112305 nodes 56153 leaves depth 25
+[PASS] tied 30203271 nodes 15101636 leaves depth 33
+[PASS] 452 profiles, 248 informative acb, 10 active ++--, 2 ++-- equalities, 186 active +--+, 144 direct likelihood scores

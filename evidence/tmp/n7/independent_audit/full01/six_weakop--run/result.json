@@ -1,0 +1,32 @@
+{
+  "job": "six_weakop/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "bash n7/six_weakop/run.sh",
+  "started": "2026-12-27T17:54:33+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "3b43c40d9a8c8ade751698d790d4f7c585a02472d355b4f8055d9b0540539e5d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 14,
+  "finished": "2026-12-27T17:59:29+00:00",
+  "elapsed_seconds": 296.17,
+  "evidence": [
+    "[PASS] 7 moment, secant and derivative identities",
+    "[PASS] 16 rational comparisons, 3 obstructions to stronger rules",
+    "[PASS] m0 nodes 4692741 max 30",
+    "[PASS] m2 nodes 3378713 max 30",
+    "[PASS] m0 additional nodes 693715 max 23",
+    "[PASS] joint nodes 1287247 max 26",
+    "[PASS] both low 27745079 nodes depth 43",
+    "[PASS] both high 2710067 nodes depth 31",
+    "[PASS] large x low 49122295 nodes depth 45",
+    "[PASS] large x high 545495 nodes depth 26",
+    "[PASS] large y low 33047315 nodes depth 40",
+    "[PASS] large y high 887733 nodes depth 27",
+    "[PASS] intermediate tail 0 nodes 56902957 depth 38",
+    "[PASS] intermediate tail 1 nodes 48521255 depth 38"
+  ],
+  "log_sha256": "e7d3dc0cadfe672730b5420c4c55f2092676efe1726bdbf39557b6c472ad0b4d"
+}

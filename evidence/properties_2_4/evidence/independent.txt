@@ -1,0 +1,4 @@
+[PASS] 11 2 .04 .065 zero-based winner 4 7 8 9 6 10 5 3 2 1 0 violates 2 pattern and derivative gaps in 1e-14 units 1555374 44098810549
+[PASS] 9 3 .04 .25 zero-based winner 3 5 6 7 8 2 4 1 0 violates 3 pattern and derivative gaps in 1e-14 units 7572262641 27308916653
+[PASS] 11 2 .033 .1 zero-based winner 4 6 8 9 10 5 7 3 2 1 0 violates 4 pattern and derivative gaps in 1e-14 units 1534733869 46494244660
+[PASS] 15 1 .049 .1 zero-based winner 3 9 10 11 13 12 14 1 7 8 6 5 4 2 0 violates 2 3 4 pattern and derivative gaps in 1e-14 units 11376577168 10065689097

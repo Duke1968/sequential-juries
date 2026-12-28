@@ -1,0 +1,33 @@
+{
+  "job": "half_second/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/half_second/run.sh",
+  "started": "2026-12-27T11:49:40+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "ad1aabced73379196759206af69f76a26bee860fbf7a4c7faf5413d727194d5e",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 15,
+  "finished": "2026-12-27T11:52:43+00:00",
+  "elapsed_seconds": 182.86,
+  "evidence": [
+    "[PASS] small slab9 visits21 leaves11 depth7",
+    "[PASS] small slab10 visits159 leaves80 depth12",
+    "[PASS] small slab11 visits279 leaves140 depth13",
+    "[PASS] small slab12 visits579 leaves290 depth14",
+    "[PASS] small slab13 visits1323 leaves662 depth15",
+    "[PASS] small slab14 visits2667 leaves1334 depth16",
+    "[PASS] small slab15 visits6437 leaves3219 depth17",
+    "[PASS] exchange slab9 visits213797 leaves106897 depth29",
+    "[PASS] exchange slab10 visits1145634 leaves572813 depth32",
+    "[PASS] exchange slab11 visits1348623 leaves674301 depth32",
+    "[PASS] exchange slab12 visits1545491 leaves772728 depth32",
+    "[PASS] exchange slab13 visits1724639 leaves862298 depth32",
+    "[PASS] exchange slab14 visits1934474 leaves967195 depth33",
+    "[PASS] exchange slab15 visits2159411 leaves1079642 depth34",
+    "[PASS] 636 exchanges, 307 direct improvements, 873 copying comparisons including 162 threshold equalities"
+  ],
+  "log_sha256": "ff5e132caebae30b2bfd39f08a41a061e9ee80814b0b05c5553b1775d6c652dc"
+}

@@ -1,0 +1,3 @@
+[PASS] archive 7
+[PASS] algebra 11
+[PASS] crosscheck {'Rlow': 27, 'equality': 36, 'rows': 168, 'direct': 35, 'Rhigh': 60, 'weighted': 46, 'projection3': 6, 'projection1': 6, 'projection2': 12, 'projection0': 18}

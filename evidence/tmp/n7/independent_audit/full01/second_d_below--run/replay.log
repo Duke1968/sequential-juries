@@ -1,0 +1,3 @@
+[PASS] second-d-below 3311157 nodes 1655567 leaves depth 33
+[PASS] second-d-below 241 exact swaps, 241 derivatives, 37 with e>d, 11 active after C confirmation
+[PASS] five strict 5040-order scans, four necessary winners at C=7/4, two failed second-fifth exchanges

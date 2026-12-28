@@ -1,0 +1,19 @@
+{
+  "job": "first_d/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/first_d/check.py",
+  "started": "2026-12-27T13:02:40+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "340ca144d609e403a94f78ff5acbb158ff37e1d2430a1ccb4b5ca529134e5bc6",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:02:47+00:00",
+  "elapsed_seconds": 7.3,
+  "evidence": [
+    "[PASS] 372 exact first-sixth exchanges, 221 last-pair crossings, 90 near equality, 24 copying equalities and one first-fifth obstruction"
+  ],
+  "log_sha256": "e4a3caa1ee07217dff0273d7c02d96ee258474d54aaf87ca3e86a09a1c0c91c7"
+}

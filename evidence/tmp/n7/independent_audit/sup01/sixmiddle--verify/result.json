@@ -1,0 +1,17 @@
+{
+  "job": "sixmiddle/verify",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixmiddle/verify.py",
+  "started": "2026-12-27T10:50:49+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b160aecc5a960cf967f07c011ce633094c16f756317a5fa3c465d4bc494f5aed",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:51:25+00:00",
+  "elapsed_seconds": 35.31,
+  "evidence": [
+    "[PASS] active middle exchange, coefficient counts 18 100 36 150"
+  ]
+}

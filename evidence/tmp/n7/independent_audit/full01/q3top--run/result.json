@@ -1,0 +1,33 @@
+{
+  "job": "q3top/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q3top/run.sh",
+  "started": "2026-12-27T11:11:07+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "9e68b39ad8aa84857cbd89b43e57bbacfece5302c2b7ff0ff7b59dbefbc73784",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 15,
+  "finished": "2026-12-27T11:13:43+00:00",
+  "elapsed_seconds": 156.66,
+  "evidence": [
+    "[PASS] 630 joint-likelihood secants, 210 successful comparisons",
+    "[PASS] 1 673523 nodes 32 depth",
+    "[PASS] 0 2036887 nodes 33 depth",
+    "[PASS] 3564120 w 30 t 0 visits 98289 depth 23 secant 30711 direct sort 2676 quadratic 15758",
+    "[PASS] 3564120 w 30 t 1 visits 85401 depth 22 secant 29596 direct sort 2383 quadratic 10722",
+    "[PASS] 3564120 w 30 t 2 visits 81293 depth 22 secant 29480 direct sort 2689 quadratic 8478",
+    "[PASS] 3564120 w 30 t 3 visits 74527 depth 22 secant 28359 direct sort 2851 quadratic 6054",
+    "[PASS] 3564120 w 30 t 4 visits 72239 depth 22 secant 27798 direct sort 3237 quadratic 5085",
+    "[PASS] 3564120 w 30 t 5 visits 69993 depth 21 secant 26857 direct sort 3662 quadratic 4478",
+    "[PASS] 3564120 w 29 t 0 visits 658813 depth 31 secant 209369 direct sort 36172 quadratic 83866",
+    "[PASS] 3564120 w 29 t 1 visits 385011 depth 26 secant 120689 direct sort 18678 quadratic 53139",
+    "[PASS] 3564120 w 29 t 2 visits 251467 depth 24 secant 83966 direct sort 10038 quadratic 31730",
+    "[PASS] 3564120 w 29 t 3 visits 200003 depth 24 secant 70665 direct sort 7746 quadratic 21591",
+    "[PASS] 3564120 w 29 t 4 visits 174497 depth 24 secant 63003 direct sort 7749 quadratic 16497",
+    "[PASS] 3564120 w 29 t 5 visits 152365 depth 24 secant 55430 direct sort 7869 quadratic 12884"
+  ],
+  "log_sha256": "5bcdfcab77b0158f4baf7614e80676e8d564365601932b10d3c4747ebf5baab6"
+}

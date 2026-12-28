@@ -1,0 +1,10 @@
+[PASS] rank and algebra (48, 24)
+[PASS] pair ((0, 25, 64), (169, 256, 256), (0, 1, 1)) ((17, 6, 18), 2250, 144)
+[PASS] pair ((0, 1, 4), (1, 4, 4), (0, 1, 1)) ((17, 6, 18), 2250, 144)
+[PASS] baseline files 37
+[PASS] replay q2last (8, 4526333, 34)
+[PASS] replay q2low (10, 27212852, 37)
+[PASS] replay q2weak (2, 9622862, 34)
+[PASS] direct {'w=u': 32, 'direct-win': 144, 'fifth': 80, 'last': 64}
+[PASS] high 98
+[PASS] conditional {'lead0': 94, 'fifth threshold': 48, 'sixth threshold': 42, 'lead2': 92}

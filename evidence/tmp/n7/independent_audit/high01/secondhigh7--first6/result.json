@@ -1,0 +1,23 @@
+{
+  "job": "secondhigh7/first6",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/secondhigh7/first6.sh",
+  "started": "2026-12-27T10:43:14+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "52fa1850560a36080d178d3c0edf9676071daa08091b5bd483a30943fbbafaa1",
+  "exit_code": 0,
+  "products": 4,
+  "visits": 12117234,
+  "maximum_depth": 39,
+  "finished": "2026-12-27T10:50:33+00:00",
+  "elapsed_seconds": 438.8,
+  "evidence": [
+    "[PASS] first6 252 exact midpoint, derivative, sorting and exchange checks",
+    "[PASS] first6 j7 visits 11070565 max 39 promotion 948931 sorting 1976558 centers 2609794",
+    "[PASS] first6 j6 visits 833575 max 27 promotion 3794 sorting 70010 centers 342984",
+    "[PASS] first6 j5 visits 158913 max 22 promotion 1156 sorting 4990 centers 73311",
+    "[PASS] first6 j4 visits 54181 max 20 promotion 463 sorting 1190 centers 25438"
+  ]
+}

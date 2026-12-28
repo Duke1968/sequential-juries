@@ -1,0 +1,18 @@
+{
+  "job": "positions/two_weak",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/two_weak.py",
+  "started": "2026-12-27T13:10:12+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "225acd8fc026af3a17cac7776fb7acc3a862015d98f7517d37dfc5d2658e4e40",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T13:10:46+00:00",
+  "elapsed_seconds": 34.12,
+  "evidence": [
+    "[PASS] q=2, 6 words, 115 full scans, 25 tied, 25 tied outsiders"
+  ],
+  "log_sha256": "1f2d6a9792779a97651d047c7dfda99c8604074a73795556a03a13a279a906fa"
+}

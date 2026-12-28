@@ -1,0 +1,2 @@
+[PASS] strict example for direct fallback: slot=6, slope=-0.00546038, swap=-1.04242e-05, gain=0.0413526
+[PASS] exact zero-scale comparisons 186, fallback profiles=0

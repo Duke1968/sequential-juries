@@ -1,0 +1,19 @@
+{
+  "job": "sixstrong/split",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixstrong/split.py",
+  "started": "2026-12-27T12:26:15+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "49eeb3f6ccc5b646b9cbdbbc62722b9e66cfb10291b29d6ff7455984e98d8613",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:26:43+00:00",
+  "elapsed_seconds": 28.38,
+  "evidence": [
+    "[PASS] 305 split exclusions, 277 first and 203 second swaps, 24 canonical k=6, 219 with d <= 2a"
+  ],
+  "log_sha256": "069ea596a776535dd5fbdd22506f80dd2d67f98c2dd260d17baa56cc0312b456"
+}

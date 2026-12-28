@@ -1,0 +1,7 @@
+[PASS] derivative 3507 intervals
+[PASS] fourth-place suffix comparison, 16611788 continuation nodes depth 46
+[PASS] case 0 n1355 d23
+[PASS] case 1 n463 d18
+[PASS] case 2 n2867 d21
+[PASS] case 3 n42155 d33
+[PASS] 312 independent final-pair comparisons, 96 copying equalities, 80 ties

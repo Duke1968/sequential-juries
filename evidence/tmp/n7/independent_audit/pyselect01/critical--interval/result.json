@@ -1,0 +1,19 @@
+{
+  "job": "critical/interval",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/critical/interval.py",
+  "started": "2026-12-27T11:22:32+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "59eb738aaec971f67d3835314de36f0dd9d57888f6773671d6b554777063ba2b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:22:44+00:00",
+  "elapsed_seconds": 11.48,
+  "evidence": [
+    "[PASS] algebraic endpoints, exact winners on both sides and 18 interpolation checks"
+  ],
+  "log_sha256": "db0d732d3a87d072a92071431c605682ea26e9e86c1fb8602dc379c6ab1870f0"
+}

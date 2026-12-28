@@ -1,0 +1,23 @@
+{
+  "job": "seven_second/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/seven_second/run.sh",
+  "started": "2026-12-27T10:56:55+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "6917b0c357ae177b20b675bb188eaf0252a3d04ae3cff0e83255c1b006789f0a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T10:59:10+00:00",
+  "elapsed_seconds": 134.15,
+  "evidence": [
+    "[PASS] second chart 0, 829361 nodes, depth 36",
+    "[PASS] second chart 1, 2446513 nodes, depth 37",
+    "[PASS] second chart 2, 2250797 nodes, depth 32",
+    "[PASS] weak-tail insertion, 450 exact comparisons",
+    "[PASS] 642 independent packet checks covering through-four, fifth dissent and unstopped tail extrema"
+  ],
+  "log_sha256": "3887354c198550aa224e7614120319d184aa9570ce7d4f4cf4c78e25c62158d0"
+}

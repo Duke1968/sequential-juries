@@ -1,0 +1,16 @@
+{
+  "job": "positions/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/check.py",
+  "started": "2026-12-27T13:10:02+00:00",
+  "python": "3.14.11",
+  "result": "FAIL",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "aa0f0835afe2cc408fa9914c7893e17c520f52ca78b71d28b4d1cc0b041791b3",
+  "exit_code": 1,
+  "error": "failure in replay log",
+  "finished": "2026-12-27T13:10:09+00:00",
+  "elapsed_seconds": 7.04,
+  "evidence": [],
+  "log_sha256": "9ee0bb35cc606a66a4a3e6648dc745ea087763f6de5a4170833eea34a8d672a2"
+}

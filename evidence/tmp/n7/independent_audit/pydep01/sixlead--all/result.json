@@ -1,0 +1,19 @@
+{
+  "job": "sixlead/all",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/sixlead/all.py",
+  "started": "2026-12-27T12:26:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "92814cc40f606a45e4f2dfe52b5e33536cdbc37a55f510b5b66d83ae14d9010b",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:27:28+00:00",
+  "elapsed_seconds": 45.38,
+  "evidence": [
+    "[PASS] 2200 exact unrestricted first-pair exchanges, 834 fifth thresholds, 980 copying and 420 active third-vote secant tests"
+  ],
+  "log_sha256": "e9c60062ccd2b743850a83fb95d425464648a30f505e9dea116a565db7e2e741"
+}

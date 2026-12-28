@@ -1,0 +1,20 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "jobs": [
+    "opening/identities",
+    "moment/identities",
+    "suffix_half/odds",
+    "six_weakop/ident",
+    "six_sec_order/symbolic",
+    "seven_thirdinc/identities",
+    "six_thirdw/proof",
+    "descending/coefficients",
+    "topfive/coefficients",
+    "sixsort/verify",
+    "single/weighted",
+    "weakfive/joint",
+    "small_open/verify"
+  ],
+  "runner": "f6c359aa3b156d8af64eec17a120cf1e028f51f2026efafe5234a1626c4d453f",
+  "checker": "2ef4a3c0babd3912aaadb76fb232f83d64672f33736ec779cadd279cc902288c"
+}

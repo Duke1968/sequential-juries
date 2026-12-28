@@ -1,0 +1,18 @@
+{
+  "job": "positions/one_weak",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/one_weak.py",
+  "started": "2026-12-27T13:09:10+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "f6b6fe87a5203ff9acccde6f89b75b4229fee5be19d29b8c07c8381d78c565ad",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T13:10:11+00:00",
+  "elapsed_seconds": 61.76,
+  "evidence": [
+    "[PASS] q=1, 7 words, 112 full scans, 0 tied, 0 tied outsiders"
+  ],
+  "log_sha256": "dc548b7c3333d9a7c8c368848fdfab180917b5b37c44e24fd63cf4439a1e4e7e"
+}

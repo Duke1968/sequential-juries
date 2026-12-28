@@ -1,0 +1,5 @@
+[PASS] 138 likelihood boxes and 552 directional secants
+[PASS] mode 0 high 0 visits 126298 accepted 59121 depth 43
+[PASS] mode 1 high 0 visits 52334 accepted 24214 depth 41
+[PASS] mode 0 high 1 visits 483651 accepted 237478 depth 34
+[PASS] mode 1 high 1 visits 194207 accepted 95167 depth 33

@@ -1,0 +1,73 @@
+[PASS] 144 rational profiles and slopes, 72 terminal and exchange bounds, one obstruction
+[PASS] m0 i0 j4 2389 visits 1195 center 0 direct 14 depth
+[PASS] m1 i0 j4 2307 visits 1154 center 0 direct 13 depth
+[PASS] m2 i0 j4 4515 visits 2250 center 8 direct 14 depth
+[PASS] m3 i0 j4 2283 visits 898 center 244 direct 14 depth
+[PASS] m0 i0 j5 16063 visits 8028 center 4 direct 17 depth
+[PASS] m1 i0 j5 11965 visits 5970 center 13 direct 16 depth
+[PASS] m2 i0 j5 9857 visits 4910 center 19 direct 15 depth
+[PASS] m3 i0 j5 5379 visits 2545 center 145 direct 15 depth
+[PASS] m0 i0 j6 39795 visits 19898 center 0 direct 20 depth
+[PASS] m1 i0 j6 23001 visits 11501 center 0 direct 18 depth
+[PASS] m2 i0 j6 9361 visits 4670 center 11 direct 15 depth
+[PASS] m3 i0 j6 6061 visits 3007 center 24 direct 14 depth
+[PASS] m0 i0 j7 44319 visits 22160 center 0 direct 21 depth
+[PASS] m1 i0 j7 17723 visits 8862 center 0 direct 19 depth
+[PASS] m2 i0 j7 3125 visits 1552 center 11 direct 13 depth
+[PASS] m3 i0 j7 2701 visits 1339 center 12 direct 13 depth
+[PASS] m0 i1 j4 3149 visits 1575 center 0 direct 15 depth
+[PASS] m1 i1 j4 2773 visits 1387 center 0 direct 14 depth
+[PASS] m2 i1 j4 4927 visits 2461 center 3 direct 15 depth
+[PASS] m3 i1 j4 2635 visits 1149 center 169 direct 15 depth
+[PASS] m0 i1 j5 23955 visits 11978 center 0 direct 19 depth
+[PASS] m1 i1 j5 15307 visits 7650 center 4 direct 17 depth
+[PASS] m2 i1 j5 11059 visits 5525 center 5 direct 16 depth
+[PASS] m3 i1 j5 6415 visits 3114 center 94 direct 16 depth
+[PASS] m0 i1 j6 68559 visits 34280 center 0 direct 22 depth
+[PASS] m1 i1 j6 26319 visits 13160 center 0 direct 20 depth
+[PASS] m2 i1 j6 9585 visits 4789 center 4 direct 15 depth
+[PASS] m3 i1 j6 6537 visits 3254 center 15 direct 15 depth
+[PASS] m0 i1 j7 77333 visits 38667 center 0 direct 24 depth
+[PASS] m1 i1 j7 19985 visits 9993 center 0 direct 20 depth
+[PASS] m2 i1 j7 3219 visits 1598 center 12 direct 14 depth
+[PASS] m3 i1 j7 2823 visits 1405 center 7 direct 13 depth
+[PASS] m0 i2 j4 79 visits 40 center 0 direct 6 depth
+[PASS] m1 i2 j4 269 visits 135 center 0 direct 9 depth
+[PASS] m2 i2 j4 7611 visits 3805 center 1 direct 17 depth
+[PASS] m3 i2 j4 4001 visits 1898 center 103 direct 17 depth
+[PASS] i2 j4 9451 visits 4388 center 338 swaps 19 depth
+[PASS] m0 i2 j5 6639 visits 3320 center 0 direct 16 depth
+[PASS] m1 i2 j5 13449 visits 6725 center 0 direct 17 depth
+[PASS] m2 i2 j5 15509 visits 7753 center 2 direct 17 depth
+[PASS] m3 i2 j5 9255 visits 4566 center 62 direct 16 depth
+[PASS] i2 j5 60187 visits 25157 center 4937 swaps 19 depth
+[PASS] m0 i2 j6 30693 visits 15347 center 0 direct 19 depth
+[PASS] m1 i2 j6 29543 visits 14772 center 0 direct 20 depth
+[PASS] m2 i2 j6 12061 visits 6030 center 1 direct 16 depth
+[PASS] m3 i2 j6 8649 visits 4324 center 1 direct 16 depth
+[PASS] i2 j6 195587 visits 78333 center 19461 swaps 24 depth
+[PASS] m0 i2 j7 44089 visits 22045 center 0 direct 21 depth
+[PASS] m1 i2 j7 23555 visits 11778 center 0 direct 20 depth
+[PASS] m2 i2 j7 3845 visits 1915 center 8 direct 14 depth
+[PASS] m3 i2 j7 3347 visits 1672 center 2 direct 13 depth
+[PASS] i2 j7 284785 visits 103080 center 39313 swaps 25 depth
+[PASS] m0 i3 j4 181 visits 91 center 0 direct 11 depth
+[PASS] m1 i3 j4 735 visits 368 center 0 direct 14 depth
+[PASS] m2 i3 j4 24895 visits 12448 center 0 direct 25 depth
+[PASS] m3 i3 j4 12231 visits 6041 center 75 direct 24 depth
+[PASS] i3 j4 80967 visits 22131 center 18353 swaps 28 depth
+[PASS] m0 i3 j5 30607 visits 15304 center 0 direct 23 depth
+[PASS] m1 i3 j5 45363 visits 22682 center 0 direct 23 depth
+[PASS] m2 i3 j5 35533 visits 17766 center 1 direct 20 depth
+[PASS] m3 i3 j5 21201 visits 10567 center 34 direct 21 depth
+[PASS] i3 j5 346821 visits 69964 center 103447 swaps 26 depth
+[PASS] m0 i3 j6 129553 visits 64777 center 0 direct 24 depth
+[PASS] m1 i3 j6 85825 visits 42913 center 0 direct 25 depth
+[PASS] m2 i3 j6 18919 visits 9459 center 1 direct 18 depth
+[PASS] m3 i3 j6 13265 visits 6633 center 0 direct 18 depth
+[PASS] i3 j6 549287 visits 111628 center 163016 swaps 24 depth
+[PASS] m0 i3 j7 205997 visits 102999 center 0 direct 28 depth
+[PASS] m1 i3 j7 56437 visits 28219 center 0 direct 25 depth
+[PASS] m2 i3 j7 5561 visits 2776 center 5 direct 15 depth
+[PASS] m3 i3 j7 4783 visits 2391 center 1 direct 14 depth
+[PASS] i3 j7 681163 visits 125093 center 215489 swaps 25 depth

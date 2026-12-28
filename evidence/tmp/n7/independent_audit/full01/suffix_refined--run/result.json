@@ -1,0 +1,22 @@
+{
+  "job": "suffix_refined/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/suffix_refined/run.sh",
+  "started": "2026-12-27T11:49:14+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "a4a8d41002165fb548e836eab30ca297e5d67cef8e2c80df161f4d350d6c27f0",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T11:49:40+00:00",
+  "elapsed_seconds": 25.86,
+  "evidence": [
+    "[PASS] zero-scale identity on a unisolvent grid",
+    "[PASS] 88806 integer coefficients, scale lower bound",
+    "[PASS] 88806 integer coefficients, high tied magnitude",
+    "[PASS] 324 conditional likelihood comparisons, 15 strict acb gains"
+  ],
+  "log_sha256": "6bc2e2d077d90ab89941849a10469fb363a1496cbe3a3049771cd55b0976f8ec"
+}

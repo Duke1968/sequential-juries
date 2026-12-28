@@ -1,0 +1,7 @@
+[PASS] 148 distinct checker names, source digests and output records
+[PASS] additional rational scans and superseded audit failure preserved
+[PASS] terminal checker, C++ probe, inputs and outputs
+[PASS] repair01 1 changed files, 8 reconciled runs
+[PASS] repair03 3 changed files, 3 reconciled runs
+[PASS] repair04 5 changed files, 3 reconciled runs
+[PASS] 10 amended files including two fixed-incumbent qualifications

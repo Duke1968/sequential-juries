@@ -1,0 +1,23 @@
+{
+  "job": "firstlast7/six",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/firstlast7/six.sh",
+  "started": "2026-12-27T10:50:33+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5482ea9d1d6b67a49cf7fa5e7c289f7de8663d341d5865d74cc7bb74f85fa62a",
+  "exit_code": 0,
+  "products": 4,
+  "visits": 60270596,
+  "maximum_depth": 35,
+  "finished": "2026-12-27T11:06:15+00:00",
+  "elapsed_seconds": 942.62,
+  "evidence": [
+    "[PASS] firstlast7 six 384 exact secants, 24 constructed thresholds",
+    "[PASS] firstlast7 six x4 visits 29115451 depth 35",
+    "[PASS] firstlast7 six x5 visits 26254647 depth 35",
+    "[PASS] firstlast7 six x6 visits 4861331 depth 35",
+    "[PASS] firstlast7 six x7 visits 39167 depth 24"
+  ]
+}

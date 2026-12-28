@@ -1,0 +1,26 @@
+{
+  "job": "t4bca/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/t4bca/run.sh",
+  "started": "2026-12-27T16:24:07+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "624a80376935df89294729cbe12daaf6c90b83489d19f2f151970d850adfb72f",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 8,
+  "finished": "2026-12-27T16:26:41+00:00",
+  "elapsed_seconds": 154.54,
+  "evidence": [
+    "[PASS] 360 exact swaps, 720 independent likelihood checks and 360 secant bounds",
+    "[PASS] reversed comparison outside x<c",
+    "[PASS] bca 26 visits 525941 accepted 262971 depth 26",
+    "[PASS] bca 27 visits 931477 accepted 465739 depth 27",
+    "[PASS] bca 28 visits 1640679 accepted 820340 depth 29",
+    "[PASS] bca 29 visits 2985497 accepted 1492749 depth 31",
+    "[PASS] bca 30 visits 5295009 accepted 2647505 depth 35",
+    "[PASS] bca 31 visits 9089153 accepted 4544577 depth 40"
+  ],
+  "log_sha256": "0ca48b8dd2f6e8406d1a8bbfb9eb0891d3d53f815230bbf6dbc6f93cf9972282"
+}

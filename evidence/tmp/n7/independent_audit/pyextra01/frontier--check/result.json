@@ -1,0 +1,20 @@
+{
+  "job": "frontier/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/frontier/check.py",
+  "started": "2026-12-27T13:10:25+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b72721fcfaa550c5276f0dc7ce020be7856b07ff5e154efbc51925a49740faf0",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:10:37+00:00",
+  "elapsed_seconds": 12.64,
+  "evidence": [
+    "[PASS] sharp frontier, scalar bounds and three quartic expansions",
+    "[PASS] 36 full frontier scans at equality and nine strict suffix comparisons just beyond"
+  ],
+  "log_sha256": "86941119e1dea9a91c62a550573d1540d8a1096576b0be2b22d1ac942d7d00c3"
+}

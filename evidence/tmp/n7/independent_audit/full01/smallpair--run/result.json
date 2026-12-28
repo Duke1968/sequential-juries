@@ -1,0 +1,19 @@
+{
+  "job": "smallpair/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/smallpair/run.sh",
+  "started": "2026-12-27T12:43:27+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "2a1509caac85dcce3cb10b0755b6002522f0aebb19f7ae0db7f70d32050010dd",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:43:49+00:00",
+  "elapsed_seconds": 21.82,
+  "evidence": [
+    "[PASS] small-pair 3423 nodes 1712 leaves depth 36"
+  ],
+  "log_sha256": "23c32d4dc6facf6bfa030a96c796a32eb1170284e349717a63de708c209598c3"
+}

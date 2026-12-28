@@ -1,0 +1,19 @@
+{
+  "job": "four_close/witnesses",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/four_close/witnesses.py",
+  "started": "2026-12-27T11:23:57+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "970f7a87e575b7679a465cf66604355b8284ff38ba7fb77e83b4227951646b78",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:24:10+00:00",
+  "elapsed_seconds": 13.21,
+  "evidence": [
+    "[PASS] C=13/8, 4 exact 5040-order scans, 4 strict margins and unique runners-up"
+  ],
+  "log_sha256": "6fa267f743ea98dc4a55028b7f6a7b1371f4462943016cc63fd03cb07e017073"
+}

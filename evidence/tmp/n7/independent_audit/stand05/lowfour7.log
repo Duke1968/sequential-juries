@@ -1,0 +1,6 @@
+[PASS] identities
+[PASS] combinatorics
+[PASS] component_probe
+[PASS] 25 source digests and shared kernel
+[PASS] seven_lowfour 6 charts 572724458 visits 268386413 insertion leaves 49 max depth
+[PASS] seven_midlows 36 charts 135468306 visits 60284630 insertion leaves 41 max depth

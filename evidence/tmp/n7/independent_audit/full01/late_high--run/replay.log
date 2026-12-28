@@ -1,0 +1,19 @@
+[PASS] 360 profiles, 1440 continuations, 360 strict tests
+[PASS] late high direct 0 visits 24226321 leaves 12113161 depth 45
+[PASS] late high direct 1 visits 1866255 leaves 933128 depth 29
+[PASS] slab 0 visits 17229 leaves 8615 depth 18
+[PASS] slab 1 visits 28275 leaves 14138 depth 20
+[PASS] slab 2 visits 27309 leaves 13655 depth 20
+[PASS] slab 3 visits 89961 leaves 44981 depth 23
+[PASS] slab 4 visits 62795 leaves 31398 depth 21
+[PASS] slab 5 visits 143355 leaves 71678 depth 24
+[PASS] slab 6 visits 87263 leaves 43632 depth 22
+[PASS] slab 7 visits 351947 leaves 175974 depth 25
+[PASS] slab 8 visits 62953 leaves 31477 depth 19
+[PASS] slab 9 visits 250453 leaves 125227 depth 25
+[PASS] slab 10 visits 99783 leaves 49892 depth 21
+[PASS] slab 11 visits 1732743 leaves 866372 depth 33
+[PASS] slab 12 visits 212249 leaves 106125 depth 23
+[PASS] slab 13 visits 2378489 leaves 1189245 depth 34
+[PASS] slab 14 visits 268545 leaves 134273 depth 23
+[PASS] slab 15 visits 24501535 leaves 12250768 depth 53

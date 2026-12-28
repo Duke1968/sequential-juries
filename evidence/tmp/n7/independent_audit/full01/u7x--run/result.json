@@ -1,0 +1,29 @@
+{
+  "job": "u7x/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/u7x/run.sh",
+  "started": "2026-12-27T15:53:56+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "a5d360d8bcab8889a5677d216880565a5b95c2dd4a746782287ca6956a877788",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 11,
+  "finished": "2026-12-27T15:55:41+00:00",
+  "elapsed_seconds": 105.8,
+  "evidence": [
+    "[PASS] u7x panel 1 visits 1865503 leaves 931057 depth 35",
+    "[PASS] u7x panel 2 visits 2201940 leaves 1100075 depth 39",
+    "[PASS] u7x panel 3 visits 371717 leaves 185606 depth 32",
+    "[PASS] u7x panel 4 visits 337550 leaves 165382 depth 31",
+    "[PASS] u7x panel 5 visits 236189 leaves 116365 depth 30",
+    "[PASS] u7x panel 6 visits 41146465 leaves 20452759 depth 47",
+    "[PASS] u7x panel 7 visits 8855376 leaves 4422125 depth 40",
+    "[PASS] u7x panel 8 visits 1089499 leaves 543900 depth 34",
+    "[PASS] u7x panel 9 visits 3306845 leaves 1606560 depth 42",
+    "[PASS] u7x panel 10 visits 560649 leaves 276897 depth 32",
+    "[PASS] u7x 514 exact comparisons, 421 fully informative, 357 at half, 139 at 8/13"
+  ],
+  "log_sha256": "06e1a757ef7f809b3e048df90c7be6028017a059106f1ca157c43951e099f726"
+}

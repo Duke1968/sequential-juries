@@ -1,0 +1,22 @@
+{
+  "job": "third_pair/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/third_pair/run.sh",
+  "started": "2026-12-27T14:26:59+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "dc28db93452bb9bf7c4917515f9ca78d975134b1840cbf3c4ffcf5ddf08c5a81",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 4,
+  "finished": "2026-12-27T14:30:38+00:00",
+  "elapsed_seconds": 218.55,
+  "evidence": [
+    "[PASS] lead 0 visits 12695544 depth 35",
+    "[PASS] lead 2 visits 204102 depth 25",
+    "[PASS] strongest third, weak opening visits 20455361 depth 42 resolved 10227681",
+    "[PASS] 54 complete scans, 9720 excluded words, 54 exact joint comparisons"
+  ],
+  "log_sha256": "f2916ceef3d638201eb42bcd59bf361fd305a148aec8b438f959cad5e1dc2d6f"
+}

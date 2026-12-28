@@ -1,0 +1,8 @@
+[PASS] fifth 258378 depth30
+[PASS] rotation herd1 997082 depth27
+[PASS] rotation herd0 279036 depth31
+[PASS] mode0 visits 416175 depth35
+[PASS] mode1 visits 545199 depth34
+[PASS] two-vote identity and 37287 exact slope comparisons
+[PASS] 384 strict second-place comparisons with and without stopping including 96 copying equalities
+[PASS] 16 exact 120-order scans and three local obstructions

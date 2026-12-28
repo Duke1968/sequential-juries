@@ -1,0 +1,16 @@
+[PASS] m=3 beta=666..680 attempts=20 charts=20 visits=63352 depth=25
+[PASS] m=4 beta=666..680 attempts=20 charts=20 visits=38360 depth=22
+[PASS] m=3 beta=680..690 attempts=20 charts=20 visits=108284 depth=27
+[PASS] m=4 beta=680..690 attempts=20 charts=20 visits=64688 depth=24
+[PASS] m=3 beta=690..700 attempts=20 charts=20 visits=205108 depth=32
+[PASS] m=4 beta=690..700 attempts=20 charts=20 visits=111864 depth=26
+[PASS] m=3 beta=700..710 attempts=24 charts=24 visits=432956 depth=37
+[PASS] m=4 beta=700..710 attempts=24 charts=24 visits=199650 depth=29
+[PASS] m=3 beta=710..720 attempts=24 charts=24 visits=1233384 depth=50
+[PASS] m=4 beta=710..720 attempts=24 charts=24 visits=345696 depth=32
+[PASS] m=3 beta=720..730 attempts=34 charts=29 visits=2723047 depth=49
+[PASS] m=4 beta=720..730 attempts=24 charts=24 visits=621938 depth=36
+[PASS] m=3 beta=730..740 attempts=47 charts=35 visits=6576509 depth=58
+[PASS] m=4 beta=730..740 attempts=24 charts=24 visits=1277682 depth=44
+[PASS] m=3 beta=740..750 attempts=84 charts=54 visits=20260128 depth=64
+[PASS] m=4 beta=740..750 attempts=32 charts=28 visits=2914118 depth=60

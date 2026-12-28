@@ -1,0 +1,20 @@
+{
+  "job": "u3thirdedge/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/u3thirdedge/run.sh",
+  "started": "2026-12-27T11:39:34+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "b82ae625424df81f9be7d581c095ebec5dae72667f7b06690d0c989ab0fd349a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T11:42:09+00:00",
+  "elapsed_seconds": 154.64,
+  "evidence": [
+    "[PASS] 640 independent secants and two broader exchange obstructions",
+    "[PASS] 1200931 visits 242001 swap 358465 middle 27 depth"
+  ],
+  "log_sha256": "e41cd3460a6b1fe7796392e47847a5912bb24a42a09060a13a09eb8edc184bdb"
+}

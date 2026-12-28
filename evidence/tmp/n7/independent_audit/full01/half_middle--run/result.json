@@ -1,0 +1,21 @@
+{
+  "job": "half_middle/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/half_middle/run.sh",
+  "started": "2026-12-27T12:27:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "fade61c31b7ceb49d0dd8311979228cb62a682bfef2d1d05dffd7ca714d3b72a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T12:30:07+00:00",
+  "elapsed_seconds": 135.22,
+  "evidence": [
+    "[PASS] half middle exact b below, equal, above r0 [90, 27, 33]",
+    "[PASS] half middle opening 3376108 boxes, depth 32",
+    "[PASS] half middle conditional 7350 boxes, depth 17, 9881696 cells"
+  ],
+  "log_sha256": "985eea96208fdfd6cc83daa2b124b2a87a79c7c2802bbc26b573686f980ec189"
+}

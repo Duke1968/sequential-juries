@@ -1,0 +1,8 @@
+[PASS] 360 exact swaps, 720 independent likelihood checks and 360 secant bounds
+[PASS] reversed comparison outside x<c
+[PASS] bca 26 visits 525941 accepted 262971 depth 26
+[PASS] bca 27 visits 931477 accepted 465739 depth 27
+[PASS] bca 28 visits 1640679 accepted 820340 depth 29
+[PASS] bca 29 visits 2985497 accepted 1492749 depth 31
+[PASS] bca 30 visits 5295009 accepted 2647505 depth 35
+[PASS] bca 31 visits 9089153 accepted 4544577 depth 40

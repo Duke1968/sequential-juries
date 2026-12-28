@@ -1,0 +1,4 @@
+[PASS] 13 posterior, gain and derivative identities
+[PASS] 16 manuscript endpoints, minimum above 1443489 / 10^9
+[PASS] 4 manuscript endpoints, minimum above 2041875 / 10^9
+[PASS] 54 original reductions and endpoint checks

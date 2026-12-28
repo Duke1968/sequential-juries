@@ -1,0 +1,16 @@
+[PASS] 3456210 q=3, 5040 scores, ties=0, threshold nodes=16, gap floor/10^15=33756894600
+[PASS] 2456310 q=3, 5040 scores, ties=0, threshold nodes=16, gap floor/10^15=12285071198
+[PASS] 2356410 q=3, 5040 scores, ties=0, threshold nodes=10, gap floor/10^15=5862897570
+[PASS] 3456120 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=467677098
+[PASS] 3465210 q=3, 5040 scores, ties=0, threshold nodes=2, gap floor/10^15=643112246
+[PASS] 3564210 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=534694587
+[PASS] 4563210 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=1381540
+[PASS] 3465120 q=3, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=2780705
+[PASS] seam0 q=0, 5040 scores, ties=0, threshold nodes=0, gap floor/10^15=10631163265
+[PASS] seam1 q=2, 5040 scores, ties=0, threshold nodes=10, gap floor/10^15=55598512070
+[PASS] seam2 q=1, 5040 scores, ties=0, threshold nodes=2, gap floor/10^15=290504948486
+[PASS] seam3 q=2, 5040 scores, ties=0, threshold nodes=4, gap floor/10^15=447683236989
+[PASS] seam4 q=4, 5040 scores, ties=0, threshold nodes=36, gap floor/10^15=74498372
+[PASS] seam5 q=5, 5040 scores, ties=5, threshold nodes=26, gap floor/10^15=0
+[PASS] seam6 q=6, 5040 scores, ties=5, threshold nodes=16, gap floor/10^15=0
+[PASS] 75600 exact scores, 138 copying equalities

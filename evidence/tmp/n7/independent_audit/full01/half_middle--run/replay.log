@@ -1,0 +1,3 @@
+[PASS] half middle exact b below, equal, above r0 [90, 27, 33]
+[PASS] half middle opening 3376108 boxes, depth 32
+[PASS] half middle conditional 7350 boxes, depth 17, 9881696 cells

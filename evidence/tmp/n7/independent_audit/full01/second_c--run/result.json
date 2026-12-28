@@ -1,0 +1,20 @@
+{
+  "job": "second_c/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/second_c/run.sh",
+  "started": "2026-12-27T13:10:16+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7a0d9953adba548920988f7fa0f504e802a8b74ee3b9d6aef6e547757352e86d",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T13:11:06+00:00",
+  "elapsed_seconds": 50.73,
+  "evidence": [
+    "[PASS] second-fifth seven-vote exchange, 6544122 + 3715 leaves, depth 44",
+    "[PASS] 180 exact second-fifth comparisons {'regular': 128, 'd=x': 16, 'fifth': 12, 'sixth': 12, 'seventh': 12}"
+  ],
+  "log_sha256": "5390a45c3e1073484cd2b9b9b09ec26ed1c0ed09867fe369b6cdd081a6ea1ff8"
+}

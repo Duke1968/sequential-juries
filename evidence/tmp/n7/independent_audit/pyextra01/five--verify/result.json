@@ -1,0 +1,19 @@
+{
+  "job": "five/verify",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/five/verify.py",
+  "started": "2026-12-27T13:06:43+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8698b5fd4ce51f2baa671f32ad6e76dd69bca8a8cb9ca53b18e53150045ec99e",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:06:44+00:00",
+  "elapsed_seconds": 1.15,
+  "evidence": [
+    "[PASS] 756 exact normalized replacement tests and 5 full five-position scans and two exact pair counterexamples"
+  ],
+  "log_sha256": "00d61858258f1aec5a684bb8487443d6683576b75f513371131e412ba160701a"
+}

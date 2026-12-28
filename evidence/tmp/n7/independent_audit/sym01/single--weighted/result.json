@@ -1,0 +1,17 @@
+{
+  "job": "single/weighted",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/single/weighted.py",
+  "started": "2026-12-27T10:44:06+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "8b121f726534fbf029d643ac27ce8446bed410941739121e1b80e9352c70e923",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:44:19+00:00",
+  "elapsed_seconds": 12.74,
+  "evidence": [
+    "[PASS] weighted V4 coefficients [850, 936, 825, 936, 825, 560, 825] total 5757"
+  ]
+}

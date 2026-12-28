@@ -1,0 +1,10 @@
+[PASS] 600 enclosures against integrated signal tails, 120 old-score checks, copying boundaries and two exact counterexamples
+[PASS] n7 strongest second agreement copying, 345087625 nodes, depth 43
+[PASS] leaves 92640945 + 235611 + 70223504 + 9443753 strict, 0 discarded
+[PASS] 600 enclosures against integrated signal tails, 120 old-score checks, copying boundaries and two exact counterexamples
+[PASS] n7 strongest second extension, 101174449 nodes, depth 41
+[PASS] leaves 13065397 + 425 + 33549693 + 3971710 strict, 0 discarded
+[PASS] middle chart 0, 16015531 visits depth 41
+[PASS] middle chart 4, 8087097 visits depth 39
+[PASS] middle chart 3, 20207268 visits depth 40
+[PASS] large opening chart, 61392824 visits depth 44

@@ -1,0 +1,4 @@
+[PASS] Two-vote factorizations, copying derivative and four propagation derivatives
+[PASS] Three strict fixed-prefix optima and positive rational gap bounds, all six suffixes each
+[PASS] 1715 exact conditional comparisons including all copying equalities on the eighths grid
+[PASS] 2282 exact conditional checks for the weighted sufficient criterion and sharpness

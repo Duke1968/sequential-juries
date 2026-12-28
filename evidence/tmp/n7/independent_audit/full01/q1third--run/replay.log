@@ -1,0 +1,17 @@
+[PASS] q1third 60 orders, 16 copying thresholds, 168 directional slopes, 36 swaps
+[PASS] q1third x0 w4 visits 38907 depth 17 accepted 19452
+[PASS] q1third x0 w5 visits 45402 depth 17 accepted 22685
+[PASS] q1third x0 w6 visits 95887 depth 19 accepted 47944
+[PASS] q1third x0 w7 visits 213299 depth 21 accepted 106650
+[PASS] q1third x1 w4 visits 54637 depth 19 accepted 27315
+[PASS] q1third x1 w5 visits 58177 depth 18 accepted 29071
+[PASS] q1third x1 w6 visits 126087 depth 20 accepted 63044
+[PASS] q1third x1 w7 visits 299815 depth 22 accepted 149908
+[PASS] q1third x2 w4 visits 96670 depth 21 accepted 48260
+[PASS] q1third x2 w5 visits 92900 depth 19 accepted 46408
+[PASS] q1third x2 w6 visits 209225 depth 21 accepted 104613
+[PASS] q1third x2 w7 visits 589403 depth 25 accepted 294702
+[PASS] q1third x3 w4 visits 267649 depth 27 accepted 132854
+[PASS] q1third x3 w5 visits 204786 depth 22 accepted 102159
+[PASS] q1third x3 w6 visits 522399 depth 25 accepted 261200
+[PASS] q1third x3 w7 visits 3231179 depth 43 accepted 1615590

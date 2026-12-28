@@ -1,0 +1,18 @@
+[PASS] ordered pair from a biased prior, 2250 positive coefficients
+[PASS] 440 active exchanges with exact normalized bounds, 80 clipping equalities
+[PASS] panel 16 visits 203119 depth 22 leaves 101560
+[PASS] panel 17 visits 794931 depth 23 leaves 397466
+[PASS] panel 18 visits 1563049 depth 23 leaves 781525
+[PASS] panel 19 visits 2405065 depth 23 leaves 1202533
+[PASS] panel 20 visits 2941201 depth 23 leaves 1470601
+[PASS] panel 21 visits 4376591 depth 23 leaves 2188296
+[PASS] panel 22 visits 4485949 depth 23 leaves 2242975
+[PASS] panel 23 visits 4575229 depth 23 leaves 2287615
+[PASS] panel 24 visits 4634997 depth 24 leaves 2317499
+[PASS] panel 25 visits 4710923 depth 24 leaves 2355462
+[PASS] panel 26 visits 5000919 depth 26 leaves 2500460
+[PASS] panel 27 visits 5020305 depth 26 leaves 2510153
+[PASS] panel 28 visits 5195715 depth 27 leaves 2597858
+[PASS] panel 29 visits 5565267 depth 28 leaves 2782634
+[PASS] panel 30 visits 6188763 depth 28 leaves 3094382
+[PASS] panel 31 visits 7124707 depth 29 leaves 3562354

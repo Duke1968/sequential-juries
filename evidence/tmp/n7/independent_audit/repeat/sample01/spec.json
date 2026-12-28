@@ -1,0 +1,18 @@
+{
+  "snapshot": "bind22",
+  "tasks": [
+    "sh/midcopy7/run",
+    "sh/third/run",
+    "sh/suffix_all/run",
+    "sh/early_close/run",
+    "py/weakfive/fourth_bounds",
+    "py/small_open/verify",
+    "py/six_front/active",
+    "py/six_positions/threshold",
+    "sh/v3third/mass",
+    "py/positions/check",
+    "py/between/check"
+  ],
+  "launcher": "a7fba1bb30fe7d0aba5f50c3605510f5bde5e51332a8029546535392ef81cc69",
+  "runner": "b9ccaabbef32360bfd903e7c7225a990456b866f91341ae3581d51d3d4d4617b"
+}

@@ -1,0 +1,21 @@
+{
+  "job": "t4y/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/t4y/run.sh",
+  "started": "2026-12-27T13:59:05+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "a2b2548823a664a07e8f7a3a477b78a3580e501509ff09560101f72fe703582c",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 3,
+  "finished": "2026-12-27T13:59:52+00:00",
+  "elapsed_seconds": 46.61,
+  "evidence": [
+    "[PASS] 360 direct six-vote prefix comparisons at live ++--",
+    "[PASS] strong second, sector 1 visits 14912000 leaves 7444500 depth 40",
+    "[PASS] strong second, sector 3 visits 1989976 leaves 994694 depth 36"
+  ],
+  "log_sha256": "53a01765b95b2d368795dcaaadbf22861270223cab55396663e01a4f03ec0a67"
+}

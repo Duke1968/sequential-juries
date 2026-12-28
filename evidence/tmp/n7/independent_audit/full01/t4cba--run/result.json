@@ -1,0 +1,25 @@
+{
+  "job": "t4cba/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/t4cba/run.sh",
+  "started": "2026-12-27T16:12:45+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "77b951078e7e182fed20b58cc42255b259367d88ffac0ee8fa203e3d03895bd3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T16:14:51+00:00",
+  "elapsed_seconds": 126.08,
+  "evidence": [
+    "[PASS] descending swap, 106 rational bounds, 3 fifth-ballot threshold equalities",
+    "[PASS] cba slab 26 visits 430741 leaves 215371 depth 26",
+    "[PASS] cba slab 27 visits 753403 leaves 376702 depth 27",
+    "[PASS] cba slab 28 visits 1347857 leaves 673929 depth 29",
+    "[PASS] cba slab 29 visits 2182681 leaves 1091341 depth 32",
+    "[PASS] cba slab 30 visits 4083965 leaves 2041983 depth 34",
+    "[PASS] cba slab 31 visits 8352645 leaves 4176323 depth 41"
+  ],
+  "log_sha256": "2675439a0ae727f8237b57abd94e7e203bb8249075eba0cb5da1d7d26593f190"
+}

@@ -1,0 +1,14 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "group": "outside",
+  "jobs": [
+    "positions/one_weak",
+    "positions/two_weak",
+    "five_inner/check",
+    "six_front/check",
+    "six_front/active"
+  ],
+  "workers": 1,
+  "runner": "b9ccaabbef32360bfd903e7c7225a990456b866f91341ae3581d51d3d4d4617b",
+  "checker": "ac0678ac4703f14a90d666ba110d380170613162fb0d19da0fa8080c7e0b0e96"
+}

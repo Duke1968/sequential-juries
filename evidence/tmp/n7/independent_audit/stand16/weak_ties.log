@@ -1,0 +1,4 @@
+[PASS] second-coordinate and opening slopes, exact obstruction to unlinked scale bounds
+[PASS] small 153 nodes 77 accepted 0 empty depth 20 tree 7217858dbf66eaa05c2be0d9c0ce072d10cf2f207a96ee89a1a2c175efbe554b
+[PASS] fourth 825 nodes 413 accepted 0 empty depth 15 tree 20e30d8cf3c725ae11d332edf2e1785902d484522a097ff21a05285dd8a60633
+[PASS] joint 12501 nodes 6251 accepted 0 empty depth 22 tree 0a1b52b62e6133cdf26e2fa8422389da734241152dd20a95ab08545a1a0a8428

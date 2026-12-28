@@ -1,0 +1,18 @@
+{
+  "job": "early_two/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/early_two/run.sh",
+  "started": "2026-12-27T10:39:29+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7a0d9953adba548920988f7fa0f504e802a8b74ee3b9d6aef6e547757352e86d",
+  "exit_code": 0,
+  "products": 1,
+  "finished": "2026-12-27T10:40:33+00:00",
+  "elapsed_seconds": 63.7,
+  "evidence": [
+    "[PASS] early positions at C in [4/3,2], 726443 leaves depth 48",
+    "[PASS] 15 profiles x 1440 early orders, 105 exact continuation checks, 6 unstopped excesses"
+  ]
+}

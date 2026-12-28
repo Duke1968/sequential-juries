@@ -1,0 +1,5 @@
+[PASS] penultimate moment and endpoint bounds
+[PASS] n=9 B/M<=3/7 loss budget 2297/25088 < 37/392
+[PASS] n=11 B/M<=5/12 loss budget 5117/61440 < 121/1152
+[PASS] n=13 B/M<=5/12 loss budget 11333/122880 < 121/1152
+[PASS] n=15 B/M<=5/12 loss budget 259/2560 < 121/1152

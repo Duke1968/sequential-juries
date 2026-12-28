@@ -1,0 +1,23 @@
+{
+  "job": "q4y/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4y/run.sh",
+  "started": "2026-12-27T14:20:08+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0a50b825b872a9fdff3a541944e599f9df7ca48dcb129d16cb9b313c93804ecc",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T14:23:20+00:00",
+  "elapsed_seconds": 192.11,
+  "evidence": [
+    "[PASS] 1043 joint comparisons of opening and both tails, 871 thresholds",
+    "[PASS] sector0 nodes58008508 leaves28975984 depth43",
+    "[PASS] sector1 nodes29598175 leaves14784725 depth43",
+    "[PASS] sector2 nodes23180997 leaves11588638 depth39",
+    "[PASS] sector3 nodes1438912 leaves719201 depth34"
+  ],
+  "log_sha256": "22d7184874a267871c159bd43f119bc940e630532e8e3ac60b6e4ef40ea39d2a"
+}

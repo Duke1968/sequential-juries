@@ -1,0 +1,6 @@
+[PASS] fifth ag=1 boxes=57970 depth=30
+[PASS] fifth ag=0 boxes=606817 depth=42
+[PASS] sixth ag=1 boxes=92349 depth=39
+[PASS] sixth ag=0 boxes=1055606 depth=34
+[PASS] 720 conditional comparisons, 90 exact fifth-vote thresholds, two failed intermediate bounds reproduced
+[PASS] 32 full scans with both strongest in the opening, 360 rivals each

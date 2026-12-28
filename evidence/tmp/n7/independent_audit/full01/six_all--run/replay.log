@@ -1,0 +1,7 @@
+[PASS] block0 orders235 visits3291915 leaves1645958 tests18769189 depth42
+[PASS] block1 orders1 visits4890827 leaves2445414 tests6393504 depth35
+[PASS] block2 orders1 visits67065749 leaves33532875 tests74468903 depth42
+[PASS] block3 orders1 visits9195713 leaves4597857 tests10458449 depth42
+[PASS] block4 orders1 visits17067637 leaves8533819 tests17269224 depth42
+[PASS] block5 orders1 visits2376863 leaves1188432 tests2395018 depth42
+[PASS] 30 full rank and truncation scans, 96 global maximizers, 11 interleavings with an interior copier, all four lengths

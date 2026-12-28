@@ -1,0 +1,7 @@
+[PASS] 622 exact component comparisons
+[PASS] 0,0 visits 150905946 direct 69630279 depth 47 cpu 304
+[PASS] 1,0 visits 9552225 direct 4664987 depth 36 cpu 324
+[PASS] 2,0 visits 4136141 direct 2024297 depth 36 cpu 330
+[PASS] 0,1 visits 310743153 direct 144589629 depth 49 cpu 1.06e+03
+[PASS] 1,1 visits 73459595 direct 35762360 depth 45 cpu 1.3e+03
+[PASS] 2,1 visits 23927398 direct 11714861 depth 42 cpu 1.37e+03

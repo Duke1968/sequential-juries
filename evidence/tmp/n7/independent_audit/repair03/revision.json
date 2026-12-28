@@ -1,0 +1,24 @@
+{
+  "changes": {
+    "n7/critical/interval.md": [
+      "7bf6e223272981ffb1b9ab65c1819908cf15460ee65a8dc70f8098472f4c7a16",
+      "2e7942daf60efcb4220cec57f78b9d7d4cc69f5918b8d2193e1f08163143b1c1"
+    ],
+    "n7/core/README.md": [
+      "9f3fee741b7345d6967ae047c1c593a578316e964ec894043bf9fc55db96a5ef",
+      "153c6cd00fcbf166f5b8b727bacbc47b42b83a964909951b58dc51d8b9726534"
+    ],
+    "n7/suffix_half/bounds.md": [
+      "0b5541a6f56a01932bc9797a9b2f227eaee3f2e337afbb8146669e4d9c9d0fb7",
+      "e6dd4840ad2635756d01887ecadf2df91519faf8007226baaae0730ae22e701a"
+    ]
+  },
+  "base": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "archive": "d033ae18c1817c66aa49c5019daac8afee90744b736768183f1ce3cf67ffa67c",
+  "script": "364596b955abda3aee52118f04396b2cc0306eb49840def85a9401ff6cc7a5c4",
+  "jobs": [
+    "suffix_half/run",
+    "core/check_selection",
+    "check_eight:audit"
+  ]
+}

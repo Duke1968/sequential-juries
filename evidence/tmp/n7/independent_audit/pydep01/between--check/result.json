@@ -1,0 +1,16 @@
+{
+  "job": "between/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/between/check.py",
+  "started": "2026-12-27T12:24:35+00:00",
+  "python": "3.14.11",
+  "result": "FAIL",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "754bd809a6cfcb9edcc4b7161008a9348da2605d7eba5665c9fe6fe7e245fe98",
+  "exit_code": 1,
+  "error": "failure in replay log",
+  "finished": "2026-12-27T12:24:59+00:00",
+  "elapsed_seconds": 24.44,
+  "evidence": [],
+  "log_sha256": "e7bb7eee35556cae5c78ebc6981fc265e271a95803fa88683f433272b838f67f"
+}

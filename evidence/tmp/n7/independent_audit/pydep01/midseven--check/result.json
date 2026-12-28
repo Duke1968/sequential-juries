@@ -1,0 +1,19 @@
+{
+  "job": "midseven/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/midseven/check.py",
+  "started": "2026-12-27T12:30:06+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "1a3397365d24db75397da93489057b571e591fceb7b9dbd3f1d67fcb10cf4004",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T12:30:17+00:00",
+  "elapsed_seconds": 10.37,
+  "evidence": [
+    "[PASS] 304 exact middle exchanges, 187 suffix sorts, 21 retained inversions, 70 third and 8 fifth threshold equalities, six-completion limitation"
+  ],
+  "log_sha256": "9b2b1928add0785ed15f0183ac98f430c749396b19159f626f6b068cf5effa98"
+}

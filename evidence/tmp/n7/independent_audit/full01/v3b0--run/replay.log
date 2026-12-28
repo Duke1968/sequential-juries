@@ -1,0 +1,9 @@
+[PASS] 140 likelihood boxes, 700 secants, 960 conditional tie bounds
+[PASS] BCA 15/16 visits 80541 depth 25 sort 3561 centered 18108
+[PASS] BCA 14/16 visits 528814 depth 29 sort 13365 centered 190656
+[PASS] BCA 13/16 visits 641016 depth 30 sort 9562 centered 284675
+[PASS] BCA 12/16 visits 727957 depth 34 sort 3439 centered 359780
+[PASS] BCA 11/16 visits 1140413 depth 35 sort 7143 centered 563064
+[PASS] BCA 10/16 visits 780844 depth 33 sort 31589 centered 358735
+[PASS] BCA 9/16 visits 795405 depth 28 sort 73958 centered 323691
+[PASS] BCA 8/16 visits 1335015 depth 28 sort 148430 centered 519078

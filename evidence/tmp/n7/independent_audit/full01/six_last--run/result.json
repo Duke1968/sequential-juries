@@ -1,0 +1,25 @@
+{
+  "job": "six_last/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/six_last/run.sh",
+  "started": "2026-12-27T17:50:04+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "0481d93c4d051e5330516b1924e32af4df678aa7761775f733ec6717c1a0264a",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 7,
+  "finished": "2026-12-27T17:50:17+00:00",
+  "elapsed_seconds": 12.67,
+  "evidence": [
+    "[PASS] derivative 3507 intervals",
+    "[PASS] fourth-place suffix comparison, 16611788 continuation nodes depth 46",
+    "[PASS] case 0 n1355 d23",
+    "[PASS] case 1 n463 d18",
+    "[PASS] case 2 n2867 d21",
+    "[PASS] case 3 n42155 d33",
+    "[PASS] 312 independent final-pair comparisons, 96 copying equalities, 80 ties"
+  ],
+  "log_sha256": "8bc0bbca16d7a32ceaca3f71a65b88d71831d3bdbd396ff95f8bfb75a3138254"
+}

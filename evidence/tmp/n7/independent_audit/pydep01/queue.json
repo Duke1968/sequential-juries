@@ -1,0 +1,28 @@
+{
+  "archive": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "group": "python",
+  "jobs": [
+    "opening/check",
+    "suffix/verify",
+    "regimes/identities",
+    "late/early_check",
+    "late/split",
+    "between/check",
+    "lower_open/check",
+    "descending/check",
+    "sixstrong/split",
+    "sixlead/all",
+    "agreeseven/check",
+    "splitseven/check",
+    "firstseven/check",
+    "thirdlast/check",
+    "midseven/check",
+    "cmove/check",
+    "ordered/check"
+  ],
+  "workers": 1,
+  "runner": "b9ccaabbef32360bfd903e7c7225a990456b866f91341ae3581d51d3d4d4617b",
+  "checker": "33a034f89813509f7495fcd9315ad9d487dbdbf1d5026d5640edaa6a64ff9ae7",
+  "catalogue": "6114679d4d0a7d7b1e467bd40189c9a2fe9cccbc7c4e1fdb94c611de67038a3f",
+  "earlier": "c1b97b23184ebebba7be860787cec5b54535a0379602a7cb3e6b8bc2b0df71e2"
+}

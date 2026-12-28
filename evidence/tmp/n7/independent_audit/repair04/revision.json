@@ -1,0 +1,32 @@
+{
+  "changes": {
+    "n7/critical/interval.md": [
+      "7bf6e223272981ffb1b9ab65c1819908cf15460ee65a8dc70f8098472f4c7a16",
+      "2e7942daf60efcb4220cec57f78b9d7d4cc69f5918b8d2193e1f08163143b1c1"
+    ],
+    "n7/core/README.md": [
+      "9f3fee741b7345d6967ae047c1c593a578316e964ec894043bf9fc55db96a5ef",
+      "153c6cd00fcbf166f5b8b727bacbc47b42b83a964909951b58dc51d8b9726534"
+    ],
+    "n7/suffix_half/bounds.md": [
+      "0b5541a6f56a01932bc9797a9b2f227eaee3f2e337afbb8146669e4d9c9d0fb7",
+      "e6dd4840ad2635756d01887ecadf2df91519faf8007226baaae0730ae22e701a"
+    ],
+    "n7/positions/check.py": [
+      "aa0f0835afe2cc408fa9914c7893e17c520f52ca78b71d28b4d1cc0b041791b3",
+      "70368cd45025e78dc3d6ff4e035867ab27e1cdf930e874ed586ff6fc7aae15f5"
+    ],
+    "n7/late_dp/README.md": [
+      "077f19f98a88931dd937c0c89cd99ab1a10c057a0afab8d70421f482acf4e4be",
+      "f9f2e16c1000c00a610ceedbaf28388217879d38767defd32739f429731944c1"
+    ]
+  },
+  "base": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "archive": "95628eadb52bdfc7fbcf48d7674bf3f1e7bb5ccfb0334f9bfe6c88a60a37fadf",
+  "script": "31b1b40a8c6ad4efee1aea876943714b636395a38191e31c8e0f9a679774a9ad",
+  "jobs": [
+    "positions/check",
+    "core/check_selection",
+    "check_eight:audit"
+  ]
+}

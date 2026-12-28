@@ -1,0 +1,20 @@
+{
+  "job": "sixsecond/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/sixsecond/run.sh",
+  "started": "2026-12-27T17:20:01+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5df064879f317517ebe76b4e0978aa2e2ee8dbe645fc8bb1b1fadd3bc6e42164",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 2,
+  "finished": "2026-12-27T17:20:14+00:00",
+  "elapsed_seconds": 13.62,
+  "evidence": [
+    "[PASS] second-fifth exchange, 4325774 leaves, depth 43",
+    "[PASS] 512 exact second-fifth exchanges, including small and clustered abilities"
+  ],
+  "log_sha256": "d74dc7a543349caeca47205ba4b389f0d05dff27c052e31839903fd4e94a67c1"
+}

@@ -1,0 +1,23 @@
+{
+  "job": "sixthird/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/sixthird/run.sh",
+  "started": "2026-12-27T17:16:54+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "5df064879f317517ebe76b4e0978aa2e2ee8dbe645fc8bb1b1fadd3bc6e42164",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 5,
+  "finished": "2026-12-27T17:16:56+00:00",
+  "elapsed_seconds": 2.24,
+  "evidence": [
+    "[PASS] third-fifth branch -1, 822231 leaves, depth 33",
+    "[PASS] third-fifth branch 1, 28159 leaves, depth 29",
+    "[PASS] third-fifth branch 0, 317808 leaves, depth 33",
+    "[PASS] unsorted third-fifth reversal and strict loss to 345621",
+    "[PASS] 1024 exact third-fifth exchanges, both final ranks and both opening directions"
+  ],
+  "log_sha256": "95420cf6cc74399234299a1f17f310e7d7104f279faa76b1fc161f9d9f6d8c22"
+}

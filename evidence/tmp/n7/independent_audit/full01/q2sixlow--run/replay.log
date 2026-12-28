@@ -1,0 +1,13 @@
+[PASS] 196 likelihood boxes, 308 gradient secants, 196 direct wins
+[PASS] q2sixlow 6 1 0 visits 53660 depth 25
+[PASS] q2sixlow 6 0 0 visits 21446 depth 23
+[PASS] q2sixlow 4 1 0 visits 616130 depth 23
+[PASS] q2sixlow 4 0 0 visits 197098 depth 22
+[PASS] q2sixlow 5 1 0 visits 1025212 depth 26
+[PASS] q2sixlow 5 0 0 visits 359349 depth 24
+[PASS] q2sixlow 6 1 1 visits 1413664 depth 28
+[PASS] q2sixlow 6 0 1 visits 1437613 depth 30
+[PASS] q2sixlow 4 1 1 visits 1036188 depth 26
+[PASS] q2sixlow 4 0 1 visits 1018584 depth 28
+[PASS] q2sixlow 5 1 1 visits 611067 depth 23
+[PASS] q2sixlow 5 0 1 visits 565140 depth 25

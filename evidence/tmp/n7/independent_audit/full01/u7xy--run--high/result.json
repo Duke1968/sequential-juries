@@ -1,0 +1,31 @@
+{
+  "job": "u7xy/run:high",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/u7xy/run.sh high",
+  "started": "2026-12-27T16:18:29+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "af1919654f904f14ef17532d9b3058338984415a1b96debb6af6e2b468e40ea3",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 13,
+  "finished": "2026-12-27T16:19:10+00:00",
+  "elapsed_seconds": 40.27,
+  "evidence": [
+    "[PASS] mode0 visits 117857 centered 58878 direct 32 depth 22",
+    "[PASS] mode1 visits 52445 centered 25997 direct 217 depth 21",
+    "[PASS] mode2 visits 95028 centered 46286 direct 1164 depth 25",
+    "[PASS] mode3 visits 46906 centered 22508 direct 911 depth 23",
+    "[PASS] mode4 visits 109001 centered 54381 direct 0 depth 22",
+    "[PASS] mode5 visits 57658 centered 28759 direct 12 depth 24",
+    "[PASS] mode6 visits 71044 centered 34461 direct 1007 depth 21",
+    "[PASS] mode7 visits 42392 centered 20456 direct 720 depth 23",
+    "[PASS] mode8 visits 93644 centered 46766 direct 8 depth 21",
+    "[PASS] mode9 visits 57037 centered 28431 direct 47 depth 23",
+    "[PASS] mode10 visits 78462 centered 39181 direct 13 depth 22",
+    "[PASS] mode11 visits 48619 centered 24283 direct 13 depth 20",
+    "[PASS] 360 boxes, 1080 secants, 719 direct and 719 center tests"
+  ],
+  "log_sha256": "f04856940a5aafad43ff69dd886b7e68f3d9f652b535fea664aefc3ef93f0e8f"
+}

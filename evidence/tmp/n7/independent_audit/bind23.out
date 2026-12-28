@@ -1,0 +1,6 @@
+[PASS] repair04 5 changed files, 3 reconciled runs
+[PASS] ledger refreshed {'PASS': 68, 'RECHECKED': 5, 'PANELS': 165, 'SYMBOLIC': 1, 'EXECUTED': 116, 'FAIL': 0, 'INCOMPLETE': 0, 'QUEUED': 0}
+[PASS] py 147 mapped {'EXECUTED': 116, 'PASS': 31}
+[PASS] control 5 mapped {'PASS': 5}
+[PASS] sh 199 mapped {'PANELS': 165, 'PASS': 33, 'SYMBOLIC': 1}
+[PASS] 356 records including retries and the diagnostic revision

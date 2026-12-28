@@ -1,0 +1,33 @@
+{
+  "job": "q4credit/joint",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/q4credit/joint.sh",
+  "started": "2026-12-27T15:19:52+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "687c425122b502a6d8c2266460c57603dc7c6c878799add93f62715ab48367d5",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 15,
+  "finished": "2026-12-27T15:20:20+00:00",
+  "elapsed_seconds": 28.47,
+  "evidence": [
+    "[PASS] 180 exact path tests, 148 negative J terms, 127 high-prefix extensions",
+    "[PASS] joint 0 visits 1879 leaves 933 depth 17",
+    "[PASS] joint 1 visits 6282 leaves 3077 depth 19",
+    "[PASS] joint 2 visits 18326 leaves 8824 depth 25",
+    "[PASS] joint 3 visits 79633 leaves 39220 depth 29",
+    "[PASS] joint 4 visits 276898 leaves 137012 depth 31",
+    "[PASS] joint 5 visits 707615 leaves 350747 depth 34",
+    "[PASS] joint 6 visits 1665789 leaves 826370 depth 35",
+    "[PASS] joint 7 visits 4629421 leaves 2294994 depth 41",
+    "[PASS] joint 8 visits 5314561 leaves 2626461 depth 41",
+    "[PASS] joint 9 visits 2458945 leaves 1207963 depth 36",
+    "[PASS] joint 10 visits 1841098 leaves 900347 depth 36",
+    "[PASS] joint 11 visits 2308704 leaves 1125375 depth 37",
+    "[PASS] joint 12 visits 3166127 leaves 1539207 depth 34",
+    "[PASS] joint 13 visits 493866 leaves 238852 depth 33"
+  ],
+  "log_sha256": "69919d637a875069060f2415cf3fce69ba5df748b96d3ca10a3fef7daad0fc7c"
+}

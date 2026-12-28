@@ -1,0 +1,19 @@
+{
+  "job": "positions/third_edges",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/positions/third_edges.py",
+  "started": "2026-12-27T13:21:56+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "84b6a6f835b93067234975a94546e8597a1c3f67eda9a52f8f5864ba27627611",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:22:23+00:00",
+  "elapsed_seconds": 27.03,
+  "evidence": [
+    "[PASS] 34 third-place opening thresholds including high middle-tail order"
+  ],
+  "log_sha256": "dde8fbc8b1152214ed1b6558ba327288e17ba01d5a3fcafad1943f43a9b0b681"
+}

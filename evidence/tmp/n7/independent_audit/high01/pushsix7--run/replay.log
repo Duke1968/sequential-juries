@@ -1,0 +1,17 @@
+[PASS] 288 conditional derivative boxes, 72 exact complete exchanges
+[PASS] side0 m0 z4 nodes 46657 depth 21
+[PASS] side0 m0 z5 nodes 256417 depth 26
+[PASS] side0 m0 z6 nodes 579655 depth 26
+[PASS] side0 m0 z7 nodes 338091 depth 25
+[PASS] side0 m2 z4 nodes 124107 depth 24
+[PASS] side0 m2 z5 nodes 299229 depth 25
+[PASS] side0 m2 z6 nodes 376847 depth 25
+[PASS] side0 m2 z7 nodes 138501 depth 23
+[PASS] side1 m0 z4 nodes 801677 depth 30
+[PASS] side1 m0 z5 nodes 2435203 depth 30
+[PASS] side1 m0 z6 nodes 1213121 depth 28
+[PASS] side1 m0 z7 nodes 171046 depth 25
+[PASS] side1 m2 z4 nodes 64005 depth 23
+[PASS] side1 m2 z5 nodes 155049 depth 24
+[PASS] side1 m2 z6 nodes 131645 depth 23
+[PASS] side1 m2 z7 nodes 20117 depth 20

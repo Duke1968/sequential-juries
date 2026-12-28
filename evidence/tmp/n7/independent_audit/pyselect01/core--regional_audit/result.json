@@ -1,0 +1,19 @@
+{
+  "job": "core/regional_audit",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/core/regional_audit.py",
+  "started": "2026-12-27T11:24:57+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "12ea3debaf6c019664dc39979246b079b1bf26e601dfb7c5e363b62a6aae93f0",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T11:25:23+00:00",
+  "elapsed_seconds": 25.15,
+  "evidence": [
+    "[PASS] 16 profiles, 8000 informative prefixes, 3965 suffix exclusions, 720 below the spacing cutoff, 8098 rank exclusions, 8156 nonseed orders containing a copier"
+  ],
+  "log_sha256": "1a24273711f7b49576ff6de8889daceb30a46aecb8524e6bdf43158ade404788"
+}

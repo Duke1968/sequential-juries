@@ -1,0 +1,5 @@
+[PASS] 3465 gap over next suffix 2218116 B6 ('345612', '345621') headroom 1868787469
+[PASS] 3564 gap over next suffix 2357885 B6 ('245631',) headroom 351260453
+[PASS] 4563 gap over next suffix 1803636 B6 ('245631',) headroom 234689542
+[PASS] all signed grid checks
+[PASS] counterexample without spacing on a 3:1 history

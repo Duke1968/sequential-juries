@@ -1,0 +1,27 @@
+{
+  "job": "v3b0/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/v3b0/run.sh",
+  "started": "2026-12-27T17:25:12+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "d29d488d8a251f1a4b63ddeab7264534b8b12b9c6d611a7efd35ada17d64a8b7",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 9,
+  "finished": "2026-12-27T17:29:25+00:00",
+  "elapsed_seconds": 252.89,
+  "evidence": [
+    "[PASS] 140 likelihood boxes, 700 secants, 960 conditional tie bounds",
+    "[PASS] BCA 15/16 visits 80541 depth 25 sort 3561 centered 18108",
+    "[PASS] BCA 14/16 visits 528814 depth 29 sort 13365 centered 190656",
+    "[PASS] BCA 13/16 visits 641016 depth 30 sort 9562 centered 284675",
+    "[PASS] BCA 12/16 visits 727957 depth 34 sort 3439 centered 359780",
+    "[PASS] BCA 11/16 visits 1140413 depth 35 sort 7143 centered 563064",
+    "[PASS] BCA 10/16 visits 780844 depth 33 sort 31589 centered 358735",
+    "[PASS] BCA 9/16 visits 795405 depth 28 sort 73958 centered 323691",
+    "[PASS] BCA 8/16 visits 1335015 depth 28 sort 148430 centered 519078"
+  ],
+  "log_sha256": "251d64611033820f54927000383d0a280aac320fbc0282a760c72fe6a8102d82"
+}

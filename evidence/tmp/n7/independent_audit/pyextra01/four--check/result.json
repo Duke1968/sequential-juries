@@ -1,0 +1,19 @@
+{
+  "job": "four/check",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "'./.venv/bin/python3' -B n7/four/check.py",
+  "started": "2026-12-27T13:23:21+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "e475335b095684c7ad2890b694d14abd1bc612a3f2503160edb7141a51fe4a25",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 1,
+  "finished": "2026-12-27T13:24:40+00:00",
+  "elapsed_seconds": 78.98,
+  "evidence": [
+    "[PASS] 89 complete scans, 31 with ties, four exact scores each, all four strict winners"
+  ],
+  "log_sha256": "85b7337c073ad1e40d02d0486013b4751558b257a187be5ac6ba5fef8fb9598f"
+}

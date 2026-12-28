@@ -1,0 +1,8 @@
+[PASS] ranks [720, 360, 180, 60, 30, 20, 7, 5, 4, 3]
+[PASS] edges 48
+[PASS] published 13 profiles and direct stated runner gaps
+[PASS] pieces [(18, 57), (36, 148), (37, 152), (46, 235)]
+[PASS] switches [1, -1, 1, -1, 1]
+[PASS] switch_global 30240 two-state enclosures across six alternating witnesses
+[PASS] diagnostics [('three/check', 37, 12), ('four/check', 89, 31), ('positions/openings', 144, 89)]
+[PASS] source and receipts (20, 10)

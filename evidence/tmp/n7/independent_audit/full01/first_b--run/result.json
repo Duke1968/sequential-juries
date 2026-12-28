@@ -1,0 +1,24 @@
+{
+  "job": "first_b/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/first_b/run.sh",
+  "started": "2026-12-27T13:47:20+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "9d62e557c0e02b0befd9874ea40810a73093f9fd8ef99d4149fd3fb4a6ee1345",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 6,
+  "finished": "2026-12-27T13:49:46+00:00",
+  "elapsed_seconds": 146.47,
+  "evidence": [
+    "[PASS] 166 exact first-sixth comparisons, including 37 with x<a, and two exact obstructions",
+    "[PASS] 135 exact comparisons, 56 at b/c=.85, 2 tie crossings and one exact obstruction at b/c>.8",
+    "[PASS] fifth contribution curvature 518 boxes depth 17",
+    "[PASS] first-sixth (b,c,a) 1721885 boxes depth 41",
+    "[PASS] fifth contribution curvature 518 boxes depth 17",
+    "[PASS] first-sixth (b/c >= .85, x>b) 4672998 boxes depth 43"
+  ],
+  "log_sha256": "e706de3ab579162c77ad887aa90e81f0fe6ba148daa0fe364fb77c18b67f1dba"
+}

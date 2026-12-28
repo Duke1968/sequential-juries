@@ -1,0 +1,28 @@
+{
+  "job": "v3front/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/v3front/run.sh",
+  "started": "2026-12-27T11:42:10+00:00",
+  "python": "3.14.11",
+  "result": "EXECUTED",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "ee1781eef3c6f104e9c92a27ae9b4093b6d6bfcac1d0498a9a3c3fcc6b23ee83",
+  "exit_code": 0,
+  "pending_review": true,
+  "markers": 10,
+  "finished": "2026-12-27T11:47:59+00:00",
+  "elapsed_seconds": 348.96,
+  "evidence": [
+    "[PASS] ordered pair from a biased prior, 2250 positive coefficients",
+    "[PASS] y4 visits1083 leaves542 depth15",
+    "[PASS] y5 visits11357 leaves5679 depth20",
+    "[PASS] y6 visits14115 leaves7058 depth19",
+    "[PASS] y7 visits15247 leaves7624 depth19",
+    "[PASS] copy0 visits5410 direct0 center2677 depth18",
+    "[PASS] copy1 visits7922 direct397 center3500 depth19",
+    "[PASS] copy2 visits40040 direct1 center19883 depth21",
+    "[PASS] copy3 visits75032 direct8488 center28800 depth25",
+    "[PASS] v3front 544 exchange bounds, 136 copy comparisons, 80 shared thresholds, 251 fully informative, one obstruction"
+  ],
+  "log_sha256": "51b912a36fe66aa96bb5f60fd8a5e505d7a53ba959ff5b1b229a138080a62e2b"
+}

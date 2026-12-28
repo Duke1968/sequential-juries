@@ -1,0 +1,19 @@
+{
+  "job": "late_close/run",
+  "source_sha256": "a37a164e21a633b945c9f61adcefcc2aa332a54b7d58e2369035610402a52244",
+  "command": "sh n7/late_close/run.sh",
+  "started": "2026-12-27T11:34:48+00:00",
+  "python": "3.14.11",
+  "result": "PASS",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "driver_sha256": "7a0d9953adba548920988f7fa0f504e802a8b74ee3b9d6aef6e547757352e86d",
+  "exit_code": 0,
+  "products": 2,
+  "finished": "2026-12-27T11:40:34+00:00",
+  "elapsed_seconds": 345.73,
+  "evidence": [
+    "[PASS] prefix 5 boxes 3867 accepted 1934 depth 21 gap 1 work 46035",
+    "[PASS] prefix 4 boxes 31353 accepted 15677 depth 33 gap 1 work 1182363",
+    "[PASS] 21600 exact late comparisons, 30 likelihood checks and two strict four-ballot obstructions"
+  ]
+}
