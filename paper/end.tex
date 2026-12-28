@@ -37,24 +37,23 @@ The numerical evidence illustrates the limitations of local tests. Searches over
 
 \section*{Proof materials and reproducibility}
 \phantomsection\addcontentsline{toc}{section}{Proof materials and reproducibility}
-The analytic supplement \path{five.pdf} and the certificates form part of the proofs. The
-\href{https://github.com/Duke1968/sequential-juries/releases/tag/v1.0.0}{GitHub release \texttt{v1.0.0}}
-archives the manuscript, supplement, verification code and supporting files for this edition.
-All proof paths in the text are relative to the \path{evidence/} directory in the
-\href{https://github.com/Duke1968/sequential-juries/tree/v1.0.0/evidence}{repository}
+The \href{https://github.com/Duke1968/sequential-juries/releases/tag/v2.0.0}{GitHub release \texttt{v2.0.0}}
+archives the paper, the 28-page \href{https://github.com/Duke1968/sequential-juries/releases/download/v2.0.0/five-symbolic.pdf}{exact symbolic proof} (\path{five-symbolic.pdf}), the optional 148-page \href{https://github.com/Duke1968/sequential-juries/releases/download/v2.0.0/five.pdf}{analytic proof} (\path{five.pdf}) and the verification files.
+Code and data paths are relative to the \path{evidence/} directory in the
+\href{https://github.com/Duke1968/sequential-juries/tree/v2.0.0/evidence}{repository}
 or the extracted \path{research-materials.zip}. To reconstruct the same directory from the arXiv ancillary files, run
 \begin{center}
 \small\verb|python3 restore.py evidence|
 \end{center}
 with a new destination. The script verifies a digest for each file. Run the checks from \path{evidence/}. The
-\href{https://github.com/Duke1968/sequential-juries/blob/v1.0.0/guide.md}{reproduction guide}
+\href{https://github.com/Duke1968/sequential-juries/blob/v2.0.0/guide.md}{reproduction guide}
 lists dependencies and full replay commands.
 \begin{center}\small
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
 Claim & Starting point\\\midrule
-Five & \path{examples.py} checks finite witnesses. The analytic comparisons are in the supplement.\\
-Seven & \path{n7/EIGHT_ORDERS.md} maps the proof. \path{n7/audit/CONCLUSION.md} identifies the final audit and corrections.\\
+Five & \path{symbolic/run.sh} checks the polynomial bounds and reductions. \path{examples.py} verifies the witnesses.\\
+Seven & \path{n7/EIGHT_ORDERS.md} maps the proof and \path{n7/audit/CONCLUSION.md} records the audit. The rotation in \path{n7/four_rotation/README.md} uses lemmas K, AJ, AC and AH from \path{abbreviated/}.\\
 Sharp ratios & \path{n7/critical/README.md} and \path{n7/sharp/verify.py} give the inequalities and scalar test.\\
 Four properties & \path{weakest_last/verify.py} and \path{properties_2_4/audit.py} check the enumeration and reconcile the pattern results.\\
 Finite upper bounds & \path{minimum_peak/replay.py} runs both integer searches and derivative checks. See \path{minimum_peak/upper27/certificate.md}.\\

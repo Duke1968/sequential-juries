@@ -1,0 +1,6 @@
+[PASS] (15, 16, 17, 20, 25) top ['13420', '23410'] unique True floors at 1e12 582035198253 582083263062 gain differences at 1e9 -613343 572578 88830 gap at 1e12 48064809
+[PASS] (38, 39, 40, 52, 62) top ['13420', '23410'] unique True floors at 1e12 701043706003 701047819748 gain differences at 1e9 -560753 457074 107792 gap at 1e12 4113744
+[PASS] (15, 16, 17, 20, 35) top ['23410', '13420'] unique True floors at 1e12 599601989273 599541788964 gain differences at 1e9 -438102 314428 63474 gap at 1e12 -60200308
+[PASS] (10, 20, 30, 40, 50) top ['23410', '23401'] unique True floors at 1e12 654040102101 653171724764 gain differences at 1e9 -4494551 3585944 40229 gap at 1e12 -868377337
+[PASS] (30, 40, 50, 60, 70) top ['23410', '13420'] unique True floors at 1e12 727045785295 726480451739 gain differences at 1e9 -5541841 4435264 541243 gap at 1e12 -565333556
+[PASS] family sizes through nine

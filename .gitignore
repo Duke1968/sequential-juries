@@ -7,3 +7,4 @@ __pycache__/
 /paper/*.synctex.gz
 /paper/*.fls
 /paper/*.fdb_latexmk
+/evidence/symbolic/bitproof/.build/

@@ -6,11 +6,11 @@ Donglei Du, University of New Brunswick
 
 The paper uses one-based positions. A rank word such as 13420 denotes abilities with subscripts 2, 4, 5, 3, 1, in that order. The tables of two-class counterexamples use one-based voter numbers as marked. ADO is 23410 at five and 3456210 at seven. DADO is 13420 at five.
 
-The file `five.pdf` is the analytic supplement. Its lettered sections support the five-voter exchanges. The evidence also contains an indexed version as `abbreviated/ordering-proof.pdf` with the same bytes. The short version contains the opening two pages only. The five-voter proof is analytic. Enumeration checks necessity of both words. The seven-voter theorem additionally uses interval calculations on continuous domains.
+For five voters the primary proof is `five-symbolic.pdf` (28 pages). The [verification sources](https://github.com/Duke1968/sequential-juries/tree/v2.0.0/evidence/symbolic) follow its appendices A–I. The original `five.pdf` (148 pages) gives an optional hand-verifiable proof of the same sufficiency result. The copy in `abbreviated/ordering-proof.pdf` is identical. Both PDFs are in `paper/` on GitHub, at the top level of the proof archive and in `anc/` in the arXiv source.
 
 ## Restoring the files
 
-The [GitHub repository](https://github.com/Duke1968/sequential-juries) contains the expanded proof tree. The [v1.0.0 release](https://github.com/Duke1968/sequential-juries/releases/tag/v1.0.0) fixes the edition used in the manuscript. From a checkout of this version or the extracted `research-materials.zip`, run `cd evidence` and skip to [Checks by result](#checks-by-result).
+The [GitHub repository](https://github.com/Duke1968/sequential-juries) contains the expanded proof tree. The [v2.0.0 release](https://github.com/Duke1968/sequential-juries/releases/tag/v2.0.0) fixes the edition used in the manuscript. From a checkout of this version or the extracted `research-materials.zip`, run `cd evidence` and skip to [Checks by result](#checks-by-result).
 
 If using the arXiv source, run the following from the ancillary directory with Python 3.10 or later. Choose a new output directory. The command only writes the files and checks their SHA-256 digests.
 
@@ -19,7 +19,7 @@ python3 restore.py evidence
 cd evidence
 ```
 
-Restoration requires only the Python standard library. The two UTF-8 JSON Lines indexes in the arXiv source preserve paths, text and digests. Binary historical snapshots are base64 records. The primary analytic PDF is a separate file. Each line names one relative path. The evidence directory contains a SHA256SUMS manifest.
+Restoration requires only the Python standard library. The two UTF-8 JSON Lines indexes in the arXiv source preserve paths, text and digests. Binary historical snapshots are base64 records. Keep `five.pdf` beside `restore.py` to restore the identical copy in the analytic archive. Each line names one relative path. The evidence directory contains a SHA256SUMS manifest.
 
 Use Python with NumPy, SciPy and SymPy for the complete set of commands below. The compiled checks require Bash and a C++20 compiler with signed 128-bit integers. A tested environment used Python 3.14, NumPy 2.5.5, SciPy 1.18.1, SymPy 1.14.0 and Apple Clang 17. The arithmetic proofs and exact checks do not depend on floating-point search outcomes. Some historical scripts assume a Unix shell or the macOS SDK. The integrated minimum-size driver selects its compiler from CXX or c++.
 
@@ -30,13 +30,19 @@ Start from the restored directory. These commands use the current Python interpr
 ### Ballot formulas and five voters
 
 ```sh
-python3 -B scripts/verify.py
 python3 -B examples.py
+sh symbolic/run.sh --python-only
 ```
 
-The first command is a diagnostic. The second integrates independent state likelihoods and checks the stopped gain identity and all permutations at the five examples. Use `abbreviated/README.md` and the lettered supplement for the continuous proof.
+The first command uses the Python standard library to check the stopped gain identity and all permutations at the example profiles. The second requires NumPy, SciPy and SymPy. It runs `scripts/verify.py` as a diagnostic and checks the symbolic reductions in A–H. For Appendix I, `symbolic/bitproof/replay.py` independently reconstructs all 62,376 integer coefficients on 2,578 pieces, including the 282 coefficients for the inactive cases. The final step, `symbolic/assembly.py`, checks termination and the reduction of all 120 orders against `symbolic/orders.csv`. The proof of sufficiency uses exact polynomial inequalities throughout the continuous domain. Point tests are diagnostics.
+
+For a separate regeneration with Clang C++20, run `sh symbolic/run.sh` from the same directory. This also compares the regenerated coefficient list byte for byte with `symbolic/bitproof/terminal.txt`. The [version 2 replay](https://github.com/Duke1968/sequential-juries/blob/v2.0.0/edition-checks/five-symbolic.txt) records this run.
+
+The optional analytic route is indexed by `abbreviated/README.md`. Version 1 used that route in the paper. Its [original release](https://github.com/Duke1968/sequential-juries/releases/tag/v1.0.0) remains available.
 
 ### Seven voters
+
+The ordinary five-juror maximum identity used in `n7/pair/gap.md` and `n7/single/README.md` follows from either five-juror proof. The four-vote rotation in `n7/four_rotation/README.md` also needs individual lemmas K, AJ, AC and AH. Their original sources remain in `abbreviated/`. See `n7/audit/copier.md` for the dependency map. The seven-juror interval certificates and audit are unchanged.
 
 Begin with `n7/EIGHT_ORDERS.md`, `n7/audit/CONCLUSION.md`, `n7/audit/revisions.tsv` and the final bind23 tables. Earlier progress notes and the archived failed attempts record their own stages. The following commands verify the corrections, receipts, coverage and invocation inventory. They also compute the witness scores, regional and tie tests.
 
@@ -95,6 +101,6 @@ The first command checks auxiliary inequalities for the all-size construction. T
 
 ## Edition and scope
 
-The distribution uses DADO in the paper, supplement and current reader-facing files. Earlier snapshots inside the historical archives under `tmp/n7/independent_audit/` retain the original bytes and terminology so that their published source digests can be checked. The edited stage tables reflect the terminology change in their prose references. Local user directories were stripped from launch descriptions and obsolete failure traces. Use the current manifest for this edition. Audit results and the preserved source archives can be reconciled with the commands above.
+The distribution uses DADO in the paper, supplements and current reader-facing files. Earlier snapshots inside the historical archives under `tmp/n7/independent_audit/` retain the original bytes and terminology so that their published source digests can be checked. The edited stage tables reflect the terminology change in their prose references. Local user directories were stripped from launch descriptions and obsolete failure traces. Use the current manifest for this edition. Audit results and the preserved source archives can be reconciled with the commands above.
 
 The independent deficit calculations for 27, 29 and 31 explicitly check that each corrected grid numerator is nonnegative before integer division. No endpoint clipping is needed. The three guarded runs reproduce the recorded comparisons. The calculations rely on the proofs, code, arithmetic and execution environment. They have not been formalized in a proof assistant. No inference about monotonicity in jury size enters the bound 9 through 27.

@@ -1,0 +1,30 @@
+[PASS] 5101 adversarial vectors × 58 rivals, 778 exact comparisons including 6 full permutation scans, posterior identity
+[PASS] 14 common identities and 54 positive tally coefficients
+[PASS] Last pair, 14 exact identities
+[PASS] Strongest fourth: 21 symbolic vote identities
+[PASS] Strongest fourth: 19 polynomial expansions, 36507 positive coefficients, no negative coefficients
+[PASS] posterior velocity (12 numerator, 6 denominator coefficients)
+[PASS] inner secant (252 numerator, 72 denominator coefficients)
+[PASS] tally loss (56 numerator, 20 denominator coefficients)
+[PASS] 3m-2ell (10 numerator, 18 denominator coefficients)
+[PASS] 1-2ell (8 numerator, 8 denominator coefficients)
+[PASS] 8(v-ell)-1 (15 numerator, 15 denominator coefficients)
+[PASS] final comparison at T=1/2 (98 numerator, 120 denominator coefficients)
+[PASS] final comparison at T=1 (98 numerator, 120 denominator coefficients)
+[PASS] 12 rational identities
+[PASS] 25 exact identities and coefficient checks, at most 196 coefficients
+[PASS] 35 symbolic identities and sign checks for both early-placement lemmas
+[PASS] Strongest second: 2 scalar, 41 structural, 105 quadratic checks, 3,484,976 positive coefficients, no negatives
+[PASS] Small rotation: 8 checks, 279,579 positive coefficients, no negatives
+[PASS] 78 rational polynomial comparisons and 2928 exact voting-tree comparisons
+[PASS] Low third: 38 identities and four exact target comparisons
+[PASS] Low third and larger fourth, four symbolic signs, 203,004 positive coefficients of 203,004, remainder zero
+[PASS] 24 symbolic identities for bitonic secants
+[PASS] 01432 263 nodes, 2 inactive, 42 direct, 120 secant, 3540 positive coefficients, depth 6
+[PASS] 02431 883 nodes, 2 inactive, 253 direct, 253 secant, 12144 positive coefficients, depth 10
+[PASS] 03421 1079 nodes, 9 inactive, 215 direct, 396 secant, 15032 positive coefficients, depth 10
+[PASS] 12430 2206 nodes, 3 inactive, 262 direct, 1021 secant, 31378 positive coefficients, depth 15
+[PASS] 2578 terminal charts, exhaustive partitions, 62094 positive coefficients, 2578 exact posterior checks
+[PASS] Regenerated terminal list matches the distributed copy
+[PASS] 2578 charts, 16 inactive, 772 direct, 1790 secant, 62376 matching integer coefficients, 13783 ms
+[PASS] All 120 orders, acyclic exhaustive reductions, 1888 exact checks including 50 copying-third exchanges and 8 active low-third comparisons

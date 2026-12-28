@@ -1,0 +1,121 @@
+order,reduction,cases and targets,possible endpoints
+01234,last,reverse -> 01243,13420 23410
+01243,middle,move -> 01423,13420 23410
+01324,last,reverse -> 01342,13420 23410
+01342,middle,move -> 01432,13420 23410
+01423,last,reverse -> 01432,13420 23410
+01432,bitonic,ADO -> 23410 | DADO -> 13420 | exchange -> 02431,13420 23410
+02134,last,reverse -> 02143,13420 23410
+02143,middle,move -> 02413,13420 23410
+02314,last,reverse -> 02341,13420 23410
+02341,middle,move -> 02431,13420 23410
+02413,last,reverse -> 02431,13420 23410
+02431,bitonic,ADO -> 23410 | DADO -> 13420 | exchange -> 12430,13420 23410
+03124,last,reverse -> 03142,13420 23410
+03142,middle,move -> 03412,13420 23410
+03214,last,reverse -> 03241,13420 23410
+03241,middle,move -> 03421,13420 23410
+03412,last,reverse -> 03421,13420 23410
+03421,bitonic,ADO -> 23410 | DADO -> 13420 | exchange -> 13420,13420 23410
+04123,last,reverse -> 04132,13420 23410
+04132,second,small Y or all herd -> 23410 | large h -> 01432 | small h and z>h -> 03421,13420 23410
+04213,last,reverse -> 04231,13420 23410
+04231,second,small Y or all herd -> 23410 | large h -> 02431 | small h and z>h -> 03421,13420 23410
+04312,last,reverse -> 04321,13420 23410
+04321,second,small Y or all herd -> 23410 | large h -> 03421,13420 23410
+10234,last,reverse -> 10243,13420 23410
+10243,middle,move -> 10423,13420 23410
+10324,last,reverse -> 10342,13420 23410
+10342,middle,move -> 10432,13420 23410
+10423,last,reverse -> 10432,13420 23410
+10432,third,swap -> 01432,13420 23410
+12034,last,reverse -> 12043,13420 23410
+12043,middle,move -> 12403,13420 23410
+12304,last,reverse -> 12340,13420 23410
+12340,middle,move -> 12430,13420 23410
+12403,last,reverse -> 12430,13420 23410
+12430,bitonic,ADO -> 23410 | DADO -> 13420 | exchange -> 13420,13420 23410
+13024,last,reverse -> 13042,13420
+13042,middle,move -> 13402,13420
+13204,last,reverse -> 13240,13420
+13240,middle,move -> 13420,13420
+13402,last,reverse -> 13420,13420
+13420,candidate,,13420
+14023,last,reverse -> 14032,13420 23410
+14032,second,small Y or all herd -> 23410 | large h -> 01432 | small h and z>h -> 13420,13420 23410
+14203,last,reverse -> 14230,13420 23410
+14230,second,small Y or all herd -> 23410 | large h -> 12430 | small h and z>h -> 13420,13420 23410
+14302,last,reverse -> 14320,13420 23410
+14320,second,small Y or all herd -> 23410 | large h -> 13420,13420 23410
+20134,last,reverse -> 20143,13420 23410
+20143,middle,move -> 20413,13420 23410
+20314,last,reverse -> 20341,13420 23410
+20341,middle,move -> 20431,13420 23410
+20413,last,reverse -> 20431,13420 23410
+20431,third,swap -> 02431,13420 23410
+21034,last,reverse -> 21043,13420 23410
+21043,middle,move -> 21403,13420 23410
+21304,last,reverse -> 21340,13420 23410
+21340,middle,move -> 21430,13420 23410
+21403,last,reverse -> 21430,13420 23410
+21430,third,swap -> 12430,13420 23410
+23014,last,reverse -> 23041,23410
+23041,middle,move -> 23401,23410
+23104,last,reverse -> 23140,23410
+23140,middle,move -> 23410,23410
+23401,last,reverse -> 23410,23410
+23410,candidate,,23410
+24013,last,reverse -> 24031,13420 23410
+24031,second,small Y or all herd -> 23410 | large h -> 02431 | small h and z>h -> 23410,13420 23410
+24103,last,reverse -> 24130,13420 23410
+24130,second,small Y or all herd -> 23410 | large h -> 12430 | small h and z>h -> 23410,13420 23410
+24301,last,reverse -> 24310,23410
+24310,second,small Y or all herd -> 23410 | large h -> 23410,23410
+30124,last,reverse -> 30142,13420 23410
+30142,middle,move -> 30412,13420 23410
+30214,last,reverse -> 30241,13420 23410
+30241,middle,move -> 30421,13420 23410
+30412,last,reverse -> 30421,13420 23410
+30421,third,swap -> 03421,13420 23410
+31024,last,reverse -> 31042,13420
+31042,middle,move -> 31402,13420
+31204,last,reverse -> 31240,13420
+31240,middle,move -> 31420,13420
+31402,last,reverse -> 31420,13420
+31420,third,swap -> 13420,13420
+32014,last,reverse -> 32041,23410
+32041,middle,move -> 32401,23410
+32104,last,reverse -> 32140,23410
+32140,middle,move -> 32410,23410
+32401,last,reverse -> 32410,23410
+32410,third,swap -> 23410,23410
+34012,last,reverse -> 34021,13420 23410
+34021,second,small Y or all herd -> 23410 | large h -> 03421 | small h and z>h -> 23410,13420 23410
+34102,last,reverse -> 34120,13420 23410
+34120,second,small Y or all herd -> 23410 | large h -> 13420 | small h and z>h -> 23410,13420 23410
+34201,last,reverse -> 34210,23410
+34210,second,small Y or all herd -> 23410 | large h -> 23410 | small h and h>z -> 23410,23410
+40123,last,reverse -> 40132,13420 23410
+40132,first,swap -> 04132,13420 23410
+40213,last,reverse -> 40231,13420 23410
+40231,first,swap -> 04231,13420 23410
+40312,last,reverse -> 40321,13420 23410
+40321,first,swap -> 04321,13420 23410
+41023,last,reverse -> 41032,13420 23410
+41032,first,swap -> 14032,13420 23410
+41203,last,reverse -> 41230,13420 23410
+41230,first,swap -> 14230,13420 23410
+41302,last,reverse -> 41320,13420 23410
+41320,first,swap -> 14320,13420 23410
+42013,last,reverse -> 42031,13420 23410
+42031,first,swap -> 24031,13420 23410
+42103,last,reverse -> 42130,13420 23410
+42130,first,swap -> 24130,13420 23410
+42301,last,reverse -> 42310,23410
+42310,first,swap -> 24310,23410
+43012,last,reverse -> 43021,13420 23410
+43021,first,swap -> 34021,13420 23410
+43102,last,reverse -> 43120,13420 23410
+43120,first,swap -> 34120,13420 23410
+43201,last,reverse -> 43210,23410
+43210,first,swap -> 34210,23410

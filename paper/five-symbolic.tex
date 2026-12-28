@@ -1,0 +1,737 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=.93in,headheight=15pt,headsep=14pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,adjustbox,graphicx}
+\usepackage{newtxtext,newtxmath,microtype,parskip}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{ink}{HTML}{153650}
+\definecolor{accent}{HTML}{006B69}
+\usepackage{fancyhdr,titlesec}
+\usepackage[unicode,hidelinks,pdfauthor={Donglei Du},pdftitle={Two optimality candidates for five voters},pdfsubject={Exact symbolic proof, version 2.0.0}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.2pt plus 1pt minus .9pt}
+\setlength{\emergencystretch}{2.7em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Donglei Du\enspace /\enspace Version 2.0.0}
+\fancyhead[R]{\small\sffamily\color{ink}Five voters\enspace /\enspace ADO and DADO}
+\fancyfoot[C]{\small\thepage}
+\setcounter{secnumdepth}{-1}
+\titleformat{\section}{\LARGE\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{accent}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{ink}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{6pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\titlespacing*{\subsubsection}{0pt}{5pt}{1pt}
+\newcommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{2pt}}
+\raggedbottom
+\allowdisplaybreaks
+\begin{document}
+\section{The two optimality candidates for five voters}
+
+\textbf{Theorem.} Let \(0<a_1<a_2<a_3<a_4<a_5<1\). The two states have equal prior probability. Conditional on the state the five signals are independent, with respective densities \((1\pm a_i s)/2\) on \([-1,1]\). Each voter observes the earlier votes, knows the abilities and order, and votes for the state more probable given this history and the private signal. The first majority of three decides. Let \(\rho\) denote the probability that the verdict is correct. Then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \boxed{\displaystyle\max_{\pi\in S_5}\rho(\pi)
+  =\max\{\rho(23410),\rho(13420)\}.}$}\] A digit \(i\) denotes ability \(a_{i+1}\). The two displayed orders are ADO and DADO, respectively. Equality between orders is allowed. The theorem does not assert uniqueness.
+
+\textbf{Method.} Sorting exchanges reduce the proof to four comparisons among orders with the strongest voter third. Signed posteriors separate an informative vote from a vote that copies the public favorite. Convexity and polynomial inequalities control changes across both regimes. The proof is computer-assisted. Its finite computations use exact polynomial identities, nonnegative coefficients and explicit rational supporting polynomials. No interval certificate is a premise.
+
+\subsection{Exhaustion of the permutations}
+
+Write \(c=a_5\), \(t=c^2\), \((p,q,r,Y,1)=(a_1,a_2,a_3,a_4,a_5)/c\), and \(V=(\rho-1/2)/c\). Compare orders in normalized units. The following table partitions the initial orders. After the first row, every suffix is descending. Each appendix is locally numbered and defines its own auxiliary variables.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.13}\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrll@{}}\toprule
+\textbf{Class} & \textbf{Count} & \textbf{Reduction} & \textbf{Appendix}\\\midrule
+Ascending last pair & 60 & Reverse this pair & B\\
+Strongest fourth & 24 & Move to third, sort the suffix again & C, B\\
+Strongest first & 12 & Swap the first two & E\\
+Strongest second & 12 & Apply the cases below & F, G, H\\
+Strongest third, descending opening & 6 & Reverse the opening pair & A, D\\
+Other increasing openings with strongest third & 4 & Compare by positive polynomials & I\\
+ADO and DADO & 2 & Retain & \\
+\bottomrule\end{tabular}\end{adjustbox}\end{center}
+
+After sorting the last pair, the strongest voter cannot occupy the last position. For each of the first two positions of the strongest voter there are \(4!/2=12\) orders. In third position the two possible orientations of the first pair give six orders each. The six increasing openings correspond to the six choices of two ranks from four. They give 01432, 02431, 03421, 12430, 13420 and 23410.
+
+\subsection{Strongest second}
+
+Consider \((x,1,h,z,w)\) with \(z>w\). If \(Y\le1/2\), Appendix F gives strict domination by ADO. Suppose henceforth \(Y>1/2\). If \(h\ge1/2\), Appendix G gives weak domination by \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle (\min(x,h),\max(x,h),1,z,w).$}\] It remains to consider \(h<1/2\). The two opening votes leave magnitude \(U=K(x/2,1)\ge1/2\) if they agree, and \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle u=K(-x/2,1)=\frac{4-2x}{8-tx(2+x)}<1/2$}\] if they split. Here \(K\) is the normalized update of Appendix A. The third voter always copies on agreement.
+
+\textbf{If \(h\le u\) and \(z\le u\)}, every subsequent choice follows the second vote. The value is \(1/4+x^2/16\), strictly below the ADO lower bound in Appendix F.
+
+\textbf{If \(h\le u<z\)}, put \(b=\max(h,w)\) and \(\ell=\min(h,w)\). First replace the original order by \((x,1,z,b,\ell)\). This replacement cannot lower accuracy.
+
+\begin{itemize}
+\tightlist
+\item
+  On opening agreement the old verdict has conditional value \(U/2\). A deciding third vote follows its posterior. On a live branch the last pair yields at least half the new posterior magnitude by Appendix A. The mean signed posterior equals the incoming bias, so the conditional expectation is at least \(U/2\).
+\item
+  After a split, the old vote by \(h\) conveys no information and creates a one-vote lead for the public favorite. Thus \(z\) sees the same posterior and takes the same action in both orders. Write \(k\) for the resulting magnitude. In the old order, agreement ends the election at value \(k/2\), and dissent forces a tie of value \(k/2+g(w,k)\). In the new order either action creates a one-vote lead for the new favorite. The suffix yields at least \(k/2+g(b,k)\), sufficient since \(g(b,k)=(b-k)_+^2/(4b)\) increases weakly with \(b\).
+\end{itemize}
+
+Now \(z>b\) and \(z>u\). Apply Appendix G to the replacement, using its main rotation if \(z\ge1/2\) and its small rotation otherwise. In the latter case \(x=Y>1/2\).
+
+\textbf{If \(u<h<1/2\)}, two rank cases remain. When \(h>z\), necessarily \(x=Y\) and the order is 34210. The small rotation of Appendix G gives ADO. When \(h<z\), Appendix H gives strict domination by \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle (\min(x,z),\max(x,z),1,\max(h,w),\min(h,w)).$}\] This exhausts the cases, with equality at \(h=u\) or \(z=u\) treated by copying. Threshold ties of individual signals have conditional probability zero. All suffix formulas use the deterministic value at equality, or its continuous extension with zero mass on the missing branch.
+
+\subsection{Conclusion and verification}
+
+Every order reaches an increasing opening with the strongest voter third and a descending suffix, or is already dominated by ADO. Appendix I closes the four remaining comparisons. Its intermediate exchanges form the chains \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 01432\longrightarrow02431\longrightarrow12430\longrightarrow13420,
+ \qquad 03421\longrightarrow13420.$}\] On a given polynomial piece, a direct comparison may finish a chain earlier. Thus the larger candidate value bounds every order. Both candidates are feasible, proving equality.
+
+\textbf{Reproduction.} From the \texttt{evidence/} directory run \texttt{\small sh symbolic/\allowbreak{}run.sh} with Python 3, NumPy, SciPy, SymPy and Clang C++20 available. The first command runs \texttt{\small python3 scripts/\allowbreak{}verify.py}. Its sample screen and all exact point probes are diagnostics. The universal proof uses the arguments and polynomial checks in Appendices A--I. The default run regenerates the terminal polynomial list in C++ and compares it with the distributed copy. The command \texttt{\small sh symbolic/\allowbreak{}run.sh -\/\allowbreak{}-python-only} skips compilation. Both modes reconstruct every support polynomial with Python integers and verify every coefficient. The order checker enumerates all 120 permutations, verifies that every case terminates, and checks the table in \texttt{\small symbolic/\allowbreak{}orders.csv}. Paths are relative to \texttt{evidence/}. Each appendix\textquotesingle s source and corresponding checker are in the same directory.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.13}\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lll@{}}\toprule
+\textbf{Appendix} & \textbf{Location under \texttt{\small symbolic/\allowbreak{}}} & \textbf{Main calculation}\\\midrule
+A & \texttt{\small common/\allowbreak{}} & Posterior and suffix identities, convexity\\
+B & \texttt{\small last/\allowbreak{}} & Last-pair factorization\\
+C & \texttt{\small middle/\allowbreak{}} & Fourth-to-third exchange\\
+D & \texttt{\small third/\allowbreak{}} & Opening order with strongest third\\
+E & \texttt{\small firstproof/\allowbreak{}} & Opening swap with strongest first\\
+F & \texttt{\small early/\allowbreak{}} & ADO lower bound and small abilities\\
+G & \texttt{\small secondproof/\allowbreak{}} & Rotation and low third rank in 34210\\
+H & \texttt{\small low/\allowbreak{}} & Low third rank below the fourth\\
+I & \texttt{\small bitproof/\allowbreak{}} & Four remaining increasing openings\\
+\bottomrule\end{tabular}\end{adjustbox}\end{center}
+\clearpage
+\section{A. Conditional values and herding boundaries}
+
+\textbf{Model.} The states \(A,B\) have equal prior mass. A voter of ability \(b\) sees a signal \(s\in[-1,1]\) of conditional density \((1+bs)/2\) under \(A\) and \((1-bs)/2\) under \(B\). Signals are independent conditional on the state. Each vote names the posterior favorite after the public history and the voter\textquotesingle s own signal. A majority of three decides. Signal ties have probability zero.
+
+Let \(0<c<1\) be the greatest ability, \(t=c^2\). Divide abilities, posterior bias \(\Pr(A)-\Pr(B)\) and expected correctness above \(1/2\) by \(c\). Reversing the designated side reverses the signed bias. We use normalized units unless explicitly marked physical. Run \textbf{python3 scripts/verify.py} followed by \textbf{python3 symbolic/common/check.py}. The algebra check verifies 14 identities by rational cancellation and one sign by coefficient expansion.
+
+\subsection{1. Conditional calculation}
+
+For normalized ability \(p\) and incoming bias \(v\) toward a designated side, the vote favors that side exactly when \(v+ps\ge0\), orienting the signal toward it. If \(|v|<p\), the two conditional probabilities of this vote are \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle m\pm d,\qquad m=\frac{1+v/p}{2},\qquad d=\frac{cp}{4}(1-v^2/p^2).$}\] The prior weights are \((1\pm cv)/2\). Thus the vote has probability \(P(v,p)\) and updates the bias to \(K(v,p)\) toward itself, where \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle D=2+tv(p-v),\qquad
+ P(v,p)=m+cvd=\frac{(p+v)D}{4p},\qquad
+ K(v,p)=\frac{vm+d/c}{P(v,p)}=\frac{p+v}{D}.$}\] Reflection gives the other vote. The denominator is positive since \(|v|\le p\le1\) and \(t<1\). At \(|v|\ge p\) the voter copies the favorite and the bias is unchanged. At equality the formulas give mass one on the possible vote and zero on the other. Any use of \(K\) on the impossible branch denotes a limit multiplied by zero mass.
+
+For \(0\le u\le p\) abbreviate \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle P=P(u,p),\quad Q=1-P=P(-u,p),\qquad r=K(u,p),\quad s=K(-u,p).$}\] Then \(Pr-Qs=u\) and \(Pr+Qs=(p^2+u^2)/(2p)\). Including the case \(u>p\), the expected posterior magnitude divided by two is therefore \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle u/2+g(p,u),\qquad g(p,u)=\frac{(p-u)_+^2}{4p}.$}\] For \(|v|<p\), differentiation gives the following derivatives, which extend to equality from the active side. \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle K_v=\frac{2-t(p^2-2pv-v^2)}{D^2}>0,\quad
+ K_p=\frac{2(1-tv^2)}{D^2}>0,\quad
+ P_v=\frac{2+t(p^2-3v^2)}{4p}>0,\quad
+ P_p=-\frac{v[2-t(p^2+v^2)]}{4p^2}.$}\] In particular \(s\le p/2\le r\le p\).
+
+\subsection{2. The two-voter suffix}
+
+Orient bias \(j\) toward the 2--1 leader. Let \(Z,W\) be the remaining abilities. Write \(L(j)\) for the conditional value. For \(|j|\le Z\) put \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle A=Z-j,\qquad D=2-tj(Z+j),\qquad v=A/D.$}\] The fourth vote leaves a tie only on dissent, of mass \(AD/(4Z)\) with new magnitude \(v\). Therefore \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle L(j)=\frac{Z^2+j^2}{4Z}+H(j),\qquad
+ H(j)=\frac{AD}{4Z}g(W,v)=\frac{A(WD-A)_+^2}{16ZW D}.$}\] Indeed a vote for the leader ends the election with that side favored by the posterior. If \(j>Z\) the value is \(j/2\). If \(j<-Z\) it is \(|j|/2+g(W,|j|)\), since the fourth voter forces a tie. These formulas agree at both switches.
+
+\textbf{Convexity for \(W\le Z\).} Outside \([-Z,Z]\) the value is \(|j|/2\) and we set \(H=0\). At \(WD=A\) the correction and its first derivative vanish. At \(-Z\) the inner slope is \(-1/2\), including \(W=Z\). At \(Z\) the inner slope is \(1/2-W(1-tZ^2)/(8Z)\), so the slope jumps upward. The inactive inner piece is quadratic.
+
+To check the remaining curvature, use \textbf{physical units} \(u=cj,\ z=cZ,\ w=cW\), with \(\mathcal L(u)=cL(u/c)\). On \(|u|<z\) put \(n=z-u\), \(K=2-u(z+u)\). When \(wK>n\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \mathcal L=\frac{z^2+u^2}{4z}+\frac{n(wK-n)^2}{16zwK},\qquad
+ 8wzK^3\mathcal L''=wK^3(2+3uw)+nF,$}\] \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle F=2n^2+7n^2z^2+18nz(1-z^2)+12(1-z^2)^2.$}\] Only \(2+3uw<0\) needs attention. Write \(a=-u>0\). Then \(n=z+a\ge2a\), \(K=2+a(z-a)\le9/4\), and \(3a-2\le a^3\) by \((a-1)^2(a+2)\ge0\). Thus \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle wK^3(3aw-2)\le (9/4)^3 a^3<16a^3\le 2n^3\le nF .$}\] Consequently \(L\) is convex with every slope in \([-1/2,1/2]\). All switches involve continuous values. The only possible derivative jump in \(L\) is at \(Z\).
+
+\subsection{3. Tally comparison}
+
+Return to normalized units, with \(W\le Z\) and third ability \(h\). After the first pair, let \(u\) be the bias magnitude. For \(u<h\) use \(P,Q,r,s\) of §1 with \(p=h\). Following agreement and disagreement of that pair, respectively, the values are \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle f(u)=Pr/2+QL(-s),\qquad b(u)=PL(r)+QL(s).$}\] Indeed following agreement a third agreement decides the election. After a split opening, the third voter becomes the leader. At \(u\ge h\) the corresponding values are \(u/2\) and \(L(u)\). At \(u=h\) continuity follows from \(Q=0\) and \(r=h\).
+
+For \(0\le u\le\min(h,1/2)\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle b(u)-f(u)\ge (Z-r)_+^2/(16Z).$}\] In fact \(b-f=P[L(r)-r/2]+Q[H(s)-H(-s)]\). The first term is at least \((Z-r)_+^2/(8Z)\) since \(P\ge1/2\). A negative second term requires \(s<Z\) and \(W>v(-s)\) with \(v(j)=(Z-j)/(2-tj(Z+j))\). Here \(v\) decreases in \(j\) by §1. Therefore both \(H(-s)\) and the ratio \(H(-s)/H(s)\) increase with \(W\) in this region, the latter by the factor \([(W-v(-s))/(W-v(s))]^2\). Thus a positive loss is largest at \(W=Z\).
+
+Return briefly to physical units \(a=cs\), \(R=cr\), \(z=cZ\). By §1, \(a\le1/2\) and \(R\le6c/(8+c^2)\le2/3\). At \(w=z\) put \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle K(j)=2-j(z+j),\quad J(j)=\frac{(z-j)(zK(j)-z+j)^2}{zK(j)},\qquad
+ B=\frac{J(-a)-J(a)}2 .$}\] The physical loss is at most \(B/(16z)\) since \(Q\le1/2\). Clearing denominators gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle BzK(a)K(-a)=a(z^2-a^2)[3z^2+a^2-2-z^2a^2(2+z^2-a^2)].$}\] For \(z\le2/3\) the right side is nonpositive. For \(2/3\le z\le1\) the checker expands \([(z-2/3)^2-B]zK(a)K(-a)\) under \(a=X/[2(1+X)]\), \(z=(2+3Y)/[3(1+Y)]\), clearing the positive denominators. Its 54 nonzero coefficients are positive. Hence \(B\le(z-2/3)^2\le(z-R)_+^2\) by continuity on the closed rectangle. Dividing the resulting loss bound by \(c\) proves the stated inequality.
+
+\subsection{4. The descending herding case}
+
+\textbf{Strongest third and descending pair herds.} Suppose \(h=1\), \(0<X<Y/2\) and \(Y\le1\). Then the ascending opening \((X,Y)\) strictly beats \((Y,X)\) for the same suffix \((1,Z,W)\). To prove this, first establish two inequalities.
+
+\begin{itemize}
+\tightlist
+\item
+  \(f\) is strictly convex on \([0,3/4]\). At any contact \(-s\) of \(L\), a supporting line \(\alpha j+\gamma\) has \(\gamma\ge0\) since \(L\ge |j|/2\) and \(|\alpha|\le1/2\). Its slope is at most \((L(Z)-L(-s))/(Z+s)\le(Z-s)/(2(Z+s))\le7/18\) because \(s\ge1/8\). Substitution in \(f\) gives a minorant with second derivative \((1-2\alpha)/4+3t\gamma u/2\ge1/18\). The supremum of these minorants equals \(f\).
+\item
+  \(b(u)\ge f(0)\) for \(0\le u\le1/2\). Indeed \(L(0)\le9Z/32<L(1/2)\) since \(L(1/2)\ge1/4\) for \(Z\le1/2\) and \(L(1/2)\ge Z/4+1/(16Z)\) otherwise. Hence \(L\) is increasing on \([1/2,1]\) and Jensen gives \(b(u)\ge L((1+u^2)/2)\ge L(1/2)=b(0)\ge f(0)\) by §3.
+\end{itemize}
+
+The descending pair leaves magnitude \(u_0=Y/2\) with certainty. Write \(\pi=P(X/2,Y)\), \(U=K(X/2,Y)\), \(M=K(-X/2,Y)\). The ascending pair gives a random magnitude \(V\) with these outcomes and probability \(\pi\) of \(U\). Here \(M\le u_0<U\le3/4\) and \(\mathbb EV=u_0+\epsilon\) with \(\epsilon=X^2/(8Y)\). Strict convexity gives \(\mathbb Ef(V)>f(u_0)+\lambda\epsilon\) for any supporting slope \(\lambda\) of \(f\) at \(u_0\).
+
+If \(\lambda\ge0\), use \(b(M)\ge f(M)\) from §3. If \(\lambda<0\), convexity gives \(b(M)-f(M)\ge f(0)-f(M)\ge-\lambda M\). In this case \((1-\pi)M=(Y-X/2)^2/(4Y)>\epsilon\). Either way, \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \mathbb Ef(V)+(1-\pi)[b(M)-f(M)]>f(u_0).$}\]
+\clearpage
+\section{B. Ordering the last pair}
+
+Use physical abilities in this section. A decided history makes the pair irrelevant. At every other history one side leads by one vote. Call it A, let \(s=2\Pr(A\mid h)-1\) and let \(1\ge a>b>0\). The prefix distribution is unchanged by the swap. Conditional independence preserves the densities \((1\pm x v)/2\) of the next private signal \(v\) at ability \(x\). In particular, \(s\) may be negative.
+
+\textbf{Conditional value.} Denote correctness minus \(1/2\) for the ordered pair \((x,y)\) by \(R(x,y)\). For \(|s|<x\), direct integration above and below \(-s/x\) gives B-vote mass \((x-s)H_x/(4x)\) and posterior bias \((x-s)/H_x\) toward B, where \(H_x=2-s(x+s)\). The A-vote formulas replace \(s\) by \(-s\). Each vote is the new posterior favorite. Stopping with the first voter\textquotesingle s choice would therefore yield excess \(L_x=(x^2+s^2)/(4x)\). A B vote forces a tie and leaves the last voter pivotal. At incoming magnitude \(r\), that voter\textquotesingle s informational gain over following the bias is \((y-r)_+^2/(4y)\), by the same calculation with herding when \(r\ge y\). Consequently \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle R(x,y)=
+\begin{cases}
+s/2,&s\ge x,\\
+-s/2+(y+s)_+^2/(4y),&s\le-x,\\
+L_x+(x-s)(yH_x-x+s)_+^2/(16xyH_x),& |s|<x.
+\end{cases}$}\] The deterministic branches avoid conditioning on a null vote.
+
+\textbf{Herding cases.} For \(|s|\ge a\) both orders agree. For \(b\le s<a\) the ascending pair stops at \(s/2\), strictly below \(L_a\). For \(-a<s\le-b\), put \(r=-s\). The ascending pair attains \(L_a\) after the first voter forces a tie. The descending pair also attains \(L_a\), since \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle bH_a-a+s=2(b-r)-(a-r)(1-br)\le0.$}\]
+
+\textbf{Interior, \(|s|<b\).} Both \(H_a,H_b\) are positive. The ascending correction is active since \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle aH_b-b+s=(a-b)H_b+(b+s)(1-bs)>0.$}\] If \(bH_a-a+s\ge0\), expansion gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle R(a,b)-R(b,a)=\frac{(a-b)(1-s^2)^2K(s)}{16abH_aH_b},$}\] \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle K(s)=(a^2+b^2)(2-s^2)+2ab(1-s^2)
+     +(a+b)s(2-s^2-ab)-2s^2.$}\] Writing \(r=|s|\) gives \(K(s)\ge K(-r)\), with \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle K(-r)=(a(a-r)+b(b-r))(2-r^2)+2(1-r^2)(ab-r^2)
+         +r[ab(a+b)-2r^3]>0.$}\]
+
+Otherwise \(a>A=[s+b(2-s^2)]/(1+bs)\) and \(A-b=(b+s)(1-bs)/(1+bs)>0\). On \([A,a]\) define \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle E(v)=\frac{16vbH_b}{b+s}\big[L_v-R(b,v)\big].$}\] The preceding case gives \(E(A)>0\) at the switch. Differentiation gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle E'(v)=2H_b\,[v(2-s^2+bs)-b-s]>0,$}\] since the bracket has positive slope and equals \((b-s)(1+bs)>0\) at \(v=b\). Thus \(E(a)>0\).
+
+This proves strict improvement exactly for \(-b<s<a\) on a live history. Averaging over the common prefix proves the required weak comparison for all 60 ascending suffixes.
+\clearpage
+\section{C. Moving the strongest voter from fourth to third}
+
+\textbf{Theorem.} If \(0<\alpha,\beta,\xi,\omega<c<1\), then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \rho(\alpha,\beta,c,\xi,\omega)>\rho(\alpha,\beta,\xi,c,\omega).$}\] The argument uses 19 explicit polynomial expansions in at most three variables. Run \texttt{\small python3 scripts/\allowbreak{}verify.py}, \texttt{\small python3 symbolic/\allowbreak{}middle/\allowbreak{}identities.py} and \texttt{\small python3 symbolic/\allowbreak{}middle/\allowbreak{}proof.py} in \texttt{evidence/}. The algebra check verifies 21 vote identities. The integer checker finds 36,507 positive coefficients and no negative ones, without interval estimates or adaptive subdivisions.
+
+\subsection{Separate budgets after agreement and disagreement}
+
+Use the conditional vote calculation. Normalize abilities and biases by \(c\), put \(x=\xi/c\), \(w=\omega/c\), \(t=c^2\). All values below denote correctness in excess of \(1/2\), divided by \(c\). For incoming signed bias \(v\) and ability \(p\ge|v|\), the vote toward the designated side has probability and posterior magnitude \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle P(v,p)=\frac{(p+v)[2+tv(p-v)]}{4p},\qquad K(v,p)=\frac{p+v}{2+tv(p-v)}.$}\] A voter facing magnitude \(k\) adds \(g(p,k)=(p-k)_+^2/(4p)\) over \(k/2\). A voter with \(p<k\) copies the posterior favorite.
+
+After the first two votes let \(A_0\) be the agreement probability and \(U,M\) the bias magnitudes after agreement and disagreement. Set \(a=\max(\beta/c,\alpha/(2c))\), \(r=\alpha/(2ca)\), \(D=2+ta^2r(1-r)\). Then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle A_0=(1+r)D/4,\qquad U=a(1+r)/D\le3/4,\qquad M=K(-ar,a)\le1/2.$}\] At \(r=1\) disagreement has zero mass. The key inequality is \(A_0>\max(1/2,U)\), since \(D^2\ge4>4a\) and \(r>0\).
+
+Call \((1,x,w)\) the new suffix and \((x,1,w)\) the old one. Let \(G(u)\) denote new minus old after agreement, and \(L(u)\) old minus new after disagreement. Write \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle R(u)=\max(1,u/(1-u)),\quad
+C(x)=(1-x)\left(\frac3{32}+\frac{(1-x)^2}{40x}\right).$}\] The following common budget suffices: \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle B(x,w)=\begin{cases}
+x^2/16+w^2/27,& x<1/2,\\
+3(1-x)/32,& x\ge1/2,\ w\le9/10,\\
+C(x),&x\ge1/2,\ w>9/10.
+\end{cases}$}\] We prove \(L(M)\le B(x,w)\le R(U)G(U)\). Since \(B>0\) and \(A_0>(1-A_0)R(U)\), the unconditional gain \(A_0G(U)-(1-A_0)L(M)\) is strictly positive.
+
+\subsection{The coefficient test}
+
+For a polynomial of degree \(d\) in \(z\) on \([a/c_0,b/c_0]\), replace each \(z^i\) by \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle c_0^{d-i}(a+bs)^i(1+s)^{d-i}.$}\] This clears a positive denominator under \(z=(a+bs)/(c_0(1+s))\). Apply independently in each variable. Nonnegative coefficients prove the weak inequality, including endpoints by continuity. On a triangle \(h\le u\le x\), first substitute \(u=h+(x-h)y\), \(0\le y\le1\), clearing constants. Every check uses \(0\le t\le1\).
+
+For a third vote at incoming signed bias \(v\) followed by a fourth vote in the same (\(e=1\)) or opposite (\(e=-1\)) direction, use \(p,q\) for their respective abilities. Define \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle n=p+v,\quad A=2+tv(p-v),\quad m=qA+en,\quad H=2A^2+etn(qA-en).$}\] When both votes are active the history mass \(P_*\) and its mass times posterior magnitude \(Q_*\) obey \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 16xP_*=nmH/A^2,\qquad 16xQ_*=nm^2/A,\qquad pq=x.$}\] Indeed the incoming magnitude to voter four is \(k=n/A\), the second denominator \(H/A^2=2+etk(q-ek)\), and the updated magnitude \(mA/H\). The denominators used below stay positive since \(k\le3/4\) and \(|v|\le3/4\).
+
+\subsection{Agreement}
+
+Take \(u=U\). Call a vote against the leader a dissent. Only two consecutive dissents permit recovery from the two-vote deficit. With probability \(P_*\) and posterior magnitude \(s\) after two dissents the gain over following the leader is \(P_*[s+g(w,s)]\). Write \(\Delta P,\Delta Q\) for the new minus old differences of \(P_*,P_*s\).
+
+\textbf{Active third voters, \(u\le x\).} The new probability of two dissents is at least the old one. Indeed \(P(-u,p)\) and \(K(-u,p)\) increase with \(p\), and \(P(k,q)\) increases with \(k\) and decreases with \(q\), continuing as \(1\) at \(k\ge q\). These signs follow by differentiating the displayed formulas. The old final magnitude satisfies \(s_{\rm old}=K(K(-u,x),1)\ge1/2\).
+
+\begin{itemize}
+\item
+  If \(x<1/2\), the new final magnitude is at most \(1/2\) since \(K(-u,1)\le1/2\) and the next voter either copies or yields \(K(k,x)\le x\). The fifth-vote gain cannot decrease. The two-dissent contribution \(Q_{\rm new}\) is at least \((1-u)^2/4\), by \(P(-u,1)K(-u,1)=(1-u)^2/4\) and the nonnegative fourth-vote information gain. Thus it suffices to check \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle (1-u)^2/4-Q_{\rm old}\ge x^2/16+1/27.$}\] Use the coefficient test on \(0\le u\le x\le1/2\) after multiplying by \(432x A_{\rm old}\). This gives \textbf{one expansion}.
+\item
+  If \(x\ge1/2\), both fourth votes are active. When \(s_{\rm new}\le s_{\rm old}\), \(G\ge\Delta Q\). Otherwise \(g(w,\cdot)\) has slopes in \([-1/2,0]\), giving \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle G\ge \Delta Q-\tfrac12 P_{\rm new}(s_{\rm new}-s_{\rm old})
+  \ge \tfrac12\Delta Q+\tfrac14\Delta P.$}\] Apply the coefficient test to \(R(u)J-C(x)\) for \(J\in\{\Delta Q,\Delta Q/2+\Delta P/4\}\) with \(v=-u,e=1\). Clear \(320xA_{\rm old}^2 A_{\rm new}^2\) and, where \(u\ge1/2\), the additional denominator \(1-u\). Use the rectangle \(1/2\le x\le1,\ 0\le u\le1/2\), triangle \(1/2\le u\le x\le3/4\), and rectangle \(3/4\le x\le1,\ 1/2\le u\le3/4\). This gives \textbf{six expansions}.
+\end{itemize}
+
+\textbf{Old third voter copies, \(u>x\).} Now \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle G=(1-u)^2/4+P(-u,1)S,\qquad k=K(-u,1),$}\] where \(S\) is the remaining gain over \(k/2\) when the bias opposes the leader. Always \(R(u)(1-u)^2/4\ge3/64\), and for \(u\le2/3\) it is at least \(1/18\). The budget is at most \(17/320\) everywhere and at most \(3/64\) if \(w\le9/10\). Thus only \(u>2/3\), \(w>9/10\) remains. Here \(k\le1/(2+u)\le3/8\).
+
+If \(x<k\) then \(S=g(w,k)\ge 2k/15\). Otherwise the fourth voter dissents with probability at least \((x+k)/(2x)\), producing magnitude at most \((x+k)/2\). Consequently \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle S\ge \frac{(x-k)^2}{4x}+\frac{x+k}{2x}g(9/10,(x+k)/2)\ge 2k/15.$}\] After multiplication by \(1440x\) the last difference becomes \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 360(x-k)^2+2(x+k)(9-5(x+k))^2-192xk.$}\] The coefficient test on \(0\le k\le x\le3/8\) and \(3/8\le x\le3/4,\ 0\le k\le3/8\) gives \textbf{two expansions}. Since \(P(-u,1)k=(1-u)^2/4\), this yields \(R(u)G\ge(3/64)(1+2/15)=17/320\).
+
+\subsection{Disagreement}
+
+Take \(u=M\). If \(x<1/2\), the new suffix already attains \((1+u^2)/4\) after the strongest vote. The old suffix attains \((1+\mathbb E k^2)/4\) through vote four, where \(k\) is the magnitude after the voter of ability \(x\). Direct substitution gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \mathbb E k^2-u^2=
+\frac{(x^2-u^2)_+(1-tu^2)^2}{(2-tu^2)^2-t^2u^2x^2}\le x^2/4.$}\] The denominator minus \(4(1-tu^2)^2\) equals \(tu^2(4-3tu^2-tx^2)\ge0\). For each third vote the old fifth-vote gain is \(P(-k,1)g(w,K(-k,1))\). Put \(d=2-tk(1+k)\le2\), \(z=(1-k)/(wd)\). This gain equals \(w^2d^2z(1-z)_+^2/16\le w^2/27\). Averaging gives the small-\(x\) budget.
+
+Suppose \(x\ge1/2\). The third voter is active in both orders. Label its direction by \(\sigma=\pm1\) and use \(v=\sigma u\), \(e=-1\) for a mixed pair. In each direction the fifth-vote contribution to the loss is \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle d_\sigma(w)=P_{\rm old}g(w,s_{\rm old})-P_{\rm new}g(w,s_{\rm new}).$}\] Here \(s\) is the posterior magnitude after the mixed pair. When the new fourth voter copies, assign its mixed branch zero probability and \(s_{\rm new}=0\). Always \(s_{\rm new}\le s_{\rm old}\le1/2\), since \(K(v,p)\) increases with \(p\), \(K(-k,q)\) decreases with \(k\) and increases with \(q\), and \(K(-k,1)\le1/2\).
+
+\begin{itemize}
+\tightlist
+\item
+  On \([0,1/2]\), each \(d_\sigma\) separately reaches its maximum at an endpoint. Indeed \(4w^2 d'_\sigma=P_{\rm old}(w^2-s_{\rm old}^2)_+-P_{\rm new}(w^2-s_{\rm new}^2)_+\) can only change sign from negative to positive. Thus four endpoint assignments suffice, one for each choice of including the fifth-vote gain at \(w=1/2\) or omitting it in each direction.
+\item
+  For \(w\ge1/2\), \(4w^2\sum_\sigma d'_\sigma\) is affine in \(w^2\) with nonnegative slope. To verify the slope, test \(16x\sum_\sigma(P_{\rm old}-P_{\rm new})\) on \(1/2\le x\le1\), \(0\le u\le1/2\), clearing the product of the \(A^2\) denominators. Include the new positive direction or omit it, since only this direction can herd. This gives \textbf{two expansions}. The total loss therefore maximizes at an endpoint of each of \([1/2,9/10]\) and \([9/10,1]\).
+\end{itemize}
+
+It remains to check the endpoint values. The new minus old third-vote advantage multiplied by \(64x\) equals \(16(1-x)(x-u^2)\). The scaled continuation gain in each direction, including the third-vote probability, has the following formulas.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.13}\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}ll@{}}\toprule
+\textbf{Fifth vote} & \textbf{Scaled gain or lower bound}\\\midrule
+Included, $w=j/b$ & $nm(jH+bAm)^2/(jb A^2 H)$\\
+Omitted, active fourth voter & $4nm^2/A$\\
+Omitted, new positive direction, $x\le3/4$ & $n(2x-1)((2x+1)A-4n)$\\
+\bottomrule\end{tabular}\end{adjustbox}\end{center}
+
+For the first row put \(d=H/A^2\). Since \(w\ge1/2\ge K(-k,q)\) whenever active, the two conditional gains combine to the signed square \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle g(q,k)+P(-k,q)g(w,K(-k,q))=\frac{(q-k)(wd+q-k)^2}{16qwd}.$}\] Multiplying by \(64xP(v,p)\) gives the table. When \(q<k\) the right side is nonpositive and remains a valid lower bound on the new zero gain. The third row uses the global tangent to \(g(x,k)\) at \(k=1/2\), covering herding as well.
+
+For each endpoint assignment add the new scaled gains and subtract the old ones from the scaled third-vote advantage, then add \(64xB(x,w)\). Clear the displayed positive denominators and apply the coefficient test on \(1/2\le x\le1\), \(0\le u\le1/2\). Use the smaller budget at \(9/10\). When the positive direction omits the fifth vote, split at \(x=3/4\) to use the tangent below and the active formula above. These \textbf{eight expansions} establish all endpoint inequalities and complete the proof.
+\clearpage
+\section{D. Strongest third by a direct Jensen comparison}
+
+For \(0<x<y<c<1\) and \(0<w<z<c\) write \(D=\rho(x,y,c,z,w)-\rho(y,x,c,z,w)\). Then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle D>0,\qquad D\ge\frac{y^2-x^2}{4096c}\quad(x\ge y/2).$}\] The strict result eliminates the six descending prefixes. The common lemmas prove the conditional values, convexity of the last-two value and the case \(x<y/2\). The remaining case follows below by Jensen\textquotesingle s inequality and polynomial signs, without subdivision.
+
+Run \texttt{\small python3 scripts/\allowbreak{}verify.py}, \texttt{\small python3 symbolic/\allowbreak{}common/\allowbreak{}check.py} and \texttt{\small python3 symbolic/\allowbreak{}third/\allowbreak{}check.py} from the repository root. For each indicated rational sign on a unit cube, orient the denominator to be positive at the origin. For numerator and denominator separately, substitute \(x_i=X_i/(1+X_i)\) and clear \(\prod_i(1+X_i)^{n_i}\) for multidegree \(n\). The script checks nonnegative numerator coefficients and strictly positive denominator coefficients. The corresponding Bernstein basis on the closed cube has nonnegative weights summing to one. Thus boundary signs follow too. The largest numerator has 252 coefficients.
+
+\subsection{1. Conditional values}
+
+Divide all abilities and posteriors by \(c\). Subtract \(1/2\) from accuracy and divide the result by \(c\). Put \(t=c^2,\ Z=z/c,\ W=w/c,\ T=\max(Z,1/2)\). For \(|\tau|<Z\) write \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle K=2-t\tau(Z+\tau),\quad v=(Z-\tau)/K,\quad
+ H(\tau)=\frac{(Z-\tau)K(W-v)_+^2}{16ZW},\qquad
+ L(\tau)=\frac{Z^2+\tau^2}{4Z}+H(\tau).$}\] Outside this interval \(L(\tau)=|\tau|/2\), \(H=0\). By suffix convexity, \(L\) is convex with slopes in \([-1/2,1/2]\). Set \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle e(\tau)=L(\tau)-|\tau|/2,\quad
+ p=\frac{(1+u)(2+tu(1-u))}{4},\quad q=1-p,\quad
+ r=\frac{1+u}{2+tu(1-u)},\quad s=\frac{1-u}{2-tu(1+u)}.$}\] Following agreement or disagreement of the first pair, the respective values are \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle f(u)=pr/2+qL(-s)=(1+u^2)/4+qe(-s),\qquad
+ b(u)=pL(r)+qL(s).$}\]
+
+\textbf{Three estimates.} We prove \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle \begin{aligned}
+ &f(u)-u^2/8\ \text{is convex} &&(0\le u\le3/4),\\
+ &b'(u)\ge\frac{3u}{16T},\qquad b(u)-f(u)\ge\frac{(Z-r)_+^2}{16Z}
+ &&(0\le u\le1/2),\\
+ &f'(u)\le u/2+\frac5{32Z}(Z-s)_+ &&(0\le u\le1/2).
+\end{aligned} $}\tag{1}\] Derivative bounds hold almost everywhere. All values are continuous piecewise rational.
+
+\subsubsection{\texorpdfstring{Curvature of \(f\)}{Curvature of f}}
+
+For \(u\le3/4\) one has \(1/8\le s\le1/2\). We first check \(L'(-s)\le0\). This holds immediately unless \(s<Z\) and \(W>v\). Let \(K_2=K+(Z-\tau)K'\) and \(G(v)=v(W-v)^2/W\) on that piece. Then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 16Z H'=2KK'G-K_2G',\qquad
+ 0\le G\le4W^2/27,\qquad G'\ge-W/3.$}\] At \(\tau=-s\), \(2\le K\le9/4\), \(0<K_2=2+t(2Zs+s^2-Z^2)\le5/2\). For \(K'\le0\) this gives \(H'\le5/96<1/16\le s/(2Z)\). For \(K'>0\), \(s>Z/2\) and \(K'\le1\), giving \(H'\le3/32<1/4\). Thus \(L'(-s)\le0\).
+
+Replace \(L\) in \(f\) by any supporting line \(\alpha\tau+\gamma\) at such a contact. Then \(\alpha\le0\) and \(\gamma\ge0\) by the slope bound and \(L\ge|\tau|/2\). The resulting minorant has second derivative \((1-2\alpha)/4+3t\gamma u/2\ge1/4\). Taking their supremum gives the first assertion.
+
+\subsubsection{\texorpdfstring{Growth of \(b\)}{Growth of b}}
+
+For \(0<u\le1/2\), \(r'>0>s'\) and \(pr+qs=(1+u^2)/2\). Convexity puts the secant slope between \(L'(s)\) and \(L'(r)\). Therefore \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle b'(u)\ge u\frac{L(r)-L(s)}{r-s}
+       \ge u\frac{L(1-s)-L(s)}{1-2s},$}\] where \(r+s\ge1\) by substitution. Here \(1/4\le s<1/2\).
+
+\begin{itemize}
+\tightlist
+\item
+  If \(s\ge Z\) the slope is \(1/2\). If \(s<Z\le1/2\), use \(e(s)\le (Z-s)^2/(4Z)+(Z-s)/8\le (Z-s)/4\le (1-2s)/8\). This gives slope at least \(3/8\).
+\item
+  For \(1/2\le Z\le1-s\) we have \(H(s)\le(Z-s)(Z+s)^2/(32Z^2)\) by \(K\le2\) and \(W\le Z\). The required slope bound reduces to \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle (2Z-3/4)(1-2s)-(Z-s)^2-(Z-s)(Z+s)^2/(8Z)\ge0 .$}\] The expression is concave in \(Z\). Its endpoint values are \((1/2-s)(s-(1/2+s)^2/4)\) and \((1-2s)(1/4-1/(8(1-s)))\), both nonnegative.
+\item
+  For \(1-s\le Z\) it suffices that \(16Z[H(s)-H(1-s)]\le1-2s\). A positive difference is greatest at \(W=Z\). Indeed \(v\) decreases on \([-Z,Z]\) since \(v'=-K_2/K^2<0\). Thus if the first term is positive, its ratio to the second is increasing in \(W\) by the factor \([(W-v(s))/(W-v(1-s))]^2\), and the first term itself increases. Use continuity if \(1-s=Z\). At \(W=Z\), define \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle J(j)=16Z H(j)=\frac{(Z-j)[ZK(j)-Z+j]^2}{ZK(j)} .$}\] The exact sign check \textbf{inner secant} verifies \(1-[J(s)-J(1-s)]/(1-2s)\ge0\) with \(s=(1+a)/4,\ Z=1-s+ks,\ t,a,k\in[0,1]\) after cancellation.
+\end{itemize}
+
+\subsubsection{Tally comparison}
+
+We have \(b-f=pe(r)+q[H(s)-H(-s)]\). The first term is at least \((Z-r)_+^2/(8Z)\). If \(H(-s)>H(s)\), the same ratio argument bounds the loss by \([H(-s)-H(s)]/2\) at \(W=Z\).
+
+Only in this paragraph return to \textbf{physical} units \(S=cs,\ R=cr,\ z=cZ\). Now \(S\le1/2\) and \(R\le 6c/(8+c^2)\le2/3\). Use \(J\) above in physical units with \(t=1,\ Z=z\). Put \(A=[J(-S)-J(S)]/2\) for \(S<z\). Then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle A z(2-zS-S^2)(2+zS-S^2)
+ =S(z^2-S^2)[3z^2+S^2-2-z^2S^2(2+z^2-S^2)] .$}\] For \(z\le2/3\) this is nonpositive. For \(z\ge2/3\) the sign check \textbf{tally loss} gives \(A\le(z-2/3)^2\) with \(S=a/2,\ z=(2+k)/3\). The physical loss is therefore at most \((z-R)_+^2/(16z)\). Dividing by \(c\) proves the second inequality for \(b\) in (1).
+
+\subsubsection{\texorpdfstring{Upper slope of \(f\)}{Upper slope of f}}
+
+At \(\tau=-s\) on the active piece \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 16Z H'=[(Z+s)K'-K](W-v)^2/W+2(Z+s)(1-v/W)K_2/K.$}\] The first term is nonpositive since \((Z+s)(2s-Z)\le2s^2\le1/2\). Also \(K_2/K\le1+t/4\) and \(1-v/W\le1-v/Z=(Z-s)(1+tZs)/(ZK)\). Hence \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle H'(-s)\le\frac{Z-s}{8Z}(1+t/2)(1+t/4)
+ \le\frac{Z-s}{8Z}(1+t)\qquad (s<Z).$}\] The same upper bound holds when \(H\) is inactive. Direct substitution gives \(4q|s'|\le1-t/2\) (\textbf{posterior velocity}). Since \(q'\le0\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle f'-u/2\le q|s'|e'(-s)
+ \le\frac{(1-t/2)(5+t)}{32Z}(Z-s)_+
+ \le\frac5{32Z}(Z-s)_+ .$}\]
+
+\subsection{2. The Jensen comparison}
+
+Write \(\beta=x/y\in[1/2,1)\), \(V=y^2,\ Y=y/c\). For a first pair \((yi,yj)\) define \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle R_\pm=8\pm Vi(2j\mp i),\qquad
+ P=\frac{(2j+i)R_+}{32j},\quad U=\frac{2(2j+i)}{R_+},\quad
+ M=\frac{2(2j-i)}{R_-}.$}\] Here \(P\) is the probability of agreement and \(YU,YM\) the normalized posterior magnitudes. Write \((P,U,M)\) for \((i,j)=(\beta,1)\) and \((P_d,U_d,M_d)\) for \((1,\beta)\). By substitution \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \delta=P_d-P=\frac{(1-\beta^2)[8-V(1+\beta^2)]}{32\beta}>0,\qquad
+ \ell=\frac{P_d U_d-PU}{\delta}
+ =\frac{2(\beta^2+\beta+1)}{(1+\beta)[8-V(1+\beta^2)]}.$}\] We have \(M_d<M\le1/2\), \(U_d<U\le3/4\), \(0<\ell\le\min(1/2,3M/2)\) and \(U_d-\ell\ge1/8\). For the two strict comparisons, clearing the displayed denominators gives respectively \(2(1-\beta)[24-V(2\beta^2+7\beta+2)]\) and \(2(1-\beta)[8-V(2\beta^2+\beta+2)]\). The last three weak inequalities use the sign checks with \(\beta=(1+k)/2\).
+
+Set \(m=YM,\ h=YM_d,\ a=Y\ell\). Now \(YU_d\) is a convex combination of \(YU\) and \(a\), with weights \(P/P_d\) and \(\delta/P_d\). Applying (1) to the agreement terms gives \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle \frac{D}{c\delta}
+ \ge b(m)-f(a)
+   +\frac{Y^2(U_d-\ell)(U-\ell)}8
+   +\frac{1-P_d}{\delta}\frac{3(m^2-h^2)}{32T}. $}\tag{2}\] If \(a\le m\), then \(b(m)\ge b(a)\ge f(a)\) by (1). The middle term alone is at least \(Y^2/512\), sufficient since \(\delta\ge3(1-\beta^2)/16\).
+
+Suppose \(m<a\le3m/2\). We claim \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle f(a)-b(m)\le \left(\frac14+\frac{23}{256T}\right)(a^2-m^2). $}\tag{3}\] For \(Z\le1/2\), \((Z-s)_+/Z\le u\) since \(s\ge(1-u)/2\). Thus \(f'\le21u/32\) suffices. Otherwise put \(d=Z-1/2\) and \(C=5/8\). From (1) with \(s(u)\ge(1-u)/2\) and \(r(m)\le(1+m)/2\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle f(a)-b(m)\le
+ \left(\frac14+\frac{C}{16Z}\right)(a^2-m^2)
+ +\frac{C(a-m)d}{4Z}-\frac{(d-m/2)_+^2}{16Z}.$}\] After factoring out \(1/Z\), the numerator of the last two terms is maximized at \(d=m/2+2C(a-m)\). After division by \(a^2-m^2\) the coefficient of \(1/Z\) is at most \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle C/8+(C^2/4-C/16)\frac{a-m}{a+m}\le 23/256,$}\] proving (3).
+
+Finally multiply the right side of (2), after applying (3), by \(256T/Y^2\). The \textbf{final comparison} checks \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 32T(U_d-\ell)(U-\ell)+24\frac{1-P_d}{\delta}(M^2-M_d^2)
+ -(64T+23)(\ell^2-M^2)\ \ge\
+ \frac{2T\beta}{8-V(1+\beta^2)}.$}\] Cancel \(1-\beta\) in the second term, substitute \(\beta=(1+k)/2\), and check \(T=1/2,1\) on the unit \((V,k)\) square. Each numerator has bidegree \((6,13)\) and 98 nonnegative coefficients after the stated substitution. Affinity in \(T\) gives the interior. Multiplication by \(c\delta Y^2/(256T)\) proves \(D\ge(y^2-x^2)/(4096c)\).
+\clearpage
+\section{E. Opening swap when the strongest voter votes first}
+
+\textbf{Theorem.} In units of the greatest ability \(0<c<1\), let \(0<x<1\), \(0<h\le1\) and \(0<W\le Z\le1\). Then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \rho(cx,c,ch,cZ,cW)\ >\ \rho(c,cx,ch,cZ,cW).$}\] Thus all 12 strongest-first orders with descending suffix reduce to strongest-second orders. No ranking of the remaining voters relative to \(x\) is required.
+
+The proof uses convexity and polynomial signs. Run \textbf{python3 scripts/verify.py} first, followed by \textbf{python3 symbolic/common/check.py}, \textbf{python3 symbolic/third/check.py} and \textbf{python3 symbolic/firstproof/check.py}. The new verifier checks 25 identities and signs, with at most 196 coefficients per polynomial. For every rational sign it orients the denominator positively at the cube center, then substitutes \(v_i=V_i/(1+V_i)\) and clears \((1+V_i)^{\deg_i}\) for each variable in each polynomial. Nonnegative coefficients and nonzero numerator and denominator polynomials prove strict positivity on the open cube. Continuity gives weak signs at the boundary. No subdivision is used.
+
+\subsection{1. Two conditional values}
+
+Put \(t=c^2\). Divide posterior biases by \(c\), subtract \(1/2\) from accuracy and divide by \(c\). For incoming magnitude \(u<h\) set \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle p=\frac{(h+u)(2+tu(h-u))}{4h},\quad q=1-p,\qquad
+ r=\frac{h+u}{2+tu(h-u)},\quad s=\frac{h-u}{2-tu(h+u)} .$}\] Write \(L(j)\) for the remaining value with a 2--1 tally and signed bias \(j\) toward its leader. Let \(e(j)=L(j)-|j|/2\). For \(|j|\ge Z\), \(e(j)=0\). Otherwise \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle K=2-tj(Z+j),\quad y=\frac{Z-j}{K},\quad
+ H(j)=\frac{(Z-j)K(W-y)_+^2}{16ZW},\quad
+ L(j)=\frac{Z^2+j^2}{4Z}+H(j).$}\] Set \(H=0\) outside the active interval. After agreement and disagreement of the opening voters, respectively, the conditional values are \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle f(u)=pr/2+qL(-s)=\frac{h^2+u^2}{4h}+qe(-s),\qquad
+ b(u)=pL(r)+qL(s).$}\] For \(u\ge h\), \(f(u)=u/2\) and \(b(u)=L(u)\).
+
+We use convexity of \(L\) and its slope bounds \([-1/2,1/2]\) from the common lemmas. Two refinements follow from the coefficient checks in \textbf{suffix}. On \(0<j<Z\), \(L''(j)\ge1/(4Z)\) on both smooth pieces, with first derivatives matching. Also \(L'(0)\le1/16\), and \(L'(0)\ge0\) if \(Z\le4/5\). Indeed at \(n=Z/(2W)<1\) its value is \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \frac{(1-n)[3n-1-tZ^2(1+n)/2]}{16n}.$}\] It vanishes for \(n\ge1\).
+
+\textbf{Agreement curvature.} On \(0\le u\le h\), \(f(u)-7u^2/(64h)\) is convex. Substitute a supporting line \(\alpha j+\gamma\) of \(L\) at \(-s\). Its slope is at most \(L'(0)\le1/16\) and \(\gamma\ge0\) since \(L\ge |j|/2\) and \(|\alpha|\le1/2\). The corresponding minorant of \(f\) has second derivative \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle (1-2\alpha)/(4h)+3t\gamma u/(2h)\ge7/(32h).$}\] Take the supremum over these lines. Moreover \(f\) remains convex beyond \(h\), since \(f(u)\ge u/2\) with equality at \(h\).
+
+\textbf{Tally comparison.} For \(0\le u\le1/2\) and \(h\ge u\), \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle b(u)-f(u)\ \ge\ \frac{(Z-r)_+^2}{16Z}. $}\tag{1}\] This is the common tally comparison.
+
+\textbf{Second voter herds.} Suppose \(x\le1/2\). The descending opening gives \(f(1/2)\). The ascending opening gives a random magnitude \(V\) with \(\mathbb EV=1/2+x^2/8\) and disagreement magnitude at most \(1/2\). Since \(b(u)\ge f(u)\) for \(u\le1/2\) by (1) or herding, its continuation is worth at least \(\mathbb Ef(V)\ge f(\mathbb EV)\). The right derivative \(f'_+(1/2)\) equals \(1/2\) if \(h\le1/2\). Otherwise \(e(-s)\le e(0)\le9Z/32\), \(e'(-s)\ge0\) and \(s'<0\), so \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 4h f'_+(1/2)\ge 1-[2+t(h^2-3/4)]\,9/32>0 .$}\] This gives strict improvement. Henceforth \(1/2<x<1\).
+
+\subsection{2. The disagreement increment}
+
+Write \(T=\max(h/2,Z)\). For \(1/4\le h\le1\) and \(0\le u<h\) the secant satisfies \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle \alpha=\frac{L(r)-L(s)}{r-s}\ \ge\
+ \begin{cases}
+ h/(6T), & h\ge1/2\ \text{or}\ Z\le4/5,\\
+ h/(8T), & \text{otherwise}.
+ \end{cases} $}\tag{2}\] At \(u=0\) use a one-sided limit. Since \(r+s\ge h\), convexity permits replacing \(r\) by \(h-s\).
+
+\begin{itemize}
+\tightlist
+\item
+  If \(s\ge Z\) the secant slope is \(1/2\). For \(s<Z\le h/2\), use \(e(s)\le (Z-s)(3-s/Z)^2/32\le9(h-2s)/64\) by \(K\le2\), \(W\le Z\). This yields slope at least \(23/64\).
+\item
+  For \(h/2\le Z\le h-s\), put \(j=s/h,\ z=Z/h\). We need \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle (16z-16/3)(1-2j)-z(z-j)(3-j/z)^2\ge0 .$}\] The second derivative in \(z\) is \(-18+2j^3/z^3<0\). The endpoint \(z=1/2\) follows above, and \(z=1-j\) is \textbf{outer endpoint}.
+\item
+  For \(h-s\le Z\), a positive difference \(H(s)-H(h-s)\) is largest at \(W=Z\). Indeed \(y\) decreases in \(j\), so if the difference is positive its first term and the ratio of the first term to the second increase in \(W\). Use continuity when the second vanishes. Write \(l=h/Z\), \(j=s/Z\), \(\tau=tZ^2\), \(K_j=2-\tau j(1+j)\), \(J(j)=(1-j)(K_j-1+j)^2/K_j\). At \(W=Z\) we have \(16H(s)/Z=J(j)\). The exact checks in \textbf{secants} bound \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \frac{J(j)-J(l-j)}{l(l-2j)}\le
+   \begin{cases}
+   4/3,& l\ge1/2\ \text{or}\ \tau\le16/25,\\
+   2,&\text{otherwise}.
+   \end{cases}$}\] Here \(1/4\le l\le2\), \(\max(0,l-1)\le j\le l/2\). This proves (2) by adding the quadratic contribution \(h/(4Z)\).
+\end{itemize}
+
+Since \(r'>0>s'\) and \(pr+qs=(h^2+u^2)/(2h)\), differentiation gives \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle b'=\frac{u\alpha}h+pr'[L'(r)-\alpha]+q(-s')[\alpha-L'(s)]\ge\frac{u\alpha}h. $}\tag{3}\] This holds almost everywhere, sufficient by continuity and piecewise rationality.
+
+\textbf{Small third voter.} If \(1/4\le h\le1/2\) and \(Z\le4/5\), put \(T_*=\max(3h/4,Z)\). We sharpen (3) to \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle b'(u)\ge 5u/(24T_*)\qquad(0<u<h). $}\tag{4}\] The checks in \textbf{third} give \(r-s\ge7u/8\), \(pr'-qs'\ge2/5\) and \(pr'\ge u/(3h)\). If \(r<Z\), both slope differences in (3) are at least \((r-s)/(8Z)\) by the curvature of \(L\). Thus \(b'\ge(1/6+7/160)u/Z\). If \(r>Z\), then \(L'(r)=1/2\) and \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle b'\ge\frac uh(2\alpha/3+1/6)\ge u\left(\frac1{9T}+\frac1{6h}\right)\ge\frac{5u}{24T_*}.$}\]
+
+\subsection{3. Opening pair and the herding case}
+
+For \((x,1)\) write \(P,U,m\) for the agreement probability, agreement magnitude and disagreement magnitude. Write \(P_d,v,d\) for \((1,x)\). As in the opening-pair calculation, \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \begin{aligned}
+ U&=\frac{2(2+x)}{8+tx(2-x)},&m&=\frac{2(2-x)}{8-tx(2+x)},\\
+ v&=\frac{2(2x+1)}{8+t(2x-1)},&d&=\frac{2(2x-1)}{8-t(2x+1)},\\
+ \delta&=P_d-P=\frac{(1-x^2)[8-t(1+x^2)]}{32x},&
+ a&=\frac{P_dv-PU}{\delta}=\frac{2(x^2+x+1)}{(1+x)[8-t(1+x^2)]}.
+\end{aligned}$}\] Here \(\delta>0\), \(0\le d<m\le1/2\), \(m\ge1/4\), \(a\le1/2\le v<U\), and \(R=(1-P_d)/\delta=(2x-1)[8-t(2x+1)]/(32x\delta)\). Put \(C=R(m^2-d^2)\). The normalized improvement divided by \(\delta\) equals \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle D=b(m)+R[b(m)-b(d)]-\frac{P_df(v)-P f(U)}{\delta}. $}\tag{5}\]
+
+Suppose \(h\le v\), so the last term being subtracted is \(a/2\). We may use \(H_0=\max(h,m)\) in the lower bounds for the disagreement branch, as follows.
+
+\begin{itemize}
+\tightlist
+\item
+  If \(h<m\) and \(Z\le4/5\), increasing \(h\) to \(m\) preserves \(b(m)=L(m)\) and can only increase \(b(d)\). Indeed \(L(|j|)\) is convex since \(L'(0)\ge0\). At fixed input \(d\) the possible signed posteriors \(-s,r\) expand outward with the ability and have fixed mean \(d\). The chord on the larger interval dominates the function on the smaller one, including any herding point.
+\item
+  If \(h<m\) and \(Z>4/5\), all posterior magnitudes at input \(d\) are in \([0,m]\) with mean at most \((m^2+d^2)/(2m)\). The chord through \(0,m\) has slope at least \(m/(8Z)\) by (2) with ability \(m\) and the limit \(u\uparrow m\). Thus \(b(m)-b(d)\ge(m^2-d^2)/(16Z)\) directly.
+\end{itemize}
+
+In all cases, with \(g=(H_0^2+m^2)/(2H_0)\), Jensen\textquotesingle s inequality gives \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle b(m)\ge L(g)\ge g/2+(Z-g)_+^2/(4Z). $}\tag{6}\] The three \textbf{herd} checks in \textbf{pairchecks} establish \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle 5C/12\ge a^2-m^2,\qquad C/3\ge a^2-(1/4+m^2)^2,\qquad
+ C/4\ge a^2-m^2-(4/5-a)^2. $}\tag{7}\]
+
+\textbf{(1)} If \(H_0\ge1/2\), integrating (3) gives \(R[b(m)-b(d)]\ge C/(12\max(H_0/2,Z))\). If \(H_0\le1/2\) and \(Z\le4/5\), integrating (4) gives \(5C/(48\max(3H_0/4,Z))\). For either bound, when the maximum is its first argument, multiply (5) by \(4H_0\) and use (6) to get at least \((H_0-a)^2+m^2-a^2+5C/9\ge0\). When the maximum is \(Z\), multiply by \(4Z\). From (6), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 4Z[b(m)-a/2]\ge g^2-a^2$}\] if \(g\le Z\), since the difference from this lower bound is at least \((Z-a)^2\). If \(g>Z\), the same conclusion is unnecessary. For \(g\ge a\) the result is immediate. For \(Z<g<a\), one has \(2Z(g-a)\ge2g(g-a)\ge g^2-a^2\). Apply (7), using \(g\ge1/4+m^2\) in the first case and \(g\ge m\) in the second.
+
+\textbf{(2)} If \(H_0<1/2\) and \(Z>4/5\), (2)--(3) or the direct chord bound above gives \(R[b(m)-b(d)]\ge C/(16Z)\). Since \(m\le g<Z\), we have \(4ZD\ge(Z-a)^2+m^2-a^2+C/4\ge0\) by (7).
+
+\subsection{4. Active third voter after descending agreement}
+
+Suppose \(h>v\). Since \(f\) is convex, the last term in (5) being subtracted is at most \(f(v)+(a-v)f'(v)\). By the agreement curvature bound on \([a,v]\), \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle D\ge b(m)-f(a)+\frac{7(v-a)^2}{64h}+\frac C{12T}. $}\tag{8}\] For \(a\le m\), (3) and (1) imply \(b(m)\ge b(a)\ge f(a)\). Assume henceforth \(m<a\).
+
+For \(m\le u\le a\), write \(j=(Z-s)_+\). The upper slope estimate for the suffix correction gives \(H'(-s)\le(1+t)j/(8Z)\) since \(s\le1/2\). Thus \(e'(-s)\le3j/(4Z)\) and \(e(-s)\ge j^2/(4Z)\). Also \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle -4h q'=2+t(h^2-3u^2)\ge3/2,\qquad
+ 4hq|s'|=(h-u)\frac{2-t(h^2+2hu-u^2)}{2-tu(h+u)}\le h-u .$}\] Consequently \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle 4hZ(f'(u)-u/(2h))
+ \le \tfrac34(h-m)j-\tfrac38j^2
+ \le\min\{\tfrac34(h-m)Z,\tfrac38(h-m)^2\}. $}\tag{9}\] Put \(A=7(v-a)^2/64-(a^2-m^2)/4\).
+
+\begin{itemize}
+\tightlist
+\item
+  For \(Z\le h/2\), apply (1) and integrate (9) in (8) to obtain \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle hD/2\ge A/2+C/12-3(a-m)(h-m)/32.$}\] This is affine in \(h\) and the two \textbf{active small} checks certify it at \(h=v,1\).
+\item
+  For \(Z\ge h/2\), (1) and \(r(m)\le(h+m)/2\) give \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle Z[b(m)-f(m)]\ge (Z-(h+m)/2)_+^2/16
+   \ge (Z-(h+m)/2)/40-1/400.$}\] The second inequality is the supporting line at \(1/5\) for the squared positive part divided by 16. Hence \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle hZD\ge AZ+Ch/12-3(a-m)(h-m)^2/32+
+   h[(Z-(h+m)/2)/40-1/400].$}\] This lower bound is affine in \(Z\). At \(Z=h/2,1\) it is concave in \(h\) since \(a>m\). The four \textbf{active large} checks certify its nonnegativity for \(h=v,1\) at both endpoints.
+\end{itemize}
+
+All nine final \textbf{pairchecks} signs are strict for \(1/2<x<1\) and \(0<t<1\). In the herding case \(C>0\) also handles \(g\ge a\). In (8) the term \(C/(12T)\) is positive when \(a\le m\). Thus \(D>0\) throughout the remaining domain.
+\clearpage
+\section{F. Early placement of the strongest voter}
+
+\textbf{Theorem.} Normalize the five distinct abilities by their maximum \(c\), so the ranks are \(p<q<r<Y<1\). Write \(t=c^2\) and \(V=(\rho-1/2)/c\). ADO \((r,Y,1,q,p)\) strictly dominates
+
+\begin{itemize}
+\tightlist
+\item
+  every \((x,1,h,z,w)\) with \(Y\le 1/2\) and \(z>w\),
+\item
+  every \((1,x,h,z,w)\) with \(x\le 1/2\) and \(z>w\), even when \(Y>1/2\).
+\end{itemize}
+
+Only the first assertion is needed here. The second provides an additional check on the opening exchange. Both arguments use only scalar inequalities. The symbolic checks are optional.
+
+\subsection{Common estimates}
+
+With incoming normalized posterior magnitude \(u<b\), the voter of ability \(b\) yields signed posteriors \(v_+\) and \(-v_-\) relative to the incoming sign, with \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle D_\pm=2\pm tu(b\mp u),\qquad v_\pm=(b\pm u)/D_\pm,\qquad P_\pm=(b\pm u)D_\pm/(4b).$}\] Thus \(\mathbb E v_\pm=(b^2+u^2)/(2b)\) for the \textbf{magnitude}. Herding preserves the posterior.
+
+\textbf{ADO reserve.} Set \(R=tr^2\), \(U=tY^2\), \(H=64-(16+4U)R+R^2>0\) and \(N=48-16U+4U^2-(8+U)R\). The third voter is always active. Substituting \(b=Y,u=r/2\) above and retaining just the expected half magnitude after three votes gives \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle V_{\rm ADO}\ge \frac{1+\mathbb E v_\pm^2}{4}
+ =\frac14+\frac{Y^2}{16}+\frac{r^2 N}{16H}
+ > \frac14+\frac{Y^2}{16}+\frac{(3-U)r^2}{64}. $}\tag{1}\] Indeed \(4N-(3-U)H=16U^2+R[16-8U-4U^2-(3-U)R]>0\). The suffix gains below are nonnegative. The last lower bound also holds with \(Y,r\) replaced in its two numerator squares by \textbf{any two distinct remaining ranks} in either order, keeping \(U\) fixed.
+
+\textbf{Suffix gain.} At a 2--1 split let \(s\) denote signed bias toward the majority, \(k=|s|\). Write the conditional value as \(k/2+G(s)\). If \(k\ge z\), \(G=0\). Otherwise, with \(A=z-s\), \(D=2-ts(z+s)\) and \(b=wD\), \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle G(s)=\frac{(z-k)^2}{4z}+\frac{A(b-A)_+^2}{16zb}. $}\tag{2}\] The first gain comes from the fourth vote. Only a dissent, of mass \(AD/(4z)\) and magnitude \(A/D\), lets the fifth voter add \((w-A/D)_+^2/(4w)\). At fixed \(A\) the correction increases weakly in \(b\).
+
+\subsection{Strongest second}
+
+Let \(L=\max(h,z)\le 1/2\). After the second vote, agreement gives magnitude at least \(1/2\) since \(t(1-x/2)\le2\). Thus the remaining votes can improve upon the second-vote value \(1/4+x^2/16\) only after disagreement, of probability \(P\le(2-x)/4\) and magnitude \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle u=\frac{1-x/2}{2-t(x/2)(1+x/2)}
+ \ge\frac12-\frac x4+\frac{tx}{8}(1-x^2/4)
+ \ge\frac12-\frac x4(1-15t/32).$}\] If \(u\ge L\) all remaining voters herd. Otherwise put \(d=1-u/L\). Since \(u\ge3/8\) and \((L-u)/L^2\) increases for \(L\le2u\), \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle 0<d\le1/4,\qquad d/L\le 2-4u\le x(1-15t/32). $}\tag{3}\]
+
+The tally is tied, so the third vote yields a 2--1 majority aligned with the new posterior. In (2) take \(s=k\) and bound \(b\le 2z\). This gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle G(k)\le z g(k/z)\le Lg(k/L),\qquad g(n)=(1-n)_+(3-n)^2/32.$}\] The last step uses \(g\ge0\), \(g'\le0\) off the kink. Hence an upper bound on the remaining value at signed posterior \(v\) after the third vote is \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle W(v)=|v|/2+Lg(|v|/L).$}\] This even function is convex. Its right derivative at zero is \(1/32\), its curvature on \((0,L)\) is \((7-3v/L)/(16L)\), and the slope jumps upward at \(L\).
+
+We may therefore increase \(h\) to \(L\) in the expectation of \(W\). Indeed, for \(h>u\) both \(v_\pm\) increase with \(h\) since their derivatives are \(2(1-tu^2)/D_\pm^2\). The signed support expands while its mean stays \(u\). The chord of \(W\) on the larger interval majorizes \(W\) on the smaller one, including the herding point mass.
+
+For this enlarged voter, \(v_-/L\ge d/2\), \(v_+/L\ge 1-(1+t/4)d/2\), and \(P_-\le d/2\). The first lower bound is smaller, so its gain bound is larger. The conditional gain over \(u/2\) is at most \(Lf\), where \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle f=\frac{d^2}4+(1-d/2)g\big(1-(1+t/4)d/2\big)+(d/2)g(d/2).$}\] Expanding yields \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \frac fd=\frac{13+t}{64}+\frac{68+4t+t^2}{512}d
+ +\frac{256-80t-4t^2+t^3}{16384}d^2
+ -\frac{128+48t+12t^2+t^3}{32768}d^3
+ \le\frac{243}{1024}+\frac{37t}{2048}<\frac14+\frac t{48}.$}\] Here \(d\le1/4\), \(0\le t\le1\). By (3) and \(xP\le3/16\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle PLf\le L^2\frac3{16}(1-15t/32)(1/4+t/48)
+ \le L^2\frac{3-t/4}{64}.$}\] Equation (1) applied to \(x,L\) suffices since \(U\le t/4\).
+
+\subsection{Strongest first with a herding second voter}
+
+The first two votes agree with magnitude \(1/2\). If \(h\le 1/2\) the verdict is fixed and \(V=1/4\). Else write \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle e=h-1/2,\qquad D_0=2-t(h+1/2)/2,\qquad k=e/D_0.$}\] Only third-vote dissent, of probability \(eD_0/(4h)\), leaves a live tally, with posterior against the leader. Thus \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle V=\frac14+\frac{e^2+eD_0G(-k)}{4h}.$}\] By (1) applied to \(h,z\), it suffices to prove \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle eD_0G(-k)\le B+\frac{h(3-t)}{16}z^2,
+ \qquad B=h^3/4-e^2=(1-h)(-h^2+3h-1)/4\ge0. $}\tag{4}\] Assume \(k<z\), put \(n=k/z\). Bounding \(b\) in (2) by \(z[2+tk(z-k)]\) gives \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle G(-k)\le \frac{z(1-n)^2}{32}[8+(1+n)(1+tkz)^2]\le\frac{9z}{32}. $}\tag{5}\] The last inequality uses \(tkz\le n\) and \((1-n)^2[8+(1+n)^3]\le9\) by expansion.
+
+\begin{itemize}
+\tightlist
+\item
+  For \(1/2<h\le7/10\), the left side of (4) is at most \(9ez/16\). Completing the square gives \(9ez/16-hz^2/8\le81e^2/(128h)\le B\). The second inequality is \(h^4/e^2\ge4h+81/32\). Its left side decreases up to \(h=1\) and the inequality holds at \(7/10\).
+\item
+  For \(7/10\le h\le1\), use the first bound in (5), \(e=nzD_0\) and \(kz\le e/D_0\). Since \(n(1-n)^2\le4/27\) and \(n^2(1-n)^2\le1/16\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \frac{32eD_0G(-k)}{z^2}
+   \le \frac75 D_0^2+\frac9{40}(2D_0te+t^2e^2)
+   \le \frac{28}{5}-2t.$}\] Indeed \(D_0^2\le(2-t/2)^2\le4-7t/4\) and \(2D_0te+t^2e^2\le2t\). Finally \(B+3h/16-7/40\) is concave on this interval and positive at both endpoints. Together with \(B\ge0\) and \(z^2\le1\), this yields \(B\ge (7/40-3h/16)z^2\), proving (4).
+\end{itemize}
+\clearpage
+\section{G. Moving the strongest voter from second to third}
+
+\textbf{Rotation theorem.} Write abilities in units of the greatest ability \(0<c<1\) and put \(t=c^2\). For \(0<x,h<1\), \(h\ge1/2\) and \(0<w\le z\le1\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle V(\min(x,h),\max(x,h),1,z,w)\ge V(x,1,h,z,w),\qquad V=(\rho-1/2)/c .$}\] This rotation places no rank restrictions on \(z,w\) relative to \(x,h\). Together with the small-rank theorem, it covers 24310 and 14320 outright. It reduces 04321 to 03421 when \(h\ge1/2\), while the small-rank theorem covers the rest of 04321 directly. Section 5 finishes 34210 on the full domain.
+
+From \texttt{evidence/} run \texttt{\small python3 scripts/\allowbreak{}verify.py}, then \texttt{\small python3 symbolic/\allowbreak{}secondproof/\allowbreak{}proof.py}. The integer checker uses fixed substitutions and no interval arithmetic.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.13}\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrr@{}}\toprule
+\textbf{Comparison} & \textbf{Polynomial signs} & \textbf{Positive coefficients} & \textbf{Negative coefficients}\\\midrule
+Main rotation & 2 scalar, 41 structural, 105 quadratic & 3,484,976 & 0\\
+Small rotation & 8 & 279,579 & 0\\
+\bottomrule\end{tabular}\end{adjustbox}\end{center}
+
+The optional cross-check compares 78 polynomial evaluations with rational knot formulas and checks 2,928 lower bounds against the independent voting tree. It exercises both exceptional knot orders in (1), coincident posteriors and both sides of the third-vote herding threshold. Run \texttt{\small python3 symbolic/\allowbreak{}secondproof/\allowbreak{}test.py}.
+
+\subsection{1. Three live histories}
+
+Call the two orders new and old respectively. Given the first vote, for a prefix \((u,b,d)\) consider agreement (\(j=1\)) or disagreement (\(j=-1\)) on vote two, then agreement (\(e=1\)) or disagreement (\(e=-1\)) with vote two. The live histories are \(A=(1,-1)\), \(K=(-1,1)\) and \(S=(-1,-1)\). The first two voters are active. In the new order the third voter is active. In the old order, following disagreement the second posterior magnitude is at most \(1/2\le h\), so only \(A\) can disappear.
+
+Let \(P,v\) be a live mass and posterior magnitude. The conditional identities give \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle D=8+tju(2b-ju),\quad n=2(2b+ju),\quad m=dD+en,\quad H=2D^2+ten(dD-en),$}\] \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle P=\frac{nmH}{256bdD^2},\quad v=\frac{mD}{H},\quad
+ Pv=\frac{nm^2}{256bdD},\quad Pv^2=\frac{nm^3}{256bdH}.$}\] Indeed the second mass and magnitude are \(nD/(64b)\) and \(n/D\). Each second magnitude is at most \(3/4\), hence the denominators are positive. If the old third voter copies after agreement set \(P=v=0\) at \(A\).
+
+Use \((b_i,s_i)\) for old and \((a_i,r_i)\) for new masses and magnitudes. Always \(s_A\le s_S\le s_K\) and \(r_A\le r_S\le r_K\). The second agreeing posterior is larger and the third dissenting magnitude decreases with the input, as follows directly from the conditional formulas. The structural checks give \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle r_A\ge s_A,\quad r_S\ge s_S,\quad r_A\le s_K,\quad
+ a_A\ge b_A,\quad a_S\ge b_S,\quad
+ a_K\le b_K\ \ (x\le h),$}\] \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle s_K-r_K\le t(1-h)/20,\qquad r_S-s_K\le (1-h)/200. $}\tag{1}\]
+
+Following the first vote alone gives \(u/4\). The posterior favors the opposite side exactly on \(A,K\), so the gain from following the third posterior is \(P_Av_A+P_Kv_K\). Write \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle B=(\min(x,h)-x)/4+\sum_{i=A,K}(a_i r_i-b_i s_i).$}\] It remains to add the new minus old suffix gains, with posterior opposite the majority at \(A\) and aligned at \(S,K\).
+
+\subsection{2. Removing the fifth ability}
+
+For sign \(\sigma=\pm1\) and magnitude \(k\), put \(d_k=(z-k)_+\) and \(\phi_k=d_k^2/(4z)\). The suffix gain is \(\phi_k+J_\sigma(k)\). For \(k<z\) put \(n=k/z\), \(T=tz^2\), \(W=w/z\), \(A=1-\sigma n\), \(D=2-\sigma Tn(1+\sigma n)\) and \(E=WD\). Then \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle J_\sigma(k)=z A(E-A)_+^2/(16E).$}\] For \(k\ge z\) put \(J_\sigma=0\). Define \(C=(8+t)/64\), \(L=(1+t)/24\) and \(U(d)=Cd-d^2/(16z)\). Almost everywhere on \(0<k<z\), \[\adjustbox{max width=\dimexpr\linewidth-2.7em\relax}{$\displaystyle -J_-'(k)\le L,\qquad -1/24\le -J_+'(k)\le n/8+t/64=U'(d_k). $}\tag{2}\]
+
+On the active piece \(q=A/E\le1\), \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle -16J_\sigma'(k)=\sigma[E(1-q)(1-3q)+AWT(1+2\sigma n)(1-q^2)].$}\] The first bracket term is at least \(-E/3\), giving the lower bound for \(-J_+'\). For the negative sign \(E\le2+T/4\), and \(1-q^2\le2(1-A/D)\le2(1-n)\). Since \(2(2n-1)_+(1-n)\le1/4\), the upper bound is \((2+T/4)/48+T/32\le L\).
+
+For the positive sign the bracket is convex in \(q\in[A/D,1]\), being a positive multiple of \(1/q\) plus an affine function. Only \(W=1\) needs checking since \(q=1\) gives zero. The scalar check on \(0\le n,T\le1\) verifies \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 2D^2(8n+T)-8[D(D-A)(D-3A)+AT(1+2n)(D^2-A^2)]\ge0 .$}\] Use \(T\le t\). This proves (2). Continuity gives the integrated bounds across all switches, in particular \(0\le J_+(k)\le U(d_k)\).
+
+\subsection{3. Quadratic lower bounds in the fourth ability}
+
+Scale the value difference by \(z\). In the following display \(F(k)= (z-k)^2/4\), \(R(k)=z(z-k)\) and \(I(k)=C R(k)-F(k)/4\) are ordinary polynomials, including when \(k>z\). A superscript \(+\) on a term at knot \(k\) retains it only for \(z\ge k\) and otherwise sets it to zero. Define \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \begin{aligned}
+ A &= a_A F(r_A)-b_A F(s_A)+b_A L[R(r_A)-R(s_A)],\\
+ O_i &= -b_i [F(s_i)+I(s_i)]\qquad (i=S,K),\\
+ S &= O_S+a_S F(r_S)+b_S I(r_S),\\
+ K_m &= O_K+a_K F(r_K)+m I(r_K),\qquad m=\min(a_K,b_K).
+\end{aligned}$}\] Truncate each term separately when writing \(A^+,O_i^+,S^+,K_m^+\).
+
+By (1), (2), the \(A,S\) contributions are bounded below by \(A^+,S^+\), respectively. Indeed use \(a_i\ge b_i\) for \(J\) and integrate from \(s_i\) to \(r_i\). The \(K\) contribution is bounded as follows.
+
+\begin{itemize}
+\tightlist
+\item
+  Up to \(r_S\), even \(O_K^+\) is at least \(-zb_K(1-h)/500\). Indeed \(d_{s_K}\le(1-h)/200\) and \(\phi_{s_K}+U(d_{s_K})\le(1/4+C)d_{s_K}\le 2d_{s_K}/5\).
+\item
+  Up to \(r_K\), the lower bound \(O_K^+\) holds by dropping the new gain.
+\item
+  For \(z\ge r_K\), a lower bound is \(K_m-zb_K t(1-h)/100\), using \textbf{ordinary} polynomials. If \(s_K\le z\), subtract the upper approximation \(U(d_k)\) from \(J_+(k)\). The residual is nonpositive, increasing in \(k\), and has slope at most \(C+1/24<1/5\). Pair the mass \(b_K\) on the two branches, using \((b_K-a_K)_+J_+(r_K)\le (b_K-m)U(d_{r_K})\) to cover any shortfall. The possible loss is at most \(zb_K(s_K-r_K)_+/5\). If \(s_K>z\) the old gain vanishes and \(K_m-a_KF(r_K)\le zb_K C(s_K-r_K)\) by expansion. Both losses fit the budget by (1).
+\end{itemize}
+
+\subsubsection{Knot checks}
+
+For a quadratic \(Q(z)=a z^2+bz+c\) use \([u,v]_Q=auv+b(u+v)/2+c\). Nonnegativity of \([u,u]_Q,[u,v]_Q,[v,v]_Q\) implies \(Q\ge0\) between the endpoints by the quadratic Bernstein identity. Let \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle B_0=B-b_K(1-h)/500,\quad Q=B_0z+A,\quad
+ M=(r_A+s_S)/2,\quad g=r_S-s_S-2(1-h)(r_S-r_A).$}\]
+
+\textbf{(1)} On \([0,r_A]\) use \(B_0 z+A^++O_S^+\). Only the old negative terms occur, giving a concave function vanishing at zero. Check \(B_0\ge0\), \(Q(r_A)\ge0\) and \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle Q(r_A)-b_S g(12g+(8+t)r_A)/64\ge0.$}\] When \(s_S\le r_A\), \(g\ge r_A-s_S\) by \(h\ge1/2\), so the last test pays for \(O_S(r_A)\).
+
+\textbf{(2)} If \(r_A\le s_S\), use \(Q\) between them. Check \(Q(s_S)\), \([r_A,M]_Q\) and \([s_S,M]_Q\). These also imply \(Q(M)\ge0\) by averaging the two mixed tests.
+
+\textbf{(3)} From \(\max(r_A,s_S)\) to \(r_S\) use \(Q+O_S\). Check its value at \(r_S\) and its mixed tests pairing \(r_S\) with each possible left endpoint. The earlier tests supply the left value.
+
+\textbf{(4)} Put \(P=Bz+A+S\). If \(r_S\le s_K\), check \([r_S,s_K]_P,P(s_K)\), giving the bound up to \(\min(s_K,r_K)\) since \(P(r_S)\ge(Q+O_S)(r_S)\). If \(s_K\le r_K\), use \(P+O_K\) from \(\max(r_S,s_K)\) to \(r_K\). Check its mixed tests pairing \(r_K\) with either possible left endpoint. At \(r_S\ge s_K\) the first \(K\) budget supplies the left value. At \(s_K\ge r_S\) use \(P(s_K)\).
+
+\textbf{(5)} From \(r_K\) to \(1\) use \(P+K_m-zb_K t(1-h)/100\). Check all three coefficients, covering both choices of \(m\) when \(x>h\). Its value at \(r_K\) gives the missing right value in step 4 when \(s_K\le r_K\).
+
+\subsection{4. Polynomial domains and reproduction}
+
+The old agreement threshold \((1+x/2)/(2+tx(2-x)/4)\) lies between \((15+6x)/32\) and \(3/4\). For the lower bound use \(t=1\) and the scalar check \((1+x)(6x^3+3x^2-14x+8)\ge0\) on \([0,1]\). Hence the active and copying formulas can be checked on the following supersets. Subscripts 1 and 2 distinguish \(x\le h\) and \(x\ge h\). Each row takes \(0\le X\le H\).
+
+\begin{center}\small\renewcommand{\arraystretch}{1.13}\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llll@{}}\toprule
+\textbf{Chart} & \textbf{$x$} & \textbf{$h$} & \textbf{Range of $H$}\\\midrule
+lo1 & $X$ & $(15+6H)/32$ & $[0,15/26]$\\
+hi1 & $X$ & $H$ & $[15/26,1]$\\
+lo2 & $h+X$ & $(15+6H)/26$ & $[0,11/32]$\\
+hi2 & $1-X$ & $1-H$ & $[0,11/32]$\\
+herd1 & $X$ & $H$ & $[1/2,3/4]$\\
+herd2 & $1-X$ & $1-H$ & $[1/4,1/2]$\\
+\bottomrule\end{tabular}\end{adjustbox}\end{center}
+
+Only the sign of each numerator is needed after clearing the positive denominators. For the second cap in (1) first multiply by \((1+t)^3\). Put \(X=Hr\). For each variable in \([a/c,b/c]\), replace the \(i\)th power by \((a+bY)^i(c+cY)^{d-i}\) using a common degree \(d\) at least the degree in that variable. Nonnegative coefficients imply the sign throughout by continuity. The checker uses sparse integer polynomials and Python integers in NumPy object arrays. Its branch indices \(0,1,2,3,4,5\) are old \(A,K,S\) followed by new \(A,K,S\).
+
+\subsection{5. The remaining 34210 case}
+
+\textbf{Small rotation theorem.} The same rotation inequality holds for \(1>x\ge1/2\ge h\ge z\ge w>0\). Here the new order is \((h,x,1,z,w)\). This finishes 34210 in combination with the main theorem and the small-rank theorem.
+
+Old agreement herds at the third vote. The posterior after old disagreement has magnitude \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle u=\frac{4-2x}{8-tx(2+x)}.$}\] If \(h\le u\), the old value is \(1/4+x^2/16\). The new value is at least this by the ADO reserve applied to its first two abilities.
+
+Suppose \(u\le h\le1/2\). Use §1 with old \(A\) absent. Write \(A=r_A\), \(K=s_K\), \(S=s_S\). The first three small-rotation checks give \(S\le A\le K\) and \(B\ge0\). Also \(K\le h\) by the update formula. For \(k<z\) the positive-sign fifth-vote correction increases in \(E\le2\) in §2. Thus \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \phi_k+J_+(k)\le(z-k)_+\frac{(3-k/z)^2}{32}
+ \le(z-k)_+\frac{(3-k/h)^2}{32},$}\] where the second inequality uses \(z\le h\) on the active piece. Retain just the new fourth-vote gain at \(A\). With \(W_i=b_i(3-s_i/h)^2/32\), a lower bound on \(z\) times the value difference is \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle Bz+\frac{a_A}4(z-A)_+^2 -W_S z(z-S)_+-W_K z(z-K)_+.$}\] This is concave on \([0,A]\) and vanishes at zero. Its two remaining quadratic pieces on \([A,K]\) and \([K,h]\) have five distinct Bernstein tests, sharing the value at \(K\). The checker multiplies by \(32h^2\) and uses \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle D=8-tx(2+x),\qquad
+ h=\frac{2(4-2x)+DH}{2D(1+H)},\qquad 0\le H<\infty.$}\] This covers \([u,1/2]\) by closure. Clear the positive denominator and apply §4 to \(x\in[1/2,1]\) and \(t\in[0,1]\).
+\clearpage
+\section{H. A weak third voter followed by a stronger fourth voter}
+
+Write \(V=(\rho-1/2)/c\), \(t=c^2\) and use normalized abilities. Consider \((x,1,h,z,w)\) with \(z>w\) and suppose the second-largest ability exceeds \(1/2\). The only case studied here is \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle u<h<1/2,\qquad h<z,\qquad
+ D=2[8-tx(2+x)],\qquad N=4(2-x),\qquad u=N/D.$}\] Here \(u\) is the posterior magnitude after the two opening votes disagree. Put \(b=\max(h,w)\), \(\ell=\min(h,w)\), \(a=\min(x,z)\) and \(y=\max(x,z)\). We prove that \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle V(a,y,1,b,\ell)>V(x,1,h,z,w).$}\] The argument has four fixed coefficient tests. It uses neither derivative enclosures nor a search over subdivisions.
+
+\subsection{A convex upper bound}
+
+Agreement after two votes leaves magnitude at least \(1/2\), so \(h\) copies and settles the verdict. Disagreement has probability \(P=(2-x)D/64\). After that split, the third vote leaves a one-vote majority aligned with the new bias. At magnitude \(v\) its continuation value is at most \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle W(v)=\frac v2+\frac{(z-v)_+^2}{4z}
+       +\frac{(z-v)_+(2b-z+v)_+^2}{32zb}.$}\] Indeed in the last-vote gain replace \(w[2-tv(z+v)]\) by \(2b\). This increases the correction since \((d-r)_+^2/d\) increases weakly in \(d>0\) for \(r\ge0\).
+
+The even extension of \(W\) is convex. For \(0\le v\le z\), put \(d=z-v\). The excess over \(v/2\) is \(d^2/(4z)\) if \(d\ge2b\), and \(d(d+2b)^2/(32zb)\) otherwise. The two convex functions have equal derivatives at the join. At \(v=z\) the slope jumps up by \(b/(8z)\). At zero the right slope is zero if \(2b\le z\) and \((2b-z)(3z-2b)/(32zb)\ge0\) otherwise.
+
+Increase \(h\) to \(H=\min(b,1/2)\). This can only increase the expectation of this upper bound. The two possible signed posteriors have mean \(u\), and both magnitudes increase with ability since their derivatives are \(2(1-tu^2)/D_\pm^2\). The chord on the larger support majorizes the convex function on the smaller one. Next retain \(u,H\) but set the scale parameter of this one transition to zero. The two \textbf{magnitudes} now bracket their former values, since \(v_+\le(H+u)/2\) and \(v_-\ge(H-u)/2\). Their mean \((H^2+u^2)/(2H)\) is unchanged. The same chord argument applies to the magnitudes.
+
+Write \(v_\pm=(H\pm u)/2\). Both are at most \(z\). Dropping the positive-part restriction from the square in the last correction only raises it. Hence \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle V_{\rm old}\le \frac14+\frac{x^2}{16}+
+ P\left[\frac{(H-u)^2}{4H}+
+ \sum_{\pm}\frac{v_\pm}{H}\frac{(z-v_\pm)[8b(z-v_\pm)+(2b-z+v_\pm)^2]}{32zb}\right].$}\]
+
+\subsection{A tangent lower bound}
+
+In the new order the strongest voter sees agreement with probability \((2y+a)L/(32y)\) at magnitude \(F/L\), where \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle L=8+ta(2y-a),\quad M=8-ta(2y+a),\quad
+ F=2(2y+a),\quad J=2L^2-tF(L+F).$}\] Retain only the fourth-vote gain after a dissent on this history. Its conditional dissent probability is \((L-F)J/(4L^3)\) and its new magnitude is \(k=L(L-F)/J\). The supporting line \((b-k)_+^2/(4b)\ge(3b-4k)/16\) follows from the square \((b-2k)^2\) on the active piece and nonpositivity of the line on the other. The second moment formula gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle V_{\rm new}\ge\frac14+\frac{x^2}{16}
+ +\frac{C}{16LM}+\frac{E}{2048yL^2},$}\] \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle C=(a^2-x^2)LM+(4y^2-a^2)(4-ta^2)^2,\qquad
+ E=(2y+a)(L-F)[3bJ-4L(L-F)] .$}\]
+
+\subsection{Four coefficient tests}
+
+Put \(g=2H\), \(r=HD\), \(r_\pm=r\pm N\), \(d_\pm=2Dz-r_\pm\). Define \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle T=128zbD^2(r-N)^2+
+ \sum_\pm r_\pm d_\pm[16bD d_\pm+(4bD-d_\pm)^2].$}\] The term after \(x^2/16\) in the old bound is \((2-x)T/(16384gzbD^3)\). Clearing positive factors, it suffices to prove \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 8gzbD^3(128yLC+ME)-(2-x)TyL^2M>0 .$}\]
+
+Let \(t\) and \(\alpha,\beta,\gamma\) vary independently over the unit cube. The four substitutions are given below in evaluation order. In \(u\) use the displayed \(x,t\). Since \(h<z\), \(y>1/2\).
+
+\begin{center}\small\renewcommand{\arraystretch}{1.13}\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llll@{}}\toprule
+\textbf{Conditions} & \textbf{First} & \textbf{Second} & \textbf{Third}\\\midrule
+$b\le1/2,\ x\le z$ & $z=(1+\alpha)/2$ & $x=z\beta$ & $b=u+(1/2-u)\gamma$\\
+$b\le1/2,\ x\ge z$ & $x=(1+\alpha)/2$ & $b=u+(1/2-u)\gamma$ & $z=b+(x-b)\beta$\\
+$b\ge1/2,\ x\le z$ & $z=(1+\alpha)/2$ & $x=z\beta$ & $b=1/2+(z-1/2)\gamma$\\
+$b\ge1/2,\ x\ge z$ & $x=(1+\alpha)/2$ & $z=1/2+(x-1/2)\beta$ & $b=1/2+(z-1/2)\gamma$\\
+\bottomrule\end{tabular}\end{adjustbox}\end{center}
+
+After each rational substitution clear the denominator to the polynomial\textquotesingle s degree in the substituted variable. Then transform each free parameter by \(v=s/(1+s)\) and multiply by \((1+s)^{\deg_v}\). All 203,004 coefficients are strictly positive. The homogeneous expansion, including both endpoints of every coordinate, gives strict positivity. The checker performs only integer polynomial operations. A separate derivation checks 38 identities and equates the four polynomials to the cleared differences obtained from the voting formulas.
+\clearpage
+\section{I. Four bitonic orders by convex secants}
+
+\textbf{Theorem.} For distinct abilities in \((0,1)\), each of 01432, 02431, 03421 and 12430 is strictly worse than the better of ADO (23410) and DADO (13420). Digits denote ascending ranks from zero.
+
+We subdivide the domain into products of ordered simplices and prove homogeneous polynomial inequalities there. A supporting plane for the last vote compares orders on opposite sides of a herding threshold without differentiating across it. All coefficient tests use integer arithmetic.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.13}\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+\textbf{Rival} & \textbf{One exchange} & \textbf{Inactive} & \textbf{Direct} & \textbf{Secant} & \textbf{Positive coefficients} & \textbf{Max depth}\\\midrule
+01432 & 02431 & 2 & 42 & 120 & 3,540 & 6\\
+02431 & 12430 & 2 & 253 & 253 & 12,144 & 10\\
+03421 & 13420 & 9 & 215 & 396 & 15,032 & 10\\
+12430 & 13420 & 3 & 262 & 1,021 & 31,378 & 15\\
+\bottomrule\end{tabular}\end{adjustbox}\end{center}
+
+Each of the 2,578 pieces either has no suffix gain, gives a positive direct difference against the rival for ADO or DADO, or admits the indicated improving exchange. The exchange graph terminates at DADO. Backward induction therefore suffices. The entries count 62,094 strictly positive coefficients on the direct and secant pieces.
+
+\subsection{Reproducing the terminal polynomials}
+
+From \texttt{evidence/}, run \texttt{\small sh symbolic/bitproof/run.sh -\/-emit}. C++ constructs the bounds from the model and writes \texttt{\small symbolic/bitproof/.build/terminal.txt}. The Python checker \texttt{\small inspect\_terms.py} verifies coverage, signs and the exact slack on inactive pieces. Exact payoffs at chart barycenters provide a diagnostic. The polynomial inequalities establish the comparison on the entire domain.
+
+Run \texttt{\small python3 symbolic/bitproof/replay.py} to reconstruct the vertices and lower polynomials independently from the voting formulas using Python integers. The replay checks the partition, exchanges, signs and all 62,376 listed coefficients, including 282 for the inactive slack. It requires neither a compiler nor interval certificates.
+
+Each row contains the rival, chart path, test, target, number of vertices \(n\) and \(n\) integers \(c_i\). Its polynomial is \(2^{-35}\sum c_iX_i\), normalized by \(\sum X_i\). The test selects a lower polynomial for \(V_{\rm target}-V_{\rm rival}\) (direct), for that difference divided by the positive ability exchange gap (secant), or the exact slack \(4-8z-3y\) (inactive). Only inactive rows permit zero coefficients. The vertex ordering and path digits are specified below.
+
+\subsection{Three live histories}
+
+Set \(c\) equal to the strongest ability, \(t=c^2\), and divide abilities and public posterior bias by \(c\). Take equiprobable states and conditionally independent signals of densities \((1\pm ca\xi)/2\) on \([-1,1]\) for normalized ability \(a\). Each voter votes for the posterior favorite. Reliability \(\rho\) is the probability that the final majority is correct. For scaled public bias \(u\) toward a named side, the threshold favoring it is \(-u/a\). When \(|u|<a\), integrating above this threshold and applying Bayes' rule gives the vote probability and updated bias
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle P_a(u)=(1+u/a)[2+tu(a-u)]/4,\qquad K_a(u)=(a+u)/[2+tu(a-u)].$}\]
+
+The other vote uses \(-u\) and reflection. When \(|u|\ge a\) the vote is deterministic. Since \(P_a(u)K_a(u)=(a+u)^2/(4a)\), the gain in expected half magnitude from one vote is \((a-|u|)_+^2/(4a)\). A first voter of ability \(x\) leaves magnitude \(x/2\).
+
+For an order \((x,y,1,z,w)\) with \(x<y\) and \(w<z\) use \(V=(\rho-1/2)/c-1/4\). For the first two votes let
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle v=x/2,\quad D_\pm=2\pm tv(y\mp v),\quad
+P=(1+v/y)D_+/4,\quad U=(y+v)/D_+,\quad M=(y-v)/D_-.$}\]
+
+Here \(P\) is agreement probability, \(U,M\) are magnitudes after agreement and disagreement. We have \(1/2\le P\le27/32\), \(U\le3y/4\), \(M\le y/2\). Indeed \(tv(y-v)\le1/4\) and \(ty(y+v)\le2\). The single-vote calculation gives the baseline through the strongest vote
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle L=(8-tx^2)^2-4t^2x^2y^2,\qquad
+B=\frac{PU^2+(1-P)M^2}{4}
+=\frac{6x^2+8y^2-tx^2(x^2+4y^2)}{2L}.$}\]
+
+Only three histories allow further gains, up to reflection. Their prefix mass \(p\), incoming bias \(u\) oriented to the third vote, and sign \(s\) toward the majority are
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle (p,u,s)=(P,-U,-1),\quad(1-P,-M,1),\quad(1-P,M,1).$}\]
+
+Write \(E=2+tu(1-u)\), \(\lambda=p(1+u)E/4\), \(k=(1+u)/E\). Then \(\lambda\) is the history mass and \(k\in[1/8,3/4]\) the bias magnitude. Put
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle g(b,a)=\frac{(b-a)_+^2}{4b},\qquad
+A=z-sk,\quad D=2-stk(z+sk),\quad C=A_+,\quad b=wD,\quad q=C/z.$}\]
+
+The conditional gain on a live history and the total value are
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle F=g(z,k)+qg(b,C)/4,\qquad V=B+\sum\lambda F.$}\]
+
+Indeed for \(k<z\) a fourth vote against the leader has mass \(AD/(4z)\), leaving magnitude \(A/D\) for the last voter. For \(k\ge z\) the second term vanishes since \(C=0\) for \(s=1\) and \(b\le2z\le C\) for \(s=-1\). In the latter case one can replace \(q\) in the value by \(1+\min(1,k/z)\) as well.
+
+When \(8z+3y\le4\), \(k\ge(1-3y/4)/2\ge z\) on every relevant history. ADO strictly improves the baseline by coordinatewise increase. Indeed the two numerators of \(B_x,B_y\) after multiplication by \(L^2\) are \(2x[192-64(i+j)+4(i-j)^2+i^2+12j^2+4i^2j]\) and \(8y(4-i)^3\), where \(i=tx^2,j=ty^2\).
+
+\subsection{Exchange lower bound}
+
+Let primes denote the order after the exchange and \(\dot f=(f'-f)/\delta\), where \(\delta>0\) is the ability increase at position one or two. Thus precisely one of \(\dot x,\dot y\) equals one and precisely one of \(\dot z,\dot w\) equals \(-1\). All others vanish. The checker takes rational divided differences of \(B,P,U,M,\lambda,k\), cancelling \(\delta\) symbolically. In particular
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \dot k=\dot u\frac{2-t(1-u-u'-uu')}{EE'},\qquad
+\dot\lambda=\dot p(1+u)E/4+p'\dot u[2+t(1-u^2-uu'-u'^2)]/4.$}\]
+
+For completeness, the four prefix quotients have the following forms. Use primes for all updated quantities, \(i=tx^2\), \(j=tx'^2\), \(l=ty^2\). If \(x\) increases, write \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle C_0=192-64l+16l^2-(32+4l)(i+j)+(5+4l)ij.$}\] Cancelling \(x'-x\) gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \dot B=\frac{(x+x')C_0}{LL'},\qquad
+ \dot P=\frac{2+t(y^2-v^2-vv'-v'^2)}{8y},$}\] \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \dot U=\frac{2-t[y^2-y(v+v')-vv']}{2D_+D'_+},\qquad
+ \dot M=-\frac{2-t[y^2+y(v+v')-vv']}{2D_-D'_-}.$}\] If \(y\) increases, cancelling \(y'-y\) gives \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \dot B=\frac{4(y+y')(4-i)^3}{LL'},\quad
+ \dot P=-\frac{v[2-t(v^2+yy')]}{4yy'},\quad
+ \dot U=\frac{2(1-tv^2)}{D_+D'_+},\quad
+ \dot M=\frac{2(1-tv^2)}{D_-D'_-}.$}\] The three choices of \((p,u)\) above now give \(\dot p,\dot u\) by signed substitution.
+
+The identity checks give all cancellations. The denominators are positive in the strict domain. When a chosen polynomial reciprocal is unavailable the program tries a direct comparison or refines the polynomial chart.
+
+For \(a\ge0,b>0\) the perspective \(g\) is the supremum of the planes
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle G_h(b,a)=\big(h(2-h)b-2ha\big)/4,\qquad 0\le h\le1,$}\]
+
+with equality at \(h=(1-a/b)_+\). Extend it by \(g(0,a)=0\). Put \(r=\min(1,k/z)\) and define \(r'\) similarly. A lower bound for \(\dot g(z,k)\) is \(G_{1-r}(\dot z,\dot k)\). If \(k\le z\), use the sharper bound
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle 4\dot g(z,k)\ \ge\ (1-rr')\dot z-(2-r-r')\dot k.$}\]
+
+For \(k'\le z'\) this is equality by expansion. Otherwise the difference between sides is \((1-r)(k'-z')/\delta\).
+
+For the fifth vote assume first \(k<z\). We have \(C=A\), \(q=1-sr\). Put \(H=g(b,C)\), \(h=(1-C/b)_+\). Then
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \dot{(qH)}\ge q'G_h(\dot b,\dot A)+H\,s\frac{r\dot z-\dot k}{z'}.$}\]
+
+Indeed \(q'=1+k'/z'\) for \(s=-1\) and \(q'=1-r'\) for \(s=1\). When \(q'>0\), \(C'=A'\), so the plane gives a lower bound on \(\dot H\). Otherwise its multiplier is zero. Further \(\dot q\ge s(r\dot z-\dot k)/z'\) by the positive part. The exact increments are
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \dot A=\dot z-s\dot k,\quad
+\dot D=-t[sk\dot z+(sz'+k+k')\dot k],\quad
+\dot b=\dot w D+w'\dot D.$}\]
+
+For \(k\ge z\) the old contribution vanishes. Its change is nonnegative. On a chart crossing this cutoff with \(s=1\), the checker uses a common lower polynomial for zero and the displayed fifth-vote bound. With \(s=-1\), \(H=h=0\) on the inactive side, so the bound already vanishes there. If \(b\le A\) throughout, one may omit the fifth-vote bound. Combining these estimates gives a lower bound for
+
+\[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle \dot V=\dot B+\sum(\dot\lambda F+\lambda'\dot F).$}\]
+
+The direct test uses the exact value representation and requires no secant sign.
+
+\subsection{Finite polynomial proof}
+
+The ordered four ranks and \(t\) range over a product of an ordered simplex and a segment. For consecutive ranks sharing a chart \(d\le u_1\le\cdots\le u_m\le d+e\), the \(m+1\) vertices have any number of initial \(d\)\textquotesingle s followed by \(d+e\)\textquotesingle s. Take products of vertices across groups, always keeping \(t\) separate. Every feasible point is a convex combination of the resulting \(n\le32\) vertices. Use homogeneous weights \(X_i\ge0\) and set \(A=\sum X_i>0\). A vector \(v\) represents the polynomial \(\sum v_iX_i\) divided by \(A\). Each algebraic expression receives two supporting polynomials, one below and one above.
+
+\begin{itemize}
+\tightlist
+\item
+  Addition and signed scaling use the respective supports. For two alternative formulas a common lower polynomial takes coefficientwise minima of the two lower polynomials, and analogously for maxima. For a positive part use either the original lower polynomial or zero, and the positive parts of the upper coefficients by Jensen. Physical restrictions allow a constant polynomial to replace a whole support. Sorting a crossed pair of coefficients can only weaken the two inequalities.
+\item
+  For a square use the tangent \(2df-d^2\) below and Jensen above. In particular, if \(l\le f\le u\), an upper polynomial for \(f^2\) has coefficients \(\max(-l_i,u_i)^2\). For \(1/f\) with all \(l_i>0\), use \(2a-a^2u\) below and coefficients \(1/l_i\) above. For \(g\) use one plane below. Above it use coefficients \(g(b_i^+,a_i^-)\) evaluated at the upper support of the first argument and the lower support of the second, provided these coefficients of both arguments are nonnegative. This follows by monotonicity and Jensen. Otherwise \(b/4\) suffices.
+\item
+  For \(0\le p\le1\), the mixture \(pa+(1-p)b\) admits supports from the two equivalent formulas \(b+p(a-b)\) and \(pa+(1-p)b\). A third pair comes from the common supports of the alternatives \(a,b\), since the mixture lies between them. Each chosen lower or upper polynomial is used whole.
+\item
+  For \(k,z>0\), the ratio \(r=\min(1,k/z)\) equals \(1-(z-k)_+/z\). Where a polynomial reciprocal is unavailable, the constants zero and one suffice for \(r\), \(v/y\) and \(h\). At \(k=z\) the fifth-vote bound for \(s=1\) still holds with \(A=C=0\) since \(\dot q\ge\dot A/z'\). This justifies either formula at the common boundary.
+\item
+  For a product \(fg\), choose constants \(c,d\) and positive \(r,s\). With \(m=f-c,n_0=g-d\), use the two squares \[\adjustbox{max width=\dimexpr\linewidth\relax}{$\displaystyle -\frac{(rm-sn_0)^2}{4rs}\le fg-cg-d(f-c)\le\frac{(rm+sn_0)^2}{4rs}.$}\] For the minus square the coefficients before squaring are bounded in magnitude by \(\max(su_{n_0,i}-rl_{m,i},ru_{m,i}-sl_{n_0,i})\), where \(l\) and \(u\) denote lower and upper coefficients. For the plus square use \(\max(ru_{m,i}+su_{n_0,i},-rl_{m,i}-sl_{n_0,i})\). Each square then has the Jensen upper polynomial above. All choices of the constants preserve the sign. Every Jensen step for a square follows from \(A\sum X_i v_i^2-(\sum X_i v_i)^2=\sum_{i<j}X_iX_j(v_i-v_j)^2\). Convexity for the other Jensen steps follows from the supporting planes, or the reciprocal tangent identity \(1/f-(2a-a^2f)=(1-af)^2/f\).
+\end{itemize}
+
+For example, the product rule is a polynomial identity before normalization. After multiplying by \(4rsA^2\), the error of the lower bound consists of the square \([A(rm+sn_0)]^2\) plus the nonnegative gap between the Jensen majorant and \([A(rm-sn_0)]^2\). Thus these operations retain the common barycentric variables in the comparison. A successful test proves the sign of one homogeneous polynomial on the entire simplex product.
+
+The program chooses coefficients on the rational lattice \(2^{-35}\mathbb Z\), decreasing lower coefficients and increasing upper coefficients as necessary. C++20 signed right shift implements floor after division by powers of two. The code uses integer products up to 128 bits, checks narrowing conversions and compiles with signed overflow traps. All accepted direct and secant lower polynomials have strictly positive coefficients, which proves strict positivity even on shared faces. There are no floating-point sign decisions.
+
+For an unresolved polynomial choose one group, split by the number of its coordinates below its midpoint, and include every count from zero through the group size. Each new group is again an ordered simplex. This is an exhaustive family of polynomial substitutions. The choice of which group to split changes only the certificate size. The checker verifies every child. It selects the leftmost group maximizing its scale \(e\) times the weight at its final coordinate, with weights \((2,3,4,4,1)\) in rank order followed by \(t\). Each path digit counts the coordinates assigned to the lower half of that split. Children occur in decreasing digit order. Within a group list vertices by increasing number of lower coordinates, starting at zero. In each product the first group varies fastest.
+
+\end{document}
