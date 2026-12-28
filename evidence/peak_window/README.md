@@ -1,6 +1,6 @@
 # Forcing the strongest juror beyond the middle three positions
 
-[Section 10 of the paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/main.pdf) constructs a strictly ordered rational profile for every integer k ≥ 1000 and each integer ℓ between 1 and 3 floor(k/1000). On that profile every optimal order places the strongest voter at k + ℓ. Different target positions use different profiles.
+[Section 10 of the paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/main.pdf) constructs a strictly ordered rational profile for every integer k ≥ 1000 and each integer ℓ between 1 and 3 floor(k/1000). On that profile every optimal order places the strongest voter at k + ℓ. Different target positions use different profiles.
 
 ## Exact example
 

@@ -1,0 +1,218 @@
+stage	prerequisites	source	owned_routes	transitive_routes
+model		selector.md	py/core/verify	1
+cppCoverage		cpp_scope.md		0
+supplementaryControls		n7/audit/evidence-bind23.tsv	sh/check_eight:audit,sh/pushfive7/run:diagnostics,sh/thirdlate7/run:diagnostics,sh/thirdmiddle7/run:diagnostics,sh/thirdreverse7/run:diagnostics	5
+observation	model	observation7.md	py/opening/identities,py/opening/check	3
+pair	model	suffix_base.md	py/core/pair_check,py/suffix/verify,py/pair/check	4
+activePair	model	active_middle.md	py/topfive/coefficients,py/sixsort/verify,py/sixsort/check,py/topfive/verify	5
+necessary	model	likelihood.md	py/positions/q3sharp:--all	2
+symbolic.A	model	paper/five-symbolic.tex, Appendix A		1
+compilerReview	cppCoverage	compile_review.md		0
+moments	observation	moment.md	py/moment/identities,py/moment/check	5
+fiveRank	observation	six_ranks.md	py/five/verify	4
+squareRoot6	observation	slope_bounds.md		3
+pathMass	observation	half_open.md	py/suffix_half/odds	4
+strictRegions	model,observation	neighborhoods.md	py/regimes/neighborhoods	4
+thirdBoundary	model,observation	third_boundary.md	py/positions/boundary	4
+tail	pair	suffix_all.md	sh/suffix_all/run,py/suffix_all/gap	6
+sortedPair	pair	last_pair.md		4
+descendingConditional	observation,pair	descending7.md	py/descending/coefficients	7
+agreement7	observation,pair	../agreeseven/README.md	py/agreeseven/probe,py/agreeseven/check	8
+last3Large	observation,pair	third_last.md	sh/thirdlast/run,py/thirdlast/check	8
+suffixBelow	pair	ratio_suffix.md	sh/suffix_below/run	5
+suffixOrdered	pair	ratio_suffix.md	sh/suffix_ordered/run	5
+symbolic.B	model,symbolic.A	paper/five-symbolic.tex, Appendix B		1
+symbolic.C	model,symbolic.A	paper/five-symbolic.tex, Appendix C		1
+symbolic.D	model,symbolic.A	paper/five-symbolic.tex, Appendix D		1
+symbolic.E	model,symbolic.A	paper/five-symbolic.tex, Appendix E		1
+symbolic.F	model,symbolic.A	paper/five-symbolic.tex, Appendix F		1
+symbolic.G	model,symbolic.A	paper/five-symbolic.tex, Appendix G		1
+symbolic.H	model,symbolic.A	paper/five-symbolic.tex, Appendix H		1
+symbolic.I	model,symbolic.A	paper/five-symbolic.tex, Appendix I		1
+shiftReview	compilerReview,cppCoverage	shift_review.md		0
+lateDP	moments,observation,pair	late_position.md	sh/late_dp/run	9
+lateByHand	moments,observation,pair	older_late.md	py/late/split,py/late_five/check	10
+tinyTriple	moments,observation,pair	weak_ties.md	py/small_open/verify	9
+openingBounds	moments,observation,pair	small_caps.md	sh/small_open/pair,sh/small_close/run	10
+olderFrontier	moments,observation,pair	older_frontier.md	py/weakfive/check,py/weakfive/frontier	10
+split7	moments,observation,pair	../splitseven/README.md	py/splitseven/probe,py/splitseven/check	10
+copyMiddle	moments,observation,pair	copy_middle.md	sh/copyseven/run	9
+moveThirdAlt	moments,observation	move7.md	sh/dmove/run	6
+weighted56	moments,pair	weighted56.md	py/single/weighted,py/single/weighted_check	10
+fivePair	moments,observation	five_open.md	py/five_pair/verify,py/five_pair/check	7
+topFiveSecond	moments,observation	five_lift.md		5
+orderedMoment	moments	ordered_moment.md	py/six_thirdw/proof	6
+moment7	moments	adjacent_seven.md	py/seven_moment/verify_moment	6
+cluster	moments,observation,pair	cluster.md	py/regimes/identities,py/regimes/verify,py/regimes/cluster,py/regimes/cluster_audit	12
+earlierEdge	moments,observation	earlier_edges.md	sh/u3thirdedge/run	6
+boundarySeparation	moments,observation	split_boundary.md	sh/weak_threshold/separation	6
+earlierFifth	moments,observation,pair	earlier_edges.md	sh/seven_fifth/run	9
+weakInsertionLemma	moments	weak_insertion.md		5
+fourthTie	model,moments,observation	fourth_tie.md		5
+rankFourth	fiveRank,moments,pair	six_ranks.md	py/five/six_check,py/ranks/check	11
+mixedTies	model,observation,strictRegions	mixed_roots.md		4
+cutoffNecessity	model,strictRegions	cutoff_exact.md		4
+finalThree	moments,pathMass,tail	final_three.md	sh/q4credit/tie,sh/q4credit/joint,sh/eight7middle/run,sh/strong_suffix/run	15
+sharedTailBounds	moments,observation,pair,pathMass,tail	q4_thirdA.md		11
+optionalSpacing	tail	refined7.md	sh/suffix_refined/run	7
+sortedTail	observation,sortedPair	sorted_tail.md	py/sorted_three/check,py/sorted_three/cap_check,py/sorted_three/obstruction	9
+halfFifth	moments,observation,sortedPair	half_fifth.md	sh/seven_halffifth/run	9
+thirdCentered	moments,observation,sortedPair	q2_exchange.md		8
+lateSort	pathMass,sortedPair,tail	v3positions.md		9
+fourRotation	moments,observation,symbolic.F,symbolic.G,symbolic.H	paper/rotation.tex	py/four_rotation/verify,py/four_rotation/tailtest	7
+majority5	model,symbolic.A,symbolic.B,symbolic.C,symbolic.D,symbolic.E,symbolic.F,symbolic.G,symbolic.H,symbolic.I	paper/five.tex		1
+lateClose	lateDP,sortedPair	late_position.md	sh/late_close/run	10
+localMiddle	activePair,moments,observation,pair,tinyTriple	middle_cuts.md	sh/middle_below/run,sh/middle_close/run	15
+suffixClose	openingBounds,pair	ratio_suffix.md	sh/suffix_close/run	11
+fullFrontier	lateByHand,moments,observation,olderFrontier,pair	full_frontier.md	py/frontier/check	13
+rankThird	observation,rankFourth	six_strong.md	py/sixstrong/check	12
+halfOpen	pair,pathMass,sharedTailBounds,tail	half_open.md	sh/suffix_half/run,sh/half_firstd/run,sh/half_second/run	14
+q4tie	moments,pathMass,sharedTailBounds,tail	q4_suffix.md	sh/t4leader/run,sh/q4suffix/run,py/q4suffix/obstruction	14
+varyFourth	fourRotation,moments,observation,thirdBoundary	vary_fourth.md	py/positions/vary_fourth	9
+fivePositions	fivePair,fiveRank,fourRotation,moments,pair	five_positions.md	sh/five_positions/run,sh/five_inc/run,sh/five_third/run	16
+strictGap	majority5,moments,observation	gap.md		5
+weakInsertion	fourRotation,majority5,pair,weakInsertionLemma	weak_insertion.md		10
+lateLower	lateClose	late_position.md	sh/late_lower/run	11
+unitPromotion	localMiddle,openingBounds,tinyTriple	unit_cuts.md	sh/unit_below/run,sh/unit_close/run	19
+rankCopy	rankThird	six_insertion.md	py/sixstrong/trio,py/sixinsertion/check	14
+fiveMiddle	fivePositions,moments,pair	five_open.md	py/five_mid/check	17
+fiveTail	fivePositions,moments	five_end.md	sh/five_tail/run,sh/five_inner/run,py/five_inner/check	19
+weakLift	observation,strictGap	weak_lift.md		5
+weakPairLift	observation,strictGap	five_lift.md		5
+lateAll	lateByHand,lateLower	older_late.md	py/late_all/check	14
+early	lateLower,moments,observation,pair	early_position.md	sh/early_two/run,sh/early_lower/run,sh/early_close/run,py/late/check,py/late/early_check	16
+openingPair	moments,observation,openingBounds,tail,unitPromotion	pair_cuts.md	sh/open_pair/run,sh/pair_close/run	23
+rankSplit	pair,rankCopy,rankFourth	six_ranks.md	py/sixstrong/split	15
+third	early	../third_halves/README.md	sh/third/run,sh/third_below/run,sh/third_close/run,sh/third_lower/run,sh/third_halves/run	21
+largeD	early,moments,observation,pair	ratio_d.md	sh/first_d/run,sh/second_d/run,py/first_d/check	19
+noFifth	early,halfFifth	no_fifth.md	sh/seven_nofifth/run	18
+rankCurvature	rankCopy,rankSplit	six_insertion.md	py/sixinsertion/slope,py/sixinsertion/curvature	17
+localPrefix	early,localMiddle,openingPair,tail,third,unitPromotion	weak.md		36
+quarter	early,moments,pair,third	quarter7.md	py/late/quarter_check,py/late/ties	23
+first7	agreement7,early,moments,split7,third	first_pair7.md	py/firstseven/check	26
+q2Six	moments,tail,third,thirdCentered	q2_six.md	sh/q2sixlow/run,sh/q2sixhigh/run	25
+q1Third	tail,third,thirdCentered	q1_fifth.md	sh/q1third/run	24
+belowD	early,largeD,moments,observation,pair	ratio_d.md	sh/first_d_below/run,sh/second_d_below/run	21
+closeD	early,largeD,moments,observation,pair,suffixClose	ratio_d.md	sh/first_d_close/run,sh/second_d_close/run	24
+plainSelector	moments,necessary,observation,rankCurvature,sortedPair	plain_selector.md		18
+between	early,moments,pair,quarter,third	opening_ratio.md	py/between/check	24
+moveThird	agreement7,first7,moments,split7	copy_middle.md	sh/cmove/run,py/cmove/check	28
+q1Fifth	q2Six,tail,third,thirdCentered	q1_fifth.md	sh/q1fifth/run	26
+belowB	belowD,moments,pair	ratio_b.md	sh/first_b_below/run,sh/low_b_below/run	23
+originalWedge	between,early,fourRotation,moments,observation,pair	wedge_hand.md	py/weakfive/wedge,py/weakfive/corners	28
+descending	between,descendingConditional,quarter	descending7.md	py/descending/check	26
+lowerOpen	between,moments,third	opening_ratio.md	py/lower_open/check	25
+activeMiddle	activePair,between,moments,observation,pair	active_middle.md	sh/midseven/run,py/midseven/check	30
+closeB	belowB,closeD,moments,pair	close_b.md	sh/first_b_close/run,sh/low_b_close/run	30
+criticalRatio	descending,lowerOpen,pair	critical_ratio.md	py/sharp/verify,py/critical/tied,py/critical/slopes,py/critical/check,py/critical/interval	32
+ordered	activeMiddle,copyMiddle,first7,last3Large,lowerOpen,moveThird,moveThirdAlt	../ordered/README.md	py/ordered/check	43
+opening13	localPrefix,ordered	weak.md	py/positions/openings	55
+wedge	early,moments,ordered,pair	older_fourth.md		43
+thresholdPrefix	opening13	../positions/threshold.md		55
+earlierFourth	between,early,moments,pair,third,wedge	older_fourth.md	py/weakfive/fourth_bounds,py/weakfive/fourth,py/weakfive/fourth_scan	46
+uniformTie	moments,observation,openingBounds,pair,thresholdPrefix	weak_ties.md	py/weakfive/joint,py/weakfive/joint_scan	57
+prefixSix	early,third,thresholdPrefix,weakLift	weak_lift.md		55
+rankSeparated	rankCurvature,thresholdPrefix,weighted56	six_ranks.md		66
+opening4	moments,observation,tail,thresholdPrefix	seven_open4.md	sh/seven_fourinc/run,sh/seven_fourinc/run:96	57
+twoStrong	earlierFourth,moments,observation,pair	two_strong.md	py/twostrong/check	47
+fourthProjection	uniformTie	weak_ties.md	py/weakfive/fourth_below	58
+secondOpening	openingBounds,uniformTie	small_caps.md		57
+largeSmall	last3Large,lowerOpen,ordered,uniformTie,wedge	move7.md	sh/smallpair/run,py/smallpair/check	59
+ranks6	early,rankCurvature,rankSeparated	six_ranks.md	sh/six_all/run	67
+highOpening4	finalThree,opening4	../u7bca/README.md	sh/u7bca/run	63
+fiveSeparated	moments,secondOpening,thresholdPrefix,topFiveSecond,weakPairLift	five_end.md	sh/five_close/run	58
+largeRest	largeD,largeSmall	first_sixth.md	sh/second_c/run,sh/first_b/run,sh/low_b/run,py/low_b/check	66
+positions6Outer	early,moments,ranks6,sortedPair,weakLift	six_positions.md	sh/six_front/run,sh/six_front/active,sh/six_late/run,sh/six_positions/run	71
+fourFive	fiveMiddle,fiveSeparated,fiveTail	five_end.md	sh/five_last/run,py/five_last/check,py/five_last/mixed	73
+large2	largeRest	ratio_assembly.md	py/three/check,py/three/weakest	68
+frontPeer	positions6Outer	front_peer.md		71
+zeroOpener	fourFive,moments,observation	zero_opener.md		73
+below2	belowB,belowD,large2,secondOpening,suffixOrdered	ratio_assembly.md		73
+close	below2,closeB,closeD,secondOpening,suffixClose	ratio_assembly.md		78
+largeRatio	below2,close,large2	ratio_assembly.md	py/positions/opening_check,py/four_close/witnesses,py/four_close/pieces,py/four_close/switches,py/four/check,py/four/knots,py/four/lower	85
+weakExtension	largeRatio,majority5,weakLift,weighted56	copier.md	sh/sixthird/run,sh/sixsecond/run,sh/sixend/run,py/twofold/check,py/twofold/pool,py/single/check,py/single/witnesses,py/single/split_pair,py/single/informative	96
+weakLocal	largeRatio,moments,weakInsertion,zeroOpener	weak_local.md	py/weak_threshold/check,py/weak_threshold/nonunanimous	103
+ratioSeams	largeRatio,uniformTie	ratio_seams.md		85
+positions6	activePair,fourFive,positions6Outer,weakExtension	six_second.md	sh/six_highz/run,sh/six_sec_order/run,sh/six_second/run,py/six_sec_order/symbolic,py/sixmiddle/verify,py/sixcopy/check,py/sixpair/check,py/sixlead/check,py/sixlead/all,py/sixcopy/probe,py/sixmiddle/check,py/six_positions/edge,py/six_positions/prepend,py/six_second/sharp,py/six_second/tail,py/six_front/check,py/six_front/active	142
+thirdBase6	fourFive,orderedMoment,positions6,prefixSix,ranks6	six_third.md	sh/six_weakop/run,sh/six_third_inc/run,sh/six_thirdw/run,py/six_weakop/ident	147
+secant35	moments,observation,positions6,sortedTail	../t4zc/README.md		145
+secOrderPaths	positions6	sec_order_paths.md		142
+third6	thirdBase6	six_tail.md	sh/six_wtail/run,sh/six_thirdx/run,sh/six_tail12/run	150
+fourthBase6	positions6,prefixSix,ranks6,squareRoot6,thirdBase6	six_four.md	sh/six_last/run,sh/six_inc/run,sh/six_fourinc/run,sh/six_midcopy/run,sh/six_midcopy/active,py/six_midcopy/pair	153
+q2Early	activePair,secant35	q2_exchange.md	sh/q2early/run	146
+third6Review	third6	six_third_products.md		150
+fourth6	fourthBase6,largeRatio,ranks6,weakLift	six_late.md	sh/six_zd/run,sh/six_zc/run,sh/six_xd/run	156
+sixPositionReview	fourthBase6,positions6,ranks6	six_receipts.md		153
+copier	fourth6,observation,ranks6,third6	copier_transfer.md	py/six_positions/copiers,py/six_positions/threshold	161
+fourth6Review	fourth6	six_four_products.md		156
+fourthPeer	fourth6,rankCurvature,squareRoot6	fourth_peer.md		156
+firstCases7	copier,early,moments,sortedTail,tail,third	first_seven.md	sh/seven_first/run,sh/seven_deep/run,sh/seven_highz/run	167
+q4xy	copier,halfOpen,moments,opening13,opening4	q4_xy.md	sh/q4xy/run	168
+weakUniform	boundarySeparation,copier,fourFive,fourRotation,largeRatio,weakInsertion,weakLocal	weak_uniform.md	py/weak_threshold/moving	165
+copierClosure	copier,fourth6Review,sixPositionReview,third6Review	copier_closure.md		161
+adjacent7	firstCases7,moment7	adjacent_seven.md	sh/seven_adjacent/run,sh/seven_middlez/run	170
+q2Late	firstCases7,lateSort,sortedPair	q2_late.md	sh/q2late/run	169
+earlierSecond	firstCases7	earlier_edges.md	sh/seven_second/run	168
+sixTailPeer	firstCases7,halfOpen,noFifth,positions6Outer,third6	six_tail_peer.md		173
+low4Seven	adjacent7,sortedTail	lowfour7.md	sh/seven_lowfour/run,sh/seven_midlows/run	172
+position7	adjacent7,firstCases7,lateAll,low4Seven,noFifth	late_high.md	sh/seven_highfour/run,sh/seven_latest/run,py/positions/check,py/positions/third_edges,py/seven_deep/cuts	182
+opening3	moments,position7,tail	thirdinc.md	sh/seven_thirdinc/run,py/seven_thirdinc/identities	184
+thirdLow	copier,position7,sortedTail,tail,third	third_low.md	sh/seven_thirdlow/run	183
+positionChain	ordered,position7,third,thresholdPrefix	position_chain.md		182
+secantMesh	fourthBase6,position7,positions6,third6	secant_mesh.md		182
+q3Pair	firstCases7,moments,opening3	v3_third.md	sh/v3third/run	185
+q2Opening	opening3,third,thirdCentered	q2_exchange.md	sh/q2open/run,sh/q2top/run	186
+twoHigh	copier,position7,tail,third,thirdLow	half_cases.md	sh/seven_twohigh/run	184
+twoHighTop	copier,largeRatio,opening4,tail,twoHigh	half_cases.md		186
+thirdPair	thirdLow,twoHigh	third_pair.md	sh/third_pair/run	185
+fourth7	copier,finalThree,highOpening4,largeRatio,opening4,position7,sortedTail,twoHighTop	weak_fourth.md	sh/weak_triple/run,sh/u7x/run,sh/u7xy/run,sh/u3weak/run,sh/u7yx/run,sh/u7xy/run:high,sh/u3weak/run:high,sh/u7yx/run:high,sh/u7yx/run:both	201
+q56	halfOpen,largeRatio,twoHighTop	half_cases.md	sh/half_firstb/run,sh/half_middle/run,py/half_four/check	193
+weakPairThird	thirdLow,thirdPair,twoHigh	third_pair.md	sh/q4third/run	186
+q4weakThird	fourth7,q4tie,q4xy	q4_weakthird.md	sh/q4opener/run,sh/t4y/run,sh/q4y/run	211
+q3front	finalThree,fourth7	v3positions.md	sh/v3front/run	202
+q3late	fourth7,halfOpen,largeRatio,lateSort	v3positions.md	sh/v3late/run	205
+q2WeakOpen4	activePair,copier,fourth7,largeRatio,secant35	q2_middle.md	sh/q2middle/run,sh/q2promote/run,sh/q2down/run	204
+weakTailThird	thirdLow,thirdPair,twoHigh,weakPairThird	third_pair.md	sh/q4thirdinc/run	187
+q3high	fourth7,largeRatio,q3late	v3_high.md	sh/v3reverse/run,sh/v3high/run	207
+q2High4	q2Early,q2Late,q2WeakOpen4	../positions/two_weak.md		206
+third7	opening3,thirdLow,thirdPair,weakPairThird,weakTailThird	third_pair.md	sh/high_second/run	190
+q3down	below2,moments,q3high	q3_down.md	sh/v3six/run,sh/q3down/run	209
+q3promote	q3high,secant35	v3finish.md	sh/v3promote/run	208
+q3up	q3high,secant35	v3finish.md	sh/v3quarter/run,sh/q3up/run	209
+q4third	opening3,sharedTailBounds,third7,weakTailThird	q4_thirdA.md	sh/q4thirda/run,sh/q4thirddirect/run	193
+q3HighSix	sortedPair,tail,third7	q3_late.md	sh/late_high/run,py/late_high/ranks	192
+q2WeakOpen3	activePair,copier,largeRatio,third7,thirdCentered	q2_start.md	sh/q2last/run,sh/q2low/run,sh/q2weak/run	193
+q1Exchange	fourth7,third7,thirdCentered	q1_exchange.md	sh/q1down/run,sh/q1four/run,sh/q1open/run	210
+q0	fourth7,opening3,third7	centered.md	sh/q0down/run,sh/q0open/run,sh/q0fifth/run,sh/q0fourth/run,sh/q0first/run	212
+q3f	copier,q3down,q3front,q3high,q3promote,q3up	../v3quarter/README.md		213
+q4sixty	halfOpen,largeRatio,q4third,q4tie,q4weakThird	q4_middle.md	sh/q4yz/run,sh/q4zd/run,py/sixty/check,py/sixty/reversal	223
+q3Mass	pathMass,q4third	v3_third.md	sh/v3third/mass	194
+q3HighFive	q3HighSix,q4third,sortedTail	q3_late.md	sh/third_high5/run	196
+q2High3	q2Opening,q2Six,q2WeakOpen3	q2_last.md	sh/q2third/run,sh/q2swap/run	199
+q1	copier,largeRatio,q1Exchange,q1Fifth,q1Third	../positions/one_weak.md	py/positions/one_weak	215
+q1RootReview	q1Exchange	q1_roots.md		210
+q4fortyfour	q4sixty,sortedTail	q4_44.md	sh/r4third/run,sh/r4first/run,sh/r4middle/run,py/fortyfour/rivals	227
+q3ACB	copier,q3Mass,sortedTail,tail,third,thirdCentered	acb_domain.md	sh/v3third/acb	195
+q2	q2High3,q2High4	../positions/two_weak.md	py/positions/two_weak	222
+highFourth	q0,q1	evidence/n7/PROOF-V3.md	sh/midcopy7/run,sh/midactive7/run,sh/secondhigh7/run,sh/pushsix7/run,sh/firstlast7/run,sh/pushfive7/run,sh/firstlast7/six	227
+highThird	q0,q1	evidence/n7/PROOF-V3.md	sh/secondhigh7/third,sh/thirdlate7/run,sh/q0sixth/run,sh/thirdmiddle7/run:low,sh/thirdmiddle7/run:high,sh/thirdmiddle7/run:extend,sh/secondhigh7/first6,sh/thirdreverse7/run,py/positions/last_high	229
+q4small	largeRatio,q4fortyfour	q4_small.md	sh/r4small/run	228
+q3Small	q3ACB	v3_bounds.md	sh/v3bsmall/run	196
+acbReview	q3ACB,q3Mass,thirdCentered	acb_point_review.md		195
+q4nineteen	largeRatio,q4fortyfour,q4small	q4_19.md	sh/r4last/run,sh/r4lastpromote/run,sh/s4two/run,sh/s4third/run,sh/s4swap/run,py/nineteen/check	234
+q3B0	q3ACB,q3Small	v3_bounds.md	sh/v3b0/run	197
+q4	largeRatio,q4nineteen,q4small,secant35	q4_finish.md	sh/t4cba/run,sh/t4bca/run,sh/t4weak/run,sh/t4zc/run,py/four_weak/check	239
+q3B1	q3B0,q3Small	v3_bounds.md	sh/v3b1/run,py/v3b1/obstructions	199
+q3Split	q3B1,third7	q3_split.md	sh/q3mid/run,sh/q3top/run	201
+q3t	copier,largeRatio,q3ACB,q3B0,q3HighFive,q3Pair,q3Split	../v3quarter/README.md		205
+suffices	copier,highFourth,highThird,q2,q3f,q3t,q4,q56	evidence/n7/PROOF-V3.md	py/positions/three_weak,py/positions/rank_partition	307
+selection	model,suffices	selector.md	py/core/check_selection,py/core/regional_audit,py/positions/counts,py/positions/high_scan	311
+strictIncumbent	copier,suffices	strict_incumbent.md		307
+regionalGuards	cluster,criticalRatio,fullFrontier,largeRatio,q4small,q56,strictIncumbent,uniformTie,wedge	two_strong.md		321
+fallback	copier,fourFive,necessary,ranks6,selection,sortedPair,strictIncumbent,tail	selector_fallback.md		312
+copierPeer	copier,strictIncumbent	copier_peer.md		307
+ties	fallback,plainSelector,regionalGuards	selector_fallback.md	py/positions/tied	327
+sharpRegions	cutoffNecessity,necessary,position7,suffices,third,ties	sharp_regions.md		328
+regionPeer	copier,observation,pair,q4small,strictIncumbent,thirdLow,ties	region_peer.md		327
+regionalReview	fourthTie,regionPeer,sharpRegions,thirdBoundary,varyFourth	regional_review.md		330
+paperSeven	compilerReview,copierClosure,criticalRatio,fourthProjection,largeRatio,mixedTies,necessary,originalWedge,positionChain,ratioSeams,regionalReview,selection,sharpRegions,shiftReview,suffices,ties,weakUniform	paper/seven.tex, paper/sharp.tex, paper/switches.tex		337

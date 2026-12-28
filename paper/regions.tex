@@ -127,7 +127,16 @@ At input square \(X\) the exact increment on an active vote is
 \((h^2-X)(1-sX)^2/[4(1-sX)-s^2X(h^2-X)]\).
 Drop the subtraction and apply Jensen to the increasing convex update. All four ballots are active. Evaluating the gains of \(h_5,h_6\) on live histories gives a lower bound \(G_{\rm lo}\) improving \((1+\beta^2m)/2\).
 
-On first dissent at \(j\) use the smaller of a fresh stopping-loss bound and \(W_j-G_{\rm lo}\), where \(W_j\) bounds the unstopped continuation at the actual post-dissent magnitude. Denote that minimum by \(Z_j\). To obtain \(W_j\), increase the input and remaining strengths to upper endpoints and use the zero-scale continuation. Indeed at positive scale the two signed outputs lie inside the zero-scale endpoints and have the same signed mean. Convexity bounds the continuation by the endpoint chord. Starting with an upper bound \(d\) on \(\beta y-G\), work backwards from \(j=4\) to 1, replacing
+On first dissent at \(j\) use the smaller of a fresh stopping-loss bound and \(W_j-G_{\rm lo}\), where \(W_j\) bounds the unstopped continuation at the actual post-dissent magnitude. Denote that minimum by \(Z_j\). To obtain \(W_j\), increase the input and remaining strengths to upper endpoints and use the zero-scale continuation.
+For \(0\le x<h\) the two outgoing magnitudes satisfy
+\[
+ \frac{h-x}{2}\le \frac{h-x}{2-sx(h+x)}
+ \le \frac{h+x}{2+sx(h-x)}\le\frac{h+x}{2}.
+\]
+The middle inequality follows from \(2-s(h^2+x^2)>0\).
+At either scale their mean is \((h^2+x^2)/(2h)\).
+The chord through the zero-scale endpoints therefore bounds the expected value of any convex continuation in magnitude from above. Copies are unchanged. Backward induction gives the unstopped comparison.
+Starting with an upper bound \(d\) on \(\beta y-G\), work backwards from \(j=4\) to 1, replacing
 \[
               d\gets\max_{\alpha\in\{\underline p_j,\overline p_j\}}
                      \{\alpha d+(1-\alpha)Z_j\},

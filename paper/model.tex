@@ -44,7 +44,7 @@ If abilities are \(\lambda h\) and the mean is \(\lambda v\), the normalized upd
 The normalized score \((2\rho-1)/\lambda\) has a continuous extension to \(\lambda=0\) for fixed positive normalized abilities. The active update there is the midpoint \((v+eh)/2\). We call this the zero-scale calculation. In particular it compares leading coefficients of accuracies whose unscaled limits are all \(1/2\).
 
 \subsection{The last pair}
-The following weak form of the final-pair comparison in \cite[Theorem~1]{ac22} is useful because ties can persist on whole regions.
+Theorem~1 of \cite{ac22} guarantees an optimum with a decreasing final pair. We use the comparison at each fixed prefix, allowing ties.
 
 \begin{lemma}\label{lem:pair}
 At any fixed prefix the last two voters may be put in decreasing ability order without reducing accuracy.
@@ -79,8 +79,14 @@ then
 \end{lemma}
 \begin{proof}
 For $r\le-x$ both events are impossible. For $r\ge y$ the weaker juror copies
-in either order on the event in question. For $-x<r\le-y$ only $xy$ can succeed,
-giving $U_{xy}=q(r,x)$, enough for \eqref{ins:eq:pair}.
+in either order on the event in question. For $-x<r\le-y$, $U_{yx}=0$.
+After support by $x$, put $v=K(r,x)>0$. The second voter copies if $v\ge y$
+and otherwise contributes the usual active gain. Thus
+\[
+ U_{xy}=p(r,x)\left(v+\frac{(y-v)_+^2}{4y}\right)
+ \ge q(r,x)=\frac{(x+r)^2}{4x}>0 .
+\]
+When $x=M$ and $r\ge-B$, this gives the stronger bound $(M-B)^2/(4M)$.
 
 Suppose $|r|<y$. Write $h_z=K(r,z)$ and $p_z=p(r,z)$. If $h_x\le y$, substitution
 of $U_{xy}=p_x q(h_x,y)$ and the reverse gives, with $C=(x-y)(1-r^2)^2/(16xy)$,

@@ -1,10 +1,12 @@
 # Optimal voting orders for honest sequential juries
 
+**Version 3.0.1.** All 351 routes passed the [independent audit](audit/README.md). The corrections to Lemma 2.3 and Section 11 preserve all theorem statements. The updated replay script excludes only CPU times from the comparison.
+
 [Donglei Du](https://orcid.org/0000-0003-0111-8572) · Faculty of Management, University of New Brunswick
 
-[Paper](paper/main.pdf) · [Symbolic proof](paper/five-symbolic.pdf) · [Four-observation proof](paper/seven-transfer.pdf) · [Reproduction guide](guide.md) · [Release v3.0.0](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.0)
+[Paper](paper/main.pdf) · [Symbolic proof](paper/five-symbolic.pdf) · [Four-observation proof](paper/seven-transfer.pdf) · [Reproduction guide](guide.md) · [Release v3.0.1](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.1)
 
-**Version 3.** The 49-page manuscript uses the same 28-page symbolic supplement for five and seven jurors. Section 4.2 integrates the two-page strict comparison. Sections 7, 8 and 10 give new results on the strongest juror's position. Both [v1.0.0](https://github.com/Duke1968/sequential-juries/releases/tag/v1.0.0) and [v2.0.0](https://github.com/Duke1968/sequential-juries/releases/tag/v2.0.0) retain the original papers, analytical supplement and source packages.
+The 49-page manuscript uses the same 28-page symbolic supplement for five and seven jurors. Section 4.2 integrates the two-page strict comparison. Sections 7, 8 and 10 give new results on the strongest juror's position. Earlier releases [v1.0.0](https://github.com/Duke1968/sequential-juries/releases/tag/v1.0.0), [v2.0.0](https://github.com/Duke1968/sequential-juries/releases/tag/v2.0.0) and [v3.0.0](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.0) remain available.
 
 In the Alpern–Chen model, jurors observe earlier votes and their own private signals. Which fixed order maximizes the probability of a correct majority? Two orders suffice for five jurors and eight suffice for seven. Each candidate is uniquely optimal on an open set of ability profiles.
 
@@ -34,11 +36,11 @@ python3 -B n7/four_rotation/check_transfer.py
 
 The replay checks all 120 orders and reconstructs the polynomial bounds on 2,578 pieces in Appendix I using integer arithmetic. Run `sh symbolic/run.sh` with Clang C++20 to regenerate the coefficient list as well. The strict seven-juror comparison uses the bounds in Appendices F–H. Its diagnostic tests are separate from the proof.
 
-The [guide](guide.md) gives dependencies and commands for each result. Code and data paths in the paper start at [evidence/](evidence/). The [manifest](evidence/SHA256SUMS) covers 3,359 proof files. The [edition checks](edition-checks/) record selected verification runs.
+The [guide](guide.md) gives dependencies and commands for each result. Code and data paths in the paper start at [evidence/](evidence/). The [manifest](evidence/SHA256SUMS) covers 3,362 proof files. The [edition checks](edition-checks/) record selected verification runs.
 
 ## Download and compile
 
-The [release](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.0) includes all three PDFs, the [arXiv source](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/arxiv-submission.zip), the [standalone proof archive](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/research-materials.zip) and [SHA-256 checksums](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/SHA256SUMS). The arXiv ancillary files restore the same evidence as the standalone archive.
+The [release](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.1) includes all three PDFs, the [arXiv source](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/arxiv-submission.zip), the [standalone proof archive](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/research-materials.zip), the [audit archive](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/v3-audit.zip) and [SHA-256 checksums](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/SHA256SUMS). The arXiv ancillary files restore the same evidence as the standalone archive.
 
 To typeset the paper from the checkout, run the following from the repository root.
 

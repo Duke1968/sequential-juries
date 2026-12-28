@@ -175,10 +175,10 @@ improvement there. The complete comparison with three remaining
 voters is in \path{n7/suffix/README.md}.
 
 With three abilities $b<c<d$ remaining, only $dcb,cdb,bdc$ need be
-considered. On a $3$--$1$ tally, descending order dominates, strictly
-against either alternative if its fifth voter observes. On a $2$--$2$
-tally the descending order dominates each alternative when its fifth
-voter copies. Thus a surviving alternative with informative fifth voter
+considered. On a $3$--$1$ tally, descending order dominates each
+alternative, strictly if the alternative's fifth voter observes. On a
+$2$--$2$ tally, it dominates whenever the alternative's fifth voter
+copies. Thus a surviving alternative with informative fifth voter
 requires a tied history below that voter's threshold. For strongest
 fourth the further comparisons in \path{n7/positions/final_three.md}
 exclude $bdc$. This last restriction is specific to the position of
@@ -404,8 +404,10 @@ alone do not establish the continuous inequalities. These rely on
 the mathematical reductions, symbolic checks, integer arithmetic
 and the recorded compiler and runtime. The audit retains only
 digests for eight historical launcher or reader versions. It
-includes the mathematical sources, outcomes and the replay driver
-\path{n7/audit/repeat.py}.
+includes the mathematical sources, outcomes and the original driver
+\path{n7/audit/repeat.py}. The audited copy supplies
+\path{n7/audit/repeat_checked.py}, which compares all numerical results
+and excludes only the final CPU times printed by seven drivers.
 
 \subsection{Recovering every tied order}\label{sev:ties}
 

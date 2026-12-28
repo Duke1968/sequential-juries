@@ -1,6 +1,6 @@
 # Eight orders suffice for seven voters
 
-**Version 3.** The [strict four-observation comparison](four_rotation/README.md) and the [symbolic ADO/DADO theorem](../symbolic/README.md) supply the five-voter inputs. The proof of strictness is in [Section 4.2](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/main.pdf) and in [a separate note](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/seven-transfer.pdf). The numerical records and interval certificates are unchanged.
+**Version 3.** The [strict four-observation comparison](four_rotation/README.md) and the [symbolic ADO/DADO theorem](../symbolic/README.md) supply the five-voter inputs. The proof of strictness is in [Section 4.2](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/main.pdf) and in [a separate note](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/seven-transfer.pdf). The numerical records and interval certificates are unchanged.
 
 The historical [proof outline](EIGHT_ORDERS.md) and [overview](README.md) remain byte-for-byte identical to the files recorded in the [revision inventory](audit/revisions.tsv). References in that audit to the former five-voter derivation describe the earlier proof. The [archived version 2 evidence](https://github.com/Duke1968/sequential-juries/tree/v2.0.0/evidence) reproduces those historical references.
 
@@ -8,7 +8,7 @@ The historical [proof outline](EIGHT_ORDERS.md) and [overview](README.md) remain
 
 1. The [quota gap](pair/gap.md), [one weak voter](single/README.md) and [opening with a weak voter](weak_search/insertion.md) use only the maximum of ADO and DADO for quota three.
 2. The four-observation proof needs strict improvement even for a tied maximizer. It uses the lower bounds in Appendices F, G and H. A new final voter with sufficiently small ability always copies. Dropping the unused fifth-vote cost yields strictness in G. The improving permutation may depend on the profile.
-3. The only possible maximizing prefixes for four informative voters are 3456, 3465, 3564 and 4563. Appending a stronger fourth voter gives the three-observation second-moment result as well. For the split bound used elsewhere see the final estimate in [the note](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/seven-transfer.pdf).
+3. The only possible maximizing prefixes for four informative voters are 3456, 3465, 3564 and 4563. Appending a stronger fourth voter gives the three-observation second-moment result as well. For the split bound used elsewhere see the final estimate in [the note](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/seven-transfer.pdf).
 
 Run the symbolic replay and [the transfer checks](four_rotation/check_transfer.py) before using the seven-voter reductions. Exact point tests are diagnostics. The proof is in Section 4.2.
 

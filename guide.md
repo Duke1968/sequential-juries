@@ -6,11 +6,11 @@ Donglei Du, University of New Brunswick
 
 The paper uses one-based positions. A rank word such as 13420 denotes abilities with subscripts 2, 4, 5, 3, 1, in that order. The tables of two-class counterexamples use one-based voter numbers as marked. ADO is 23410 at five and 3456210 at seven. DADO is 13420 at five.
 
-The [paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/main.pdf) uses the [28-page symbolic proof](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/five-symbolic.pdf) for both five and seven jurors. Section 4.2 includes the strict four-observation comparison, also available as a [two-page note](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/seven-transfer.pdf). The standalone note uses the same Appendices F–H as the paper. These two PDFs are in `paper/` on GitHub, at the top level of the research archive and in `anc/` in the arXiv source.
+The [paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/main.pdf) uses the [28-page symbolic proof](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/five-symbolic.pdf) for both five and seven jurors. Section 4.2 includes the strict four-observation comparison, also available as a [two-page note](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/seven-transfer.pdf). The standalone note uses the same Appendices F–H as the paper. These two PDFs are in `paper/` on GitHub, at the top level of the research archive and in `anc/` in the arXiv source.
 
 ## Restoring the files
 
-The [GitHub repository](https://github.com/Duke1968/sequential-juries) contains the expanded proof tree. The [v3.0.0 release](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.0) fixes the edition used in the manuscript. From a checkout of this version or the extracted `research-materials.zip`, run `cd evidence` and skip to [Checks by result](#checks-by-result).
+The [GitHub repository](https://github.com/Duke1968/sequential-juries) contains the expanded proof tree. The [v3.0.1 release](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.1) fixes the edition used in the manuscript. From a checkout of this version or the extracted `research-materials.zip`, run `cd evidence` and skip to [Checks by result](#checks-by-result).
 
 If using the arXiv source, run the following from the ancillary directory with Python 3.10 or later. Choose a new output directory. The command only writes the files and checks their SHA-256 digests.
 
@@ -19,7 +19,7 @@ python3 restore.py evidence
 cd evidence
 ```
 
-Restoration requires only the Python standard library. The two JSON Lines files store the complete proof tree as text and base64 records. No separate PDF is needed for restoration. Check the 3,359 evidence files against `SHA256SUMS` in the restored directory.
+Restoration requires only the Python standard library. The two JSON Lines files store the complete proof tree as text and base64 records. No separate PDF is needed for restoration. Check the 3,362 evidence files against `SHA256SUMS` in the restored directory.
 
 Use Python with NumPy, SciPy and SymPy for the complete set of commands below. The compiled checks require Bash and a C++20 compiler with signed 128-bit integers. A tested environment used Python 3.14, NumPy 2.5.5, SciPy 1.18.1, SymPy 1.14.0 and Apple Clang 17. The arithmetic proofs and exact checks do not depend on floating-point search outcomes. Some historical scripts assume a Unix shell or the macOS SDK. The integrated minimum-size driver selects its compiler from CXX or c++.
 
@@ -36,13 +36,13 @@ sh symbolic/run.sh --python-only
 
 The first command uses the Python standard library to check the stopped gain identity and all permutations at the example profiles. The second requires NumPy, SciPy and SymPy. It runs `scripts/verify.py` as a diagnostic and checks the symbolic reductions in A–H. For Appendix I, `symbolic/bitproof/replay.py` independently reconstructs all 62,376 integer coefficients on 2,578 pieces, including the 282 coefficients for the inactive cases. The final step, `symbolic/assembly.py`, checks termination and the reduction of all 120 orders against `symbolic/orders.csv`. The proof of sufficiency uses exact polynomial inequalities throughout the continuous domain. Point tests are diagnostics.
 
-For a separate regeneration with Clang C++20, run `sh symbolic/run.sh` from the same directory. This also compares the regenerated coefficient list byte for byte with `symbolic/bitproof/terminal.txt`. The [version 2 replay](https://github.com/Duke1968/sequential-juries/blob/v3.0.0/edition-checks/five-symbolic.txt) records this run.
+For a separate regeneration with Clang C++20, run `sh symbolic/run.sh` from the same directory. This also compares the regenerated coefficient list byte for byte with `symbolic/bitproof/terminal.txt`. The [version 2 replay](https://github.com/Duke1968/sequential-juries/blob/v3.0.1/edition-checks/five-symbolic.txt) records this run.
 
 The [first release](https://github.com/Duke1968/sequential-juries/releases/tag/v1.0.0) and [second release](https://github.com/Duke1968/sequential-juries/releases/tag/v2.0.0) preserve the earlier analytical proof. Version 3 has no mathematical dependence on that supplement.
 
 ### Seven voters
 
-Start with the [version 3 proof map](https://github.com/Duke1968/sequential-juries/blob/v3.0.0/evidence/n7/PROOF-V3.md). The ordinary five-voter maximum in `n7/pair/gap.md`, `n7/single/README.md` and `n7/weak_search/insertion.md` follows from the symbolic theorem. For the strict comparison, see Section 4.2 and `n7/four_rotation/README.md`. These commands check the opening identities, transfer and weak-pair examples.
+Start with the [version 3 proof map](https://github.com/Duke1968/sequential-juries/blob/v3.0.1/evidence/n7/PROOF-V3.md). The ordinary five-voter maximum in `n7/pair/gap.md`, `n7/single/README.md` and `n7/weak_search/insertion.md` follows from the symbolic theorem. For the strict comparison, see Section 4.2 and `n7/four_rotation/README.md`. These commands check the opening identities, transfer and weak-pair examples.
 
 ~~~sh
 python3 -B n7/opening/identities.py
@@ -61,7 +61,7 @@ python3 -B n7/audit/receipts.py
 python3 -B n7/audit/last_review.py bind23
 python3 -B n7/audit/stage_status.py bind23
 python3 -B n7/audit/proof_scope.py bind23
-python3 -B n7/audit/repeat.py bind23
+python3 -B n7/audit/repeat_checked.py bind23
 python3 -B n7/audit/likelihood.py
 python3 -B n7/audit/sharp_regions.py
 python3 -B n7/audit/selector_cells.py
@@ -70,9 +70,26 @@ python3 -B n7/audit/selector_cells.py
 The inventory checks 351 accepted routes. It reads recorded outcomes. To recompute a subset or launch the full traversal, use a fresh destination label for each command. The complete run can take many hours and needs additional disk space.
 
 ```sh
-python3 -B n7/audit/repeat.py bind23 --dest subset01 --tasks py/moment/identities py/opening/identities
-python3 -B n7/audit/repeat.py bind23 --dest full01 --all
+python3 -B n7/audit/repeat_checked.py bind23 --dest subset01 --tasks py/moment/identities py/opening/identities
+python3 -B n7/audit/repeat_checked.py bind23 --dest full01 --all
 ```
+
+Seven programs append CPU time to 214 success markers. The checked launcher compares every mathematical field in order and verifies the number of timing fields in each program. Raw logs and their SHA-256 digests retain all timings. The original launcher remains available for the historical audit.
+
+The audited driver compares every ordered result, ignoring only 214 final CPU-time fields emitted by seven shell jobs. The historical driver remains in the archive. Check the current files from this directory. Three logs of superseded failures contain shortened directory paths. All 351 accepted logs match their original hashes.
+
+~~~sh
+python3 -B n7/audit/history_checked.py
+~~~
+
+Six auxiliary suites require frozen identifiers or citations. The following optional commands check the substitutions against the original archive and run those suites in temporary copies. Choose unused batch names on a repeat run. The archival citation checks do not enter the v3 five-voter proof.
+
+~~~sh
+for group in bounds six witness-tests four-recheck strict-ties audit-bridges
+do
+  python3 -B n7/audit/v3_aliases.py --batch "history-$group" "$group" || exit 1
+done
+~~~
 
 For the critical ratio and the examples in which the winner changes, run
 

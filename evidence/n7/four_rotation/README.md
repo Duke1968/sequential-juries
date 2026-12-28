@@ -6,7 +6,7 @@ $$
  U=K(x/2,b),\quad u=K(-x/2,b),\quad K(v,b)=\frac{b+v}{2+v(b-v)}.
 $$
 
-**Strict improvement, version 3.** There is a permutation of $A$ with an increasing triple first and strictly larger $B$. If $z>b$ we keep $z$ last. This is the conclusion needed for the seven-voter and moment arguments. The comparator can vary with the abilities. See [the two-page proof](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/seven-transfer.pdf) or Section 4.2 of [the paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/main.pdf).
+**Strict improvement, version 3.** There is a permutation of $A$ with an increasing triple first and strictly larger $B$. If $z>b$ we keep $z$ last. This is the conclusion needed for the seven-voter and moment arguments. The comparator can vary with the abilities. See [the two-page proof](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/seven-transfer.pdf) or Section 4.2 of [the paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/main.pdf).
 
 **Four-observation consequence.** By the [opening-pair comparison](../opening/four.md), every maximizing order starts with an increasing pair. The theorem forces the third voter to exceed both, since otherwise the second would be the strongest of the first three. Therefore among any four distinct abilities the only possible maximizing orders put an increasing triple first. For the four strongest voters in the seven-voter model these are precisely
 $$

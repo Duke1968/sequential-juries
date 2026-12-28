@@ -7,9 +7,9 @@ authors:
     given-names: Donglei
     affiliation: "Faculty of Management, University of New Brunswick"
     orcid: "https://orcid.org/0000-0003-0111-8572"
-version: "3.0.0"
+version: "3.0.1"
 repository-code: "https://github.com/Duke1968/sequential-juries"
-url: "https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.0"
+url: "https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.1"
 preferred-citation:
   type: manuscript
   title: "Optimal voting orders for honest sequential juries"
@@ -17,4 +17,4 @@ preferred-citation:
     - family-names: Du
       given-names: Donglei
       orcid: "https://orcid.org/0000-0003-0111-8572"
-  url: "https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/main.pdf"
+  url: "https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/main.pdf"

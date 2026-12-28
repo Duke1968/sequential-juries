@@ -1,6 +1,6 @@
 # A forced decrease in the opening pair
 
-[Section 8 of the paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.0/main.pdf) gives rational profiles for every odd jury size from 21 onward. Every maximizing order starts with the median voter and the next weaker voter. The worked example gives the 21-voter instance and [witness21.txt](witness21.txt) lists the integer numerators over a common denominator. The comparison order strictly beats every order without the prescribed prefix. Its own global optimality is unnecessary.
+[Section 8 of the paper](https://github.com/Duke1968/sequential-juries/releases/download/v3.0.1/main.pdf) gives rational profiles for every odd jury size from 21 onward. Every maximizing order starts with the median voter and the next weaker voter. The worked example gives the 21-voter instance and [witness21.txt](witness21.txt) lists the integer numerators over a common denominator. The comparison order strictly beats every order without the prescribed prefix. Its own global optimality is unnecessary.
 
 The proof is analytic. The two optional checks use only the Python standard library. Run them from this directory.
 

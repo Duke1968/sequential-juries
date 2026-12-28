@@ -3,3 +3,6 @@ evidence/** -text
 paper/*.pdf binary
 paper/*.tex -text
 edition-checks/** -text
+
+# The last two fields are empty for routes without timing diagnostics.
+audit/verified-routes.tsv whitespace=-blank-at-eol
