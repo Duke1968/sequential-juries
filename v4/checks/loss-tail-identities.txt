@@ -1,0 +1,5 @@
+[PASS] dyadic tail, curvature and interchange constants
+[PASS] exact transition, derivative and moment identities
+[PASS] 27 exact trace signatures and all joint sign counts on a test polynomial
+[PASS] table-free contraction and truncation identities
+[PASS] exact rational witnesses and exponential constants

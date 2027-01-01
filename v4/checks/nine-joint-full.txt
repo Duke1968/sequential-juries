@@ -1,0 +1,21 @@
+[PASS] 19 rational sign checks for 16/47 < e <= 2/3
+[PASS] s=0 upper <= 0/1000, lower >= 230/1000
+[PASS] s=1 upper <= 190/1000, lower >= 301/1000
+[PASS] s=2 upper <= 337/1000, lower >= 384/1000
+[PASS] s=3 upper <= 450/1000, lower >= 467/1000
+[PASS] s=4 upper <= 541/1000, lower >= 551/1000
+[PASS] s=5 upper <= 614/1000, lower >= 714/1000
+[PASS] s=6 upper <= 672/1000, lower >= 946/1000
+[PASS] s=7 upper <= 721/1000, lower >= 1281/1000
+[PASS] 1024 price checks
+[PASS] 13 positive rational functions by Sturm counts
+[PASS] 17 Sturm checks for e>=23/31 on the full sloping boundary
+[PASS] X,Y,Z 14/39 - 7*e/39 14/39 - 7*e/39 14/39 - 7*e/39 five comparisons, positive coefficients 38
+[PASS] X,Y,Z 5/13 - 5*e/26 14/39 - 7*e/39 16/39 - 8*e/39 five comparisons, positive coefficients 38
+[PASS] X,Y,Z 5/13 - 5*e/26 5/13 - 5*e/26 5/13 - 5*e/26 five comparisons, positive coefficients 38
+[PASS] four narrow comparisons, positive coefficients 16
+[PASS] 19 independent positive Bernstein tests, affine and moment identities
+[PASS] exact conditional mass probes 760 including copying and endpoint scales
+[PASS] direct late estimate at 1024 vertices in 36 groups
+[PASS] 67 sign tests over 79 rational intervals
+[PASS] joint cutoff checks

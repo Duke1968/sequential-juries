@@ -1,0 +1,36 @@
+\subsection{How to compare orders under strategic voting}\label{sec:method}
+An upper bound at a given order must cover every admissible policy. A lower bound needs only one policy. Keeping the directions of these comparisons explicit avoids a difficulty with discretizing strategies. The best policy on a finite grid can be suboptimal even at a single profile, and a grid of profiles need not contain the profiles at which a ranking changes.
+
+\paragraph{A finite calculation at a fixed profile.}
+The continuation recursion in Section~\ref{sec:model} provides a convenient example. With one vote left and \(p=\Pr(A)\), put \(b=2p-1\). At a live history the last voter of ability \(h\) decides between the two states. Thus
+\[
+ V_{h,1}(p)=
+ \begin{cases}
+ (1+|b|)/2,&|b|\ge h,\\
+ 1/2+(h^2+b^2)/(4h),&|b|<h.
+ \end{cases}
+\]
+The two expressions agree at the switch. With more than one vote left, fix both child policies, the orientation and the prior. Conditional on the state, each child policy now has a fixed probability of a correct verdict. Equation~\eqref{eq:ballotlaw} shows that the unconditional value is a quadratic in \(u\) whose coefficient of \(u^2\) has magnitude at most \(h\). Indeed the coefficient is \(h\) times a signed, prior-weighted sum of differences of probabilities.
+
+For a mesh of width \(1/m\), a quadratic with this property exceeds its chord by at most \(h/(4m^2)\). At each endpoint reoptimizing the children can only raise the value. Consequently the optimized maximum over the mesh, with the same allowance added, bounds the continuous maximum from above. This works even if the optimal child policies change inside a mesh cell. For the prior, convexity of the continuation gives an upper bound from the chord without an allowance. Appendix~\ref{pr:reversal} rounds the resulting upper values outward. A separately evaluated contingent plan gives a lower value. A strict gap between the two certifies elimination of an order.
+
+\paragraph{Moving from one profile to a region.}
+The universal five-voter comparisons require a different way of dealing with ties. Let \(\lambda=a_5>0,\ x_i=a_i/\lambda,\ t=\lambda^2\). For a fixed policy, feed independent uniform signals \(U_i\in[-1,1]\) to the voting tree, and write \(Y\in\{-1,1\}\) for the verdict. Signals that would come after the deciding ballot may be sampled and ignored. In the true experiment the accuracy \(R\) satisfies
+\begin{align*}
+ \frac{2R-1}{\lambda}
+ &=\frac{1}{2\lambda}\mathbb E\left[
+ Y\left\{\prod_i(1+\lambda x_iU_i)-\prod_i(1-\lambda x_iU_i)\right\}\right]\\
+ &=\mathbb E\left[Y\left\{\sum_i x_i U_i+
+       t\sum_{i<j<k}x_ix_jx_kU_iU_jU_k+t^2\prod_i x_iU_i\right\}\right].
+\end{align*}
+The second equality uses five voters. The first follows by writing the two conditional densities relative to the same uniform experiment. The formula works for any measurable rules. The right side is affine separately in the five ratios and quadratic in the scale \(t\). It remains meaningful as \(t\) tends to zero.
+
+For fixed tests at the seats, write the expression in two ratios as
+\[
+ F=K+A x_i+B x_j+C x_i x_j,\qquad x_i<x_j.
+\]
+Exchanging the abilities while leaving the tests at their seats is an admissible competitor under either strategic rule. The original minus the exchanged score is \((x_j-x_i)(B-A)\). At a globally optimal policy this forces \(B\ge A\). One can therefore use \(F+\eta(B-A)\), \(\eta\ge0\), as an upper comparison at a putative optimum. This is valuable when a direct comparison vanishes at equal ranks. The correction is applied while the controls are held fixed. In particular it does not posit a derivative of the optimizing policy with respect to ability. Appendix~\ref{pr:measurable} implements the comparison with error bounds for evaluating the displaced policy.
+
+\paragraph{What this calculation certifies.}
+A strict comparison at a profile proves necessity if the winner is unique or if all winners belong to an indispensable pair. A weak inequality on a covering of the domain suffices to retain a representative. A classification of every maximizer needs the equality cases as well. We give that stronger conclusion for honest voting at five and seven. The strategic theorems characterize all sufficient families, leaving room for additional tied winners.
+\par

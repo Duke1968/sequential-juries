@@ -1,0 +1,9 @@
+32 / 192 initial boxes covered
+64 / 192 initial boxes covered
+96 / 192 initial boxes covered
+128 / 192 initial boxes covered
+160 / 192 initial boxes covered
+192 / 192 initial boxes covered
+chart 0 visits 12522560 leaves 5717426 depth 73 faces 1087804 local 954 1118
+chart 1 visits 40029196 leaves 19706825 depth 71 faces 615642 local 964 981
+[PASS] outside the two contact rectangles

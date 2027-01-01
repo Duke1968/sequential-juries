@@ -1,0 +1,29 @@
+[PASS] 35689742 1 optima, gap units 2^-61 1782199220121
+[PASS] 35789642 1 optima, gap units 2^-61 48470757593130
+[PASS] 36789452 1 optima, gap units 2^-61 584775142067
+[PASS] 36789542 1 optima, gap units 2^-61 32080079431870
+[PASS] 36798452 1 optima, gap units 2^-61 78286596550
+[PASS] 36798542 1 optima, gap units 2^-61 415404043807
+[PASS] 45689723 1 optima, gap units 2^-61 1754736177938
+[PASS] 45689732 1 optima, gap units 2^-61 173947739211
+[PASS] 45789623 1 optima, gap units 2^-61 1766962153840
+[PASS] 45789632 1 optima, gap units 2^-61 2192971852
+[PASS] 46789352 1 optima, gap units 2^-61 8506582318571
+[PASS] 46789532 1 optima, gap units 2^-61 1317740650863
+[PASS] 46798352 1 optima, gap units 2^-61 3857865331353
+[PASS] 46798532 1 optima, gap units 2^-61 418580694374
+[PASS] 46897352 2 optima, gap units 2^-61 416665476
+[PASS] 46897532 3 optima, gap units 2^-61 287844720202
+[PASS] 47896532 3 optima, gap units 2^-61 124727450
+[PASS] 56789342 1 optima, gap units 2^-61 1167305721749
+[PASS] 56789432 1 optima, gap units 2^-61 149086261391
+[PASS] 56798342 1 optima, gap units 2^-61 2351825869
+[PASS] 56798423 1 optima, gap units 2^-61 74409249231
+[PASS] 56798432 1 optima, gap units 2^-61 84192974
+[PASS] 56897342 1 optima, gap units 2^-61 811102665
+[PASS] 56897432 1 optima, gap units 2^-61 77323800003
+[PASS] 57896342 1 optima, gap units 2^-61 593280
+[PASS] 57896432 4 optima, gap units 2^-61 157742420428
+[PASS] 26 classes, 22 unique, 34 winners, minimum gap 593280
+[PASS] 72 minimum families on the examples, 1 within the forced list
+[PASS] original 578964321 witness forces a singleton for its projection

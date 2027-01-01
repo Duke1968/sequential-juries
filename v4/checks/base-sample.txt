@@ -1,0 +1,4 @@
+[PASS] 120 profiles of 3 observations
+[PASS] 210 profiles of 4 observations
+[PASS] 256 five-voter profiles, all 120 orders, 173 profiles with ties
+[PASS] 17 identities for the four-observation reduction

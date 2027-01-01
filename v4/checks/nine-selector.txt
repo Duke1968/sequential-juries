@@ -1,0 +1,7 @@
+[PASS] evaluated 362880 orders, survivors by precision 4 4 4
+[PASS] maximizing words 4 positions of 9 [5]
+[PASS] accuracy in 0.743910899143072035 0.743910899143072036
+567891432
+567892431
+567894312
+567894321

@@ -1,0 +1,392 @@
+\clearpage\section{Sharp losses at five voters}\label{pr:lg5}
+\begingroup
+\let\A\undefined\newcommand{\A}{\rho_A}
+\let\D\undefined\newcommand{\D}{\rho_D}
+\let\op\undefined\newcommand{\op}{\rho_*}
+\let\abs\undefined\newcommand{\abs}{\Delta}
+\let\rel\undefined\newcommand{\rel}{\delta}
+\let\E\undefined\newcommand{\E}{\mathbb E}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\noindent
+Write the abilities as \(0<a<b<c<d<M<1\). The states \(S=\pm1\)
+have equal prior probabilities. Conditional on \(S\), signals are independent
+with densities \((1+Shu)/2\) on \([-1,1]\) for ability \(h\).
+Voters observe preceding ballots and vote for the posterior favorite.
+The first side with three votes wins. Let \(\A,\D\) denote the probabilities
+of a correct majority for the orders
+\[
+ A=(c,d,M,b,a)\quad(34521),\qquad
+ D=(b,d,M,c,a)\quad(24531).
+\]
+The sole optimization input is Theorem~\ref{thm:five},
+\(\op=\max(\A,\D)\) over the 120 fixed orders.
+Here relative loss uses optimal accuracy as its denominator.
+
+\begin{theorem}
+Put \(\abs=\sup(\op-\A)\) and
+\(\rel=\sup\frac{\op-\A}{\op}\), where the latter supremum is taken over
+the ratio at each profile. Then
+\[
+\begin{aligned}
+ .00026243678978859546204216116
+ &<\abs<.00026243678978859546204216117,\\
+ .00042168839978243384035470587
+ &<\rel<.00042168839978243384035470588 .
+\end{aligned}
+\]
+In particular, \(\inf \A/\op=1-\rel\). Neither loss is attained on the
+strict domain. Each is attained at a unique limiting profile, and the
+two profiles differ.
+\end{theorem}
+
+\begin{center}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Loss & \(a\)& \(b\)& \(c\)& \(d\)& \(M\)\\
+\midrule
+Absolute & .182439879& .232932071& .290637930& .290637930& .396445488\\
+Relative & .169474454& .216665730& .271052278& .271052278& .368154855\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+The table gives rounded limits. Both satisfy
+\[
+ c=d,\qquad b=K(K(-c/2,d),M),\qquad K(v,h)=\frac{h+v}{2+v(h-v)} .
+\]
+Here \(K\) uses physical units. On the history \(+--\) under ADO,
+the public bias has magnitude \(b\), so voter four is exactly at the
+copying threshold. This accounts for the change of formula at the maximum.
+
+\sectionhead{1. Strict witnesses}
+The following integers, divided by \(10^{16}\), give admissible profiles in
+the same order as the table.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Absolute & Relative\\
+\midrule
+\(a\)&1824398786203622&1694744536106315\\
+\(b\)&2329320714228948&2166657296864203\\
+\(c\)&2906379304194911&2710522777601676\\
+\(d\)&2906379304194912&2710522777601677\\
+\(M\)&3964454876078180&3681548549694889\\
+\bottomrule
+\end{tabular}
+\end{center}
+The exact stopped recursion in \texttt{local.py} gives DADO as the unique
+optimum at each profile. The integer parts of \(10^{20}\) times the
+respective losses are \(26243678978859462\) and \(42168839978243303\).
+These witnesses are within \(10^{-17}\) of the corresponding suprema.
+
+\sectionhead{2. A formula with three live histories}
+Normalize abilities and public bias by \(M\), and put
+\[
+ t=M^2,\quad Y=d/M,\quad R=c/d,\quad Z=YR,\quad B=b/c,\quad L=a/b .
+\]
+At incoming signed bias \(v\) toward the specified side, an active ballot
+of normalized ability \(h\) supports that side with probability \(P\)
+and leaves magnitude \(k\), where
+\[
+ P(v,h)=\frac{(h+v)[2+tv(h-v)]}{4h},\qquad
+ k(v,h)=\frac{h+v}{2+tv(h-v)} .
+\]
+These follow by integrating the densities from the cutoff \(-v/h\).
+If \(|v|\ge h\), the favorite is copied and the bias is unchanged.
+Consequently the conditional increase in expected absolute bias in
+normalized units is \((h-|v|)_+^2/(2h)\). Indeed, on activity,
+summing the two products \(Pk\) gives \((h^2+v^2)/(2h)\).
+The vote completing a majority favors its own side in the posterior.
+Thus accuracy equals one half plus \(M/2\) times the expected terminal
+magnitude.
+
+Let \(2qY\) be the first ability in normalized units and \(h\) the fourth.
+The pairs \((q,h)\) are \((R/2,BZ)\) for \(A\) and \((BR/2,Z)\) for
+\(D\). Condition by symmetry on a positive first vote. Put
+\[
+ p=P(qY,Y),\qquad U=k(qY,Y),\qquad m=k(-qY,Y).
+\]
+The third voter has normalized ability one. The three live histories
+have probabilities \(w_i\), magnitudes \(y_i\) and signs \(\sigma_i\)
+relative to the trailing side as follows.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+History& \(w_i\)& \(y_i\)& \(\sigma_i\)\\
+\midrule
+\(++-\)&\(pP(-U,1)\)&\(k(-U,1)\)& \(+1\)\\
+\(+--\)&\((1-p)P(m,1)\)&\(k(m,1)\)& \(-1\)\\
+\(+-+\)&\((1-p)P(-m,1)\)&\(k(-m,1)\)& \(-1\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The history \(+++\) has stopped. A fifth ballot is possible exactly
+when voter four supports the trailer. Write \(\ell=a/(Mh)\) and
+\(g(H,x)=(H-x)_+^2/H\), with \(g(0,x)=0\) for \(x\ge0\).
+The normalized value of the remaining gains on a live row is
+\[
+ T(h,y,\ell,\sigma)=
+ \begin{cases}
+ g(h,y)+P(\sigma y,h)g(h\ell,k(\sigma y,h)),& y<h,\\
+ 0,&y\ge h .
+ \end{cases}
+\]
+A fourth voter copying the trailer produces a tie, but the fifth then
+copies as well, since \(h\ell\le h\le y\). Averaging through vote three
+and adding the live gains therefore gives
+\[
+ \rho=\tfrac12+\tfrac M4\left(1+E(q)+\sum_i w_i T(h,y_i,\ell,\sigma_i)\right),
+ \qquad E(q)=pU^2+(1-p)m^2 .
+\]
+The two values of \(\ell\) are \(L\) for \(A\) and \(BL\) for \(D\).
+All formulas extend continuously to zero probabilities by weighting
+each gain by its branch probability. If \(h\) tends to zero the two
+gains are bounded by \(2h\). This also defines the limiting scores on
+the normalized boundary.
+
+\sectionhead{3. Reduction of the domain}
+Let \(\lambda=tY^2\). Substitution of the two posterior magnitudes gives
+\[
+ E(q)=Y^2\frac{1+3u-2\lambda u(1+u)}{D(u)},\qquad
+ D(u)=4-\lambda u[4+\lambda(1-u)],\quad u=q^2.
+\]
+For \(s=(BR/2)^2,\ r=(R/2)^2\), subtraction gives
+\[
+\begin{aligned}
+ E(BR/2)-E(R/2)&=\frac{Z^2(B^2-1)}{4D(s)D(r)}\,C,\\
+ C&=12-4\lambda+\lambda^2+rs\lambda^2(5+4\lambda)
+ -(r+s)\lambda(8+\lambda).
+\end{aligned}
+\]
+Here \(D\ge45/16\) and \(C\ge12-4-9/2>0\).
+If \(Z\le2/9\), both openings have
+\(U\le Y/2+Z/4\) and \(m\le U\).
+Every third magnitude is therefore at least
+\((1-U)/2\ge1/4-Z/8\ge Z\). Neither order gains after that ballot.
+The sign of the displayed difference shows that ADO is optimal.
+It suffices to start with \(Y,R\in[.22,1]\), since \(Y,R\ge Z\).
+
+\paragraph{Separating the copying threshold.}
+Let \(y_2^A=k(m,1)\) denote the second row of the table for the ADO
+opening, and put \(p_0=\min(1,y_2^A/Z)\).
+This depends only on \(M,Y,R\). Use two parameterizations of \(B\),
+with \(0\le W\le1\) in each,
+\[
+ B=p_0 W,\qquad B=1-(1-p_0)(1-W).
+\]
+Their images cover \([0,1]\). The second row has zero gain under ADO
+throughout the first parameterization. In the second, if \(p_0<1\),
+the active expression extends to \(W=0\) from the right. If \(p_0=1\)
+the second parameterization gives identical orders in ability units.
+
+\paragraph{Quantities compared.}
+Write \(F=4(\D-\A)\), \(V=4\D\). Whenever DADO is superior,
+the losses are \(F/4\) and \(F/V\). In particular \(V\ge2\).
+In \texttt{global.cpp} the two lower thresholds \(a_0,r_0\) are the
+binary64 results of subtracting \(10^{-15}\) from
+\(.00026243678978\) and \(.00042168839978\), respectively.
+They lie strictly below the corresponding witnesses. Let \(r_1\)
+be the binary64 representation of \(.0004216884000\).
+The comparisons use the functions
+\[
+ F-4a_0,\qquad F-\alpha V,\qquad r_0\le\alpha\le r_1 .
+\]
+The interval of slopes permits the same reduction to be used at the
+eventual optimal ratio, including when a variable is set to an endpoint.
+
+\paragraph{Two exceptional regions.}
+The only regions retained by the global comparison are on \(R=1\)
+and \(B=p_0\). In coordinates \((M,Y,L)\), both lie inside the
+closed cubes of radius \(1/20000\) in the maximum norm centered at
+\[
+ C_A=(.39644549,.73310944,.78323211),\qquad
+ C_R=(.36815485,.73624529,.78219317).
+\]
+The subscripts designate absolute and relative loss. In both cubes
+\(p_0<1\), giving precisely the contact relation on the first page.
+
+\sectionhead{4. Global certificate}
+The numerical part uses interval bounds for the function and its first
+derivatives. The analytical five-voter characterization is unchanged.
+We give the details of the enclosure because a search over profiles
+alone cannot prove the two upper bounds.
+
+\paragraph{Derivative of a live row.}
+On \(0\le y<h\) write \(v=y/h,\ r=\sigma v,\ \kappa=th^2\),
+\(A_0=1+r,\ D_0=2+\kappa r(1-r),\ z=A_0/D_0\).
+Then \(T=hJ\) with
+\[
+ J=(1-v)^2+\tfrac14 A_0D_0\,g(\ell,z).
+\]
+For \(u=\min(1,z/\ell)\), \(e=(\ell-z)_+\), one has
+\(g=e(1-u),\ g_\ell=1-u^2,\ g_z=-2(1-u)\).
+Here \(g+zg_z=e(1-3u)\) and \(g-zg_z=e(1+u)\).
+Consequently
+\[
+\begin{aligned}
+ J_v&=-2(1-v)+\tfrac{\sigma}4
+ \left[D_0 e(1-3u)+A_0\kappa(1-2r)e(1+u)\right],\\
+ J_\kappa&=A_0 r(1-r)e(1+u)/4,\qquad
+ J_\ell=A_0D_0(1-u^2)/4,\\
+ T_h&=J-vJ_v+2\kappa J_\kappa,\quad
+ T_y=J_v,\quad T_\ell=hJ_\ell,\quad T_t=h^3J_\kappa .
+\end{aligned}
+\]
+If an interval for \(\ell\) reaches zero, \(u\) is bounded by \([0,1]\)
+with the available lower bound from the upper endpoint of \(\ell\).
+For \(\ell=0\) on a whole face the fifth gain is identically zero.
+Across \(y=h\) the enclosure includes the zero derivatives of copying.
+At the separated contact the one-sided expression suffices.
+The active calculation can restrict \(h\) to \(h\ge\inf y\).
+Indeed \(U\in[Y/2,3Y/4]\) and \(m\in[Y/4,Y/2]\), so
+\(1/8\le y\le3/4\) and \(D_0\ge11/16\).
+The bounds follow from the ballot law, for which \(k(v,h)\) is
+increasing in \(v\) and \(k(0,h)=h/2\).
+
+\paragraph{Interval test.}
+Let \(x=(M,Y,R,W,L)\) range over a closed box \(X\), let \(x^0\)
+be its center, and enclose each partial derivative of \(f\) by \(I_i\).
+Then
+\[
+ f(X)\ \subseteq\ f(x^0)+\sum_i I_i(X_i-x_i^0).
+\]
+This follows by varying one coordinate at a time. Each restriction is
+continuous and piecewise rational with finitely many switches.
+On a persistent equality the common branch value applies. Integration
+on smooth pieces gives the inclusion even if an endpoint is a switch.
+
+If every tested function has a strictly positive partial derivative,
+its upper value can only increase on moving to that coordinate's upper
+face. A strictly negative derivative gives the lower face. Otherwise
+the code evaluates the displayed enclosure. For the ratio it uses
+\(F(x^0)-r_0 V(x^0)\) as an upper bound at the center and encloses
+the derivatives for all \(\alpha\) in the indicated interval. A box
+is discarded if both upper bounds are negative. A direct range test
+may reach the same conclusion first. Any box still undecided outside
+the local regions is bisected along a coordinate of largest estimated
+contribution, including the cut in both children.
+
+\sectionhead{5. Coverage and arithmetic}
+Each parameterization starts from the product of eight equal intervals
+in \(M\), four in \(Y\) with endpoints \(.22,.5,.75,.875,1\), three in
+\(R\) with endpoints \(.22,.625,.875,1\), and the full intervals in
+\(W,L\). The counts below include every recursive call. A face
+reduction gives one child and a bisection gives two.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & \(B=p_0 W\)&\(B=1-(1-p_0)(1-W)\)\\
+\midrule
+Initial boxes &96&96\\
+Visited &12,522,560&40,029,196\\
+Leaves &5,717,426&19,706,825\\
+Face reductions &1,087,804&615,642\\
+Maximum depth &73&71\\
+Leaves retained by \(C_A\) &954&964\\
+Leaves retained by \(C_R\) &1,118&981\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each initial box the program checks that the number of visits
+plus one equals twice the leaf count plus the number of face
+reductions. A retained leaf has \(R=1\) and \(W=1\) in the first
+parameterization or \(W=0\) in the second. Each free coordinate is
+within .00004 of the indicated center. This leaves .00001 of margin
+to the cube used in the local check. Failure to settle any other leaf
+causes the program to abort.
+
+\paragraph{Arithmetic in the global check.}
+The certificate assumes IEEE 754 binary64 with round-to-nearest,
+no fast-math transformations and no contraction of products with
+sums. For rounded endpoints \(l,u\) of an elementary operation, the
+code widens the interval on each side by
+\[
+ 2^{-51}(1+\max(|l|,|u|)).
+\]
+Minima and maxima of the possible products are taken before widening.
+Division uses an enclosed reciprocal of a positive denominator followed
+by enclosed multiplication. All endpoint operations are checked against
+a magnitude ceiling of \(10^{150}\). To see the rounding margin, write
+\(\epsilon=2^{-53},\,B_0=1+\max(|l|,|u|)\).
+The initial endpoint error is at most
+\(\epsilon B_0/(1-\epsilon)+2^{-1074}\).
+The widening is at least \(4\epsilon B_0(1-\epsilon)\);
+rounding the widened endpoint costs at most
+\(\epsilon B_0(1+5\epsilon)+2^{-1074}\).
+Thus even the sum of the two errors is smaller than the widening.
+Simple exact power-of-two scalings of the bounded coordinates require
+no extra allowance. Comparisons with .22 are separated from \(2/9\).
+
+\paragraph{Independent checks.}
+The supplied \texttt{crosscheck.py} differentiates the stopped tree
+in physical units with rational arithmetic on 128 dyadic inputs.
+The global code's intervals contain both scaled values and all five
+derivatives of the gap on those inputs. The main coverage argument
+uses the full boxes, independently of this diagnostic.
+The strict witnesses use the same stopped rule without derivatives,
+with exact enumeration of all permutations.
+
+\sectionhead{6. Local calculation and sharpness}
+On either retained cube, set \(d=c=MY\),
+\(b=K(K(-c/2,c),M)\), \(a=Lb\). The functions
+\[
+ f_A(M,Y,L)=\D-\A,\qquad f_R(M,Y,L)=(\D-\A)/\D
+\]
+are rational on the cubes. In the second live row for ADO both late
+gains vanish by the defining equality. Every other fourth ballot is
+active. At a tie the fifth ballot is active on all remaining rows
+except \(++-\) for DADO. The local checker verifies these strict
+inequalities over both closed cubes.
+
+Let \(\mu=10^{-4}\). The companion \texttt{local.py} checks, on the
+corresponding cube for each \(j=A,R\),
+\[
+ -\nabla^2 f_j-\mu I\succ0 .
+\]
+It divides each edge into five equal pieces. On each of the 125
+closed products it differentiates the physical ballot formulas twice
+by the product and reciprocal rules. It uses interval endpoints on
+the lattice \(2^{-128}\mathbb Z\), rounding products and reciprocals
+outward by integer floor and ceiling division. For a symmetric
+matrix \(H\) the test requires \(H_{11}>0\) and continues on
+\(H_{ij}-H_{i1}H_{1j}/H_{11}\) for \(i,j>1\).
+Completing the square in the first variable proves this test by induction.
+The other loss on each cube is bounded below its own strict witness
+by the first-derivative enclosure of Section 4.
+
+\paragraph{Upper and lower values.}
+The points used for the Taylor bounds are finite decimals in \((M,Y,L)\),
+\[
+\begin{aligned}
+ p_A&=(.3964454876078179773461,\ .7331094425446041,\ .7832321135767404),\\
+ p_R&=(.3681548549694889121046,\ .7362452894519924,\ .7821931685085199).
+\end{aligned}
+\]
+The checker verifies \(\|\nabla f_j(p_j)\|_2<10^{-17}\).
+For \(u=x-p_j\) the curvature bound gives
+\[
+ f_j(x)\le f_j(p_j)+\nabla f_j(p_j)\cdot u-\mu\|u\|_2^2/2
+ \le f_j(p_j)+\|\nabla f_j(p_j)\|_2^2/(2\mu).
+\]
+The interval for \(f_j(p_j)\), enlarged at the upper end by the
+last correction, lies strictly inside the reported decimal bounds.
+Any point attaining at least \(f_j(p_j)\) is within \(2\cdot10^{-13}\)
+of \(p_j\). Thus the unique local maximum is interior to its cube.
+
+\paragraph{Conclusion.}
+For absolute loss, every excluded leaf is below the witness or was
+reduced by strict improvement to a face. For relative loss let
+\(\alpha_*\) be the maximum of \(f_R\) on its cube.
+The local calculation gives \(r_0<\alpha_*<r_1\). Applying the global
+comparison to \(F-\alpha_*V\) proves it is nonpositive everywhere.
+In either case equality requires a retained face and the unique
+maximizer in the appropriate cube. These points have \(c=d\).
+Decreasing \(c\) alone by a sufficiently small positive amount yields
+strict profiles converging to each point. Continuity proves sharpness
+and nonattainment on the strict domain. \hfill\(\square\)
+\par\endgroup

@@ -1,0 +1,33 @@
+\subsection{From a limiting profile to a finite jury}
+It is useful to see how an error of several percentage points can coexist with a five-voter loss of less than \(0.03\) percentage points. The limiting problem allows a block of a single ability to be used repeatedly. The number of leaders describes only the distinguished voters in that limiting construction.
+
+Consider either of the following rational profiles. Every entry is in units of \(10^{-14}\). The entries after the floor are the leaders, in their competing order.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Absolute witness & Relative witness\\\midrule
+Floor \(b\)&44052121068387&38130980936066\\
+Leader 1&45130633259982&45061733128995\\
+Leader 2&53972392931221&54428922633760\\
+Leader 3&64022532973630&62973271010311\\
+Leader 4&71396299560673&\multicolumn{1}{c}{---}\\\bottomrule
+\end{tabular}
+\end{center}
+The leader sequence is increasing in both columns. The difference between the two orders being compared within a column is the placement of members of the group at \(b\). These are witnesses for the limiting lower bounds. Their rounded coordinates are not used to assert unrestricted optimality.
+
+\paragraph{The block estimate.}
+Below the floor, one ballot of ability \(b\) reduces the conditional expected squared deficit \(b^2-X^2\) by a factor at most \(\gamma_b=(3+b^2)/4\). Indeed its expected squared-magnitude increment is at least \((b^2-X^2)(1-b^2)/4\). Above the floor, every such voter copies. Hence, for an increasing 1-Lipschitz continuation \(f\) and \(r\ge1\),
+\[
+ 0\le P_b f(x)-T_b^r f(x)\le \tfrac b2\,\gamma_b^{r-1}.
+\]
+For \(x<b\), bound the left side by \(b-\mathbb E|X_r|\). The last observation converts the expected squared deficit after \(r-1\) votes to this quantity by division by \(2b\).
+
+\paragraph{A fixed schedule.}
+For \(j\) leaders and quota \(Q\ge2j+1\), take \(Q-j\) voters of ability \(b\) and \(Q-1\) further voters below a small \(\varepsilon<b\). ADO places all \(Q-j\) floor voters before the leaders. Its expected magnitude through the quota is at most \(L(b,H)\), and the weak tail adds at most \(\varepsilon\). The competitor puts
+\[
+ r=\left\lfloor\frac{Q-j}{j+1}\right\rfloor
+\]
+floor voters before, between and after the leaders, then appends any unused voters. The prescribed prefix has length \(j+(j+1)r\le Q\), so a premature majority cannot interrupt it. Each block contributes at most the displayed error. Averaging cannot magnify the errors of the later blocks. The total error relative to \(U(b,w)\) is at most \((j+1)b\gamma_b^{r-1}/2\). Perturb the equal abilities into a strict ranking and let \(\varepsilon\) tend to zero. This realizes the limiting lower comparison using orders chosen in advance.
+
+The upper comparison in Appendix~\ref{pr:limits} works in the other direction by replacing weaker blocks with the floor projection. Together the estimates imply \(W_n=C+O(\log Q/Q)\) for either loss \(W_n\) and its corresponding limit \(C\). No monotonicity in \(n\) enters the argument.
+\par

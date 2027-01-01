@@ -1,0 +1,886 @@
+\clearpage\section{Extremal configurations with at most four leaders}\label{pr:extremal}
+\begingroup
+\let\A\undefined\newcommand{\A}{\rho_A}
+\let\D\undefined\newcommand{\D}{\rho_D}
+\let\op\undefined\newcommand{\op}{\rho_*}
+\let\abs\undefined\newcommand{\abs}{\Delta}
+\let\rel\undefined\newcommand{\rel}{\delta}
+\let\E\undefined\newcommand{\E}{\mathbb E}
+\let\F\undefined\newcommand{\F}{\mathcal F}
+\let\T\undefined\newcommand{\T}{\mathcal T}
+\let\pos\undefined\newcommand{\pos}[1]{(#1)_+}
+\let\real\undefined\newcommand{\real}{\mathbb R}
+\let\word\undefined\newcommand{\word}[1]{\texttt{#1}}
+\let\e\undefined\newcommand{\e}{\mathrm e}
+\let\laa\undefined\newcommand{\laa}{C_{\rm a}}
+\let\lar\undefined\newcommand{\lar}{C_{\rm r}}
+\let\calB\undefined\newcommand{\calB}{\mathcal B}
+\let\argmax\undefined\newcommand{\argmax}{\mathop{\rm arg\,max}}
+\let\ca\undefined\newcommand{\ca}{C_{4,\mathrm a}}
+\let\crr\undefined\newcommand{\crr}{C_{4,\mathrm r}}
+\let\eps\undefined\newcommand{\eps}{\varepsilon}
+\let\lip\undefined\newcommand{\lip}{\operatorname{Lip}}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\noindent
+In the Alpern--Chen model, the states \(S=\pm1\) have equal priors.
+Signals are conditionally independent, with density \((1+Shu)/2\)
+on \([-1,1]\) for a voter of ability \(h\). Each voter observes earlier
+ballots and votes for the posterior favorite. Voting ends at \(q\)
+votes for either side in a jury of \(n=2q-1\) members.
+Write the abilities as \(0<a_1<\dots<a_n<1\).
+ADO uses \(a_q,\ldots,a_n,a_{q-1},\ldots,a_1\).
+Let \(\A\) be its accuracy and \(\op\) the greatest accuracy among
+orders fixed before any signal is observed. The two worst losses are
+\[
+ \Delta_n=\sup_a(\op-\A),\qquad
+ \delta_n=\sup_a \frac{\op-\A}{\op}=1-\inf_a\frac{\A}{\op}.
+\]
+
+In the limiting problem, a profile has a floor \(b\in[0,1]\) and a finite
+list of leaders with abilities in \([b,1]\). The floor describes an
+arbitrarily large group of voters of ability \(b\). Let \(C_{m,j}\)
+denote the maximum with at most \(m\) leaders, over all abilities,
+floors and fixed competing orders, where \(j=\mathrm a,\mathrm r\)
+denotes absolute or relative loss. Section 1 defines these maxima
+precisely. Along odd jury sizes the limiting worst loss is
+\(C_{\infty,j}=\sup_m C_{m,j}\).
+
+\begin{theorem}[Restricted global maxima]\label{extremal-restricted}
+For at most four leaders, the absolute maximum has four leaders,
+and the relative maximum has three. Both competing orders are
+increasing. Suppressing redundant entries equal to \(b\), the
+maximizers are unique. Their values satisfy
+\[
+\begin{aligned}
+0.022458856468155948797202 &<\ca<0.022458856468155948797203,\\
+0.029079064622356830387273 &<\crr<0.029079064622356830387274.
+\end{aligned}
+\]
+\end{theorem}
+\noindent
+The proof combines a finite interval calculation with analytical
+bounds valid for every number of additional weak voters. The latter
+give neighborhoods of the two profiles in which even an unbounded
+number of leaders cannot increase the loss (Theorem~\ref{extremal-local}).
+
+\begin{theorem}[Uniform approximation]\label{extremal-limit}
+For every \(m\ge4\),
+\begin{align*}
+0\le C_{\infty,\mathrm a}-C_{m,\mathrm a}&\le 2.11\,e^{-0.01756(m-1)},\\
+0\le C_{\infty,\mathrm r}-C_{m,\mathrm r}&\le 2.30\,e^{-0.02258(m-1)}.
+\end{align*}
+\end{theorem}
+\noindent
+This estimate is analytical and uses only the lower witnesses in
+Section 4. It is most useful for large \(m\). Neither theorem implies
+that \(C_{\infty,j}=C_{4,j}\). To disprove either equality one would
+need a finite profile with at least five leaders strictly above its
+floor and outside the corresponding neighborhood. Theorem~\ref{extremal-positivetail} also excludes infinite
+maximizers whose abilities decrease to a positive limit without
+eventually reaching it.
+
+\sectionhead{1. Posterior magnitude and the two scores}
+Write \(X=\E[S\mid\text{public ballots}]\) and \(x=|X|\). Orient the
+current favorite positively. A voter of ability \(h\) copies for
+\(x\ge h\), including equality up to a null signal. If \(x<h\) the
+cutoff is \(-x/h\). Integrating the densities on the two sides and
+applying Bayes' rule gives
+\[
+ D_s=2+s(h-s),\qquad p_s=\frac{(h+s)D_s}{4h},\qquad
+ y_s=\frac{h+s}{D_s},\qquad s=x,-x .
+\]
+The first outcome is confirmation, the second dissent. Their
+probabilities are \(p_s\) and their posterior magnitudes are \(y_s\).
+The new sign agrees with the vote, and \(y_s\le h\) because
+\(hD_s-(h+s)=(h-s)(1+hs)\).
+The deciding vote therefore gives \(2\rho-1=\E|X_{\rm stop}|\).
+The signed posterior is a martingale. By conditional Jensen, continuing
+to observe votes after the majority can only increase the expected
+magnitude. Stopping earlier gives a lower bound.
+
+Let \(T_h f(x)=\sum_s p_s f(y_s)\) on activity and \(f(x)\) on
+copying. At zero count both outcomes. Extend \(T_0\) by the identity.
+Write \(e(x)=x\). The identities \(p_s y_s=(h+s)^2/(4h)\) give
+\begin{align}
+ T_h e(x)&=x+\frac{\pos{h-x}^2}{2h}\quad(h>0),\label{extremal-mean}\\
+ T_h(e^2)(x)-x^2&=
+ \frac{(h^2-x^2)(1-x^2)^2}{4(1-x^2)-x^2(h^2-x^2)}
+ \quad(x<h).\label{extremal-variance}
+\end{align}
+For the second line add the two terms \((h+s)^3/(4hD_s)\),
+using \(D_xD_{-x}=4(1-x^2)-x^2(h^2-x^2)\), and subtract \(x^2\).
+
+\begin{lemma}\label{extremal-shape}
+On increasing convex 1-Lipschitz functions of \(x\in[0,1]\), \(T_h\)
+preserves all three properties. If \(h'\ge h\), then
+\(0\le T_{h'}f-T_h f\le(h'-h)/2\).
+\end{lemma}
+\begin{proof}
+It suffices to test \(\pos{x-c}\). A piecewise linear convex
+approximation is a constant plus a nonnegative combination of these
+hinges with total weight at most one, by taking successive slope
+increments. On activity the three possibilities for which branches
+exceed \(c\) give
+\[
+ \max\left\{0,\ (h+x)^2/(4h)-cp_x,\ (h^2+x^2)/(2h)-c\right\}.
+\]
+The terms are convex in \(x\) since \(\partial_{xx}p_x=-3x/(2h)\).
+At zero the right slope is nonnegative. At \(h\) the active left
+slopes are at most one if \(c<h\), and the function vanishes up to
+\(h\) if \(c\ge h\). Thus the copying join preserves the shape.
+When the middle term is active \(c\le y_x\le h\). With \(r=x/h\)
+its derivative in \(h\) is
+\((1-r^2+cx(2-h^2-x^2)/h^2)/4\), between zero and
+\((1-r^2+2r)/4\le1/2\).
+The derivative of the last term is \((1-r^2)/2\). Continuity gives
+the bound across switches and at the endpoints.
+\end{proof}
+
+Let \(H\) be a list of leaders, \(w\) a permutation and \(H^\uparrow\)
+the increasing word. Write \(T_w=T_{w_1}\cdots T_{w_k}\) in order
+of observation and \(P_bf(x)=f(\max(b,x))\). Define
+\[
+ L=(T_{H^\uparrow}e)(b),\qquad U=(T_{w_1}P_b\cdots T_{w_k}P_b e)(b).
+\]
+Then \(C_{m,j}\) maximizes \(D_j(U,L)\) over all such data with
+\(k\le m\), where
+\[
+ D_{\mathrm a}(u,l)=(u-l)/2,\qquad D_{\mathrm r}(u,l)=(u-l)/(1+u).
+\]
+Both increase in \(u\), decrease in \(l\), and are at most
+\((1-l)/2\). The operators preserve continuity in the parameters
+by Lemma~\ref{extremal-shape} and the Lipschitz bound for a change in floor.
+Hence the finite maxima exist. Adding a voter of ability \(b\) leaves
+both scores unchanged.
+
+\sectionhead{2. A contraction for increasing lists}
+The dependence of the ADO score on the magnitude entering the
+strongest \(m\) voters is the key to Theorem~\ref{extremal-limit}.
+Write \(W(t)=1+4t\), \(\theta(h)=(4+h^2)/5\).
+
+\begin{lemma}\label{extremal-contract}
+Let \(0<h<1\). Suppose \(f\) is increasing and absolutely continuous
+on \([0,h]\), with \(f'(x)\le B W(x/h)\) almost everywhere.
+Then on the same interval
+\[
+ (T_h f)'(x)\le B\theta(h) W(x/h)
+\]
+almost everywhere.
+\end{lemma}
+\begin{proof}
+Normalize by \(h\), setting \(r=x/h,\ z=h^2,\ g(r)=f(hr)/h\).
+Put
+\[
+ d=2+zr(1-r),\quad m_-=2-zr(1+r),\quad
+ P=(1+r)/d,\quad M=(1-r)/m_-,\quad p=(1+r)d/4 .
+\]
+The rescaled continuation is \(p g(P)+(1-p)g(M)\).
+Here \(P\ge M\), \(P'\ge0\), \(M'\le0\), and \(p'\ge0\).
+In fact \(4p'=2+z(1-3r^2)\) and
+\(4pP'=(1+r)(1-z(1-2r)P)\).
+The maps \(P,M\) have nonzero derivatives in the interior.
+The chain rule and \(g(P)-g(M)\le B[A(P)-A(M)]\), for
+\(A(t)=t+2t^2\), bound the derivative above by
+\[
+ B\left\{p'[A(P)-A(M)]+pP' W(P)\right\}.
+\]
+The omitted term \((1-p)g'(M)M'\) is nonpositive.
+
+For completeness, the following polynomial identity proves the
+required bound on the braces. Define
+\[
+ Q=d^2m_-^2\left(4(4+z)W(r)-20\{p'[A(P)-A(M)]+pP'W(P)\}\right).
+\]
+After substituting \(r=X/(1+X),\ z=Y/(1+Y)\), multiply \(Q\) by
+\((1+X)^9(1+Y)^5\). The coefficients in increasing powers of \(X\)
+are as follows, with row index the power of \(Y\).
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}r|rrrrrrrrr@{}}
+ &0&1&2&3&4&5&6&7&8\\\midrule
+0&16&288&1568&4256&6720&6496&3808&1248&176\\
+1&264&3512&17480&45832&71400&68744&40312&13240&1872\\
+2&896&11188&54004&137592&206304&187932&101692&29720&3536\\
+3&1264&15372&72790&180002&256306&214358&101060&23528&1840\\
+4&816&9788&45648&109271&145718&107778&40336&5720&0\\
+5&200&2380&10950&25285&31040&19140&4560&0&0
+\end{tabular}
+\end{center}
+For instance, each monomial \(r^i z^j\) contributes
+\(X^i(1+X)^{9-i}Y^j(1+Y)^{5-j}\) times its coefficient.
+Nonnegativity for \(X,Y\ge0\) and continuity give \(Q\ge0\) on
+the closed unit square. This proves the claim.
+\end{proof}
+Let \(0<c\le h_1\le\cdots\le h_m\), and put
+\(F=T_{h_1}\cdots T_{h_m}e\). The last derivative \(x/h_m\)
+is at most \(W(x/h_m)/5\) on \([0,h_m]\).
+At each earlier step \(W(x/h_{i+1})\le W(x/h_i)\).
+Integration of the resulting derivative bound gives
+\begin{equation}\label{extremal-osc}
+ F(c)-F(0)\le\frac{c+2c^2/h_1}{5}
+ \prod_{i<m}\theta(h_i)
+ \le\frac{3c}{5}\prod_{i<m}\theta(h_i).
+\end{equation}
+The score estimate extends to all endpoints by continuity.
+
+\sectionhead{3. From the contraction to the unrestricted problem}
+Consider a list longer than \(m\). Retain the strongest \(m\) in
+increasing order \(h_1,\ldots,h_m\), and let \(c\) be the largest
+discarded ability. In the competing word replace every gap of
+discarded voters by the floor \(c\), keeping the relative order of
+the retained voters. Any such gap started at \(x\) ends at most at
+\(\max(c,x)\). By Lemma~\ref{extremal-shape}, backward comparison gives
+\(u\le U'\), where \(u\) is the former competing score and \(U'\)
+the new one. The former increasing score \(l\) satisfies
+\(l\ge F(0)\), whereas the new score is \(F(c)\).
+The possible loss in this comparison is at most
+\((F(c)-F(0))/2\) or \((F(c)-F(0))/(1+u)\), respectively.
+Since \(u\ge h_m/2\) by \eqref{extremal-mean} and monotonicity, the two
+bounds are at most \(0.3\prod_{i<m}\theta(h_i)\) and
+\(0.4\prod_{i<m}\theta(h_i)\) by \eqref{extremal-osc}.
+
+Let \(v_i\) be the second moment after \(i\) of the retained voters
+started at zero. The incoming magnitude never exceeds their ability.
+By \eqref{extremal-variance}, the next second moment conditional on incoming
+square \(t\) is at least \(t+(h_i^2-t)(1-t)/4\).
+This is convex in \(t\). Thus
+\[
+ v_i-v_{i-1}\ge (h_i^2-v_{i-1})(1-v_{i-1})/4,\qquad
+ \sqrt{v_{m-1}}\le (h_m+v_{m-1}/h_m)/2=F(0)\le l .
+\]
+Only losses greater than the witnesses \(D_0\) in Section 4 need
+consideration. Then \(l<1-2D_0\) and \(1-v_{m-1}\ge d_0\), with
+\(d_0=0.0878\) or \(0.1129\), respectively. Consequently
+\begin{align*}
+\sum_{i<m}(1-h_i^2)
+&\ge (m-1)d_0-4\sum_{i<m}\frac{v_i-v_{i-1}}{1-v_{i-1}}\\
+&\ge (m-1)d_0-4\log(1/d_0).
+\end{align*}
+The last sum is bounded by integrating \(1/(1-t)\) on consecutive
+intervals. Since \(\theta(h)\le\exp(-(1-h^2)/5)\), the product is
+at most \(d_0^{-4/5}\exp(-(m-1)d_0/5)\). Multiplication by \(0.3\)
+or \(0.4\) proves the bounds in Theorem~\ref{extremal-limit}.
+
+\paragraph{Connection to stopped juries.}
+For \(q>m\), retain the strongest \(m\) in the original jury.
+ADO always reaches its \(q\)th vote and includes all of them
+in increasing order by then. Continuing the competing order past
+a majority increases its expected score weakly. The preceding
+comparison therefore gives the same upper bound \(C_{m,j}\) plus
+the exponential error for the finite worst loss.
+
+Conversely, for a fixed list of length \(k\) with \(0<b<1\), take
+\(q-k\) voters of ability \(b\) and \(q-1\) further abilities below
+\(\eta<b\). ADO's score is at most \(L+\eta\), since the last
+group copies above \(\eta\). The competitor puts
+\(s=\lfloor(q-k)/(k+1)\rfloor\) floor voters in each of the \(k+1\)
+gaps, including both ends, then appends the unused voters. This
+prefix fits in \(q\) votes. Below \(b\), the expected squared deficit
+from \(b^2\) contracts by \((3+b^2)/4\) per vote by \eqref{extremal-variance}.
+Thus the cost per gap in magnitude is at most
+\(b((3+b^2)/4)^s\), since \(b-x\le(b^2-x^2)/b\).
+Lemma~\ref{extremal-shape} lets these costs add. Separate positive ties by
+arbitrarily small perturbations, preserving both rank words.
+The stopped tree is continuous there, since a disappearing branch
+has vanishing mass. Let \(q\to\infty\) and \(\eta\to0\). Boundary
+profiles follow by continuity. This proves the stated limit.
+
+\sectionhead{4. Isolating two stationary points}
+Use the following exact decimals, with floor first. Write \(p=4\)
+for absolute loss and \(p=3\) for relative loss, \(P=(P_0,\dots,P_p)\),
+and \(\eps=1/20000\).
+\begin{center}
+\begin{tabular}{@{}rll@{}}
+\toprule
+ &Absolute & Relative\\ \midrule
+\(P_0\)&0.4405212106838728805319&0.3813098093606613019644\\
+\(P_1\)&0.4513063325998228224989&0.4506173312899459379723\\
+\(P_2\)&0.5397239293122063322667&0.5442892263375965332448\\
+\(P_3\)&0.640225329736299925906&0.6297327101031052931977\\
+\(P_4\)&0.7139629956067310460963&\\ \bottomrule
+\end{tabular}
+\end{center}
+Direct substitution in the increasing word gives strict lower bounds
+\(D_0=0.02245885646815\) and \(0.02907906462235\), respectively.
+These are the only witnesses used in Section 3.
+
+Write \(I_i=[P_i-\eps,P_i+\eps]\), \(I_0=[a,d]\).
+Throughout this box, \(d<h_1<\cdots<h_p<2a\) for \(h_i\in I_i\).
+In the competing increasing word every dissent resets to the floor,
+since \(y_{-x}\le h/2\). Every confirmation starting at or above
+\(a\) with \(x\le h\) ends above \(d\) for these leaders.
+Indeed \(y_x\) is increasing in \(x,h\) on \(x\le h\), and it suffices
+to check \(x=a,\ h=P_1-\eps\). All increasing steps are active.
+Consequently the increasing objective \(f=D_j(U,L)\) is smooth.
+
+\paragraph{Curvature and location.}
+The integer interval calculations in Section 7 verify
+\[
+ \|\nabla f(P)\|_2^2<10^{-43},\qquad
+ -\nabla^2 f(z)\succ \mu I\quad(z\in\textstyle\prod I_i),\qquad \mu=1/200.
+\]
+For \(z\) in this box, with \(t=\|z-P\|_2\) and \(g=\|\nabla f(P)\|_2\),
+Taylor's formula gives \(f(z)\le f(P)+gt-\mu t^2/2\).
+This is strictly below \(f(P)\) on the boundary since
+\(g<\mu\eps/2\). Hence there is exactly one maximizer, an interior
+stationary point \(P^*\), and
+\[
+ \|P^*-P\|_2\le 2g/\mu<1.3\cdot10^{-19},\qquad
+ f(P)\le f(P^*)\le f(P)+g^2/(2\mu).
+\]
+The last enclosure gives the two value intervals above. The
+displayed centers are witnesses. The stationary points are defined by the
+interior maximization above.
+
+\begin{theorem}[Stability under additional voters]\label{extremal-local}
+Take the \(p\) strongest leaders \(h_i\in I_i\). Let \(W\) be any
+finite list of additional leaders in \([b,d]\) with floor \(0\le b\le d\).
+Assume either \(b\ge a\), or at least 120 entries of \(W\) belong to
+\([P_0-\eps/2,d]\). Then every competing word has loss at most
+\(f(P^*)\). Equality requires the core and floor to be \(P^*\), all
+additional entries to equal the floor, and the core to occur in
+increasing order.
+\end{theorem}
+
+\sectionhead{5. Comparing arbitrary blocks of weaker voters}
+Let \(H=(h_1,\ldots,h_p)\), \(F=T_H e\), \(c=\max(\{b\}\cup W)\)
+and \(s=\max(b,a)\). Assume the hypotheses of Theorem~\ref{extremal-local}.
+Then \(a\le s\le c\le d\). Write \(L_W,U_W\) for the actual scores.
+The following constants refer to the two respective objectives.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+ & \(K\)&\(\lambda\)&\(\gamma\)&\(\beta\)&\(10^5(w_0,\dots,w_p)\)\\ \midrule
+Absolute&.220&.597&.7986&1&\( (11890,188,2156,4696,8667)\)\\
+Relative&.2715&.5726&.7864&.9709&\( (17834,1907,4922,10135)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+They satisfy \(\lambda<(1+a^2)/2\), \(\gamma>(3+d^2)/4\).
+First consider a competitor placing the core in increasing order.
+Gap \(i\) follows exactly \(i\) core voters. For \(s<t<c\), let
+\(n_i(t)\) count entries of \(W\) in this gap at least \(t\), and put
+\(n(t)=\sum_i n_i(t)\).
+
+\paragraph{The cost to the competitor.}
+Raise the competing floor to \(s\), deleting weaker entries, which
+gives an upper bound by Lemma~\ref{extremal-shape}. In a gap starting at
+\(s\), the magnitude remains in \([s,c]\). A voter of ability \(h\)
+can increase it by at most
+\[
+ y_x-x=\frac{(h-x)(1-x^2)}{2+x(h-x)}
+ \le (1-\lambda)(h-x)\qquad (x<h).
+\]
+Thus each update is bounded above by
+\(B_h(x)=\max(x,\lambda x+(1-\lambda)h)\).
+For \(h\le k\), \(B_k B_h(x)\ge B_h B_k(x)\), as is seen by separating
+\(x\ge h\), \(x<h\le B_k(x)\) and \(B_k(x)<h\). So the largest
+bound occurs for increasing abilities. Unrolling these affine updates
+gives the upper endpoint
+\[
+ e_i=c-\int_s^c\lambda^{n_i(t)}\,dt .
+\]
+This follows also by splitting the integral at the ordered abilities.
+After a core confirmation all weak voters copy. After a core dissent
+the raised floor sets the input to \(s\). An increasing continuation
+can therefore replace the gap by a floor \(e_i\).
+Write \(V(e_0,\ldots,e_p)\) for the resulting score, namely
+\[
+ G_p(x)=x,\quad
+ G_i(x)=p_xG_{i+1}(y_x)+(1-p_x)G_{i+1}(e_{i+1}),\qquad
+ V=G_0(e_0),
+\]
+where the vote in \(G_i\) has ability \(h_{i+1}\). These continuations
+are increasing by Lemma~\ref{extremal-shape} and the floor representation.
+The derivative bounds in Section 7 give
+\(\beta\partial_i V>w_i\) on \([a,d]^{p+1}\).
+With \(U_c=V(c,\ldots,c)\), integration yields
+\begin{equation}\label{extremal-uppercost}
+ \beta(U_c-U_W)\ge\int_s^c\sum_{i=0}^p w_i\lambda^{n_i(t)}\,dt.
+\end{equation}
+
+\paragraph{The cost to ADO.}
+For \(a\le c\le d,\ 0\le x\le c\), Section 7 verifies
+\begin{equation}\label{extremal-slope}
+ F(c)-(T_cF)(x)\le K(c^2-x^2)/(2d).
+\end{equation}
+This estimate concerns the last weak voter, who has ability \(c\)
+whenever \(c>b\). It uses the actual core continuation.
+
+\sectionhead{6. Summing the costs for all block lengths}
+Suppose \(c>b\). In increasing order, each weak vote of ability \(h\)
+with incoming magnitude \(X\le h\) produces \(X'\) satisfying
+\[
+ \E[h^2-(X')^2\mid X]\le\gamma(h^2-X^2)
+\]
+by \eqref{extremal-variance}. When passing from ability \(h\) to \(h'\) add
+\((h')^2-h^2\) to the deficit. For \(b\ge a\) the initial deficit
+relative to \(s=b\) vanishes. For \(b<a\), the deficit relative to
+\(s=a\) before the first voter at least \(a\) is at most \(a^2\).
+Let \(N\) count the entries of \(W\) at least \(s\). Applying these
+updates up to the input to the last weak voter, then \eqref{extremal-slope},
+gives
+\begin{align}
+ F(c)-L_W&\le
+ \frac K{2d}\left(\int_s^c 2t\,\gamma^{n(t)-1}\,dt
+ +\mathbf 1_{\{b<a\}}a^2\gamma^{N-1}\right)\notag\\
+ &\le K\int_s^c\gamma^{n(t)-1}\,dt+
+ \mathbf 1_{\{b<a\}}\frac{K a^2}{2d}\gamma^{N-1}.\label{extremal-lowercost}
+\end{align}
+Indeed a layer \(2t\,dt\) of squared deficit encounters \(n(t)\)
+voters, of which the last uses \eqref{extremal-slope}.
+
+\paragraph{Allocation over gaps.}
+For integers \(n_i\ge0\), \(n=\sum n_i\ge1\), \(k=p+1\), put
+\(A_n=k(\lambda^n\prod w_i)^{1/k}\). Then
+\[
+ \sum_i w_i\lambda^{n_i}>K\gamma^{n-1}.
+\]
+For \(1\le n<12\) the minimum is computed by multiplying the largest
+current weight by \(\lambda\) at each step. This takes the largest
+available decrement from \(k\) decreasing geometric lists, hence the
+largest \(n\) decrements overall. For \(n\ge12\), AM--GM gives
+the lower bound \(A_n\), and it suffices to check
+\(A_{12}>K\gamma^{11}\) and \(\lambda>\gamma^k\).
+If \(b<a\), on \([a,a+\eps/2]\) we have \(120\le n(t)\le N\).
+Here \(A_{120}>2K\gamma^{119}\), so the surplus over the first
+term of \eqref{extremal-lowercost} is at least \(\eps A_N/4\). This exceeds
+the second term since \(\eps A_{120}/4>(Ka^2/(2d))\gamma^{119}\)
+and \(A_N/\gamma^{N-1}\) increases. All finite comparisons use rational
+arithmetic after raising to the \(k\)th power where necessary.
+
+Combining \eqref{extremal-uppercost} and \eqref{extremal-lowercost} proves
+\(\beta(U_c-U_W)>F(c)-L_W\). For absolute loss this suffices.
+For relative loss write \(R=f(P^*)\), so \(1-R>\beta\).
+Then \((1-R)U_W-L_W<(1-R)U_c-F(c)\le R\), as required.
+If \(c=b\), every extra voter is redundant and Section 4 applies.
+
+\paragraph{Other core orders.}
+Bound \(U_W\) above by raising all gap floors to \(d\) and all core
+abilities to their upper endpoints. Bound \(L_W\) below by
+\(F_{\min}(a)-a\gamma^{120}\), where \(F_{\min}\) uses the lower
+endpoints. For \(b<a\) keep 120 weak votes reduced to \(a\), starting
+at zero. Their expected deficit in magnitude is at most
+\(a\gamma^{120}\) by the squared deficit estimate. For \(b\ge a\)
+one can omit this error. Section 7 checks the resulting strict upper
+bounds for all remaining permutations. This proves Theorem~\ref{extremal-local}.
+
+\sectionhead{7. Arithmetic for the two neighborhoods}
+All tests in \texttt{layers.py} use integer endpoints in units
+of \(2^{-128}\), rounding products and reciprocals outwards by
+integer division. The only reciprocals have positive denominators.
+A box for a decimal center is enlarged outwards at both ends.
+Comparisons involving the fixed constants also use exact fractions.
+
+\paragraph{Stationarity.}
+Propagate value, gradient and Hessian in the coordinate variables.
+Use \eqref{extremal-mean} for the last step in the increasing score, and
+\eqref{extremal-variance} for the preceding step, which needs only the second
+moment. For the competing score use the recurrence of Section 5 with
+a common floor. In addition to the product rule use
+\[
+ \nabla(1/v)=-v^{-2}\nabla v,\qquad
+ \nabla^2(1/v)=2v^{-3}\nabla v\,\nabla v^\top-v^{-2}\nabla^2v.
+\]
+For \(A=-\nabla^2 f-\mu I\), repeat the Schur complement
+\(A_{ij}\gets A_{ij}-A_{i1}A_{1j}/A_{11}\) for \(i,j>1\),
+then remove the first row and column. Every pivot has strictly
+positive lower endpoint. Completing squares proves the required
+positive definiteness. Values and gradients at the centers use
+the same calculation on point enclosures.
+
+\paragraph{Gap sensitivities.}
+In the recurrence for \(G_i\) write \(p=p_x,\ y=y_x,\ h=h_{i+1}\).
+Differentiating with respect to the current input uses
+\[
+ p'=(2+h^2-3x^2)/(4h),\qquad
+ p y'=(h+x)(1-y(h-2x))/(4h).
+\]
+The derivative is \(p'[G_{i+1}(y)-G_{i+1}(e_{i+1})]
++p y'G'_{i+1}(y)\). The derivative for the immediately following
+gap is \((1-p)G'_{i+1}(e_{i+1})\). Later gap derivatives are
+averaged with weights \(p,1-p\). Each occurrence of a variable gap
+uses the full interval \([a,d]\), enclosing all independent choices.
+This verifies the weights of Section 5. The endpoint tests for the
+other core permutations use the actual copying branches, all separated
+at the evaluation points. They give losses below \(0.0224588564\)
+and \(0.0290790646\), respectively.
+
+\paragraph{Divided differences for \eqref{extremal-slope}.}
+Let \(J=T_c F\), so \(J(c)=F(c)\). Carry the triple
+\((u(x),u(c),[u])\), where \([u]=(u(c)-u(x))/(c-x)\), extended
+by the derivative at coincidence. The input has triple \((x,c,1)\)
+and fixed parameters have zero third component. Use
+\[
+ [uv]=[u]v(x)+u(c)[v],\qquad
+ [u/v]=([u]-(u/v)(c)[v])/v(x).
+\]
+The active formula extends to \(x=c\) from below. Evaluate both
+branches, retaining \(c\) and all core abilities in their full
+intervals. Bisect only \(x\in[0,d]\) until the upper endpoint of
+\(2d[J]/(x+c)\) is less than \(K\), which takes 158 final intervals
+for absolute loss and 125 for relative loss. Evaluating the rational
+extension on a box crossing \(x=c\) merely enlarges the enclosure for
+\(x\le c\). No division by \(c-x\) enters the calculation.
+
+\sectionhead{8. Global comparison with four leaders}
+To prove Theorem~\ref{extremal-restricted}, exclude profiles outside Section 4 for each competing
+order. Pad with floor entries up to length four. Work on ordered boxes
+for \(z=(b,h_1,h_2,h_3,h_4)\) and fix a permutation. It suffices to
+cover the strict interior by continuity. A box with \(b>0.956\)
+is harmless since \(L\ge b\), as is one with \(h_4<0.044\) since
+\(L\ge h_4/2\) and \(U\le h_4\). The remaining tests in
+\texttt{global.cpp} use centered differences. Denote evaluation at the
+box midpoint by subscript 0 and write \(\Delta v=v-v_0\).
+Ordered lower and upper endpoints ensure the midpoint is ordered.
+
+\paragraph{A single observation.}
+For signed active input \(s=\pm x\), let \(r=s/h,\ D=2+s(h-s)\),
+\(p=(1+r)D/4,\ y=(h+s)/D\). The exact identities
+\begin{align*}
+ \Delta D&=s\Delta h+(h_0-s-s_0)\Delta s,\\
+ 4\Delta p&=D_0(\Delta s-r\Delta h)/h_0+(1+r)\Delta D,\\
+ 4p\Delta y&=(1+r)(\Delta h+\Delta s-y_0\Delta D)
+\end{align*}
+avoid a small denominator at a vanishing branch. If \(f,g\) denote
+the continuation values on the two branches, the change in the
+parent value is
+\[
+ (f_0-g_0)\Delta p_+ + p_+\Delta f+p_-\Delta g .
+\]
+Substitution expresses it as a linear combination of changes in the
+input and parameters, with interval coefficients. At the final
+increasing vote the exact coefficients of \(\Delta x,\Delta h\)
+are \((r+r_0)/2,(1-rr_0)/2\), respectively, for \(r=x/h\).
+
+\paragraph{Copying and resets.}
+In the competing recursion let \(X\) be the input, \(x=\min(X,h)\).
+The two continuations start at \(y_x+X-x=\max(y_x,X)\) and
+\(\max(b,y_{-x})\). This implements copying for \(X\ge h\), since
+the second probability then vanishes. For a positive part \(v_+\),
+write \(\Delta(v_+)=\alpha\Delta v\), with \(\alpha\in[0,1]\).
+Use 0 or 1 on a known side of zero. Across zero, if
+\(v\in[l,u]\), \(v_0>0\) permits \(\alpha\ge v_0/(v_0-l)\)
+and \(v_0<0\) permits \(\alpha\le u/(u-v_0)\).
+With \(v=h-X\), \(x=h-v_+\) gives
+\(\Delta x=\alpha\Delta X+(1-\alpha)\Delta h\).
+Use \(\alpha=1\) when the input is the floor. Add the change in
+\(X-x\) on confirmation and use the same positive-part rule on
+\(y_{-x}-b\) for dissent. This covers equality and all changes of
+branch without assuming differentiability at a switch.
+
+\paragraph{Ranges.}
+On \(0\le x\le h\), confirmation magnitude increases in both
+arguments and dissent magnitude increases in \(h\) and decreases
+in \(x\). For example the derivative numerator in \(x\) for dissent
+is \(h^2+2hx-x^2-2\le2h^2-2\). Thus endpoint evaluations suffice,
+clipping \(x\) to \(h\) where necessary. At the singular corner
+\(x=h=1\) use the bound \([0,h/2]\) for the inactive dissent branch.
+Ratios \(x/h\) use \([0,1]\) if a box reaches \(h=0\).
+
+\sectionhead{9. Coverage and verification record}
+The two quantities to bound above on a box are
+\[
+ U-L-2t_{\mathrm a},\qquad U-L-t_{\mathrm r}(1+U),
+\]
+where each \(t_j\) is its Section 4 witness \(D_0\) decreased by
+\(10^{-13}\), rounded in binary64. These thresholds are strictly
+below the certified center values. For each quantity the midpoint
+enclosure plus the sum of coefficient intervals times \(z_i-z_{0i}\)
+is an enclosure by Section 8. Adding a nonnegative multiple of
+\(z_j-z_i\) for \(i<j\) is allowed for an upper bound. The code
+uses this to cancel opposite signs on overlapping coordinate ranges.
+
+An upper endpoint at most zero settles the test. Otherwise one may
+refer the entire box to Theorem~\ref{extremal-local} if every coordinate lies
+within \(0.000045\) of the corresponding rounded center, repeating
+the floor center on the left for padding. The rounding errors of the
+stored centers and endpoints are below \(10^{-14}\), leaving room
+inside \(\eps=0.00005\). All other boxes are bisected in a coordinate
+with largest outstanding upper contribution. Intersect earlier upper
+endpoints or later lower endpoints with the split as imposed by
+ordering. The two children cover all ordered inputs in the parent.
+A failed split, invalid interval or excessive depth halts the test.
+
+\paragraph{Arithmetic and result.}
+The calculation assumes IEEE 754 binary64, round to nearest,
+without contraction or reassociation. Each elementary arithmetic
+interval operation on rounded endpoints \(l,u\) widens both ends by
+\(2^{-51}(1+\max(|l|,|u|))\). This covers rounding of the original
+operation and of the widening itself. Indeed with \(v=2^{-53}\)
+the initial endpoint error is at most \(v|l|/(1-v)+2^{-1073}\)
+for the lower endpoint, and likewise for the upper. The padding
+is at least \(4v(1-v)(1+\max(|l|,|u|))\), leaving more than one
+rounding error after the final addition or subtraction. Negation,
+taking extrema and scaling by \(1/2\) on the dyadic box coordinates
+are exact. The code checks the range and rounding mode.
+
+All 24 permutations together required \(24\,007\,158\) visited boxes,
+with maximum depth 101. The absolute and relative tests invoked
+the local result \(16\,138\) and \(7\,779\) times respectively.
+Every other terminal comparison was strictly below the corresponding
+center value. This completes the proof of Theorem~\ref{extremal-restricted}.
+
+\paragraph{Reproduction.}
+The following commands run the exact checks and the global
+interval comparison. The first script requires SymPy. The remaining Python scripts
+use the standard library with assertions enabled.
+\begin{small}
+\begin{verbatim}
+python3 contraction.py
+python3 layers.py
+python3 deletion.py
+c++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -pthread \
+    global.cpp -o global
+./global 5
+\end{verbatim}
+\end{small}
+The final argument is a thread count. For a separate numerical
+diagnostic, compile \texttt{reference.cpp} with the same flags. Its
+160,000 comparisons against direct signal integrals agreed within
+\(3\cdot 10^{-14}\) of the enclosures. The global calculation is a
+computer-assisted proof for the stated finite domain. The exponential
+bound applies independently of that calculation. No assertion about
+the absence of a distant maximizing profile with more leaders enters
+either argument.
+
+\sectionhead{10. What remains to prove}
+Theorem~\ref{extremal-local} allows the unrestricted question to be separated
+from the equality cases. For \(m\ge p+120\), consider profiles of
+exactly \(m\) leaders. Set aside profiles in which
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\item the strongest \(p\), in increasing order, lie in the interiors
+of \(I_1,\ldots,I_p\), respectively, and
+\item the next 120 largest abilities all lie in
+\((P_0-\eps/2,d)\).
+\end{itemize}
+Let \(B_{m,j}\) be the maximum over the closed complement, all
+floors and all competing permutations. Denote the corresponding
+error in Theorem~\ref{extremal-limit} by \(E_{m,j}\). Then
+\begin{equation}\label{extremal-criterion}
+ C_{\infty,j}\le\max\{C_{4,j},B_{m,j}+E_{m,j}\}.
+\end{equation}
+Indeed, pad shorter lists with floor entries and apply the truncation
+of Section 3 to longer lists. If the projected list lies in the set
+aside, its leading \(p+120\) entries already force the original
+profile, padded if necessary, to satisfy Theorem~\ref{extremal-local}.
+Otherwise use the error bound of Section 3 directly for this list,
+unless the original loss is already below \(C_{4,j}\).
+
+Thus, for example, it would suffice to bound the two complementary
+maxima at \(m=2000\) below the respective four-leader maxima by
+\(2\cdot10^{-15}\) and \(7\cdot10^{-20}\).
+For a rational check of the error sizes, use
+\(\exp(x)\ge\sum_{r=0}^{100}x^r/r!\) at
+\(x=1999(0.01756)\) and \(1999(0.02258)\).
+The complementary bounds themselves are unproved. The dimension
+makes direct enumeration of this sufficient test impractical.
+
+\paragraph{An obstruction to induction by deleting the weakest leader.}
+A tempting reduction would discard the weakest leader, keep the
+others fixed, and choose the best new floor and order. This can
+decrease both losses. With floor \(0.59\) and increasing word
+\[
+ (0.61,\ 0.80,\ 0.81,\ 0.87,\ 0.96),
+\]
+direct substitution gives absolute loss above \(0.0168053\) and
+relative loss above \(0.0189838\). Remove \(0.61\). For all 24 orders
+of the remaining list \(H\) and all floors in \([0,0.80]\) the
+respective losses are below \(0.016794\) and \(0.018977\).
+
+Here is the finite rational check. On a floor interval \([l,u]\),
+compute \(U(u,w)\) and \(L(l,H)\). These are an upper bound on
+the competing score and a lower bound on the increasing score by
+Lemma~\ref{extremal-shape} and monotonicity of \(P_b\) in \(b\). If both
+losses evaluated at these two scores are below the stated thresholds,
+accept the interval. Otherwise bisect it and repeat. Starting from
+\([0,0.80]\) for each order visits 3,852 intervals in total.
+The code in \texttt{deletion.py} uses fractions throughout.
+This obstruction concerns a proposed proof step. The example is
+strictly below both restricted global maxima.
+
+\sectionhead{11. A compact formulation and a converse}
+There is a precise sense in which the sufficient test in Section 10 is
+complete for \emph{unique} optimality. Consider nonincreasing infinite
+sequences \(x_1\ge x_2\ge\cdots\) in \([0,1]\). For a given \(x\)
+let \(L_m(x),U_m(x)\) denote the scores for the top \(m\) entries with
+floor \(x_{m+1}\), optimizing the competing word. Write
+\(d_m(x)=D_j(U_m(x),L_m(x))\). This uses only finite words.
+
+Both component scores decrease weakly with \(m\). For \(U_m\),
+discarding one leader and increasing the floor dominates every
+previous competing gap. For \(L_m\), the magnitude after the new
+weakest leader, started at the new floor, cannot exceed the old
+floor. Thus \(d(x)=\lim_m d_m(x)\) exists, although the differences
+need not be monotone. Its supremum is \(C_{\infty,j}\), since finite
+profiles embed by repeating their floor forever and
+\(d_m(x)\le C_{m,j}\). Let \(x^*\) list the core of \(P^*\) in
+decreasing order followed by its floor forever.
+
+\begin{theorem}\label{extremal-compact}
+The extended problem attains its supremum. Its unique maximizer is \(x^*\) if and only if
+for some finite \(m\ge p+120\),
+\[
+ B_{m,j}+E_{m,j}< C_{4,j}.
+\]
+\end{theorem}
+\begin{proof}
+Fix \(m\) and apply Section 3 to any longer projection of \(x\).
+The retained floor is always \(x_{m+1}\). Passing to the limit gives
+\[
+ d(x)\le\max\{D_0,d_m(x)+E_{m,j}\}.
+\]
+Each \(d_m\) is continuous in its first \(m+1\) coordinates. Take
+profiles with values tending to \(C_{\infty,j}>D_0\), and extract a
+coordinatewise convergent subsequence by successive subsequences in
+\([0,1]\) and a diagonal choice. At its limit \(x\), the displayed
+bound yields \(C_{\infty,j}\le d_m(x)+E_{m,j}\) for every fixed \(m\).
+Now send \(m\) to infinity to obtain attainment.
+
+On the open set specified in Section 10, Theorem~\ref{extremal-local} bounds
+\(d\) by \(C_{4,j}\). Equality still forces \(x=x^*\).
+Indeed put \(c=x_{p+1}\) and \(b_\infty=\lim_i x_i\).
+If \(c>b_\infty\), take a closed interval of positive length strictly
+inside \((\max(b_\infty,P_0-\eps/2),c)\). On this interval the counts
+\(n(t)\) in Section 6 are uniformly bounded for all large projections,
+since only finitely many entries reach its left endpoint. Thus the
+strict allocation inequality has a positive minimum surplus there,
+over finitely many count vectors. This interval is disjoint from the
+band used to cover the initial deficit. Integration gives a uniform
+positive loss gap for every increasing core order, and the other
+orders have a uniform gap by Section 7. If \(c=b_\infty\), all
+remaining entries are equal and Section 4 gives the assertion.
+
+The strict finite test excludes the closed complement by the first
+displayed bound in this proof. Conversely, if the test always fails,
+choose an optimizer of each \(B_{m,j}\) and repeat its floor forever.
+These sequences lie in the closed complement and have values at
+least \(C_{4,j}-E_{m,j}\). The same diagonal argument gives a point
+of that complement with value at least \(C_{4,j}\), precluding unique
+optimality of \(x^*\).
+\end{proof}
+
+\sectionhead{12. Infinite tails with a positive limit}
+The compact problem admits a further analytical reduction. Throughout
+this section \(x_i\) are abilities in decreasing order. We write \(z\)
+for the incoming posterior magnitude.
+
+\begin{theorem}\label{extremal-positivetail}
+Suppose \(x_i\downarrow b>0\) and \(x_i>b\) for every \(i\).
+For either objective, \(d_m(x)\le d_{m-1}(x)\) for all sufficiently
+large \(m\), strictly whenever \(x_m>x_{m+1}\). In particular
+\(d(x)\) is strictly beaten by a finite profile.
+\end{theorem}
+
+\paragraph{A lower bound on the influence of the input.}
+Set \(\kappa=b/2\). For a fixed floor \(t\ge b\), any suffix value
+\(f\) is increasing, convex and 1-Lipschitz. At an active observation
+of ability \(h\), put \(p=p_z,\ y=y_z,\ v=y_{-z}\) and \(g=P_t f\).
+For \(z\ge t\), at points of differentiability,
+\[
+ (T_h g)'(z)
+ =p'(g(y)-g(v))+p y'g'(y)+(1-p)v'g'(v)
+ \ \ge\ [p y'+(1-p)v']g'(y).
+\]
+Here \(p'\ge0,\ v'\le0\), and \(g'(v)\le g'(y)\) by convexity.
+The branch maps have nonzero derivative on the open active interval,
+so the chain rule holds almost everywhere. With
+\(D=4(1-z^2)-z^2(h^2-z^2)\), direct differentiation yields
+\[
+ p y'+(1-p)v'=\frac zh
+ \left(1-\frac{4(1-z^2)^2-(h^2-z^2)^2}{2D}\right)
+ \ge \frac z{2h}\ge\kappa .
+\]
+Indeed \(D\) minus the numerator of the fraction is
+\(z^2[4(1-z^2)-(h^2-z^2)]+(h^2-z^2)^2\ge0\).
+On a copying interval the continuation is unchanged.
+Thus if the confirming output always lies in a region where
+\(f'\ge A\), the new slope is at least \(\kappa A\) on activity.
+The same bound holds on copying when \(f'\ge A\) at the input.
+Integrating is legitimate since all continuations are Lipschitz.
+
+In particular, for \(d>t\), if at most \(J\) leaders of a word have
+ability at least \(d\), its continuation has slope at least
+\(\kappa^J\) on \([d,1]\). Proceed backwards, since confirmation
+never decreases the magnitude, and leaders below \(d\) copy there.
+This bound uses only the confirming branch for propagation, but
+accounts for the possibly negative derivative of the dissent branch.
+
+\paragraph{A fixed initial set of ranks.}
+Choose an integer \(k\) so large that
+\(\kappa^{1/k}>\theta(b)=(4+b^2)/5\). There are only finitely many
+entries at least \(2b\), say \(N\). Choose \(P\ge N+(N+1)k\) with
+\(x_P>x_{P+1}\), possible since the sequence never attains \(b\).
+Call the strongest \(P\) voters the core. Set
+\[
+ y_*=\frac{x_P+b}{2+b(x_P-b)}>b,\qquad
+ d=(y_*+b)/2,\qquad J=\#\{i:x_i\ge d\}<\infty .
+\]
+In every sufficiently long projection, \(t=x_{m+1}\le x_m<d\).
+Every core confirmation from \(z\ge t\) leaves magnitude at least
+\(y_*\), as does copying by a core voter.
+
+\sectionhead{13. Forcing a gain when raising the floor}
+\paragraph{Every core voter must sometimes dissent.}
+Fix a competing order maximizing \(U\) at floor \(t=x_{m+1}\).
+Temporarily remove a core voter \(h\), writing \(G\) for the remaining
+word's continuation. Reinserting \(h\) first increases \(G(t)\) by
+at least
+\[
+ \tfrac12\{G(y_*)-G(d)\}\ge\tfrac12(y_*-d)\kappa^J .
+\]
+Indeed the confirming outcome has probability at least \(1/2\), and
+the other outcome leaves magnitude at least \(t\). Optimality requires at least
+this gain at the actual position. At an active input \(z\ge t\), monotonicity and
+the Lipschitz bound give the following upper bound on the gain,
+\[
+ p(y-z)+(1-p)(v-z)_+
+ =(1-p)\{z+v+(v-z)_+\}\le2(1-p),
+\]
+by \(p(y-z)=(1-p)(z+v)\). On copying the gain is zero.
+Hence the unconditional probability of dissent for each core voter
+is at least \(\eta=(y_*-d)\kappa^J/4>0\).
+
+\paragraph{A gap that still transmits the floor.}
+Among the core voters in competing order, at least \(k\) consecutive
+ones have abilities below \(2b\), by the choice of \(P\). Each of
+their dissents resets the magnitude to \(t\). After such a reset
+the next core voter receives an input at most \(x_{P+1}\), since
+all intervening voters are outside the core. Its conditional dissent
+probability is at least
+\[
+ q_*=\min_{\substack{x_P\le h\le1\\0\le z\le x_{P+1}}}
+ \frac{(h-z)(2-z(h+z))}{4h}>0 .
+\]
+Thus the event that the first \(i\) in the run all dissent has
+probability at least \(\eta q_*^{k-1}\) for each \(1\le i\le k\).
+
+At least one of the \(k\) gaps immediately following these voters
+contains \(s\le m/k\) noncore voters. Raise only the reset immediately
+before this gap from \(t\) to \(t'=x_m\), keeping the same order.
+On the corresponding event the suffix input increases by \(t'-t\).
+The suffix slope on \([t,1]\) is at least \(\kappa^{s+1+J}\).
+Indeed, after the next core confirmation or copy the magnitude is
+at least \(y_*>d\). Apply Section 12 there and then propagate the
+bound through that core vote and the \(s\) intervening voters. If
+there is no next core vote, \(\kappa^s\) suffices. Raising every
+other floor and the initial value only helps, so the competing
+score increases by at least
+\[
+ \eta q_*^{k-1}\kappa^{1+J}(\kappa^{1/k})^m(t'-t).
+\]
+By the proof of \eqref{extremal-osc}, the increasing score rises by at most
+\((t'-t)\prod_{i=2}^m\theta(x_i)\). The \(m\)th root of this product
+tends to \(\theta(b)<\kappa^{1/k}\) by averaging logarithms.
+Both loss functions have derivative at least \(1/4\) in \(U\)
+and derivative of magnitude at most one in \(L\). The comparison
+therefore favors \(t'\) strictly for large \(m\) whenever \(t'>t\).
+At \(t'\) the weakest voter is redundant, giving \(d_{m-1}(x)\)
+after reoptimization. There are infinitely many strict drops.
+This proves Theorem~\ref{extremal-positivetail}.
+\par\endgroup

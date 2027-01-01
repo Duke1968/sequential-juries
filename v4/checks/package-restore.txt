@@ -1,0 +1,27 @@
+[PASS] 3360 supporting files reconstructed and verified
+[PASS] Restored and verified 3359 files including 357 external tables
+[PASS] 351 audited routes by identity, stage, markers and reference-log digest.
+Receipt statuses {'EXECUTED': 116, 'RECHECKED': 5, 'PASS': 69, 'PANELS': 165, 'SYMBOLIC': 1}
+references 214 unmatched 0 []
+[PASS] archived DAG 214 666
+[PASS] all current route sources, documented old versions 1
+receipts 356 351 unique routes 0 unmatched []
+[PASS] revised dependency order 255 749
+[PASS] sixth and seventh positions, 256 high/low masks apiece
+[PASS] 31 reachable routes, 195 replay entries, 485 located assets, 9 reported, 2 matched, 183 replayed
+[PASS] Evidence inventory, without re-executing interval searches.
+All honest winners ['34512', '34521']
+34521 floor at 10^12 631849287374
+24531 floor at 10^12 629966632700
+43215 floor at 10^12 599781208908
+43251 floor at 10^12 606399475699
+34215 floor at 10^12 603206049465
+34251 floor at 10^12 619518888740
+[PASS] Exact likelihoods on all 120 orders
+345 magnitude floor 95430 gap floor 23427 accuracy enclosure 631806 631893 all in units of 10^-6
+24531 accuracy enclosure 629701 630233 units of 10^-6
+[PASS] honest separation over the closed box and both winners at the center
+[PASS] 17 identities for the four-observation reduction
+[PASS] 38 symbolic identities
+[PASS] 2585 signed pairs with contact. Tie posteriors ['-18476278/48782645', '-7214426/17105415', '685438/1934717']
+[PASS] 240 rotations, including h=u, h=U, z=C and z>1

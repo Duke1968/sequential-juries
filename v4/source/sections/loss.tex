@@ -1,0 +1,119 @@
+\clearpage
+\section{How costly is ADO?}\label{sec:loss}
+The number of orders required for exact optimization and the loss from using one simple order measure different features of the problem. A committee may regard the extra accuracy of an exhaustive comparison as too small to justify departure from a transparent ordering rule. We ask how much it could sacrifice, without choosing a distribution over ability profiles.
+
+\subsection{Two measures on the same domain}
+Return to Model I with \(0<a_1<\cdots<a_n<1\) and equal priors. For each profile let \(R_A(a)=\rho(\mathrm{ADO})\) and \(R^*(a)=\max_\pi\rho(\pi)\). Define
+\begin{equation}\label{eq:loss}
+ \Delta_n=\sup_a\big(R^*(a)-R_A(a)\big),\qquad
+ \delta_n=\sup_a\frac{R^*(a)-R_A(a)}{R^*(a)}
+         =1-\inf_a\frac{R_A(a)}{R^*(a)} .
+\end{equation}
+The first quantity measures lost probability of a correct decision. The second measures the fraction of optimal accuracy sacrificed at the same profile. We optimize the two functions separately. In particular, dividing the worst absolute loss by the optimal score at its limiting profile need not give the worst relative loss. The denominator is accuracy, so the relative loss does not measure an increase in the probability of error.
+
+\begin{table}[ht]
+\centering
+\caption{Worst-case performance of ADO under honest voting. The two columns use different units. Approximate entries round certified enclosures. Each interval in the last row contains a single limit.}\label{tab:loss}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Jury size& Absolute, percentage points & Relative, percent\\
+ & \(100\Delta_n\) & \(100\delta_n\)\\\midrule
+3 & 0 & 0\\
+5 & \(\simeq 0.026244\)&\(\simeq0.042169\)\\
+7 & \(\simeq 0.103071\)&\(\simeq0.152697\)\\
+Every odd \(n\ge9\)&\(\le4\)&\(\le4.5\)\\
+Limit through odd sizes & \((2.2458856,4]\)&\((2.9079064,4.5]\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[Small juries, computer-assisted]\label{thm:loss-small}
+Both losses vanish at three. In probability units the following strict enclosures hold.
+\begin{align*}
+ .00026243678978859546204216116&<\Delta_5<.00026243678978859546204216117,\\
+ .00042168839978243384035470587&<\delta_5<.00042168839978243384035470588,\\
+ .001030706102814208&<\Delta_7<.001030707,\\
+ .001526968030176480&<\delta_7<.001526969.
+\end{align*}
+At five voters neither supremum is attained on the strict domain. Each has a unique limiting profile, different for the two criteria.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:three} gives the first assertion. For five, Theorem~\ref{thm:five} reduces the numerator to the positive part of the gain from DADO. Where that gain is positive the optimal denominator is the DADO score. Appendix~\ref{pr:lg5} isolates two neighborhoods, excludes the complement and verifies the optimum on each relevant face. The limiting profiles, rounded here only for interpretation, are
+\[
+\begin{array}{c|ccccc}
+ &a_1&a_2&a_3&a_4&a_5\\\hline
+ \Delta_5&.182440&.232932&.290638&.290638&.396445\\
+ \delta_5&.169474&.216666&.271052&.271052&.368155 .
+\end{array}
+\]
+The equality \(a_3=a_4\) puts both profiles on the boundary. A supremum over strict profiles is the relevant guarantee.
+
+For seven, the lower witnesses in Appendix~\ref{pr:lg7} are checked against all \(7!\) orders. For the upper bounds one can test each word separately. For instance \(1-R_A/R^*\le r\) is equivalent to \((1-r)\rho(\pi)\le R_A\) for every candidate \(\pi\). Theorem~\ref{sev:main} reduces the comparison to eight rows and excludes the third-position maximum when \(2M\ge3B\). The remaining comparisons use finite differences with explicit bounds at switches between voting and copying. The enclosures alone imply no uniqueness or attainment assertion at seven.
+\end{proof}
+Thus ADO retains more than \(99.8473031\%\) of optimal accuracy at seven, even though seven additional orders are necessary for an exact universal rule.
+
+\subsection{Bounds without an optimal-order classification}
+\begin{theorem}[All larger sizes]\label{thm:loss-uniform}
+For every odd \(n\ge9\),
+\[
+ .001310<\Delta_n\le .040,\qquad .002046<\delta_n\le .045 .
+\]
+For every odd \(n\ge399\) the lower bounds improve to \(.022451\) and \(.029078\), respectively.
+\end{theorem}
+\begin{proof}
+Appendix~\ref{pr:lg7} constructs explicit competing orders and estimates the accuracy recovered with additional voters. A feasible competitor gives a lower bound on each loss because both criteria increase with the competitor's score when ADO is held fixed. The same appendix gives preliminary upper bounds. Appendix~\ref{pr:limits} sharpens these bounds by enclosing the score of any competitor while bounding the ADO score from below on the same region. Allowing additional observations and a history-dependent choice of some observations gives an upper bound on what a fixed competitor can realize. The final integer calculation covers the whole domain without an enumeration of optimal orders for growing \(n\).
+\end{proof}
+
+\paragraph{Why a large jury can still lose accuracy.}
+An identical group of voters can have a useful role even when none is as able as the leaders. If a leader's dissent reduces the magnitude of the public bias below the group's ability, further ballots can restore part of that magnitude. ADO concentrates its strongest voters in one increasing block. A competitor can place sufficiently many members of the group between successive leaders. The resulting repeated opportunities to recover information are captured by a one-variable operation.
+
+For a voter of ability \(h\), let \(T_h f(x)\) denote the conditional expectation of \(f\) of the next magnitude given current magnitude \(x\), using the honest transition. In this auxiliary problem take observations without stopping. Write \(e(x)=x\) and
+\[
+ P_b f(x)=f(\max\{b,x\}),\qquad 0\le b\le1 .
+\]
+Above \(b\), voters of ability \(b\) copy. Below \(b\) a long block approaches the value of the projection \(P_b\). We call \(b\) the floor. A leader is a voter above it. A finite list \(H\) of leaders can contain repetitions. For a permutation \(w=(w_1,\ldots,w_j)\) of the list put
+\[
+ L(b,H)=(T_{H^\uparrow}e)(b),\qquad
+ U(b,w)=(T_{w_1}P_b\cdots T_{w_j}P_b e)(b).
+\]
+The operators act in chronological order from the left. In \(L\) the abilities are increasing. The empty list has both values equal to \(b\). For \(u=U(b,w)\), \(l=L(b,H)\), the two objectives on magnitudes are
+\[
+ D_{\rm a}(u,l)=\frac{u-l}2,\qquad
+ D_{\rm r}(u,l)=\frac{u-l}{1+u}.
+\]
+Let \(C_{m,j}\) maximize the indicated objective over the floor, a list of at most \(m\) leaders and a fixed permutation, for \(j\in\{\mathrm a,\mathrm r\}\). Redundant entries at the floor can be deleted. This representation separates the ability distribution from the number of voters used to approximate the group at the floor.
+
+\begin{theorem}[Limits and finite attainment]\label{thm:limits}
+Along odd jury sizes,
+\[
+ C_{\rm a}=\lim_n\Delta_n=\sup_m C_{m,\mathrm a},\qquad
+ C_{\rm r}=\lim_n\delta_n=\sup_m C_{m,\mathrm r}.
+\]
+Each supremum on the right is attained at some finite \(m\). The two constants satisfy
+\[
+ .022458856468155948<C_{\rm a}\le .040,\qquad
+ .029079064622356830<C_{\rm r}\le .045.
+\]
+For either constant \(C\) there are explicit rational numbers \(B_m\) such that
+\[
+ B_m\le C\le B_m+9/m,\qquad
+ C=B_1+\sum_{i\ge0}\big(B_{2^{i+1}}-B_{2^i}\big).
+\]
+The summands are nonnegative.
+\end{theorem}
+\begin{proof}
+For the lower comparison insert repeated blocks of ability \(b\) between the finitely many leaders of a fixed competitor. Approximate ties by strict profiles. For the upper comparison remove sufficiently low observations and dominate each intervening group by its floor projection. The two directions and the explicit rational discretization are proved in Appendix~\ref{pr:limits}. The numerical lower endpoints use strict rational witnesses, and the upper limits follow from Theorem~\ref{thm:loss-uniform}. Appendix~\ref{pr:extremal} bounds the cost of truncation exponentially in the number of leaders. Appendices~\ref{pr:tails} and~\ref{pr:attain} treat possible infinite tails. The latter proves that every maximizing nonincreasing profile is eventually constant, which yields finite attainment in the auxiliary problem.
+\end{proof}
+
+\begin{theorem}[At most four leaders, computer-assisted]\label{thm:loss-leaders}
+After removing redundant entries at the floor, each restricted maximum is unique. The maximizing competing order is increasing in both cases. The absolute maximum uses four leaders and the relative maximum three. Their values satisfy
+\begin{align*}
+ .022458856468155948797202&< C_{4,\mathrm a}<.022458856468155948797203,\\
+ .029079064622356830387273&< C_{4,\mathrm r}<.029079064622356830387274 .
+\end{align*}
+\end{theorem}
+\begin{proof}
+Appendix~\ref{pr:extremal} isolates the candidate maxima and excludes all other configurations with at most four leaders. The local comparisons in Appendices~\ref{pr:extremal} and~\ref{pr:attain} also cover arbitrary numbers of additional leaders near the proposed profiles.
+\end{proof}
+Finite attainment gives no prescribed upper bound of four. Equating the two restricted values with the unrestricted limits requires a global comparison. For each fixed odd size both losses are real algebraic numbers, and the sequences have finite total variation by Appendix~\ref{pr:tails}. These results leave the signs of successive changes undetermined.
+\par

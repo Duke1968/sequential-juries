@@ -1,0 +1,6 @@
+[PASS] curvature, moment, slope, floor identities
+[PASS] separation, slope contraction, floor and count comparisons
+[PASS] strict benchmark profiles
+[PASS] exclusion of one leader in the three objectives
+[PASS] repeated-voter polynomial, gap rates and insertion derivatives
+[PASS] simultaneous tangent supports, terminal tie coefficients and Taylor constants

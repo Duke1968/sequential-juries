@@ -1,0 +1,47 @@
+\subsection{Nine jurors. Forty-eight indispensable orders}\label{sec:nine}
+The jump from seven voters to nine is qualitative. The weakest voter can be indispensable before the last seat. Even in the absence of a full classification one can give sharp answers to three separate questions about the nine-voter problem.
+
+\begin{theorem}[Nine voters, computer-assisted]\label{thm:nine}
+In Model I let \(0<a_1<\dots<a_9=M<1\), \(d=a_7/M\) and \(e=a_8/M\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Every sufficient family contains all 48 words in Table~\ref{tab:nine}. Each wins uniquely on an open set.
+\item In every optimal order the strongest voter acts by position five. The bound is sharp.
+\item The largest constant \(c\) such that \(e\le c\) guarantees ADO at every profile is \(16/45\). Throughout this region every optimum starts with \word{56789}.
+\item For fixed \(0<d<e<1\), all choices of the six lower strengths and scale give precisely the 24 winners \(\word{56789}\pi\), with \(\pi\) any permutation of \(\word{1234}\), if and only if \(8e+39d\le16\). This is also the exact region guaranteeing an optimum with only five informative voters uniformly in the same parameters.
+\end{enumerate}
+\end{theorem}
+\begin{table}[htb]
+\centering\small
+\caption{Necessary orders for nine voters. Concatenate each prefix with each suffix in its row. Counts are numbers of words, with one strict rational witness per word.}\label{tab:nine}
+\begin{tabular}{@{}llr@{}}\toprule
+Prefix through 9 & Suffixes & Count\\\midrule
+\juryrows sections/nine-rows.tex
+\midrule
+& Total & 48\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+Appendix~\ref{pr:nine} gives the certificates and reductions. Part (i) uses two independent likelihood calculations per witness. Part (ii) eliminates positions after the quota by comparing fixed replacements. The comparison includes possible equalities. Parts (iii) and (iv) follow from separate analyses of dissent after agreement. The reverse directions use strict profiles outside the stated regions.
+\end{proof}
+
+The threshold for the full tie pattern based on \(e\) alone is \(16/47\), since \(d\) can approach \(e\) from below. Based on \(d\) alone it is \(8/39\), since \(e\) can approach one. ADO can therefore be guaranteed even when the full tie pattern cannot. The two uniform claims quantify over the lower abilities and the scale. They do not exclude additional profiles with the same winners.
+
+\paragraph{What is known outside the guaranteed regions.}
+At every optimum at least five voters are informative. For an optimum with exactly five, the informative voters occupy the first five seats. Their possible prefixes are
+\[
+ \word{56789},\quad\word{56798},\quad\word{56897},\quad\word{57896}.
+\]
+Each class occurs and its 24 suffixes are equivalent. Thus four representatives suffice and are necessary on profiles admitting such an optimum. This explains how a large number of tied words can coexist with a short decision rule.
+
+Near equal abilities, if \(16a_1\ge15M\), put \(t=M^2\). Name the four orders
+\[
+ W_1=\word{357896421},\quad W_2=\word{457896321},\quad
+ W_3=\word{467895321},\quad W_4=\word{567894321}.
+\]
+At fixed ratios, compare \(W_1,W_2\) up to \(7/32\), \(W_2,W_3\) from \(7/32\) to \(5/8\), and \(W_3,W_4\) thereafter. Retain all winners of the indicated comparison. There is one interior switch in each of the first two ranges. In the last range a switch occurs exactly when \(\rho_{W_4}(1)>\rho_{W_3}(1)\), using the continuous extension to scale one. Both behaviors occur. Appendix~\ref{pr:nine} identifies the comparisons and the region-specific evidence.
+
+The 48 strict winners require 27 words with the strongest voter fourth and 21 with that voter fifth. The upper bound on the position rules out later optima. The counts alone give no exclusion of other words at earlier positions or of other prefixes ending at fourth or fifth.
+
+\input{sections/nine-class}
+\par

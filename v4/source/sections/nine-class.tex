@@ -1,0 +1,29 @@
+\subsection{How much of the nine-voter problem is settled?}
+Let \(\mathcal D_j\) denote the profiles admitting at least one optimum with exactly \(j\) informative voters. Membership refers to the existence of an optimum. The sets need not be treated as a partition.
+
+\begin{proposition}[Informative subdomains]\label{thm:subdomains}
+The minimum sufficient family sizes on \(\mathcal D_5\) and \(\mathcal D_5\cup\mathcal D_6\) are respectively four and ten. Ten are necessary on \(\mathcal D_6\) alone. On \(\mathcal D_7,\mathcal D_8,\mathcal D_9\), respectively, the lower bounds are 10, 26 and 48.
+\end{proposition}
+\begin{proof}
+For five informative voters the four prefixes in Section~\ref{sec:nine} each admit 24 tails. The separating profiles force a choice from each class, giving \(24^4\) minimum families. For six informative voters define
+\[
+ \begin{split}
+ H=\{&\word{456897},\word{457896},\word{467895},\word{467985},\word{468975},\\
+     &\word{478965},\word{567894},\word{567984},\word{568974},\word{578964}\}.
+ \end{split}
+\]
+Append \word{321} to each. The deferral comparison and the fourth-position exclusions in Appendix~\ref{pr:nine} leave precisely these ten projections on the six largest abilities. Each projection is required on \(\mathcal D_6\). The ten extended words include an extension of each of the four shorter prefixes. For seven and eight informative voters the lower bounds use disjoint sets of maximizing orders, and for nine they use unique winners at which every voter is informative. Appendix~\ref{pr:nine} gives the witness procedures. The three lower bounds cannot be added.
+\end{proof}
+All ten extended words occur in Table~\ref{tab:nine}. Consequently a counterexample to sufficiency of the 48 words must have at least seven informative voters in \emph{every} optimum. It must also satisfy \(45a_8>16a_9\) and \(8a_8+39a_7>16a_9\). These are necessary conditions on the remaining search.
+
+\paragraph{A tie outside the list.}
+At \(128a=(1,2,20,30,50,60,70,80,90)\) the exact maximizers are
+\[
+ \word{567891432},\quad\word{567892431},\quad
+ \word{567894312},\quad\word{567894321}.
+\]
+The first and third are absent from the list, and the third has an increasing final pair. The other two are in the list. Thus the 48 words already fail as a catalogue of every tied winner, even though this example is consistent with their sufficiency.
+
+\paragraph{An exact decision for a rational profile.}
+For rational inputs the stopped tree has rational branch probabilities. One can screen every permutation with outward enclosures, retaining each order whose upper bound reaches the best lower bound. Refine the survivors and compare any remaining ties using exact fractions. The program \path{n9/select/choose.py} does this on all \(9!\) words. If only one optimum is wanted, Theorem~\ref{thm:nine} and the final-pair comparison leave \(5\cdot8!/2=100{,}800\) representatives. The factor of five selects the seat of the strongest voter. To recover all ties without a last-pair equality test one may instead retain all \(5\cdot8!\) early words.
+\par

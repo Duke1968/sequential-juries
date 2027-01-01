@@ -1,0 +1,2336 @@
+\clearpage\section{Finite attainment of the limiting extrema}\label{pr:attain}
+\begingroup
+\let\A\undefined\newcommand{\A}{\rho_A}
+\let\D\undefined\newcommand{\D}{\rho_D}
+\let\op\undefined\newcommand{\op}{\rho_*}
+\let\abs\undefined\newcommand{\abs}{\Delta}
+\let\rel\undefined\newcommand{\rel}{\delta}
+\let\E\undefined\newcommand{\E}{\mathbb E}
+\let\g\undefined\newcommand{\g}{\gamma}
+\let\eps\undefined\newcommand{\eps}{\varepsilon}
+\let\pos\undefined\newcommand{\pos}[1]{(#1)_+}
+\let\score\undefined\newcommand{\score}{\mathcal D}
+\let\mm\undefined\newcommand{\mm}{\mathcal M}
+\let\RR\undefined\newcommand{\RR}{\mathcal R}
+\let\G\undefined\newcommand{\G}{\mathcal G}
+\let\HH\undefined\newcommand{\HH}{\mathcal H}
+\let\HHd\undefined\newcommand{\HHd}{\mathcal H_d}
+\let\mc\undefined\newcommand{\mc}{\mathcal C}
+\let\BB\undefined\newcommand{\BB}{\mathcal B}
+\let\rank\undefined\newcommand{\rank}{\mathcal N}
+\let\ind\undefined\newcommand{\ind}{\mathbf 1}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+This appendix concerns the limiting losses of the ascending--descending
+order in the Alpern--Chen model. Section 1 states the precise
+optimization problem. A finite profile consists of a floor and a
+finite list of abilities above it. Repeating the floor forever
+embeds the profile in the space of decreasing sequences.
+
+\begin{theorem}\label{attain-main}
+For either the absolute or the relative loss the supremum is attained.
+Every nonincreasing profile attaining this supremum is eventually
+constant.
+In particular, for any positive profile \(x_i\to0\), some finite
+profile has strictly larger loss.
+\end{theorem}
+
+The distinction between a finite maximizer and a prescribed number
+of leaders is essential. This result gives a finite maximizing list
+for each loss. It leaves the sharp number of leaders to be determined.
+
+\paragraph{The obstruction that prompted the proof.}
+One can place \(100j\) voters at the abilities
+\[
+  x_{j,k}=2^{-j^2}(1+2^{-k}),\qquad 1\le k\le100j,\qquad j\ge2.
+\]
+The upper gaps shrink as fast as the width of the remaining group.
+The proof below makes no separation assumption within such a group.
+It also permits arbitrary ties.
+
+\paragraph{Main idea.}
+Raising a very low floor to the bottom of a large group has
+exponentially small cost. Consequently the actual voting process
+almost never returns well below that bottom after the first part
+of the group. A second process, obtained by transporting curvature,
+makes excessive copying impossible. Comparing these two processes
+forces a long portion of the order to lie exponentially close to
+a common magnitude. A final comparison removes the remaining
+voters near that magnitude, even when their separations shrink.
+
+Sections 2--3 give the estimates. Sections 4--8 prove the result
+for an isolated group. Sections 9--12 show why unbounded counts
+in factor-two bands always lead to a contradiction. The remaining
+cases and the finite first- and second-order restrictions follow.
+Theorem~\ref{attain-local} proves strict local optimality of the four-
+and three-leader profiles under simultaneous perturbations and
+arbitrary finite additions of weak leaders.
+
+\sectionhead{1. Scores and projections}
+Abilities are \(1\ge x_1\ge x_2\ge\cdots\ge0\). The state \(S=\pm1\)
+has equal priors and conditionally independent private signals have
+densities \((1+S a u)/2\) on \([-1,1]\). Orient the current favorite
+positively and let \(z\) be the absolute posterior mean of \(S\).
+An honest voter of ability \(a\) copies at \(z\ge a\). At \(z<a\)
+the cutoff is \(-z/a\). Integration and Bayes' rule give
+\[
+ D_\pm=2\pm z(a\mp z),\quad
+ p_\pm=(a\pm z)D_\pm/(4a),\qquad y_\pm=(a\pm z)/D_\pm .
+\]
+Write \(p,q\) for the two probabilities, \(y,v\) for the
+confirming and dissenting magnitudes. Then
+\[
+ v\le a/2\le y\le a,\quad y\ge z,\quad py-qv=z,\quad
+ p(y-z)=q(z+v).
+\]
+Let \(T_af(z)=pf(y)+qf(v)\) on activity and \(f(z)\) on copying.
+Write \(P_b f(z)=f(\max(b,z))\) and \(e(z)=z\).
+Products act in chronological order. With a list \(H\) of leaders,
+a floor \(b\), and a fixed competing permutation \(w\), set
+\[
+ F_H=T_{H^\uparrow}e,\quad L=F_H(b),\quad
+ U_w=(T_{w_1}P_b\cdots T_{w_m}P_b e)(b),\quad U=\max_w U_w .
+\]
+A floor represents the limiting effect of filling a gap with
+equal weak voters. Entries at or below it are redundant.
+Let \(C\) be the supremum for the loss in the first column over
+all finite profiles. With the coefficients indicated, we have
+\[
+\begin{array}{c|cc}
+ \text{loss}& A&\beta\\\hline
+ (U-L)/2&2C&1\\
+ (U-L)/(1+U)&C&1-C
+\end{array}
+\qquad
+ \boxed{\ \beta U_w\le A+L\ } . \tag{G}\label{attain-global}
+\]
+In both rows \(\beta\ge1/2\), as \(0\le L,U\le1\).
+For an infinite list take the limits of \(U,L\) on the top \(m\)
+ranks with floor \(x_{m+1}\). Both are decreasing in the weak
+sense. Indeed a gap of voters of ability at most \(b\) starting
+at \(z\) leaves magnitude at most \(\max(z,b)\). On the increasing
+side the next weakest voter goes first. Use monotonicity of
+continuations, proved below. Thus \eqref{attain-global} passes to limits.
+Throughout the exclusion proofs assume equality at the infinite
+profile, denoting its scores by \(U_\infty,L_\infty\).
+
+\sectionhead{2. Continuation estimates}
+The operators preserve increasing convex functions with any given
+Lipschitz bound. For \(T_a\), by piecewise linear approximation it
+suffices to test \((z-c)_+\), \(c\ge0\). On activity its expectation
+is the maximum of
+\[
+ 0,\qquad (a+z)^2/(4a)-cp,\qquad (a^2+z^2)/(2a)-c .
+\]
+These are convex since \(p''=-3z/(2a)\). The maximum has
+nonnegative right slope at zero and slope at most one on the
+left of \(a\), joining the copying formula convexly.
+Finite continuations are piecewise rational. At smooth points,
+writing \(J(u)=u f'(u)-f(u)\), we have
+\begin{align}
+ (T_a f)''={}&p(y')^2 f''(y)+q(v')^2 f''(v)
+ +\frac{f'(y)+f'(v)}{2a}-p''[J(y)-J(v)],\label{attain-second}\\
+ (T_a f)'&\ge (py'+qv')f'(y)\ge \frac{z}{2a} f'(y).
+ \label{attain-slope}
+\end{align}
+The derivatives here are in the input. For \eqref{attain-second} use
+\((py)''=(qv)''=1/(2a)\). All terms are nonnegative by
+convexity, also across slope jumps of \(f\).
+For \eqref{attain-slope} use \(p'\ge0,\ v'\le0\) and, with \(D=D_+D_-\),
+\[
+ py'+qv'=\frac{z}{2a}
+ \left(2-\frac{4(1-z^2)^2-(a^2-z^2)^2}{D}\right).
+\]
+The denominator exceeds the numerator of this fraction by
+\(z^2(4-a^2-3z^2)+(a^2-z^2)^2\).
+At \(a=1\) use \(v=1/(2+z)\) after cancellation.
+
+Put \(\g=3/4,\ g=-\log\g\) and \(F_j=F_{(x_1,\ldots,x_j)}\).
+For a fixed positive null sequence, on \(0\le z\le x_j\),
+\begin{equation}\label{attain-curv}
+ c\g^j e^{-K\sum_{i\le j}x_i^2}\le F_j''(z)
+ \le C_0\g^j e^{K\sum_{i\le j}x_i^2},\qquad
+ \frac{\max F_j''}{\min F_j''}\longrightarrow1.
+\end{equation}
+Use interior derivatives at endpoints. Indeed \(F_1''=1/x_1\),
+\(F_j'(0)=0\), and all outputs stay in the next active interval.
+Formula \eqref{attain-second} is a positive functional of the preceding
+curvature, of mass \(\g+O(a^2)\) uniformly as \(a\to0\).
+Test on \(f(z)=z^2/2\), using
+\(y',-v'=1/2+O(a^2),\,y+v=a+O(a^3)\).
+The mass is bounded below by \(p(y')^2\ge1/72\), since
+\(y'=(2-a^2+2az+z^2)/D_+^2\ge1/6\).
+This proves the bounds by multiplication. Every such functional
+contains the common part \((2a)^{-1}\int_0^{a/2} f''(u)\,du\).
+After subtracting it on the residual above the minimum, the ratio
+minus one satisfies \(r_j\le(2/3+O(x_j^2))r_{j-1}+O(x_j^2)\).
+This proves the last assertion.
+
+\sectionhead{3. Transport and the cost of raising a floor}
+For a cutoff \(d>0\), a continuation with resets at or below \(d\)
+has the following lower estimate for its curvature. At
+\(d<z<a\) the continuation \(f\) after that vote contributes at least
+the integral of \(f''\) against
+\begin{align*}
+ Q_a(z,du)={}&p(y')^2\delta_y(du)
+ +q(v')^2\ind_{v>d}\delta_v(du)\\
+ &+\frac1{2a}(\ind_{d<u<y}+\ind_{d<u<v})\,du .
+\end{align*}
+This follows by integrating the slope terms of \eqref{attain-second}
+from \(d\), discarding nonnegative jumps. A copy has kernel
+\(\delta_z\). The total mass at an active step is at least
+\begin{equation}\label{attain-transport}
+ \g\exp[-K(a^2+d/a)]
+\end{equation}
+for an absolute \(K\), enlarged as needed below. Indeed at small
+\(a\) the untruncated mass is \(\g+O(a^2)\). If \(v\le d\) then
+\(a-z\le2d,\ q\le d/a\). The two integrals lose at most \(d/a\)
+in total. Use the lower bound \(p(y')^2\ge1/72\) on the rest
+of the range. Requiring a confirmation costs at most this fixed
+factor in place of the mass bound. All applications hold almost
+everywhere by working on the smooth pieces. Active branch maps
+have nonzero derivatives in their interiors, so the atomic terms
+do not charge exceptional inputs for almost every starting point.
+Integrating twice only adds nonnegative slope jumps.
+
+\paragraph{Arbitrary suffixes.}
+Between \(d\) and a suffix maximum the curvature is at least
+\[
+ \tfrac12\g^{n_d}
+       \exp\left[-K\sum_{a>d}(a^2+d/a)\right],
+\]
+where \(n_d\) counts its abilities above \(d\). Induct backwards.
+Above the previous maximum the continuation is the identity.
+If \(y\) exceeds that maximum use \(f'(y)/(2a)\ge1/2\).
+Otherwise propagate the bound by \eqref{attain-transport}.
+Copying preserves the lower bound wherever applicable.
+Above the maximum the slope is one. Thus for \(z>d\) the slope
+is at least the displayed coefficient times \(z-d\).
+
+\paragraph{A common upper bound.}
+Write \(N(t)=\#\{i:x_i\ge t\}\), optimize the projected word
+at floor \(t>0\), and keep its order at all higher floors \(b\).
+Denote its scores by \(U_t,U_b\). We have \(U_t\ge U_\infty\).
+By \eqref{attain-global}, for \(j=N(b)\ge1\),
+\begin{equation}\label{attain-cost}
+ 0\le\beta(U_b-U_t)\le F_j(b)-L_\infty
+ \le F_j(b)-F_j(0)\le C_0 b^2\g^j e^{K\sum_{i\le j}x_i^2}.
+\end{equation}
+This is where the maximizing hypothesis enters. Raising just one
+reset, or just the initial input, can only give a smaller gain.
+
+\sectionhead{4. A group with arbitrary internal spacing}
+Here is the main exclusion. A condition written \(o(M)\)
+is required along only one sequence of scales.
+
+\begin{theorem}\label{attain-cluster}
+Let \(x_i>0,\ x_i\to0\). Suppose \(h\downarrow0,\ t=o(h)\),
+\(t>0\), and \(B\ge2\) is fixed. Write
+\[
+ M=\#\{i:t\le x_i<2Bh\},\qquad N=N(2Bh).
+\]
+Assume \(M\to\infty\) and
+\begin{align}
+ N(t)-N(h)&\le M/10000,\label{attain-bottom}\\
+ \sum_{x_i\ge t}(x_i^2+t/x_i)&=o(M),\qquad
+ \sum_{x_i\ge Bh}Bh/x_i=o(M).\label{attain-isolation}
+\end{align}
+Then a finite profile strictly beats the infinite profile for
+each loss.
+\end{theorem}
+
+\paragraph{The proposed example.}
+Take \(h=2^{-j^2},\ t=h/j^2,\ B=2\).
+For large \(j\), the next group lies below \(t\), the preceding
+groups above \(4h\). Then \(M=100j\), with no entries in
+\([t,h)\). The series of squared abilities converges. The
+current group contributes at most \(100/j\) to the sum of \(t/x_i\).
+The preceding groups contribute at most
+\[
+ 200\sum_{i=2}^{j-1} i\,2^{i^2-j^2}
+ \le 100 j^2\,2^{1-2j}=o(1)
+\]
+to the last sum. This proves all hypotheses. The argument works
+unchanged with arbitrary placements of the \(100j\) abilities
+in \([h,1.5h]\).
+
+\paragraph{Proof of Theorem~\ref{attain-cluster}.}
+Assume equality at the infinite profile. In the projected word
+of Section 3, call the portion before the first ability at least
+\(2Bh\) the prefix, and let its length be \(m\).
+All its states are at most \(2Bh\).
+For the continuation beginning with that first large voter,
+the curvature on \((t,2Bh)\) is at least
+\begin{equation}\label{attain-start}
+ \g^N\exp(-o(M)).
+\end{equation}
+Indeed \(y>Bh\). Apply the suffix estimate of Section 3 at
+cutoff \(Bh\), using the confirmation atom or the identity
+slope as appropriate. There are \(o(M)\) voters in \([Bh,2Bh)\)
+by \eqref{attain-isolation}, so they contribute only a subexponential
+factor. No restriction on \(N/M\) is needed.
+
+\sectionhead{5. Two consequences of the floor comparison}
+By \eqref{attain-cost} and \eqref{attain-isolation}, since
+\(N(t)-N(2t)=o(M)\),
+\begin{equation}\label{attain-deep}
+ \beta(U_{2t}-U_t)\le t^2\g^{N+M}\exp(o(M)).
+\end{equation}
+Propagate \eqref{attain-start} backwards through the prefix with \(d=t\).
+All outputs used by the kernel are in \((t,2Bh)\), up to endpoints.
+The charges in \eqref{attain-transport} sum to \(o(M)\).
+This gives a lower bound \(t^2\g^{N+m}\exp(-o(M))\) for the
+gain from raising just the initial input to \(2t\), by integrating
+twice. Thus
+\[
+ m=M-o(M).
+\]
+
+\paragraph{Forced confirmations.}
+The same propagation admits choices depending on the current input.
+At some active steps one may retain only the confirmation atom.
+At other steps use the full mass, staying above \(t\).
+Suppose on every resulting path at most \(r\) active steps are
+forced and at least \(l\) votes necessarily copy. The lower bound
+for the initial gain becomes at least
+\(t^2\g^{N+m-l}72^{-r}\exp(-o(M))\). This follows either by
+backwards induction or by normalizing each chosen kernel by its
+mass and multiplying the masses along the path.
+Comparison with \eqref{attain-deep} gives
+\begin{equation}\label{attain-copy}
+ g(M-m+l)\le r\log72+o(M).
+\end{equation}
+In particular a bounded number of forced steps cannot be followed
+by a positive fraction of mandatory copies.
+
+\paragraph{The actual voting probabilities.}
+Return to the original word with floor \(t\), and let \(Z_i\)
+be the state after its \(i\)-th prefix vote and reset.
+Raising the reset at this gap to \(h\) on inputs below \(h/2\)
+gains at least \(h^2\g^{N+m-i}\exp(-o(M))\) conditionally.
+Indeed propagate \eqref{attain-start} through the remaining prefix and
+integrate over \([h/2,h]\). Increasing other resets cannot hurt.
+By \eqref{attain-cost} and \eqref{attain-bottom},
+\[
+ \Pr(Z_i\le h/2)\le
+   \exp(o(M))\,\g^{M-M/10000-m+i}.
+\]
+All errors here are uniform in the gap, bounded using the same
+total sums in \eqref{attain-isolation}. Write
+\(k=\lceil M/1000\rceil\). For an absolute \(c>0\),
+\begin{equation}\label{attain-unlikely}
+ \Pr\{\text{some }Z_i\le h/2,\ k\le i\le m\}\le e^{-2cM}
+\end{equation}
+for large \(M\), by summing and taking \(2c<0.0009g\).
+
+\sectionhead{6. A late large dissent is the only possible interruption}
+Choose a state \(b>h/2\) at position \(k\) for which the
+conditional probability of any later return to \([0,h/2]\)
+through position \(m\) is at most \(e^{-cM}\). Such a state exists
+by \eqref{attain-unlikely} and averaging. Here \(b\le 2Bh\).
+Follow confirmations and copies starting from \(b\).
+The probability of any initial portion of this path is at least
+\(1/(4B)\), since \(py\ge z\) and the products telescope.
+
+At an active vote on this path with dissenting output \(v\le h/2\)
+we must have \(q\le4B e^{-cM}\). For small \(h\),
+\(q\ge (a-z)/(4a)\), so
+\begin{equation}\label{attain-tiny}
+ a-z\le C_B h e^{-cM}.
+\end{equation}
+Here and below constants subscripted by \(B\) can depend on
+that fixed number. Call an active step with \(v>h/2\) large.
+It has \(a-z>3h/4\), since \(D_-\ge3/2\), and
+\[
+ y-z=(a-z)(1-z^2)/D_+\ge(a-z)/3 .
+\]
+Thus at most \(8B\) such steps occur on any confirming path
+within the prefix.
+
+\paragraph{The first large step.}
+If present, let its position be \(i\). Follow the path from \(b\)
+up to this step, dissent there, and subsequently confirm or copy.
+The probability of each portion through and beyond that dissent
+is bounded below by a constant depending only on \(B\), because
+\(q\ge 3/(32B)\) there and the new input is again above \(h/2\).
+Thus \eqref{attain-tiny} also holds on this alternative path after that
+dissent, with a possibly larger constant.
+
+Compare this path with the curvature propagation of Section 5.
+Use unrestricted kernels before \(i\), then force confirmation
+at \(i\) if active. For every incoming magnitude in that propagation
+the resulting state is at least \(a/2\), whereas the dissenting
+state on the alternative path is at most \(a/2-h/8\).
+Indeed at the latter input \(z\ge h/2\),
+\[
+ a/2-v=\frac{z(2-a(a+z))}{2(2-z(a+z))}\ge z/4
+\]
+for small \(h\). From now on force confirmations only at the
+large steps of the alternative path. The confirming map, extended
+by copying, has slope at least \(1/6\). Each such step therefore
+retains at least a sixth of any positive separation.
+
+\sectionhead{6.1. A long part of the prefix at one magnitude}
+At any other step the alternative path either copies or has
+gap at most \(C_B h e^{-cM}\). As long as the separation exceeds
+this gap the curvature path must copy, losing at most this much
+separation. Inductively the separation stays at least
+\[
+ (h/8)6^{-\lceil8B\rceil}-M C_B h e^{-cM}>0
+\]
+for all sufficiently large \(M\), and this lower bound itself
+exceeds the tiny gap. Consequently \eqref{attain-copy} with at most
+\(1+\lceil8B\rceil\) forced steps implies \(m-i=o(M)\).
+
+End a shorter prefix just before position \(i\), or at \(m\)
+if there is no large step. Write \(n\) for its length. Thus
+\(n=M-o(M)\). On the confirming path from \(b\), all positions
+\(k+1,\ldots,n\) copy or obey \eqref{attain-tiny}. With
+\(\xi=e^{-cM/2}\), their abilities are at most \(b(1+\xi)\)
+for large \(M\), by adding at most \(M\) tiny increments.
+
+\paragraph{All histories.}
+The maximum state at \(k\) is achieved by confirming or copying
+from \(t\), because the confirming map is increasing and gives
+the larger output. If it exceeded \(b(1+\xi)\), forcing the first
+\(k\) confirmations in the curvature process from inputs in
+\((t,2t)\) would make all votes \(k+1,\ldots,n\) copy.
+This contradicts \eqref{attain-copy}, since
+\(0.999g>0.001\log72\). Thus the state after \(n\) is at most
+\(b(1+\xi)\) on every history.
+
+\paragraph{A lower count.}
+At least \(M/1000\) of the votes \(k+1,\ldots,n\) have ability
+at least \(b\). Otherwise force confirmations up to \(k\), attaining
+a state at least \(b\), and then only at these fewer than
+\(M/1000\) positions. Every other vote through \(n\) copies.
+This contradicts \eqref{attain-copy} since
+\(0.998g>0.002\log72\). We have proved
+\begin{equation}\label{attain-plateau}
+ Z_n\le b(1+\xi),\qquad
+ \#\{k<j\le n:\ a_j\ge b\}\ge M/1000 .
+\end{equation}
+Here \(a_j\) are in chronological order. In the rest of the word
+only \(M-n=o(M)\) voters have ability below \(2Bh\).
+
+\sectionhead{7. Selecting a gap in the remaining list}
+We use only the portion after \(n\) to select a gap. It contains
+\(o(M)\) entries at most \(1.01b\), since \(b\le2Bh\),
+\(M-n=o(M)\), and \eqref{attain-isolation} bounds the count between
+\(2Bh\) and \(3Bh\). List the relative excesses in \((0,0.01]\)
+in descending order
+\[
+ r_1\ge\cdots\ge r_s>0,\qquad r_i=a/b-1,\quad r_0=0.01.
+\]
+Allow \(s=0\). Put \(z_*=\exp(-\sqrt{(s+1)M})\),
+\(T_i=z_*+\sum_{j>i}r_j\), with \(0\le i\le s\).
+The telescoping product satisfies
+\[
+ \prod_{i=0}^s(1+r_i/T_i)
+ =\frac{z_*+\sum_{i=0}^s r_i}{z_*}\ge r_0/z_*.
+\]
+As \(s=o(M)\), its largest factor tends to infinity.
+Use that index \(i\), set \(\eta=r_i/8\), and retain as \(H\)
+all suffix voters whose excess is at least \(r_i\).
+For all large \(M\) the remaining suffix voters \(a\) satisfy
+\begin{equation}\label{attain-window}
+ \min H\ge (1+8\eta)b,\quad
+ \sum_{\rm remaining}\delta_a=o(\eta),\quad
+ \delta_a=(a/b-1)_+,\qquad \log(1/\eta)=o(M).
+\end{equation}
+Indeed \(T_i=o(r_i)\) and \(r_i\ge z_*\) eventually. This argument
+pays for the \emph{sum} of the small excesses, permitting a long
+string of successively shrinking gaps. There are \(s'=o(M)\)
+remaining voters, now including those at or below \(b\).
+
+Put \(F=F_H\) and \(l=\min F''\) on \([0,\min H]\).
+These retained voters include the entire original leading list
+above \(3Bh\), possibly followed by some additional ranks.
+Thus \(\min H\to0\), the strongest voter is retained, and
+\(\sum_{a\in H}a^2=o(M)\).
+The proof of \eqref{attain-curv} gives
+\[
+ l\ge\g^{|H|}e^{-o(M)},\qquad \max F''\le2l
+\]
+eventually. For the ratio, apply the convergence in \eqref{attain-curv}
+on that leading list and its ratio recurrence on the remaining
+abilities, all tending uniformly to zero.
+
+By \eqref{attain-plateau}, \(N(b)\ge |H|+M/1000\).
+At floor \(b\) the increasing score of the full list is at least
+\(F(b)\), since adding a vote helps an increasing convex
+continuation by Jensen's inequality. Hence \eqref{attain-cost} yields
+\begin{align}
+ 0\le\beta(U_b-U_t)&\le b^2\g^{|H|+M/1000}e^{o(M)}=:\Delta,\notag\\
+ \beta U_b&\ge A+F(b)-\Delta .\label{attain-small}
+\end{align}
+For the second line use \(L_\infty\ge F(b)-\Delta\)
+and \(U_b\ge U_\infty\).
+
+\sectionhead{7.1. The cost of small later resets}
+Write \(V(x,u)\) for the score on \(H\) in its inherited order,
+with initial input \(x\) and later resets to \(u=b/2\).
+Let \(d=b(1+\xi)\). We claim
+\begin{equation}\label{attain-price}
+ \beta V(d,u)\le A+F(b)-c_1\eta l b^2
+\end{equation}
+for an absolute \(c_1>0\). To see this, set
+\(G(x)=A+F(x)-\beta V(x,u)\). For \(u\le x\le\min H\)
+we have \(G(x)\ge0\) by increasing the later resets to \(x\)
+and using \eqref{attain-global}.
+
+Put \(v_0=(1-\eta)d\) and prepend a new voter of ability
+\[
+ a=d+(d-v_0)(1+v_0d)/(1-v_0d)
+\]
+at floor \(v_0\). This is below \((1+2\eta)d<\min H\) for
+large levels, since \(\xi=o(\eta)\). Its confirming output is
+exactly \(d\). Dissent gives \(v\le a/2<v_0\), with
+\(q=p(d-v_0)/(v_0+v)\ge\eta/4\).
+Apply \eqref{attain-global} to this enlarged profile, reducing resets
+after members of \(H\) to \(u\). Dissent resets in the competing
+word and stays at \(v\) on the increasing side. Consequently
+\[
+ pG(d)+qG(v_0)\ge q[F(v_0)-F(v)]\ge q l d^2/5 .
+\]
+The last inequality follows by integrating \(F'(x)\ge lx\)
+and using \(v_0\ge11d/12,\ v\le7d/12\).
+Convexity of \(V(\cdot,u)\) at the midpoint \(d\), together
+with \(G((1+\eta)d)\ge0\), gives
+\[
+ G(v_0)\le 2G(d)+F((1+\eta)d)-F(d)
+           \le 2G(d)+4\eta l d^2.
+\]
+Since \(\eta\le1/800\), we get \(G(d)\ge\eta l d^2/64\).
+Finally \(F(d)-F(b)=O(\xi l b^2)=o(\eta l b^2)\), proving
+\eqref{attain-price}. Also, for \(d'=(1+\eta)b\),
+\begin{equation}\label{attain-exception}
+ \beta V(d',d')\le A+F(b)+O(\eta l b^2).
+\end{equation}
+
+\paragraph{Why the prefix stays fixed.}
+We will first keep the initial \(n\) votes at their original floor
+\(t\). This preserves the upper bound \(d\) on their output.
+Only in comparisons from above by \(U_b\) will the prefix resets
+also be raised.
+
+\sectionhead{8. Removing the remaining votes}
+Use floor \(u=b/2\) from the gap immediately after \(n\) onwards.
+For each of the \(s'\) remaining votes write
+\[
+ D_a=P_u T_aP_u,\quad B_a=P_b T_aP_b,\quad x=\max(z,u).
+\]
+The extra adjacent resets are harmless by idempotence.
+Define a positive linear operator \(C_a\) by returning \(f(x)\)
+when \(x\le(1-3\delta_a)b\), and \(D_a f(z)\) otherwise.
+For increasing convex \(f\),
+\begin{align}
+ D_a f&\le\tfrac23 B_a f+\tfrac13 C_a f,\qquad C_a f\le B_a f,
+ \label{attain-mix}\\
+ C_a f&\le(1-e_a)P_u f+e_a P_{d'}f,\qquad e_a=4\delta_a/\eta.
+ \label{attain-erase}
+\end{align}
+In the lower range, on activity both reset outputs are at most
+\((a+x)/2\le x+\tfrac23(b-x)\). Copying leaves \(x\).
+Use the chord to \(b\) and \(B_a f(z)\ge f(b)\).
+In the upper range \eqref{attain-mix} follows by monotonicity.
+For \eqref{attain-erase}, when \(x\ge a\) the vote copies. Otherwise
+the only nontrivial range has \(x>(1-3\delta_a)b\), \(x<a\),
+and the output is at most \(a\). The chord from \(x\) to \(d'\)
+has weight \((a-x)/(d'-x)\le4\delta_a/\eta\) when \(x\le b\).
+When \(x>b\) the ratio is decreasing in \(x\) because \(a<d'\),
+so the same bound holds. By \eqref{attain-window} the weights sum to \(o(1)\).
+
+Apply \eqref{attain-mix} from earliest to latest. The suffix at each
+step is still original and convex. Earlier operators are positive.
+In every term except the all-\(C_a\) term, replace the \(C_a\)'s
+by \(B_a\)'s from latest to earliest, so the suffix is again
+convex at every replacement. Raising the other resets to \(b\)
+bounds each of these terms by \(U_b\). This order of operations
+avoids assuming that \(C_a\) preserves convexity.
+Writing \(U_C\) for the all-\(C_a\) term, we obtain
+\[
+ U_b-U_t\ge 3^{-s'}(U_b-U_C).
+\]
+In \(U_C\) use \eqref{attain-erase} from latest to earliest.
+Without exceptional resets the value is at most \(V(d,u)\)
+by \eqref{attain-plateau}. The total weight on exceptions is \(o(1)\),
+and each is bounded by \(V(d',d')\). Thus \eqref{attain-price}
+and \eqref{attain-exception} give
+\[
+ \beta U_C\le A+F(b)-\tfrac12 c_1\eta l b^2 .
+\]
+By \eqref{attain-small}, \(\beta(U_b-U_t)\ge
+3^{-s'} c_1\eta l b^2/4\) eventually. This exceeds \(\Delta\)
+since \(s'+\log(1/\eta)=o(M)\). This contradiction proves
+Theorem~\ref{attain-cluster}. \hfill\(\square\)
+
+\sectionhead{9. Two possible changes of floor}
+The next argument handles counts extending over many scales.
+We give details because the number of voters one band below a
+large group can be arbitrarily large. Fix constants \(D\ge2,\ B>8D\)
+and set
+\[
+ t<s\le2t,\qquad a=2Dt,\qquad d=Bt/4 .
+\]
+Let \(k\ge1\) be an integer, and assume \(N(t)-N(Bt)\le Jk\)
+with \(J\) fixed. Work with the projected word at \(t\).
+The low prefix before its first voter of ability at least \(Bt\)
+has length at most \(Jk\). Here \(t\to0\).
+
+\begin{lemma}\label{attain-two}
+With \(R=N(Dt)-N(Bt)\) and
+\(E(d)=\sum_{x_i\ge d}(x_i^2+d/x_i)\), put
+\(Q=\g^{N(d)}\exp[-KE(d)]\).
+For a constant \(c_{B,J}>0\), at least one of the following holds
+for all sufficiently small \(t\) at each such projection,
+\[
+ U_s-U_t\ge c_{B,J} t(s-t)Q\,2^{-k-R},
+ \qquad U_a-U_t\ge c_{B,J}t^2Q .
+\]
+\end{lemma}
+
+\begin{proof}
+In units of \(t\) all low inputs and abilities lie in \([1,B]\).
+For an active vote of scaled ability \(u\) at \(w\), with scaled
+outputs \(Y,V\) and gap \(r=u-w\), the formulas of Section 1 give
+\[
+ r/3\le Y-w\le r/2,\quad q\ge r/(4B),\quad
+ Y-V\ge1/2,\quad V>1\ \Longrightarrow\ r>3/2.
+\]
+For the separation use the uniform limits \((u\pm w)/2\).
+Any string of confirmations and copies has probability at least
+\(1/B\) since \(pY\ge w\).
+
+A reset event means dissent with \(V\le1\).
+Start at the initial floor. If the probability of a reset event
+strictly after the next \(k\) votes and within the low prefix
+exceeds \(\tau=10^{-6}B^{-4}\), pass to the first such event on
+each history where it occurs. Restart there, at state 1, on the
+remaining part. Otherwise keep the current node. Repeating this
+produces disjoint terminal histories of total probability at least
+\(\tau^{\lceil J\rceil}\). Indeed each restart consumes at least
+\(k\) votes, and one loses at most a factor \(\tau\) per round,
+including already terminal histories in each round.
+At each terminal node the conditional probability of a reset event
+after the next \(k\) votes is at most \(\tau\).
+
+\sectionhead{9.1. Active votes after the last restart}
+From a terminal node follow confirmations. Among the active steps
+after \(k\) whose dissent would reset, the sum of the gaps \(r\)
+is at most \(4B^2\tau<1/100\). Indeed first dissents at these
+positions are disjoint events with probabilities at least
+\(r/(4B^2)\). Thus the state increases by at most \(1/100\)
+from step \(k\) until the first step with \(V>1\), if any.
+Each such latter step increases the state by more than \(1/2\),
+so there are at most \(2B\) of them.
+
+We claim that from the first step with \(V>1\) after \(k\)
+onwards there are only \(O_B(1)\) active steps.
+Fix one such step, with confirming output \(y_0\).
+Consider the following segment up to but excluding the next such
+step. All its abilities are at most \(y_0+1/100\), since
+on activity the current state together with that gap is bounded
+by \(y_0\) plus the sum of the small gaps. Every originally
+active ability is at least \(y_0\).
+
+Follow instead the history that confirms up to this step, dissents
+there and then confirms. Through that dissent its probability is
+at least \(1/(4B^2)\), and its state is at most \(y_0-1/2\).
+Thus the conditional probability of any subsequent reset event
+is at most \(4B^2\tau\). By the same first-dissent argument, the
+sum of subsequent gaps on this new path whose dissent would
+reset is at most \(16B^4\tau<1/100\).
+
+Until this path reaches \(y_0-1/4\), every originally active
+vote contracts the distance to \(y_0\) by a factor at most \(2/3\),
+or crosses that level. Other votes cannot lower the state.
+Only \(O_B(1)\) such votes can occur before or at the crossing,
+even if there is no crossing, since the initial distance is at
+most \(B\). At the crossing the new state is at most
+\[
+ ((y_0-1/4)+(y_0+1/100))/2=y_0-0.12 .
+\]
+Subsequent active gaps are at most \(0.26\), so their dissents
+would reset. Their combined size is below \(1/100\).
+The new path stays below \(y_0-0.11\), precluding any further
+originally active vote. This proves the claim by summing over the
+at most \(2B\) segments.
+
+\sectionhead{9.2. Converting active counts into gains}
+In original units consider a gap of the low prefix at a state
+\(z\ge t\). Suppose there are at most \(r_0\) active low steps
+along its subsequent confirming path. The suffix slope at this
+input, and up to any larger input at most \(Bt\), is at least
+\[
+ c_B t Q\,2^{-r_0}
+\]
+almost everywhere. Indeed confirmation is increasing in the
+input, so at a larger input every original copy remains a copy.
+For activity in the low prefix use \eqref{attain-slope} and
+\[
+ \frac{w}{2u}\ge \frac12(w/Y)^3 ,
+ \qquad Y\ge (2w+u)/3\ge (w^2u)^{1/3}.
+\]
+These factors telescope, losing at most \(B^3\) besides the
+powers of two. At the first high step of ability \(x\ge Bt\),
+confirmation from input \(w_0\) gives \(y\ge x/2\ge2d\).
+The suffix slope beyond this step is at least \(Qy/4\) by
+Section 3. Multiply by \(w_0/(2x)\ge w_0/(4y)\).
+A copy at this step uses the same suffix bound directly.
+This proves the slope estimate.
+
+If at most \(k\) low votes remain from a terminal node, or the
+confirming path reaches \(D\) in scaled units by the \(k\)-th
+vote, assign the node to the first class. There are at most
+\(k+R\) active low votes from such a node. Raise the terminal
+reset from \(t\) to \(s\), gaining at least
+\(c_Bt(s-t)Q\,2^{-k-R}\) conditionally.
+
+Otherwise continue along confirmations after step \(k\) until just
+before the first active vote with \(V>1\), or through the low
+prefix if there is none. This continuation, including the first
+\(k\) steps, has probability at least \(1/B\). The state is at
+most \((D+1/100)t\), and only \(O_B(1)\) active low steps remain.
+A reset to \(a\) now raises the input by at least \(t/2\).
+The conditional gain on the extended history is at least
+\(c'_B t^2 Q\).
+
+One class has at least half the terminal mass. In that class the
+selected histories are disjoint, so the gains add. The policy
+changing only these resets is dominated by using the higher
+floor everywhere. This follows by backward comparison with the
+increasing continuation at the higher common floor, also if the
+selected histories depend on earlier votes. Absorb the probability
+factors in the constant. This proves Lemma~\ref{attain-two}.
+\end{proof}
+
+\sectionhead{10. If records double within bounded time}
+Put
+\[
+ b_j=\#\{i:2^{-j}\le x_i<2^{1-j}\},\quad j\ge0,\qquad
+ W_n=\max_{0\le j\le n} b_j .
+\]
+Here \(b_0\) includes ability one. For now suppose \(W_n\to\infty\).
+A record is a strict increase in this running maximum.
+First suppose that for some integer \(J\), at every sufficiently
+late record \(n\) one has \(W_{n+J}\ge2W_n\).
+For any large index \(m\) there is then a new record within
+\(J\) steps, so \(W_{m+2J}\ge 2W_m\).
+Summing backwards in blocks of \(2J\) gives
+\(N(2^{-m})=\sum_{j\le m} b_j\le C_J W_m\).
+Consequently for every \(\eps>0\) there is a fixed \(D_\eps\)
+such that at all sufficiently small \(t\)
+\[
+ N(D_\eps t)\le\eps N(t).
+\]
+Indeed choose \(2^{-m}\le t<2^{1-m}\), use \(N(t)\ge W_{m-1}\)
+and bound \(N(2^L t)\) by \(C_J W_{m-L}\) with \(L\) large.
+
+Take \(D\ge2\) with \(N(Dt)\le N(t)/100\).
+Choose \(B>8D\) so large that, with the notation of Section 9,
+\[
+ N(d)\le\eps N(a),\qquad (g+2K)\eps<g/4 .
+\]
+This uses the same property with \(t\) replaced by \(a\).
+Select \(t\downarrow0\) with \(m=N(t)\), \(s=t(1+m^{-2})\),
+\(N(s)\ge0.9m\). To obtain such a \(t\) in \([z,2z]\), start at
+\(z\) and move to \(s\) after each failure. Counts decrease by
+a factor below \(0.9\) on failure, so the total log displacement,
+including a putative last failing step, is at most
+\(N(2z)^{-2}\sum_{i\ge0}0.9^{2i}<\log2\).
+Termination follows by integrality.
+
+Apply Lemma~\ref{attain-two} with \(k=\lfloor m/16\rfloor\).
+Here \(E(d)\le2N(d)\).
+For the first possible gain, the log ratio to the upper bound
+\eqref{attain-cost} at \(s\) is at least
+\[
+ [0.9g-g/4-(1/16+1/100)\log2]m-o(m),
+\]
+which tends to infinity. For the second it is at least
+\(3gN(a)/4-o(N(a))\), also tending to infinity.
+We used \(\sum_{i\le j}x_i^2=o(j)\), and the fixed ratio \(a/t\)
+in the second case. Both contradict \eqref{attain-cost}.
+
+\sectionhead{11. Records with a long interval before doubling}
+Otherwise take increasingly late records \(n\) with
+\(W=W_n=b_n\to\infty\) and integers \(L_n\to\infty\) such that
+\(W_{n+L_n}<2W\). Pass to a diagonal subsequence on which
+\[
+ b_{n+i}/W\longrightarrow v_i\qquad(i\in\mathbb Z).
+\]
+Thus \(v_0=1,\ 0\le v_i\le2\). For any fixed offset \(p\),
+put \(d=2^{-(n+p)}\). Geometric summation gives
+\begin{equation}\label{attain-record}
+ \sum_{x_i\ge d}x_i^2=o(W),\qquad
+ \limsup E(d)/W\le E_p:=\sum_{i\le p}2^{i-p}v_i\le4 .
+\end{equation}
+For the first statement use \(b_j/W\le2\) through \(n+L_n\)
+and \(b_j/W\to0\) at each fixed \(j\), with weights \(4^{1-j}\).
+For the second truncate the backward geometric tail uniformly.
+
+Suppose either \(\sum_i v_i=\infty\), or positive \(v_i\)
+occur at arbitrarily negative offsets. There are fixed integers
+\(p<q-1,\ q<r\) such that, writing
+\[
+ S=\sum_{i=p+1}^{r}v_i,\quad P=\sum_{i=p+1}^{q-1}v_i,\quad
+ R_0=\sum_{i=p-1}^{q}v_i,
+\]
+we have
+\[
+ 0<P\le S,\qquad R_0<S/8,\qquad K E_p<gP/4 .
+\]
+If the total sum is infinite, choose a finite span with \(S\)
+arbitrarily large. Use the first \(q\) giving \(P\ge S/16\).
+Then \(P\le S/16+2,\ R_0\le P+6\), and \(E_p\le4\).
+If the total is finite, take \(r=0\), then \(q<0\) with
+\(\sum_{i\le q}v_i<1/8\). As \(p\to-\infty\), \(P\) has
+positive limit, \(S\ge1\), and \(E_p\to0\).
+
+Set \(t=2^{-(n+r+1)},\,s=2t,\ D=2^{1+r-q},\,B=2^{3+r-p}\),
+and \(k=\lfloor SW/8\rfloor\).
+Then \(Bt/4=d,\ 2Dt=2^{-(n+q-1)}\).
+Dividing \(N(s)-N(d), N(a)-N(d), N(Dt)-N(Bt)\) by \(W\)
+gives limits \(S,P,R_0\), respectively.
+Also \(N(t)-N(Bt)=O(W)\). By Lemma~\ref{attain-two},
+\eqref{attain-record} and \eqref{attain-cost}, the lower limits for the two
+log gain-to-cost ratios divided by \(W\) are at least
+\[
+ gS-K E_p-(S/8+R_0)\log 2,\qquad gP-K E_p .
+\]
+Both are positive since \(3g>\log2\), giving a contradiction.
+
+\sectionhead{12. The residual record distribution}
+It remains that \(V=\sum_i v_i<\infty\) and there is a least
+offset \(p\) with \(v_p>0\). This case permits many lower groups
+with no fixed gap below the main group. Choose a fixed \(r\ge0\)
+with
+\[
+ \sum_{i>r}v_i<V/20000.
+\]
+Put \(h=2^{-(n+r)}\) and \(B=2^{1+r-p}\). At \(Bh=2^{-(n+p-1)}\)
+the right side of \eqref{attain-record} for offset \(p-1\) vanishes.
+Choose integers \(l_n\to\infty,\ l_n\le L_n\) so slowly that
+\[
+ \sum_{i=p-1}^{l_n}|b_{n+i}/W-v_i|\longrightarrow0 .
+\]
+This follows by waiting for error below \(1/k\) on each fixed
+range through \(k\) before increasing the range.
+Set \(t=2^{-(n+l_n)}\). Then \(t=o(h)\) and
+\[
+ M=N(t)-N(2Bh)=\sum_{i=p-1}^{l_n} b_{n+i}\sim VW,
+ \qquad
+ \frac{N(t)-N(h)}{M}\longrightarrow\frac{\sum_{i>r}v_i}{V}.
+\]
+For the charge at \(t\), the part from bands of index at most
+\(n+p-2\) is \(o(W)\) by the charge bound at \(Bh\).
+The rest divided by \(W\) is bounded above by
+\[
+ \sum_{i=p-1}^{l_n}2^{i-l_n}v_i+o(1)\longrightarrow0 .
+\]
+Indeed this sum has a small tail by summability and each fixed
+initial weight vanishes. The squared-ability estimate of
+\eqref{attain-record} still holds through \(n+l_n\), since those counts
+remain at most \(2W\). These facts give \eqref{attain-bottom} and
+\eqref{attain-isolation}. Theorem~\ref{attain-cluster} now supplies the
+contradiction.
+
+\paragraph{Conclusion for irregular counts.}
+Sections 10--12 cover every unbounded sequence of dyadic counts.
+The use of records does not assume that the count in the next band
+is controlled by the current count. In particular the diagonal
+construction above was made only after selecting records with
+arbitrarily long intervals before doubling.
+
+For completeness we next give the bounded-count argument and
+the attainment argument. These use results from the earlier
+analysis of sparse tails and of positive limiting abilities,
+with their proofs included below.
+
+\sectionhead{13. Bounded counts and a limiting order}
+If the dyadic counts are bounded, there is an integer \(B\ge1\)
+bounding the count in every \((a,2a]\), by using two dyadic bands.
+Thus \(x_{i+B}\le x_i/2\) and
+\[
+ \sum_{k\ge i}x_k\le2Bx_i,\qquad
+ \sum_{k\le i} x_i/x_k\le 2B.
+\]
+Every \(B\) successive ratios contain a cut
+\(x_{j+1}/x_j\le R=2^{-1/B}\). In particular \(\sum x_i^2<\infty\).
+Fix a cut \(K_0\) with \(x_{K_0}\le1/4\).
+
+Assume equality and stabilize the optimizing orders at floors
+\(t=x_{n+1}\) by taking a diagonal subsequence, optimizing on
+exactly the first \(n\) ranks including any ties at that floor.
+The order on each finite set eventually agrees with a total
+order on the positive integers. Fix a cut \(j>K_0\), write
+\(h=x_j\), and take \(n\) sufficiently large. Just before the
+first of the top \(j\) votes the input is at most \(Rh\).
+For the continuation \(V\) from that point with later resets
+at \(t\), raising the floor to \(h\) gives
+\[
+ \beta [V(h)-V(Rh)]\le C_2 h^2\g^j .
+\]
+Here and in this section multiplicative constants are independent
+of the cut. This estimate is \eqref{attain-cost} with a bounded sum of
+squares, using that the initial projected score dominates
+\(U_\infty\). For \(d=(1+R)h/2\), let \(Z_0\) be uniform on
+\([d,(d+h)/2]\). Integrating twice gives
+\(\E V''(Z_0)\le C'\g^j\).
+
+From that first vote until just before the first of the top \(K_0\)
+retain only ranks at most \(j\), giving a list of length \(l\).
+Every omitted vote copies on inputs above \(d\).
+The continuation at the first of the top \(K_0\) has curvature
+bounded below by a fixed positive constant on the relevant inputs.
+It is active since they are at most \(x_{K_0+1}\).
+Its confirmation reaches \(x_{K_0}/2\). Apply Section 3 to the
+suffix with cutoff \(x_{K_0}/4\), then use the slope term
+of \eqref{attain-second}. Normalize the kernels of Section 3 with
+cutoff \(d\) on the retained list. If \(T\) counts copies, then
+\[
+ c\,\g^l\E\g^{-T}\le\E V''(Z_0)\le C'\g^j .
+\]
+Indeed the total charge is bounded by the two sums above.
+Thus \(j-l\) and \(\E T\) are bounded uniformly. At a fixed cut
+this argument passes to the stabilized list, which has only
+finitely many ranks at or after the first of the top \(K_0\)
+by the bound on \(j-l\).
+
+\sectionhead{13.1. The maximal incoming magnitude}
+Every active normalized kernel in this list places a fixed positive
+mass at confirmation, since \(p(y')^2\ge1/72\) and the total
+mass is bounded above at abilities at most \(1/4\).
+Say an ability \(a\) is delayed if some earlier voter has ability
+at least \(4a\). Take the last such earlier vote in the retained
+list and force its confirmation if active. The output reaches
+\(2a\). At most \(2B\) intervening abilities are in \((a,4a)\).
+Force their confirmations too. Every intervening ability at most
+\(a\) must now copy, and so must the delayed voter.
+Thus each such delayed voter has probability bounded below of
+copying, independently of the cut. By the expectation bound and
+exhausting the fixed ranks, only finitely many are delayed.
+In particular every fixed voter has finitely many successors.
+
+Let \(m_i\) be the supremum of confirming inputs at rank \(i\)
+over finite subsets of its predecessors in the stabilized order,
+starting at zero. This bounds all inputs without resets. We claim
+\begin{equation}\label{attain-ceiling}
+ \limsup_{i\to\infty}m_i/x_i\le1 .
+\end{equation}
+If \(m_i>(1+\delta)a\), \(a=x_i\), take a finite confirming
+history witnessing this. For all large \(i\) every predecessor
+has ability below \(4a\), and none is delayed, because the finite
+exceptional set has only finitely many successors. Delete votes
+below \(\rho a\) with \(0<2B\rho<\delta\). The state falls by
+at most \(2B\rho a\) by the tail sum and the confirming map's
+Lipschitz bound one. For the latter, the formula for \(y'\) in
+Section 2 gives numerator at most \(2+2a^2\le4\) and denominator
+at least 4, with the ability of that step in place of \(a\).
+The retained state still exceeds \(a\).
+
+From the first remaining witness vote up to rank \(i\) all
+predecessors in that segment have ability at least \(\rho a/4\),
+by absence of delays, and below \(4a\). Their number is bounded
+in terms of \(B,\rho\) alone. Thus on every sufficiently large
+cut, forcing this bounded number of confirmations makes rank \(i\)
+copy with probability bounded below. Restoring omitted confirming
+steps can only raise the state. The uniform expectation bound again
+implies that at most finitely many such ranks exist, proving
+\eqref{attain-ceiling}.
+
+\paragraph{Scores of this order.}
+Suppressing all floors costs at most \((n+1)x_{n+1}\to0\).
+Omitting voters beyond any rank costs at most the sum of their
+abilities, by the 1-Lipschitz property and the maximum change
+of state at each vote. The same bound with factor two holds for
+second moments. Hence the limiting scores are given by finite
+truncations of the stabilized and increasing orders from zero.
+
+\sectionhead{13.2. Crossing a cut}
+For a tail of ranks at least \(i\), at ability \(a\) with input
+\(z\le (1+\eps)a\), \(\eps\le1\), we have
+\[
+ \E[Z_{\rm out}^2\mid z]=\g z^2+a^2/4+O((\eps+a^2)a^2).
+\]
+Indeed on activity the increment is
+\[
+ \frac{(a^2-z^2)(1-z^2)^2}{4(1-z^2)-z^2(a^2-z^2)} .
+\]
+On copying use the correction \((z^2-a^2)/4\).
+By \eqref{attain-ceiling} and the tail sum, the errors total \(o(x_i^2)\)
+uniformly on finite truncations, also in increasing order.
+
+Take a cut \(j\) and let \(i\le j\) vote first among the top \(j\).
+Then \(i\to\infty\) with \(j\), since each fixed voter has only
+finitely many successors. Complete the order after \(i\) in
+increasing ability, putting the tied ranks in the order that
+ends with \(i-1,\ldots,1\).
+Suppose a rank beyond \(j\) follows \(i\). Let \(a\) be the smallest
+remaining ability. The maximal state just after \(i\) is at most
+\((1+o(1))a\), by \eqref{attain-ceiling} at that later voter and
+monotonicity along the original confirming path. In the increasing
+completion every input is at most the larger of this state and
+the preceding ability. Thus the same moment approximation applies
+through the tail of this completion.
+
+Let \(Z,W\) be the states entering the last block \(i-1,\ldots,1\)
+in the completion and the increasing order. Both are at most \(x_i\).
+In the affine recursion a squared ability with \(r\) subsequent
+tail votes has weight \(\g^r/4\). At most \(2B\) tail ranks follow
+\(i\), since all must exceed \(x_i/4\) by absence of delays.
+Swapping \(i\) with the indicated later rank of ability at most
+\(Rx_i\) therefore gains at least
+\(\g^{2B}(1-\g)(1-R^2)x_i^2/4\). Sorting increasingly maximizes
+the weighted sum by adjacent swaps. Absorbing the errors proves
+\(\E W^2-\E Z^2\ge c_*x_i^2\) for some \(c_*>0\).
+
+Condition on the state just after \(i\). Raising all later resets
+to that state bounds the original continuation from above.
+Apply \eqref{attain-global} to those remaining voters with this floor.
+Their increasing score is exactly the completion from that state.
+After averaging and passing from truncations to limits this gives
+\[
+ \beta U_\infty\le A+\E F_{i-1}(Z)
+ < A+\E F_{i-1}(W)=A+L_\infty .
+\]
+The strict comparison follows by integrating \eqref{attain-curv} from
+zero using \(F_{i-1}'(0)=0\) and its curvature ratio tending to one.
+Thus every large cut has all weaker ranks before the top \(j\).
+
+\sectionhead{13.3. Ordered cuts and a limit of zero}
+At a correctly ordered large cut let \(H=(x_1,\ldots,x_j)\)
+and \(a=x_{j+1}\le R x_j\). Denote by \(Y,W\) the inputs to
+this group in the stabilized and the increasing order.
+The preceding affine comparison without a strict swap gives
+\(\E Y^2\le\E W^2+o(a^2)\). By \eqref{attain-curv}, since the sum of
+squares is finite,
+\[
+ \E F_H(Y)\le\E F_H(W)+o(\g^j a^2).
+\]
+The output at ability \(a\) has mean at least \(a/2\) and no
+later vote decreases the mean magnitude. As \(Y\le a\),
+\(\Pr(Y\ge a/4)\ge1/3\).
+Use the midpoint argument of Section 7.1 with \(d=Y\), later
+floor zero, and a fixed small \(\eta>0\) satisfying
+\((1+2\eta)R<1,\ \eta\le1/800\). On this event it gives
+\[
+ \beta V(Y,0)\le A+F_H(Y)-c\g^j a^2 ,
+\]
+since \(\min F_H''\ge c'\g^j\). Off the event the bound holds
+without the strict term. The inequalities hold for every sufficiently
+long truncation, with the same constants and moment errors.
+Taking expectations and limits contradicts equality. This
+completes the exclusion of all positive profiles tending to zero.
+
+\sectionhead{14. Attainment}
+On the space of nonincreasing sequences in \([0,1]\), each finite
+projection score is continuous, including at zero by the bound
+on the maximum change caused by a vote. The limiting optimized
+competing score is an infimum of continuous functions, so is upper
+semicontinuous. The increasing score is also the supremum of the
+continuous functions \(F_j(0)\), as we now verify.
+
+Let the limiting ability be \(b\). Consider the increasing word
+on the first \(j\) ranks starting at zero. During its first
+\(\lfloor j/2\rfloor\) votes all abilities lie between \(b\)
+and \(b+o(1)\). At each step the expected increase given input
+\(z\) is \((a-z)_+^2/(2a)\ge (b-z)_+^2/2\), interpreted as
+zero at \(a=0\). The total expected increase is at most one.
+At some input in this portion \(\E(b-z)_+^2=O(1/j)\).
+Starting instead at \(x_{j+1}\), the state there cannot exceed
+\(b+o(1)\). Monotonicity and the Lipschitz bound on the remaining
+continuation show that the two final scores differ by \(o(1)\).
+Also \(F_j(0)\) increases weakly by insertion. This proves the
+assertion and lower semicontinuity. The loss is then upper
+semicontinuous. A diagonal subsequence of profiles approaching
+the supremum attains it at its coordinatewise limit.
+
+\sectionhead{14.1. Positive limiting ability}
+Suppose \(x_i\downarrow b>0\) with \(x_i>b\) for all \(i\).
+In particular \(b<1\). We give a short contraction argument.
+
+For an increasing convex continuation with slope bounded by \(L_0\)
+on \([0,a]\), discarding the negative dissent derivative gives
+\[
+ (T_a f)'(z)\le L_0[p'y+p y']=L_0(a+z)/(2a).
+\]
+For a preceding ability \(c\le a\), the new continuation has
+slope at most \(L_0(1+z/c)/2\) on \([0,c]\).
+Its increase between the two outputs at ability \(c\) is at most
+\(L_0(y/2+y^2/(4c))\le3L_0 y/4\), by integration from zero.
+Thus at that vote the previous bound improves by at least
+\(L_0 p' y/4\ge L_0(1-c^2)/16\), since
+\(p'=(2+c^2-3z^2)/(4c)\). Pairing successive votes proves that
+\(F_m\) has Lipschitz bound \(C_1\lambda^m\) on \([0,x_m]\)
+for some fixed \(\lambda<1\), as the weaker abilities are
+eventually bounded away from one.
+
+Put \(\kappa=b/2\) and choose a fixed integer \(k\) with
+\(\kappa^{1/k}>\lambda\). Let \(N_0\) count the abilities at least
+\(2b\). Choose \(P\ge N_0+(N_0+1)k\) with \(x_P>x_{P+1}\).
+Set
+\[
+ y_*=\frac{x_P+b}{2+b(x_P-b)},\quad
+ d=(b+y_*)/2,\quad J=N(d).
+\]
+Here \(N(d)\) denotes the count function of Section 3.
+A confirmation or copy at any of these first \(P\) ranks,
+called the core, leaves magnitude at least \(y_*>d\).
+At floor \(t=x_{m+1}\le x_m<d\), on inputs at least \(d\)
+any suffix has slope at least \(\kappa^J\), by following
+confirmations in \eqref{attain-slope}. Only abilities at least \(d\)
+can then be active.
+
+In an optimal competing order every core voter has unconditional
+dissent probability bounded below by a fixed \(\nu>0\).
+Indeed remove it temporarily. Reinsertion at the start gains
+at least \((y_*-d)\kappa^J/2\) over the shortened order.
+At its actual position, the conditional gain on activity is
+at most \(p(y-z)+q(v-z)_+\le 2q\) by the Lipschitz bound and
+\(p(y-z)=q(z+v)\). A copy gains zero. Optimality gives the
+claim with \(\nu=(y_*-d)\kappa^J/4\).
+
+\sectionhead{14.2. Strict improvement and its consequence}
+In the order restricted to the core there is a run of \(k\)
+voters below \(2b\) by the choice of \(P\). Each dissent within
+this run resets to \(t\). After any such dissent, the input to
+the next core voter is at most \(x_{P+1}\), as intervening
+noncore voters have at most this ability. Thus for
+\[
+ q_*=\min_{x_P\le a\le1,\ 0\le z\le x_{P+1}}
+              \frac{(a-z)(2-z(a+z))}{4a}>0,
+\]
+the probability that the first \(i\) in this run all dissent
+is at least \(\nu q_*^{k-1}\), for every \(1\le i\le k\).
+
+Choose one of the \(k\) gaps immediately after these core voters
+with at most \(m/k\) noncore entries before the next core voter
+or the end. On the event of successive dissents through that
+position, raising its reset to \(x_m\) increases the input by
+\(x_m-t\). The remaining slope on \([t,1]\) is at least
+\[
+ \kappa^{m/k+1+J}.
+\]
+Indeed propagate through the noncore entries and the next core
+vote by \eqref{attain-slope}. The confirming output of that vote reaches
+\(y_*\). With no further core vote the same lower bound holds.
+Thus the competing gain from raising the whole floor to \(x_m\)
+is at least
+\[
+ \nu q_*^{k-1}\kappa^{1+J}(\kappa^{1/k})^m(x_m-t).
+\]
+The increasing cost is at most \(C_1\lambda^m(x_m-t)\).
+In both losses the partial derivative in \(U\) is at least \(1/4\)
+and the magnitude of that in \(L\) is at most one.
+For large \(m\) the loss therefore increases strictly if \(x_m>t\).
+At the raised floor the \(m\)-th voter is redundant. Reoptimizing
+gives the projection to \(m-1\). As there are infinitely many
+strict drops, some finite projection strictly beats the limit.
+
+This finishes Theorem~\ref{attain-main}. If the limit is zero and a zero
+entry occurs, or if a positive limit is reached, the sequence is
+already eventually constant.
+
+\paragraph{Stabilization in the number of leaders.}
+Write \(C_k\) for the supremum with at most \(k\) leaders, a free
+floor and a free competing order. A maximizer in Theorem~\ref{attain-main}
+has some finite number \(k_*\) of entries strictly above its floor.
+Consequently \(C_k=C\) for every \(k\ge k_*\).
+This concerns the leader count in the limiting optimization.
+It does not assert eventual constancy for the losses of actual
+juries of size \(n\).
+
+\sectionhead{15. Joint stationarity and two further reductions}
+Delete all entries equal to the floor when counting leaders.
+Our next conclusions concern exact maximizers, with no prescribed
+upper bound on their lengths.
+
+\begin{theorem}\label{attain-joint}
+At any positive-floor maximum at least three gaps, including the
+initial one, transmit the floor with positive probability in every
+winning order. Moreover a neighborhood of that profile in the
+coordinatewise topology contains no maximizers with arbitrarily
+many leaders.
+\end{theorem}
+
+\begin{theorem}\label{attain-escape}
+If there are maximizing profiles with unbounded numbers of leaders,
+some subsequence converges to a finite maximizing profile at floor
+zero. In a limiting winning order on its positive leaders there
+must be a reachable copying equality at the last leader.
+\end{theorem}
+These statements leave the comparison of arbitrary finite
+profiles open. In particular bounded length near a given maximizer
+does not specify its length.
+
+\paragraph{Notation for a second model.}
+To analyze the neighborhood of zero we also use the small-signal
+limit. In units where the largest ability is one, introduce a scale
+\(s\), replacing \(D_\pm\) in Section 1 by \(2\pm s^2 z(a\mp z)\).
+Scale one is the original kernel. At scale zero, use the same
+two recursions with terminal function \(e^2\) and maximize the
+ratio \(U/L\) of the two second moments. Write \(R_*\) for its
+supremum. We may normalize the largest ability to one by homogeneity.
+Then \(L\ge1/4,\ U\le1\), and the comparison \eqref{attain-global}
+holds with \(A=0,\ \beta=1/R_*\), even without normalization.
+Throughout Sections 15--19, the terms floor and reset refer to
+magnitudes, before squaring.
+
+\paragraph{There are at least two leaders.}
+For the original losses the increasing competing orders with floor
+followed by leaders
+\((.44,.45,.54,.64,.71)\) and \((.38,.45,.54,.63)\)
+give strict lower bounds \(0.022456\) and \(0.029076\),
+respectively, by substitution. One leader \(a\) with floor
+\(b=ax\) gives
+\[
+ U-L=\tfrac a4(1-x)[3x-1-a^2x^2(1+x)]_+ .
+\]
+For \(x>1/3\), maximizing the cubic in \(a\ge0\) bounds the
+square of this difference by
+\[
+ \frac{(1-x)^2(3x-1)^3}{108x^2(1+x)}.
+\]
+
+\sectionhead{15.1. The first-order equations}
+The maximum of the last fraction is at the unique root in
+\((1/3,1)\) of \(3x^3+5x^2-3x-1=0\), by differentiation.
+The cubic increases there and changes sign between \(0.6518\)
+and \(0.652\). Bounding the positive factors separately on these
+endpoints gives \(U-L<0.0374\). This suffices for absolute loss
+and for relative loss when \(b\ge0.29\), using \(U\ge b\).
+For smaller \(b\) use
+\[
+ \frac{U-L}{1+U}\le
+ \frac b{4(1+b)}
+ \left[4-3x-1/x-b^2(1-x^2)/x\right]_+ .
+\]
+For \(b\le0.27\) bound the bracket by \(4-2\sqrt3\).
+For \(0.27<b<0.29\) subtract at least \(0.27^2(0.45)\)
+from this bound if \(x\le0.8\). If \(x>0.8\) use \(0.35\)
+instead. All three upper bounds are below \(0.029076\).
+
+For the scale-zero ratio a single leader gives at most \(8/7\).
+Indeed the excess over one is
+\((1-x^2)(3x-1)_+/(2(1+3x^2))\).
+For \(x\ge1/3\) the required inequality reduces to
+\(21x^3-x^2-21x+9\ge0\). Writing \(w=x-0.6\), the left side
+is \(0.576+0.48w+36.8w^2+21w^3>0\).
+The profile \((.57,.8,1)\), floor first and competing in
+increasing order, gives \(6506925729/5660224000>8/7\).
+
+\paragraph{Joint perturbations.}
+Fix a maximizing profile and a winning word. Write
+\(J=\beta U_w-L\) and vary all the abilities and the floor on
+a common ray, retaining this word. At a smooth point in the
+interior the joint necessary conditions are
+\[
+ \nabla J=0,\qquad v^{\mathsf T}\nabla^2J\,v\le0
+       \quad\text{for every vector }v.
+\]
+At ties sort the increments within each tied block on the
+increasing side, keeping the actual increments on the competing
+side. Use feasible one-sided directions at the endpoints.
+The first derivative is nonpositive, and the second nonpositive
+on each direction where the first vanishes. This follows by
+Taylor expansion in the applicable chamber. A positive-floor
+maximizer has no reachable switching equalities, as shown next.
+
+\sectionhead{15.2. Strict decisions and floor sensitivities}
+At a positive floor \(b\) first suppose a reachable decision
+equality occurs. Vary the floor alone. Until the first equality
+on a path, the magnitude has nonzero derivative in that floor.
+Indeed in coordinates \(\operatorname{arctanh}(s z)/s\), using
+\(z\) at scale zero, the two active input derivatives are
+\[
+ 1-\frac{2(1-s^2z^2)}{4-s^2(a-z)^2},\qquad
+ -1+\frac{2(1-s^2z^2)}{4-s^2(a+z)^2}.
+\]
+Both have magnitude strictly between zero and one, using
+\(4-(1+s z)^2-2(1-s^2z^2)=(1-s z)^2>0\).
+Copies preserve the derivative, and strict resets restore one.
+Thus a copying equality is crossed at nonzero speed, and at
+a reset equality the two sides of \(v=b\) also have different
+derivatives. The states at a positive finite optimum stay below
+one, since the floor is below one and each active confirmation
+from below one has output strictly below one.
+
+Freeze the strict choices and prescribe copying at copying ties
+and the floor at reset ties. This gives a smooth lower support
+nearby, by backwards comparison with the true increasing convex
+suffix. Skipping a vote gives a lower bound by Jensen's inequality,
+and so does using the floor at a tied reset. Every strict choice
+on this prescribed tree persists locally. Above the floor each
+true suffix has slope bounded below by a fixed positive constant
+\(\sigma\) locally, by \eqref{attain-slope} along confirmations.
+At a tied dissent the true improvement over the prescription is
+at least \(q\sigma(v-b)_+\) on the relevant side. At a copying
+tie on the active side it is at least
+\(\sigma(py+qb-z)=\sigma q(b+v)\), since \(v<b\) there.
+Here \(q/(a-z)\to(1-s^2a^2)/(2a)>0\).
+The path probability up to the first tie stays positive.
+Either case supplies a linear improvement on one side over a
+smooth lower support with zero derivative for the objective.
+This is impossible since the increasing score is smooth in \(b\).
+
+Give each gap its own floor, including the initial and final
+gaps. Let \(c_i\) be the derivative of \(\beta U_w\) in gap
+\(i\) at the common floor. It is positive exactly for the
+initial input and the gaps with a positive probability of strict
+reset, by the same slope bound. If \(F\) is the increasing
+continuation, stationarity in the common floor gives
+\[
+ \sum_i c_i=F'(b)>0.
+\]
+Every leader must be active on some history. Otherwise deleting
+it leaves \(U_w\) unchanged and strictly lowers \(L\).
+Indeed the increasing input is strictly below each successive
+ability, and an active vote strictly increases the mean.
+The increasing continuation is strictly increasing at positive
+inputs by \eqref{attain-slope}.
+
+\sectionhead{16. Simultaneous insertions in the responsive gaps}
+Put
+\[
+ \theta=(1+s^2 b^2)/2,\quad \lambda=1-\theta,\qquad
+ D_j=F(b)-(T_b^j F)(0)
+\]
+in the corresponding model. Let \(r\) be the number of positive
+\(c_i\). Insert \(l\) voters of ability \(b+\epsilon\) in each
+of these \(r\) gaps. For each fixed \(l\), take \(\epsilon\)
+positive and small enough that all new voters are weakest.
+Write \(k=rl\). After \(j\) successive confirmations from \(b\),
+the state is \(b+(1-\theta^j)\epsilon+O(\epsilon^2)\), and
+the next dissent probability is
+\(\lambda\theta^j\epsilon/b+O(\epsilon^2)\). These expansions
+follow by induction since at \(a=z=b\) the input and ability
+derivatives of confirmation are \(\theta,\lambda\).
+
+On the competing side an input strictly above the floor is
+unchanged by the new group in its gap for small \(\epsilon\).
+At the floor, the chance of any dissent in a group is
+\(O(\epsilon)\), and even then its output differs from the
+all-confirming output by \(O(\epsilon)\). Thus to first order
+the simultaneous insertions lift each responsive floor by
+\((1-\theta^l)\epsilon\). On the increasing side all \(k\)
+votes go first. After the first dissent following \(j\)
+confirmations, the input tends to zero, and the remaining
+\(k-1-j\) votes have limiting continuation \((T_b^{k-1-j}F)(0)\).
+Using the term for no dissent and those for each first dissent,
+optimality requires
+\begin{equation}\label{attain-allocation}
+ \theta^l F'(b)\ge
+ \theta^{rl}F'(b)+\frac{\lambda}{b}
+       \sum_{j=0}^{rl-1}\theta^jD_{rl-1-j}.
+\end{equation}
+In particular \(r\ge2\), since \(D_0>0\).
+
+If \(s=1,\ b\ge\sqrt2-1\), every active dissent resets.
+Indeed \(v\le 1/(2+z)\le b\) by monotonicity in the ability
+and \(z\ge b\). Equality is excluded by Section 15.2.
+Thus \(r\ge3\) by the two-leader bound.
+For smaller floors we show \(D_j\ge c\rho^j\) with
+\(\rho>\sqrt{\theta}\). Retaining just the \(j=0\) summand
+in \eqref{attain-allocation} then excludes \(r=2\) as \(l\to\infty\).
+At scale zero take \(\rho=3/4\), since
+\(T_b(b^2-e^2)=\tfrac34(b^2-e^2)\) and
+\(F(b)-F(z)\ge D_0(1-z/b)\) by convexity.
+
+\sectionhead{16.1. A polynomial lower bound for repeated voters}
+At scale one put \(X=b^2,\ Y=z^2,\ 0\le Y\le X\le0.172\).
+This includes \(b\le\sqrt2-1\). Define
+\[
+ \phi(z)=(b^2-z^2)(1+z^2/2),\qquad
+ \rho=3/4+3X/32 .
+\]
+Then \(\rho^2-\theta=1/16-23X/64+9X^2/1024>0\)
+on this range. We prove \(T_b\phi\ge\rho\phi\).
+For \(D=4(1-Y)-Y(X-Y)\), direct expansion gives
+\[
+ 64D^3(T_b\phi-\rho\phi)=Y(X-Y)\sum_{j=0}^6 p_j(X)Y^j .
+\]
+For hand verification use
+\[
+ 4b\,D^3 T_b\phi
+ =\sum_{\pm}(b\pm z)D_{\mp}^3
+ [X D_\pm^2-(b\pm z)^2][D_\pm^2+(b\pm z)^2/2].
+\]
+The odd powers cancel. After subtraction and division the
+coefficients in ascending powers of \(Y\) are
+\begin{align*}
+ p_0&=128-192X-64X^2,\\
+ p_1&=640-32X+592X^2-40X^3,\\
+ p_2&=-2016-272X-656X^2-44X^3+6X^4,\\
+ p_3&=2048+856X+344X^2+42X^3+3X^4,\\
+ p_4&=-992-540X-126X^2-9X^3,\\
+ p_5&=240+102X+9X^2,\qquad p_6=-24-3X .
+\end{align*}
+Already for \(0\le X,Y\le1/5\), dropping positive monomials
+gives \(p_0\ge86,\ p_1\ge630,\ p_2\ge-2100,\ p_4\ge-1110,\)
+\(p_6\ge-25\). Thus the polynomial is at least
+\[
+ 86+Y(630-2100/5-1110/125-25/3125)>0 .
+\]
+Finally \(F(b)-F(z)\ge D_0(1-z/b)\ge c\,\phi(z)\) for some
+\(c>0\). Apply \(T_b^j\) at zero to get
+\(D_j\ge c\rho^j b^2\). This proves the three-gap assertion in
+both models. It strengthens the unweighted second-moment
+estimate, whose factor \(3/4\) alone is insufficient near
+\(b=\sqrt2-1\).
+
+\sectionhead{17. Joint comparison with a shorter list}
+We prove the neighborhood assertion of Theorem~\ref{attain-joint}.
+The following version will also be used at scale zero.
+Suppose there are lists with numbers of leaders tending to infinity,
+converging coordinatewise to \(p\) core leaders above a repeated
+floor \(b>0\). In particular the \(j\)-th largest weak leader
+tends to \(b\) for every fixed \(j\). Consider a fixed relative
+order on the core with at least three responsive gaps and strict
+decisions at the limiting profile. For now take scale \(s=1\).
+
+We show that for all sufficiently late lists the original order
+is strictly beaten in \(\beta U_w-L\) by deleting a bottom portion
+and raising the floor. This comparison uses only the specified
+core properties. It holds as well for scales converging to
+\(s=0\) or \(1\), with fixed positive weights, and terminal
+functions on the two sides converging in \(C^2\) to \(e^2\)
+or \(e\) as applicable. Require the terminal functions to be
+increasing convex with the limiting slope positive at positive
+inputs. These hypotheses allow different continuations on the
+two sides, needed in Section 19. All inputs under consideration
+lie in a common bounded interval.
+
+Put
+\[
+ \theta=(1+s^2 b^2)/2,\qquad \gamma_b=(3+s^2 b^2)/4 .
+\]
+Here \(s\) denotes the limiting scale. Then
+\[
+ \theta>\gamma_b^3,
+ \qquad 8\theta-(1+\theta)^3=(1-\theta)(\theta^2+4\theta-1)>0.
+\]
+Choose \(0<\lambda_-<\theta,\ \gamma_b<\gamma_+<1\)
+with \(\lambda_-^{1/3}>\gamma_+\).
+Let \(T\) be the current floor, \(c\) the ability of the \(K\)-th
+largest weak voter for a large fixed integer \(K\), and
+\(u=\max(T,b-\eps)\) for a sufficiently small fixed \(\eps>0\).
+Keep the \(K\) largest weak voters with the core and raise the
+floor to \(c\). The remaining weak votes are called discarded,
+even in ties at \(c\). Interpret \(U_c,L_c\) in the original
+chronological and increasing orders, respectively. We have
+\(T<c\) and eventually \(u<c\).
+Write \(k_i\) for the number of retained weak voters in core gap
+\(i\), and \(n_i(v)\) for the number of discarded voters there
+of ability at least \(v\). Set \(n(v)=\sum_i n_i(v)\).
+
+\sectionhead{17.1. The gain for the competing order}
+All constants below are independent of \(K\), with the starting
+index allowed to depend on that fixed \(K\). Raising the original
+floor to \(u\) can only help the competing word. At this floor,
+each responsive core gap is reached with its initial reset to
+\(u\) with probability bounded below by a positive constant.
+Indeed take a strict resetting history of positive probability
+in the limiting core word, or the initial input for gap zero.
+For small \(\eps\), the finite core tree remains close uniformly
+in every intervening weak history. A weak group with input near
+\(b\) stays between \(u\) and the larger of its input and its
+largest ability. At a limiting input strictly above \(b\) it
+copies throughout, since the largest weak ability tends to \(b\).
+Induction over the fixed core proves the stated persistence,
+including the probability bound on the prescribed core votes.
+
+Compare the two processes on such a gap with the same incoming
+history, starting respectively at the raised reset \(c\) and
+the lower reset \(u\). Keep the two different floors throughout
+this gap. In both continuations use floor \(c\) starting immediately
+\emph{after the next core vote}, if one exists. If this is the
+final gap, use the terminal function directly. These two policies
+bracket a portion of the full gain. The lower policy dominates
+the word at \(u\), and the higher policy is dominated by the word
+at \(c\), by backwards monotonicity. Outside the specified event,
+make the same change of floor at the start of this gap, which
+gives nonnegative gain.
+
+All states within the selected gap lie near \(b\). Write \(X,Z\)
+for the higher and lower states and \(d=X-Z\). Use a common
+uniform random variable at each vote to select confirmation,
+with probability one on copying. That probability increases
+in the input and every active dissent is below \(u\), since
+the active inputs and abilities are close to \(b\).
+Consequently \(X\ge Z\) persists. A discarded voter of ability
+\(x\le c\) copies at \(X\), and its lower output is at most
+\[
+ Z+(1-\lambda_-)(x-Z)_+ .
+\]
+Indeed on activity
+\((y-Z)/(x-Z)=(1-s_{\rm cur}^2 Z^2)/(2+s_{\rm cur}^2 Z(x-Z))\),
+where \(s_{\rm cur}\) denotes the current scale. Thus the new
+separation is at least
+\[
+ f_x(d)=d-(1-\lambda_-)(d-(c-x))_+ .
+\]
+For a retained voter, require confirmation or copying on the
+higher path only. There are constants \(p_0,\mu>0\) with
+\(p_0\mu\ge\lambda_-\), \(\mu\le1\), such that this has conditional
+probability at least \(p_0\) and the new separation is at least
+\(\mu d\). This follows because \(p\to1,\ y'\to\theta\)
+near the common state and ability \(b\), and the confirming
+map extends by copying with slope one. If the lower path
+dissents, its output is smaller still. These choices work
+uniformly by taking \(\eps\) small enough.
+
+\sectionhead{17.2. The comparison across the three gaps}
+Each \(f_x\) is increasing and concave with \(f_x(0)=0\).
+Thus \(f_x(\mu d)\ge\mu f_x(d)\). Conditional on success at
+all the retained positions, a lower bound for the separation at
+the end of this gap is obtained by applying all discarded maps
+to \(c-u\) and multiplying by \(\mu^{k_i}\).
+The probability of success is at least \(p_0^{k_i}\).
+
+To minimize the discarded separation, equivalently maximize the
+resulting state starting at \(u\), using
+\(B_x(z)=z+(1-\lambda_-)(x-z)_+\).
+For \(x\le y\), \(B_yB_x\ge B_xB_y\). Indeed for \(z\ge x\)
+the two compositions agree. For \(z<x\), if \(B_y(z)\ge x\)
+use monotonicity of \(B_y\), and otherwise the difference is
+\((1-\lambda_-)^2(y-x)\). Thus sort increasingly.
+The discarded separation is at least
+\[
+ \int_u^c \lambda_-^{n_i(v)}\,dv .
+\]
+To see the formula, an increasing step adds the increment in
+the reference ability to the preceding deficit, then multiplies
+by \(\lambda_-\). Each layer \(dv\) encounters \(n_i(v)\)
+such steps. Abilities below \(u\) do nothing.
+
+The remaining common continuation has slope bounded below by
+a fixed positive constant on these gap outputs. If there is
+a next core voter, its confirming output is above \(b\) by a
+fixed margin. All weak votes thereafter copy on the confirming
+path. Apply \eqref{attain-slope} through the finitely many core votes,
+using the positive terminal slope. In the final gap use the
+terminal slope directly. This proves a gain at least a fixed
+positive constant times
+\(\int_u^c\lambda_-^{k_i+n_i(v)}\,dv\) for each responsive
+gap, including its event probability.
+
+The full gain is at least the average of the bounds for any three
+such gaps. By the arithmetic--geometric mean inequality and the
+total counts, for some \(c_0>0\)
+\begin{equation}\label{attain-gapgain}
+ \beta(U_c-U_T)\ge
+ c_0\int_u^c (\lambda_-^{1/3})^{K+n(v)}\,dv .
+\end{equation}
+Here the constant absorbs the positive objective weight.
+The bound uses the common floor change throughout the word.
+There is no assumption that the three favorable events are
+independent or disjoint.
+
+\sectionhead{17.3. The increasing cost and local boundedness}
+For a weak ability \(x\) and input \(z\le x\),
+\begin{equation}\label{attain-square}
+ \E[x^2-Z_{\rm out}^2\mid z]\le
+        \frac{3+s_{\rm cur}^2x^2}{4}(x^2-z^2).
+\end{equation}
+Indeed in the second-moment increment of Section 13.2 the
+factor multiplying \(x^2-z^2\) at the current scale is
+\[
+ \frac{(1-s_{\rm cur}^2z^2)^2}
+ {4(1-s_{\rm cur}^2z^2)-s_{\rm cur}^4z^2(x^2-z^2)}
+ \ge(1-s_{\rm cur}^2x^2)/4 .
+\]
+This gives a multiplier at most \(\gamma_+\) for all discarded
+voters of ability at least \(u\), for late enough lists.
+
+Let \(G_K\) be the increasing continuation of the core and the
+retained \(K\) weak voters. Its slope on \([0,c]\) is bounded
+by \(C_2\gamma_+^K\), where \(C_2\) is independent of \(K\).
+First take the limit for fixed \(K\), where these \(K\) abilities
+all equal \(b\). By \eqref{attain-square} and a Lipschitz bound \(L_0\)
+for the core, the deficit of that continuation at \(z\le b\)
+from its value at \(b\) is at most
+\(L_0\gamma_b^K(b^2-z^2)/b\).
+Hence its left derivative at \(b\) is at most \(2L_0\gamma_b^K\).
+The one-sided active formulas in the increasing recursion depend
+continuously on abilities and the terminal derivative for fixed
+\(K\). Convexity transfers the estimate at \(c\) to the interval.
+This order of choosing \(K\) before the list index is important.
+
+Starting with zero squared deficit at \(u=T\), or at most \(u^2\)
+if \(T<u\), use \eqref{attain-square} on the discarded voters in
+increasing order. A layer of squared deficit \(2v\,dv\) is
+multiplied at most by \(\gamma_+^{n(v)}\).
+Converting the final squared deficit to a magnitude deficit by
+division by at least \(c\), bounded away from zero, gives
+\[
+ L_c-L_T\le C_3\left\{\int_u^c\gamma_+^{K+n(v)}\,dv
+       +\ind_{T<u}\gamma_+^{K+n(u)}\right\}.
+\]
+Choose \(K\) so large that half of \eqref{attain-gapgain} dominates
+the integral strictly, since \(\lambda_-^{1/3}>\gamma_+\).
+When \(T<u\), on \([u,u+\eps/2]\) eventually below \(c\), the
+other half is at least \(c_0\eps(\lambda_-^{1/3})^{K+n(u)}/4\).
+Increase \(K\) to dominate the extra term too. This proves the
+strict improvement.
+
+\sectionhead{17.4. Passing to a limiting winning word}
+If the maximizers in Theorem~\ref{attain-joint} had unbounded leader
+counts in every neighborhood, take a sequence with counts tending
+to infinity converging to the given profile. Pass to a subsequence
+with a fixed relative order on its \(p\) core voters. Project that
+order onto the core at the highest weak ability. Its score is an
+upper bound for the original competing score. The increasing score
+converges to the limiting increasing score by Section 14, since
+the latter is also the infimum of the continuous projection
+scores. Hence the projected order must win at the limiting profile.
+Otherwise \eqref{attain-global} would be strict in the limit. Sections
+15--16 give strict decisions and three responsive gaps, contradicting
+the improvement of Section 17.3. This proves Theorem~\ref{attain-joint}.
+
+\paragraph{Uniform consequence.}
+For any fixed \(\epsilon>0\), all global maximizers with
+floor at least \(\epsilon\) have uniformly bounded leader count.
+Otherwise a diagonal limit, still maximizing by semicontinuity,
+would have positive floor and contradict Theorem~\ref{attain-joint}.
+More generally a sequence of maximizers with unbounded counts
+can have no positive-floor limit along a subsequence whose
+counts tend to infinity. This is a statement about the entire
+family of exact maximizers. It supplies no explicit numerical
+bound on their counts.
+
+\sectionhead{18. The scale-zero second-moment problem}
+We next justify the reduction needed at a limit with floor zero.
+In the normalized second-moment problem the extremal ratio \(R_*\)
+is attained, and every maximizer has finitely many leaders at a
+strictly positive floor.
+
+First, Sections 1--14 apply to this model as well, with the
+modifications below. The ratio uses the closed normalization
+\(x_1=1\), so its denominator is bounded away from zero.
+The comparison \eqref{attain-global} holds for every finite list by
+homogeneity, and \(\beta=1/R_*\ge1/4\). Only a fixed positive
+lower bound is needed in Sections 3--13. At scale zero
+\[
+ p=(a+z)/(2a),\quad q=(a-z)/(2a),\qquad
+ y=(a+z)/2,\quad v=(a-z)/2
+\]
+on activity. Convexity is the same hinge calculation, with
+\(p''=0\). The terminal function \(e^2\) is 2-Lipschitz on
+\([0,1]\), and increasing continuation curvatures on their
+active intervals are exactly \(2\g^j\).
+
+\sectionhead{18.1. Why the second-moment maximizers have positive floor}
+Here are the remaining details for transferring the exclusions.
+
+\begin{itemize}
+\item In Section 3 the terminal continuation beyond the suffix
+maximum is \(e^2\). In the active case with confirmation there,
+\(f'(y)/(2a)=y/a\ge1/2\). Beyond the maximum the slope \(2z\)
+suffices. The kernel mass before truncation is exactly \(\g\).
+The proofs through Section 6 and the gap choice of Section 7
+therefore apply. For the price argument in Section 7.1 use
+\(a=2d-v_0\), so the confirming output is again \(d\).
+The chord and probability estimates are unchanged.
+\item Sections 9--12 use the same estimates at scale zero.
+The moment recursion of Section 13.2 has zero error on activity.
+The prescribed order comparisons and the midpoint argument
+use the modified price just given. In the stabilization argument
+multiply Lipschitz errors by at most two.
+\item Section 14 applies since mean magnitude still increases by
+\((a-z)_+^2/(2a)\). At a positive limit the increasing score
+is explicitly affine in the squared input, of slope \(\g^m\)
+in that variable. The lower slope bound in Section 14.1 gains
+a terminal factor at least \(2b\). In Section 14.2 compare
+\(U-\rho L\) with \(\rho=U_m/L_m\le4\) instead of a loss.
+The exponential gain dominates the increasing cost also here.
+\end{itemize}
+Thus an optimizer exists, and each is eventually constant.
+
+Suppose a maximizing list had floor zero and \(m\) leaders.
+Some positive-probability history in a winning order must contain
+a strict copy. Otherwise the affine moment updates apply at
+every step, including ties. Sorting maximizes their weighted sum,
+contrary to \(R_*>1\).
+
+Write \(\Phi(z)\) for this order's score from \(z\) with no
+resets. With cutoff zero, \eqref{attain-second} gives curvature at
+least \(2\g^j\) for any \(j\)-step continuation on \([0,1]\)
+on smooth pieces, since the mass is \(\g\) on activity and
+one on copying. At the indicated strict copy the lower bound
+has a strictly positive surplus. It propagates to the start,
+uniformly for all sufficiently small \(z>0\), along the indicated
+finite history. Indeed each strict active branch on that history
+has positive probability and nonzero derivative locally.
+At a copying equality follow confirmation if perturbed into
+activity, with probability tending to one and derivative \(1/2\).
+Continuity keeps the designated strict copy strict. Thus
+\(\Phi''\ge 2\g^m+c\) locally on smooth pieces for some \(c>0\).
+
+\sectionhead{18.2. Inserting a small copy of the optimizing list}
+Since \(\Phi\) is increasing convex, integration gives
+\[
+ \Phi(z)\ge\Phi(0)+(\g^m+c/2)z^2
+\]
+for sufficiently small \(z\). Prepend the same list scaled down
+by a factor \(\epsilon\), using the same winning order. Take
+\(\epsilon\) below the weakest original ability, keeping floor
+zero. By homogeneity the second moment of the new input to the
+original word is \(\epsilon^2 U\). On the increasing side the
+corresponding moment is \(\epsilon^2 L\). Thus the competing
+score increases by at least \((\g^m+c/2)\epsilon^2 U\), and
+the increasing score increases by exactly \(\g^m\epsilon^2 L\).
+This strictly improves the ratio, a contradiction. This proves
+the assertion of Section 18.
+
+\sectionhead{19. The exceptional zero-floor case}
+Return to scale one. Suppose an unbounded sequence of leader
+counts occurs among exact maximizers. Pass to a coordinatewise
+limit along counts tending to infinity. This limit maximizes by
+Section 14. It is a finite profile at floor zero by Theorems
+\ref{attain-main} and \ref{attain-joint}. Denote its \(p\) positive leaders
+by \(H\). Stabilize their competing order along a subsequence.
+Projection onto these \(p\) voters shows as in Section 17.4 that
+the stabilized order wins at the limit.
+
+\paragraph{An earlier copying equality is impossible.}
+Vary the initial input from zero to \(z>0\), still ignoring
+resets, which gives a lower bound for the competing score at
+floor \(z\). Prescribe copies at ties as in Section 15.2.
+This smooth lower support has derivative zero at zero, since
+the first vote's two outputs start equal with opposite derivatives
+and equal probabilities. The prescribed suffix after either
+output is the same at coincidence, including its smooth branch
+choices. The increasing score has derivative zero too.
+
+If a first copying equality at \(w=a\) precedes the last vote,
+then \(0<a<1\). Along the path leading to it every preceding
+input derivative after the first vote is nonzero. Exchanging
+the first vote's two branches yields opposite signs, since
+all subsequent decisions on the two reference paths are identical.
+Follow the branch that enters \(w<a\) at linear speed.
+Let \(f\) be the true remaining continuation with no resets.
+For the active vote the gain over copying is at least
+\[
+ q\left[(w+v) f'_+(w)-f(w)+f(v)\right]
+\]
+by convexity and \(p(y-w)=q(w+v)\).
+
+\sectionhead{19.1. Rescaling a weak initial group}
+The bracket tends to \(a f'_-(a)-f(a)+f(0)>0\).
+Indeed the suffix contains a vote, so is strictly convex on
+some interval immediately to the right of zero by the curvature
+bound of Section 3 at \(d=0\). The factor \(q\) grows linearly
+on this branch, whose preceding probability stays bounded below.
+The same lower-support argument as in Section 15.2 contradicts
+optimality. This excludes all nonterminal equalities.
+
+Assume now that there is no terminal equality either. Every
+reachable output after a core vote is then bounded away from zero.
+The same is true nearby, uniformly in the small input to the
+first core vote, by finiteness and strict decisions. All weak
+voters occurring after the first core voter must copy, by induction
+over the core. They cannot be present in a winning profile,
+since deletion would strictly lower the increasing score.
+All additional leaders therefore precede the core.
+
+Let \(F,\Phi\) denote the limiting increasing and competing core
+continuations without resets. These are even and smooth near zero
+by the first-vote symmetry and strict decisions. Set
+\[
+ l=F''(0)/2>0,\qquad u=\Phi''(0)/2>0.
+\]
+Positivity follows from Section 3. Insert an arbitrary fixed
+weak list scaled by \(\epsilon\), with its own floor scaled
+likewise, before the core. No core reset occurs. Dividing the
+comparison with the original maximizing profile by \(\epsilon^2\)
+and taking the limit yields
+\[
+ \beta u\,U^{(0)}\le l\, L^{(0)}
+ \quad\Longrightarrow\quad \beta u R_*\le l ,
+\]
+where the scores on the left use the scale-zero second moments.
+This follows by the uniform Taylor expansions on the shrinking
+input interval and convergence of the finitely many weak
+transitions in normalized units.
+
+For the actual maximizing lists, let \(d_j\to0\) be the largest
+weak ability, and \(F_j,\Phi_j\) their respective core continuations.
+Write \(Y_j,Z_j\in[0,1]\) for the increasing and competing
+outputs of the weak group in units of \(d_j\).
+Dropping the whole weak group and using floor zero gives
+\(\beta\Phi_j(0)-F_j(0)\le A\). Subtract from the attained
+value and use the same Taylor expansions, uniform by smoothness
+of the core, to obtain
+\[
+ \beta u\,\E Z_j^2\ \ge\ l\,\E Y_j^2-o(1).
+\]
+The denominator \(\E Y_j^2\) stays bounded away from zero,
+since the last increasing weak voter has normalized ability one
+and its mean output is at least \(1/2\).
+
+\sectionhead{19.2. The normalized limit and the last equality}
+Extract a coordinatewise limit \(x\) of the normalized weak
+lists, with their floors repeated. Its first coordinate is one.
+Write \(U^{(0)}(x),L^{(0)}(x)\) for its limiting second moments.
+For any fixed \(m\), projecting to the top \(m\) weak voters
+with floor the next ability bounds the competing moment from
+above. For the increasing moment take these \(m\) voters from
+zero as a lower bound. Finite transitions converge as the scale
+\(d_j\to0\), including at ties and at zero. Sending \(m\) to
+infinity as in Section 14 gives
+\[
+ \limsup_j \E Z_j^2\le U^{(0)}(x),\qquad
+ \liminf_j \E Y_j^2\ge L^{(0)}(x).
+\]
+Combining the two inequalities of Section 19.1 gives
+\[
+ R_*\le l/(\beta u)\le U^{(0)}(x)/L^{(0)}(x)\le R_* .
+\]
+Hence \(x\) is a normalized maximizing list. By Section 18
+it is finite with positive floor. Stabilizing the order on its
+positive leaders above the floor gives a winning order there,
+since otherwise the upper projection inequality would be strict.
+It has three responsive gaps and strict decisions by Sections 15--16.
+
+Use Section 17 on the normalized weak lists with scales \(d_j\),
+with terminal functions
+\[
+ z\longmapsto
+ \frac{\Phi_j(d_j z)-\Phi_j(0)}{u d_j^2},\qquad
+ z\longmapsto
+ \frac{F_j(d_j z)-F_j(0)}{l d_j^2}.
+\]
+They are increasing convex and converge in \(C^2([0,1])\) to
+\(z^2\). The positive weight on the first score is \(\beta u/l\).
+The comparison strictly improves the full objective after
+multiplication by \(l d_j^2\) and restoration of the constants.
+The core still has no active reset in this comparison.
+This contradicts maximality and proves Theorem~\ref{attain-escape}.
+
+\paragraph{The exception.}
+At the last voter the suffix is \(f(z)=z\). The bracket in
+Section 19 vanishes in the limit. More explicitly the gain over
+copying on activity is \((a-w)^2/(2a)\). Near a terminal equality
+a small dissenting state may also admit weak votes after the
+core, so the reduction to an initial group in Section 19.1
+requires the stated strictness.
+
+\sectionhead{20. Varying all the original leaders together}
+Here is a further joint test in the original problem. It
+removes one ability analytically while allowing simultaneous
+changes in all the others. Take any proposed positive bound and
+use its \(A,\beta\) in \eqref{attain-global}. Write \(m\) for a
+designated strongest ability and \(r\) for the vector of all
+other abilities and the floor. Its admissible range is
+\(u(r)\le m\le1\), where \(u(r)\) is the largest entry of \(r\).
+
+Fix the competing order. The distribution of the input \(Z\) to
+this voter, and its continuation \(f\) including the next reset,
+depend on \(r\) only. Write \(D(r)\) for the second moment just
+before the last vote of the increasing order. Thus
+\(m L=(m^2+D)/2\), including ties, for \(m>0\).
+
+Choose a trial \(s\in[u,1]\), \(s>0\).
+For each prefix state \(z\), take supporting lines to \(f\) at
+the two outputs of \(s\), writing them as \(a_\pm x+c_\pm\).
+Use slopes in \([0,1]\), with the larger output receiving the
+larger slope. Then \(c_+\le c_-\), by the support inequality at
+the smaller output. All quantities in this choice can depend
+on \(r,s,z\). At \(s=z\) use the continuous active formulas for
+the outputs, with the cancelled formula at one. The dissent
+has zero probability at that endpoint.
+
+Define a quadratic by the following coefficients,
+\begin{align*}
+ d&=2-\beta\E[a_++a_-+Z(c_+-c_-)],\\
+ h&=2\beta\E[Z(a_+-a_-)+c_++c_-]-4A,\\
+ j&=\beta\E[Z^2(a_++a_-)+(2Z-Z^3)(c_+-c_-)]-2D .
+\end{align*}
+With \(P(m,r)=4m(\beta U_w-L-A)\),
+\begin{equation}\label{attain-support}
+ P(m,r)\ge Q(m,r)=-d m^2+h m+j,\qquad P(s,r)=Q(s,r).
+\end{equation}
+Indeed use the supporting lines on the two outputs at \(m\),
+then substitute \(4mpy=(m+z)^2,\ 4mqv=(m-z)^2\)
+and \(4mp=2m+2z+zm^2-z^3\).
+Since \(d\ge0\), the maximum of this quadratic is explicit.
+Let \(m_*\) be \(h/(2d)\) clipped to \([u,1]\) when \(d>0\).
+For \(d=0\) take \(m_*=1\) if \(h\ge0\), and \(m_*=u\)
+otherwise.
+
+\sectionhead{20.1. Global and local tests}
+For the proposed bound to hold for every list and order it is
+necessary and sufficient that
+\begin{equation}\label{attain-test}
+ Q(m_*,r)\le0
+ \qquad\text{for all }r,\ w,\ s.
+\end{equation}
+Necessity follows from the lower bound for \(P\). For sufficiency
+take \(s=m\) in \eqref{attain-support}. If \(u=0\) take the zero
+endpoint by continuity. This test permits any consistent choice
+of supporting slopes. A universal verification still involves
+the other abilities and the trial point.
+
+Now use the attained loss for the coefficients at a smooth
+interior local maximum with a unique strongest voter \(m_0\).
+Keep \(s=m_0\) fixed, recomputing the contact points and tangents
+as \(r\) varies. Strict decisions guarantee smooth coefficients
+in the corresponding rank chamber. At the optimum
+\[
+ h=2dm_0,\qquad j=-dm_0^2,\qquad d>0 .
+\]
+Indeed \(P=Q=0\) and \(\partial_mQ=0\). If \(d=0\), one needs
+\(\beta=1\) and both slopes equal to one at every state of
+positive probability. Such supporting lines have intercept zero
+since \(f\) is 1-Lipschitz, \(f(x)\ge x\) and \(f(1)=1\).
+This gives \(h=-4A<0\), impossible.
+Hence the discriminant \(h^2+4dj\) has a local maximum zero as a
+function of the other abilities and floor jointly. The vertex
+stays feasible in a neighborhood, where \eqref{attain-support} applies.
+
+\paragraph{The mixed second derivatives.}
+Set \(G(r)=Q(m_0,r)\), \(v(r)=h(r)-2m_0d(r)\), and at the
+optimum put
+\[
+ B=4m_0\,\beta\,\E\!\left[
+   p f''(y)y_m^2+q f''(v_-) (v_-)_m^2\right],
+ \qquad v_-=y_- .
+\]
+Here the subscript \(m\) denotes differentiation in ability.
+The difference \(P-Q\) and its \(m\)-derivative vanish on
+the whole slice \(m=m_0\). Its second \(m\)-derivative there
+is precisely \(B\) by differentiating twice at the points of tangency.
+Thus the full Hessian condition gives
+\[
+ \nabla G=0,\quad -\nabla^2G\succeq0,\quad 2d\ge B,\qquad
+ \boxed{\ (2d-B)(-\nabla^2G)\succeq\nabla v\,\nabla v^{\mathsf T}\ } .
+\]
+Indeed the second variation in direction \((t,w)\) is
+\(-(2d-B)t^2+2t\,w^{\mathsf T}\nabla v+w^{\mathsf T}\nabla^2G\,w\).
+Maximize over \(t\). When \(2d=B\), the linear coefficient must
+vanish for every \(w\). This condition controls mixed variations
+that separate coordinatewise tests miss.
+
+\sectionhead{20.2. Joint variations at the exceptional terminal equality}
+At a putative zero-floor optimum of Section 19.2, let \(a\)
+be the last leader and \(H\) the vector of core abilities.
+Let \(\mathcal E\) be the set of histories reaching this leader
+at equality, with probabilities \(p_\omega>0\).
+Here \(a<1\), since no finite history starting at zero reaches
+one. Write \(z_\omega(x,H)\) for that leader's input after
+starting the core at magnitude \(x\). All preceding decisions
+are strict. Define \(\Psi(x,H)\) by prescribing copying at
+these terminal ties and keeping all other strict decisions.
+Write \(F(x,H)\) for the increasing continuation. Both are
+smooth near \(x=0\) in a fixed rank chamber and even in \(x\)
+by the paired first-vote histories. Put
+\[
+ J(H)=\beta\Psi(0,H)-F(0,H),\qquad
+ u=\Psi_{xx}(0,H)/2,\quad l=F_{xx}(0,H)/2 .
+\]
+
+Vary the core as \(H+\epsilon v\) along any feasible direction
+with \(J'(H)v=0\), taking one-sided chamber derivatives in ties.
+Allow any two fixed lists \(I,T\) of normalized weak voters
+at common floor \(b\), scaling both lists and their floor by
+\(\epsilon\). Place \(I\) before the core and \(T\) after it.
+Write \(Z\) for the scale-zero output of \(I\) with resets,
+\(Y\) for the scale-zero output of the increasing word on
+\(I\cup T\) without resets, both starting at \(b\).
+Let \(G_T(w)\) be the expected scale-zero terminal magnitude
+from \(w\) through \(T\), resetting before and after votes to
+\(b\). Allow empty lists. Define
+\begin{align*}
+ d_\omega&=(v_a-\partial_H z_\omega\,v
+                 -(\partial_x z_\omega)Z)_+,\qquad
+ w_\omega=\frac{d_\omega}{2(1-a^2)},\\
+ \kappa&=\frac{1-a^2}{2a},
+\end{align*}
+with \(v_a\) the increment in the last ability and derivatives
+taken at \((0,H)\). A necessary joint inequality is
+\begin{equation}\label{attain-terminal}
+ \tfrac12 v^{\mathsf T}J''v+
+ \beta u\,\E Z^2-l\,\E Y^2+
+ \beta\kappa\sum_{\omega\in\mathcal E}p_\omega
+ \E\!\left[d_\omega\{w_\omega+G_T(w_\omega)\}\right]\le0 .
+\end{equation}
+In particular the smooth Hessian of the prescribed word alone
+omits a nonnegative term depending jointly on the core increments
+and the allocation of weak voters.
+
+\sectionhead{20.3. Derivation and two consequences}
+For the prescribed order, the second-order Taylor coefficients
+give the first three terms of \eqref{attain-terminal}. There are no
+mixed derivatives in \(x\) and \(H\) at \(x=0\), by evenness for
+every nearby \(H\). All actual positive core outputs away from
+the exceptional dissent branches stay bounded away from zero.
+Thus the terminal weak list acts only after one of those dissents.
+
+Condition on a weak input and one of the finitely many tied
+histories. On the active side the probability of dissent is
+\(\epsilon\kappa d_\omega+o(\epsilon)\), and the dissent magnitude
+is \(\epsilon w_\omega+o(\epsilon)\). These follow by substituting
+the input and ability into \(q,v_-\). If the gap has zero linear
+part, the contribution below is \(o(\epsilon^2)\) on either side.
+Under the identity \(py-qv_-=z\), the improvement over copying
+with the weak suffix included is
+\[
+ q\{v_-+\epsilon G_T(v_-/\epsilon)+o(\epsilon)\}.
+\]
+This gives exactly the last term in \eqref{attain-terminal}.
+These expansions pass to expectations because the lists are fixed,
+the normalized states are bounded, and the finite transition
+expectations are continuous through switches. Equivalently sum
+over the finite labeled histories, with vanishing branches given
+zero limiting weight. Divide the overall gain by \(\epsilon^2\)
+and use optimality.
+
+\paragraph{No new voters.}
+Take \(b=0\) and both lists empty. Then \(G_T(w)=w\) and
+\[
+ -v^{\mathsf T}J''v\ge
+ \frac{\beta}{a}\sum_{\omega\in\mathcal E}
+ p_\omega(v_a-\partial_H z_\omega\,v)_+^2 .
+\]
+Thus even one tied branch imposes a directional curvature cost.
+
+\paragraph{An optimal weak initial group.}
+Set \(v=0\) and use a maximizing list for \(R_*\) in \(I\),
+with \(T\) empty. Since \(G_T(w)\ge w\), pairing the first
+vote's two branches gives
+\[
+ \beta R_*
+ \left(u+\frac1{4a}\sum_{\omega\in\mathcal E}
+                p_\omega(\partial_x z_\omega)^2\right)\le l.
+\]
+Indeed the two derivatives have opposite signs and equal
+absolute values, and the paired histories have equal probabilities.
+Only one contributes to the positive part. This is a necessary
+comparison at the exception. Its incompatibility with all
+remaining stationarity equations has not been established.
+
+\sectionhead{21. An analytical local test for the proposed profiles}
+We now apply the joint comparison to the proposed optimal orders.
+The centers below are the rational decimals from the earlier
+restricted optimization. This section gives a separate local
+verification with a Taylor remainder and point evaluations.
+It requires no partition of the parameter domain.
+
+\begin{theorem}\label{attain-local}
+For each column below there is a unique stationary point within
+Euclidean distance \(10^{-17}\) of the printed center for the
+increasing competing order. It is a strict local maximum among
+all finite profiles in the coordinatewise topology, allowing
+any number of additional leaders. Its loss is strictly between
+\(d_*\) and \(d_*+10^{-24}\) in the indicated column.
+\end{theorem}
+
+\[
+ \begin{array}{c|cc}
+ &\text{absolute}&\text{relative}\\\hline
+ b&.4405212106838728805319&.3813098093606613019644\\
+ h_1&.4513063325998228224989&.4506173312899459379723\\
+ h_2&.5397239293122063322667&.5442892263375965332448\\
+ h_3&.640225329736299925906&.6297327101031052931977\\
+ h_4&.7139629956067310460963&\\\hline
+ d_*&.022458856468155948797202&.029079064622356830387273
+ \end{array}
+\]
+The rows are in increasing voting order, floor first.
+Here strictness concerns profiles as sequences, so adding redundant
+entries equal to the floor makes no new profile.
+
+\begin{proof}
+Write \(P\) for the center, \(p\) for its number of leaders,
+and \(f\) for the corresponding loss on the increasing competing
+word. In a neighborhood all steps are active and all competing
+dissents reset, as \(\max h_i<2b\) and the leaders increase
+strictly. We also use the competing function \(V\) with \(p+1\)
+independent gap floors. Its formulas, with the same branches,
+are valid on the small neighborhoods used for derivatives.
+Indeed at the center every confirmation from the floor is above
+it by at least \((h_1-b)/3>0.003\), and every dissent is below
+the floor by a fixed margin. Later voting inputs before step \(i\)
+are at most the larger of the preceding ability and the gap floor.
+
+First we verify the stationary point for the \(p\) leaders.
+Then we rule out nontrivial insertions into the gaps.
+This last step requires uniform control even when the number of
+insertions tends to infinity.
+
+\sectionhead{21.1. A common series bound}
+Use the norm of a multivariate power series given by summing
+absolute coefficients times \(\rho^{|\alpha|}\) at \(\rho=10^{-3}\)
+for multi-index \(\alpha\). The norm is submultiplicative.
+A denominator with positive constant term \(d\) and nonconstant
+part of norm \(e<d\) has reciprocal norm at most \(1/(d-e)\)
+by the geometric series. These estimates concern the analytic
+formulas for the chosen branches, even if extended beyond the
+region where a branch is chosen.
+
+All leader centers lie in \([.45,.72]\). At an active step
+let \(a_0,z_0,y_0,v_0\) be the constants at the center and let
+\(E\le.02\) bound the norm of the nonconstant input. The change
+in \(D_\pm\) has norm at most
+\(.72\rho+2.16 E+E(\rho+E)<.045\).
+The denominators therefore retain at least \(1.955\) and
+\(2-2(.72)^2-.045>.918\), respectively.
+Writing the perturbed inputs as \(a_0+\Delta a,z_0+\Delta z\),
+the numerator of \(y-y_0\) over \(D_+\) is
+\[
+ (1-y_0z_0)\Delta a+
+ (1-y_0(a_0-2z_0))\Delta z-y_0\Delta z(\Delta a-\Delta z).
+\]
+For \(v-v_0\) over \(D_-\) it is
+\[
+ (1+v_0z_0)\Delta a-
+ (1-v_0(a_0+2z_0))\Delta z+v_0\Delta z(\Delta a+\Delta z).
+\]
+Using \(0\le z_0\le a_0,\ y_0\le.72,\ v_0\le.36\), either
+output change has norm at most \(1.5\rho+1.2E\).
+Four iterations from \(E\le\rho\) stay below \(0.02\).
+A prescribed reset starts afresh at \(E\le\rho\).
+
+The partial derivatives of \(p\) are
+\((2+a^2-3z^2)/(4a)\) in \(z\) and
+\(-z(2-z^2-a^2)/(4a^2)\) in \(a\).
+Their norms are below four by the same bounds, so
+\(\|p-p_0\|\le4(\rho+E)\) by integration along the segment.
+Thus the sum of the two probability norms is at most \(1.17\).
+Each score has norm at most \(.74(1.17)^4<1.4\).
+Its nonconstant part has norm at most
+\(.72[(1.17)^4-1]+.02(1.17)^4<.68\), by expanding the tree
+and separating the constant factors. Hence the reciprocal of
+\(1+U\) has norm at most \(1/.32\). A common norm bound of
+10 works for the losses, \(V\), and \(F(b),F(0),F(b/2)\).
+
+\sectionhead{21.2. Point checks for the joint Hessian}
+The following details specify rational checks without symbolic
+differentiation of a tree. Put \(t=10^{-18}\) and round each
+evaluated scalar down to a multiple of \(10^{-58}\) after exact
+evaluation. For \(w=e_i\) or \(e_i+e_j\) use
+\[
+ g_w=\frac{f(P+tw)-f(P-tw)}{2t},\quad
+ H_w=\frac{f(P+tw)+f(P-tw)-2f(P)}{t^2}.
+\]
+The errors as approximations to the first and second directional
+derivatives are less than \(10^{-24}\) and \(10^{-20}\),
+respectively. Indeed the series tails are at most
+\(10t^2/\rho^3\) and \(20t^2/\rho^4\), and rounding adds at most
+\(10^{-58}/t\) and \(4\cdot10^{-58}/t^2\).
+Use \((H_{e_i+e_j}-H_{e_i}-H_{e_j})/2\) off the diagonal.
+For both columns, substitution in Section 1 gives
+\[
+ d_*+10^{-30}<f(P)<d_*+10^{-24}-10^{-30},
+ \quad\max_i|g_{e_i}|<10^{-21}.
+\]
+The lower triangles of the negative computed Hessians, multiplied
+by \(10^6\) and rounded down to integers, are respectively
+\[
+ \begin{pmatrix}
+709768\\
+-23478&111171\\
+-31267&-28918&132144\\
+-82859&-18108&-27412&177727\\
+-295924&-31012&-46839&-68405&431905
+ \end{pmatrix}
+ \quad
+ \begin{pmatrix}
+1228876\\
+-79955&215823\\
+-142419&-42642&276350\\
+-536959&-80453&-120879&630775
+ \end{pmatrix}.
+\]
+Complete symmetrically and divide by \(10^6\).
+Subtracting \(I/50\), ordinary symmetric elimination gives
+pivots exceeding respectively
+\[
+ (.68,.09,.10,.12,.056),\qquad(1.20,.19,.22,.094).
+\]
+One may check these by subtracting \(m_{i1}m_{1j}/m_{11}\)
+from each entry of the trailing matrix at each step.
+
+On the ball of radius \(10^{-17}\), each third partial is at most
+\(60\rho^{-3}(1-10^{-17}/\rho)^{-4}\) by termwise differentiation.
+Thus each Hessian entry changes by less than \(4\cdot10^{-6}\).
+Allowing also for the rounding and finite differences, the
+negative Hessian dominates \(0.019 I\) throughout the ball.
+Taylor's inequality puts the whole boundary below the center
+value and gives a unique interior maximum. Its excess over the
+center is at most \(\|\nabla f(P)\|^2/(2\cdot0.019)<10^{-38}\).
+
+\sectionhead{21.3. A strict margin against every insertion count}
+The increasing competing order beats every other core order
+at the center. Directly applying the two branches of Section 1
+to the \(24\) and \(6\) orders, respectively, gives a gap in
+\(U\) exceeding \(0.0004\) in each case. It persists throughout
+the ball. Indeed \(|\partial_a y|,|\partial_a v|\le3\) and
+\(|\partial_a p|\le4\) on active inputs for these abilities.
+Using the 1-Lipschitz bound on continuations gives a Lipschitz
+bound 7 per ability, across copying as well by continuity.
+Changing each reset costs at most its change in magnitude.
+
+Use the stationary point just obtained. Put \(d=F'(b)\),
+\(\omega_i=c_i/d\) and \(E_j=D_j/(bd)\), in the notation of
+Sections 15--16 with the attained loss for \(\beta\).
+Here \(d=\sum_i c_i\), so \(\omega_i=\partial_i V/\sum_j\partial_j V\).
+The following are strict rational bounds. The entries of \(w\)
+are lower bounds on the respective \(\omega_i\).
+\[
+\begin{array}{c|c|cc|c}
+ &t_0<\theta<t_1&A_0>E_0&A_1>E_1&1000w\\\hline
+ \text{absolute}&.597,\ .598&.449&.346&(433,6,77,169,312)\\
+ \text{relative}&.572,\ .573&.467&.357&(513,54,141,290)
+\end{array}
+\]
+To reproduce these checks at \(P\), compute \(\partial_i V\)
+by changing just floor \(i\) in the difference of Section 21.2.
+Use \(F\) with its initial state changed for \(d\), and
+\(D_0=F(b)-F(0),\ D_1=F(b)-F(b/2)\).
+Both \(d\) and \(\sum_i\partial_i V\) exceed \(1/4\).
+Each displayed bound has margin greater than \(10^{-5}\)
+there. To pass to the stationary point use the norm bound of
+Section 21.1. Each first derivative changes by at most
+\(5\cdot 10^{-17}\cdot 21\rho^{-2}<1.1\cdot10^{-9}\).
+Each function changes by at most \(5\cdot10^{-17}\cdot11/\rho\).
+With \(b>.38\) these errors change the ratios by less than
+\(10^{-6}\).
+
+For \(k_i\ge0\) integers with \(k=\sum_i k_i\ge1\), we require
+\begin{equation}\label{attain-strictins}
+ \sum_i\omega_i\theta^{k_i}>
+ B_k:=\theta^k+(1-\theta)\sum_{j=0}^{k-1}\theta^j E_{k-1-j}.
+\end{equation}
+We verify it next and then explain why it also treats unequal
+inserted abilities.
+
+\sectionhead{21.4. Uniformity over all lengths and abilities}
+For \(0\le z\le b\), convexity and monotonicity imply
+\[
+ \frac{F(b)-F(z)}{bd}\le\min\{A_0,1-z/b\}
+ \le C_0(1-z^2/b^2),\qquad C_0=1/(2-A_0).
+\]
+Split at \(z/b=1-A_0\) to check the last inequality.
+By \eqref{attain-square}, \(E_j\le C_0\gamma_b^j\).
+Set \(\gamma_1=(1+t_1)/2\).
+For \(1\le k\le7\), start at \(b_0=1\) and use
+\[
+ b_k=t_1 b_{k-1}+(1-t_0)
+ \begin{cases}
+ A_0&k=1,\\
+ A_1&k=2,\\
+ C_0\gamma_1^{k-1}&k\ge3 .
+ \end{cases}
+\]
+Then \(B_k\le b_k\). Starting with \(w\), multiply a largest
+entry by \(t_0\) at each step. This minimizes the sum after
+\(k\) steps by taking the \(k\) largest decrements among the
+decreasing lists \((1-t_0)w_i t_0^j,\ j\ge0\).
+The sum exceeds \(b_k+0.005\) for both columns at all seven
+steps by the displayed recursion. For \(k\ge8\), with \(n=p+1\),
+\[
+ B_k\le 2C_0\gamma_b^k+(1-2C_0)\theta^k
+ \le2C_0\gamma_1^k
+ < n\big(t_0^k\prod w_i\big)^{1/n}
+ \le\sum_i\omega_i\theta^{k_i}.
+\]
+Check the strict inequality to power \(n\) at \(k=8\) and
+use \(t_0>\gamma_1^n\). This proves \eqref{attain-strictins}.
+
+Suppose first a fixed positive number of weak leaders are added,
+with all coordinates tending to the stationary profile. Let \(T\)
+be the actual floor and \(c>T\) the largest weak ability.
+Compare to dropping those leaders at unchanged \(T\).
+For \(T<v<c\) let \(k_i(v)\) count them in gap \(i\) at or
+above \(v\), and \(k(v)=\sum_i k_i(v)\).
+In the competing score the weighted gain is at most
+\[
+ d\int_T^c\sum_i\omega_i(1-\theta^{k_i(v)})\,dv+o(c-T).
+\]
+Indeed a responsive gap starts at \(T\) on its resetting histories.
+Use Section 17.1's affine bound with slope
+\(\theta-o(1)\), sorting within that gap. Other histories enter
+strictly above \(c\) and copy. Equivalently raise each gap floor
+to the sorted affine upper output and use the first differential
+of \(V\), with the core fixed at its current values.
+
+\sectionhead{21.5. Completion of the local proof}
+On the increasing side, the weak votes go first in increasing
+order. The gain at unchanged \(T\) is
+\[
+ d\int_T^c(1-B_{k(v)})\,dv+o(c-T).
+\]
+To verify this, differentiate the smooth active recursion at
+the point where all added abilities equal \(T\). The directional
+derivative raising just the largest \(l\) weak abilities together
+tends to \(d(1-B_l)\), by the first-dissent calculation of
+Section 16. Earlier votes equal to \(T\) copy there. Every
+ordered increment vector is the integral over \(v\) of the
+indicators raising its largest \(k(v)\) coordinates.
+Linearity of the differential proves the formula. The number
+of insertions is fixed, so the Taylor error is \(O((c-T)^2)\)
+before replacing the coefficients by their limits.
+Strictness in \eqref{attain-strictins} is uniform over the finitely
+many allocations at these lengths. Thus dropping the extra
+leaders strictly improves the weighted comparison.
+
+Finally suppose that distinct finite profiles approaching
+the stationary profile attain at least its value. Stabilize
+the relative core order. Projection and continuity force the
+winning core order, by the strict score gap of Section 21.3.
+With no additional leaders, strict concavity on the ball is
+a contradiction. A bounded positive number is excluded by the
+preceding comparison and the same local maximum on the core.
+If the count tends to infinity along a subsequence, apply
+Sections 17--17.3 with \(\beta\) defined by the stationary value.
+The resulting strictly better profiles have at most \(K-1\)
+additional leaders above their raised floor and still tend to
+the stationary profile. This reduces to the bounded case.
+Theorem~\ref{attain-local} follows.
+\end{proof}
+
+\sectionhead{22. What remains for the sharp constants}
+Theorem~\ref{attain-main} rules out every infinite profile that is
+not eventually constant. This includes every placement of the
+irregular spikes in Section 4 and sequences with no recognizable
+pattern of decay. In the limiting optimization, the supremum
+therefore equals \(C_k\) for some finite \(k\).
+
+Theorem~\ref{attain-joint} controls arbitrarily long additions of weak
+leaders near any positive-floor optimizer. Theorem~\ref{attain-escape}
+describes a necessary terminal equality for unbounded families of
+exact optimizers. Theorem~\ref{attain-local} establishes strict local optimality of the
+two proposed profiles even with arbitrarily many extra leaders.
+These results leave open the possibility of an isolated
+optimizer with five or more leaders. A bound on the lengths of
+all optimizers would also require treating the terminal equality
+exception or another argument.
+
+For the conjectured sharp comparison, take \(C_4\) for absolute
+loss or \(C_3\) for relative loss in Section 20. It remains to
+prove \eqref{attain-test} on the remaining profiles, including ties and
+boundary floors. On the interior the mixed test restricts the
+possible maxima. At a tie the strongest ability can be at the
+lower endpoint of its allowed interval, so the unconstrained
+vertex and Hessian equations cannot be imposed there.
+The exclusions use no subdivisions of the parameter space.
+The point checks in Section 21 serve the local result alone.
+
+\paragraph{Relation to earlier notes.}
+This proof takes the two limiting scores of Section 1 as its
+starting point. The identification with limits over odd jury
+sizes is a separate result. The bounded-count proof adapts the
+curvature and sorting argument from \emph{Geometric and sparse
+tails in the ADO problem}. The two-floor argument and simultaneous
+insertions build on the previous analyses of rank decay and
+finite leaders. The positive-limit argument uses the core
+dissents from the earlier analysis of extremal profiles, with
+a two-step Lipschitz estimate. All these arguments have been
+given here for the scores used in this appendix.
+\par\endgroup

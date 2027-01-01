@@ -1,0 +1,10 @@
+[PASS] 351 audited routes by identity, stage, markers and reference-log digest.
+Receipt statuses {'EXECUTED': 116, 'RECHECKED': 5, 'PASS': 69, 'PANELS': 165, 'SYMBOLIC': 1}
+references 214 unmatched 0 []
+[PASS] archived DAG 214 666
+[PASS] all current route sources, documented old versions 1
+receipts 356 351 unique routes 0 unmatched []
+[PASS] revised dependency order 255 749
+[PASS] sixth and seventh positions, 256 high/low masks apiece
+[PASS] 31 reachable routes, 195 replay entries, 485 located assets, 9 reported, 2 matched, 183 replayed
+[PASS] Evidence inventory, without re-executing interval searches.

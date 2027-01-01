@@ -1,0 +1,3 @@
+[PASS] independent stopping bound
+[PASS] small and large opener comparisons
+[PASS] new boundary witness, 23 strict comparisons with minimum gap 14747150777597334683 / 2^95

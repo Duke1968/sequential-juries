@@ -1,0 +1,74 @@
+\clearpage\section{Nine voters. Witnesses, thresholds and the strongest voter}\label{pr:nine}
+Throughout this appendix the evidence paths refer to the nine-voter files in the supplementary collection described on page~\pageref{sec:materials}. All comparisons concern fixed orders, with a voter who copies the public favorite retaining a place in the tally.
+
+\subsection{Strict witnesses}
+For each row of \path{n9/discovery/witnesses.tsv}, the ability vector is an integer vector divided by its common denominator. Conditional on the first sign, traverse the stopped tree for each of \(9!\) permutations. One verifier encloses the two state masses at each child, multiplying the masses by the integrated linear densities. The other encloses the posterior magnitude and sums the gains in \eqref{eq:gain}. Both methods double by reflection when working with unconditional masses on the positive first branch. With conditional probabilities the branch already has unit weight.
+
+For a witness word \(w\), let \(L\) denote its lower bound and \(U\) the largest upper bound among its \(362{,}879\) rivals, in units of \(2^{-s}\). The two integer computations in \path{n9/discovery/replay.py} give
+\[
+ \rho_w-\max_{v\ne w}\rho_v\ \ge\ 2^{-s}(L-U)>0
+\]
+for every row. The smallest certified margin is \(22803/2^{51}\). The separate exact integrations evaluate both the indicated winner and the rival with largest upper bound. The strict conclusion uses the entire enumeration. As an example,
+\[
+ 10^6 a=(592,734,755,777,778,242010,242024,253700,301045)
+\]
+forces \word{578962431}. The margin is at least \(105601/2^{51}\). At a copying boundary the dissent mass tends to zero, so the score of each word is continuous. Finiteness of the competing set gives an open neighborhood of strict victory in each case. The table in the main text groups exactly these 48 words.
+
+\subsection{How the position exclusions join}
+We give the logical interfaces of the interval calculations. The inequalities used at each interface, their derivations, subsumption of faces, and verification programs are in \path{minimum_peak/nine/}. Within this subsection all voter abilities are measured in units of \(M\), and \(t=M^2\).
+
+\paragraph{Excluding seats seven to nine.}
+The last-four comparison in \path{three_high.md} replaces any optimum with the strongest voter in the final three seats by an optimum with the same first five jurors, the strongest seventh and the final pair descending. Write the result as \((a,d,u,v,b,c,1,g,h)\). The restriction \path{sevenfifth.md} gives \(b<7/8\). Calling a voter high at normalized ability at least \(7/8\), the opening comparison \path{five7rank.md} leaves at most one high opener. The comparison \path{six7.md} restricts \(c\). The residual projections and exchanges depend on which followers are high. The route through \path{audit9/residual.md} specifies the comparisons needed on the remaining faces, and \path{sevencomplete.md} joins the exclusions. The preliminary weak improvement suffices because the replacement remains in the class being excluded.
+
+\paragraph{Seat six.}
+Write a remaining order as
+\[
+ (a,d,u,v,b,1,f,g,h),\qquad H=\max(f,g,h).
+\]
+These letters denote the occupants, independently of the ratio symbols in Theorem~\ref{thm:nine}. The opening, follower and runner-up comparisons in \path{fifth_high.md}, \path{first34.md} and \path{follow34.md} imply
+\[
+ b=a_8/M>7/8,\quad H<3/4,\quad
+ 3/4<a_7/M<7/8,\quad a_7/M\in\{d,u,v\}.
+\]
+In particular \(d,u,v<7/8\). The following implications are applied in order.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+File & Exclusion at a putative optimum & Consequence\\\midrule
+\path{dhigh9.md}&Second strength at least \(3/4\)& \(d<3/4\)\\
+\path{vhigh9.md}&Fourth at least \(3/4\), split at \(u=3/4\)& \(v<3/4\)\\
+\path{uhigh9.md}&Third equal to \(a_7/M\) at \(t\ge1/4\)& \(t<1/4\)\\
+\path{ulow9.md}&Third equal to \(a_7/M\) at \(t\le1/4\) with \(d,v\le3/4\)& Contradiction\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The first two rows force \(u=a_7/M\). The last two leave no scale. To allow weak comparisons among tails choose the lexicographically greatest maximizing completion of the original first six positions. This leaves the maximum in sixth place. The final improvements are strict, hence exclude tied late optima too. The joins at \(u=3/4\) and \(t=1/4\) include equality.
+
+The route map \path{audit9/README.md} distinguishes six and seven, the number of high openers and the number of high followers. Its ledger indexes 195 driver entries in 31 reachable groups. The coverage check counts 256 high/low assignments per position. A record of a computation on a subregion is used only together with the analytical implication placing the surviving orders in that subregion.
+
+\subsection{The two ratio questions}
+Write \(B=a_8\). Normalize all abilities and posterior magnitudes by \(B\) for this paragraph. Put \(\kappa=M/B\), \(\tau=B^2\). From \eqref{eq:transition} the magnitudes after a confirmation and a dissent at input \(x<h\) are
+\[
+ r(x,h)=\frac{h+x}{2+\tau x(h-x)},\qquad
+ s(x,h)=\frac{h-x}{2-\tau x(h+x)}.
+\]
+If \(x\ge h\) there is only a confirmation and the magnitude stays at \(x\). For \(\kappa\ge45/16\), the comparison in \path{n9/mixed/README.md} first puts the maximum fifth. It bounds the extra continuation on a mixed history before applying the comparison of the four preceding strengths. The surviving prefix is \word{56789}. The proof splits small and large strengths in that prefix at \(71/100\). The script \path{n9/mixed/independent/check.py} checks the step independently.
+
+After four unanimous ballots in that prefix and a dissent by the maximum, start with the dissent magnitude \(s\) in favor of the trailer. To test a suffix, sort it into decreasing order. At each adjacent inversion \(yx\) with \(y<x\), propagate \(s\) through the earlier members of the current suffix by confirmations. The exchange improves accuracy strictly exactly when the resulting magnitude is below \(y\). This is the suffix comparison of \path{n9/unanimity/README.md} extended by the mixed-history bound. Thus the descending suffix wins, and a proposed suffix ties exactly if every exchange is costless.
+
+For sharpness take \(\kappa=45/16-\epsilon\), \(B=\epsilon\) and \(a_i/B=1-(8-i)\epsilon^2\) for \(1\le i\le8\). The expansion in \path{n9/sharp/README.md} and its derivative checks show that for sufficiently small positive \(\epsilon\), the unique winner is \word{567893241}. Thus no increase of the cutoff \(e=16/45\) is possible.
+
+For the full tie question change units to \(M\) and fix \(d=a_7/M,\ e=a_8/M\). For \(e\le16/47\) the input to the maximum by the fifth seat is at most \(15e/16\). Both possible outputs reach at least \((1-15e/16)/2\ge e\). For larger \(e\) put \(D=8(2-e)/39\). When \(d\le D\), the seven voters below \(e\) have strengths at most \(D\). After three or four such voters the respective magnitude bounds are \(7D/8\) and \(15D/16\). The comparison in \path{n9/twohigh/joint/full/README.md} uses these bounds to price the possible gain when \(e\) follows the maximum. The cases \(e\le2/3\) and \(e\ge2/3\) meet on their common face. The converse construction there treats each fixed pair outside the inequality. Its sign tests and independent coefficient checks are collected in \path{n9/twohigh/joint/full/run.sh}. They give exactly the uniform equivalence in Theorem~\ref{thm:nine}(iv).
+
+\subsection{Classifying by the number of informative voters}
+The informative voters of an optimum can be observed first for the purpose of a score comparison. At exhaustion of the informative subsequence, choose the posterior favorite if a majority has not yet formed. A deferred voter who always copies transmits no information. Deferral cannot lose any information already transmitted, and a gain over a globally optimal order is impossible. Deferring can preserve a score without describing every original placement of the copiers.
+
+For six informative voters the reduction in \path{n9/opensix/deferral/README.md} identifies the strongest six. In their projected word the first three strengths increase. The remaining obstruction to an increasing opening of four is a drop at seat four. The comparisons in \path{n9/opensix/ten.md} split at \(7/8\) for the relevant strength, bound the two final strengths and exclude either possible order of that pair by strict improvement. With the drop excluded, \path{n9/opensix/increasing.md} gives the ten possible projections and the separating examples. The script \path{n9/opensix/ten.sh} checks the additional exclusions. A tail \word{321} realizes an extension for each projection. This rule applies on the specified union of subdomains. It is not a test of membership in that union.
+
+For \(j=7,8\), \path{n9/openseven/witness/} and \path{n9/openeight/witness/} give profiles with pairwise disjoint winning sets within each collection. Each winning set with its live histories proves membership in the appropriate subdomain, while the comparison with all remaining orders forces a representative. For \(j=9\), \path{n9/allnine/check.py} verifies a second set of 48 profiles. It tests every seat for an active input of positive probability, checks the copying boundaries and verifies strict victory against all competitors. Finally, \path{n9/select/README.md} gives the exact all-orders calculation for the four-way tie in the text.
+
+\paragraph{Regional classifications.}
+For the five-informative reduction, \path{n9/openfive/five_informative.md} proves that the first four strengths increase, the first is rank five and the fifth voter is active at every history. If \(u\) is the physical magnitude after four unanimous ballots and \(h\) the fifth ability, the residual test requires \(h>u\) and
+\(a_4\le(h-u)/(2-u(h+u))\).
+The four classes and their strict separating examples there give the claimed minimum on this region. For the near-equality result, \path{n9/near/README.md} uses the gain derivatives from \path{n9/diagonal/certificate.md} and second-order enclosures. The comparisons at the two interval boundaries agree. Its sign and crossing tests yield the three scale ranges in Section~\ref{sec:nine}. The full inventory, including further restrictions conditional on the number of informative voters, is in \path{n9/STATUS.md}.
+\par

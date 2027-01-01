@@ -1,0 +1,1 @@
+[PASS] 19 rational sign checks for 16/47 < e <= 2/3

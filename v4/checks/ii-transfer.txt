@@ -1,0 +1,133 @@
+[PASS] 9 outside orders
+[PASS] 18 outside orders
+[PASS] 27 outside orders
+[PASS] 36 outside orders
+[PASS] 45 outside orders
+[PASS] 54 outside orders
+[PASS] rates below 876242 /10^6 and gains at least 15692 /10^8
+[PASS] 3 .001 1 176676
+[PASS] 4 .001 1 35800
+[PASS] 3 .001 1.005 208332
+[PASS] 4 .08 .30 39352
+[PASS] 3 .26 .35 282486
+[PASS] adjoint column norms <20, derivatives <19
+[PASS] full and half-scale operators
+[PASS] projected norms
+family (-1, -1, 1, 1) 8
+family (-1, 1, -1, 1) 8
+family (-1, 1, 1, -1) 8
+[PASS] robust 1/100 1/2000 (Fraction(41, 500), Fraction(123, 1000), Fraction(91, 1000), Fraction(1, 8), Fraction(1, 8)) 3272
+[PASS] low? False n 1.9782636309766682e-05 D 0.00015776469864055867 0.003162903412201144 L 0.34795483592207954 R 8.963029884717145e-06 7.662422855269197e-05 err/p3 2.7448461316556303 68.8552956178659
+[PASS] low? True n 4.166207567599705e-06 D 1.7267273062115195e-05 0.00013713079334491131 L 0.30753306118467943 R 9.60027518127491e-07 4.133058017606245e-06 err/p3 0.12202377500239521 0.7840464010222343
+second [2.111908592221363, 0.8068861536432582, 1.471087766459869]
+[PASS] third order residual
+degree 3 [0.08450235305762517]
+degree 4 [0.22720115433197893, 0.06483216325069104, 0.09161780515502063]
+2470 groups
+71 products
+4782 terms
+degree 5 [0.5207258688280431, 0.05268604657409644, 0.16246530810306953]
+[PASS] w <= 1/100, margin 1/80000
+[PASS] supporting lines, marginal bias, majority, unanimity and endpoint identities
+[PASS] scalar bounds
+[PASS] (1, 921/3125000)
+[PASS] (1, 110251/390625000)
+[PASS] (1, 531441/50000000)
+[PASS] (1, 8140987/3125000000)
+[PASS] (1, 2/625)
+[PASS] (4, 1678783/25000000000)
+[PASS] excluded 16197 verified 223985 margin 12/100000000 max depth 32
+[PASS] verified 82 upper values 604 min 162427170 depth 3
+[PASS] excluded 221 verified 1873 margin 2046/100000000 max depth 18
+[PASS] 134563 leaves
+[PASS] 1275952 leaves
+[PASS] mode 0, 620 leaves 0:18 2:89 23:513
+[PASS] mode 1, 3466613 leaves 0:69449 2:632 4:11437 15:331578 17:7731 18:123298 21:1431816 22:1490672
+[PASS] mode 2, 1506206 leaves 0:31790 2:245 4:313 11:28 14:3934 15:112059 17:13904 18:26454 21:284444 22:1015005 27:12179 30:5851
+[PASS] mode 3, 1408 leaves 0:106 2:180 4:48 14:783 15:262 32:29
+[PASS] mode 4, 1719339 leaves 0:43150 2:408 4:1204 11:2823 15:996368 27:101611 30:66619 32:507156
+0 9 orders, 72 leaves
+0 18 orders, 146 leaves
+0 27 orders, 213 leaves
+0 36 orders, 278 leaves
+0 45 orders, 349 leaves
+0 54 orders, 405 leaves
+[PASS] slab 0, 54 orders, 405 leaves, depth 8
+1 9 orders, 41 leaves
+1 18 orders, 90 leaves
+1 27 orders, 125 leaves
+1 36 orders, 162 leaves
+1 45 orders, 211 leaves
+1 54 orders, 240 leaves
+[PASS] slab 1, 54 orders, 240 leaves, depth 7
+2 9 orders, 17 leaves
+2 18 orders, 51 leaves
+2 27 orders, 73 leaves
+2 36 orders, 95 leaves
+2 45 orders, 134 leaves
+2 54 orders, 155 leaves
+[PASS] slab 2, 54 orders, 155 leaves, depth 7
+3 9 orders, 60 leaves
+3 18 orders, 132 leaves
+3 27 orders, 184 leaves
+3 36 orders, 233 leaves
+3 45 orders, 320 leaves
+3 54 orders, 380 leaves
+[PASS] slab 3, 54 orders, 380 leaves, depth 10
+4 9 orders, 67 leaves
+4 18 orders, 139 leaves
+4 27 orders, 204 leaves
+4 36 orders, 288 leaves
+4 45 orders, 379 leaves
+4 54 orders, 459 leaves
+[PASS] slab 4, 54 orders, 459 leaves, depth 10
+5 9 orders, 158 leaves
+5 18 orders, 324 leaves
+5 27 orders, 547 leaves
+5 36 orders, 850 leaves
+5 45 orders, 1200 leaves
+5 54 orders, 1533 leaves
+[PASS] slab 5, 54 orders, 1533 leaves, depth 12
+6 9 orders, 80 leaves
+6 18 orders, 164 leaves
+6 27 orders, 251 leaves
+6 36 orders, 366 leaves
+6 45 orders, 514 leaves
+6 54 orders, 679 leaves
+[PASS] slab 6, 54 orders, 679 leaves, depth 9
+7 9 orders, 105 leaves
+7 18 orders, 210 leaves
+7 27 orders, 323 leaves
+7 36 orders, 474 leaves
+7 45 orders, 675 leaves
+7 54 orders, 882 leaves
+[PASS] slab 7, 54 orders, 882 leaves, depth 9
+8 9 orders, 130 leaves
+8 18 orders, 273 leaves
+8 27 orders, 426 leaves
+8 36 orders, 603 leaves
+8 45 orders, 846 leaves
+8 54 orders, 1101 leaves
+[PASS] slab 8, 54 orders, 1101 leaves, depth 10
+9 9 orders, 158 leaves
+9 18 orders, 353 leaves
+9 27 orders, 552 leaves
+9 36 orders, 773 leaves
+9 45 orders, 1068 leaves
+9 54 orders, 1392 leaves
+[PASS] slab 9, 54 orders, 1392 leaves, depth 10
+10 9 orders, 205 leaves
+10 18 orders, 453 leaves
+10 27 orders, 737 leaves
+10 36 orders, 1030 leaves
+10 45 orders, 1413 leaves
+10 54 orders, 1833 leaves
+[PASS] slab 10, 54 orders, 1833 leaves, depth 11
+11 9 orders, 256 leaves
+11 18 orders, 573 leaves
+11 27 orders, 926 leaves
+11 36 orders, 1318 leaves
+11 45 orders, 1812 leaves
+11 54 orders, 2352 leaves
+[PASS] slab 11, 54 orders, 2352 leaves, depth 11
+[PASS] Selected certificate checks. Temporary executables are in <temporary-directory>

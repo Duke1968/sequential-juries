@@ -1,0 +1,4 @@
+[PASS] 1250 erasure and exceptional-reset comparisons
+[PASS] 1200 interleaved gap comparisons with retained and discarded voters
+[PASS] 850 strongest-ability contacts and simultaneous quadratic lower bounds
+[PASS] 500 two-step slope contractions

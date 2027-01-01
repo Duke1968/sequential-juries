@@ -1,0 +1,32 @@
+label	number	page	claim	proof	restored_input	verification_scope	logs_in_v4_checks
+lem:orient	2.1	5	Existence and orientation	Sec. 2	strategic5/audit/reductions.md	Analytical	-
+lem:commute	2.2	5	Last pair under strategic rules	Sec. 2	strategic5/short-audited/AUDIT.md	Analytical	-
+lem:gain	2.3	6	Stopped information	Sec. 2, A	audit/audit_math.py	Analytical, posterior checks	verify.txt
+thm:three	3.1	7	Median first and prior dependence	Sec. 3, A, K	strategic3/README.md	Equal and unequal prior calculations rerun	three-certificate.txt,three-replay.txt,three-prior.txt,three-prior_replay.txt
+thm:five	4.1	8	ADO and DADO	A, B	audit/exact_supplement.py	Analytical, supporting identities rerun	base-sample.txt,restored-audit_math.txt,restored-exact_supplement.txt
+five:ties	4.2	9	All maximizing orders	Sec. 4, A, B	general_order/check_final_pair.py	Analytical, table and examples rerun	restored-check_details.txt,base-sample.txt
+thm:inc	4.3	11	Increasing thresholds	L, M	strategic5/audit/README.md	Witnesses, opening and transfer rerun, earlier regional audit relied on	ii-archive.txt,ii-certificate.txt,ii-replay.txt,ii-matrix.txt,ii-full.txt,ii-transfer.txt
+thm:meas	4.4	11	Measurable binary ballots	L, N	strategic5/short-audited/AUDIT.md	Primary replay and independent checks	model-iii.txt
+cor:families	4.5	11	Minimum families	Sec. 4, L, M, N	strategic5/six-prefixes/replay.py	Counting and pair interchange, strict witnesses rerun	ii-replay.txt,model-iii.txt
+thm:separate	4.6	13	Disjoint maximizers	Sec. 4, O	strategic5/common-order/README.md	All orders in each model, outward neighborhood bounds	three-models.txt,reversal.txt,reversal-independent.txt
+sev:main	5.1	15	Eight orders and ties	A-C	n7/audit/README.md	351 archived routes reconciled, reduction checks rerun	audit-link.txt,seven-proof_scope.txt,seven-receipts.txt,seven-stage_status.txt,recovered-dependencies.txt,restored-audit_math.txt
+thm:sharp	D.1	129	Seven-voter ratios	C, D	n7/sharp/verify.py	Archived comparisons, brackets and signs checked	restored-check_details.txt,seven-proof_scope.txt
+thm:six	D.2	131	Restricted seven-voter family	C, D	n7/critical/README.md	Archived comparisons and reductions	seven-proof_scope.txt
+thm:nine	5.2	16	48 necessary orders and position bound	Sec. 5, P	minimum_peak/nine/audit9/README.md	48 full scans twice, earlier position ledger checked	nine-witnesses.txt,recovered-ledger.txt
+thm:subdomains	5.3	17	Nine-voter regions	Sec. 5, P	n9/STATUS.md	Joint and sharp cutoffs, near and mixed cases rerun, supporting regional lemmas archived	nine-sharp.txt,nine-joint-full.txt,nine-near.txt,nine-near-endpoints.txt,nine-mixed-independent.txt,nine-ten.txt,n9.allnine.check.txt
+thm:four	E.1	134	Restrictions suggested by small juries	E	properties_2_4/audit.py	Archived enumerations and current detail checks	restored-check_details.txt
+ins:main	6.1	19	Strongest-voter insertion	A, F	general_order/verify.py	Analytical, supplementary checks	restored-exact_supplement.txt
+dom:main	6.2	20	Dominant strongest voter	F	general_order/verify.py	Analytical	-
+op:main	G.1	141	Early block	G	opening_general/README.md	Analytical and historical arithmetic, constants rerun	restored-check_details.txt
+fin:late	H.1	146	Late strongest voter at 27	H	minimum_peak/upper27/certificate.md	Archived integer certificate and current arithmetic checks	restored-check_details.txt
+lg:large	I.1	152	Prescribed position	I	audit/exact_supplement.py	Analytical and symbolic checks	restored-exact_supplement.txt
+thm:weakblock	J.1	160	Weak block	J	minimum_peak/README.md	Analytical, slack checked	restored-check_details.txt
+thm:leaders	J.2	161	Leaders	J	minimum_peak/README.md	Analytical and supplementary checks	restored-exact_supplement.txt
+thm:exclusion	J.3	164	Regional exclusion	J	minimum_peak/README.md	Earlier traversal and selected current checks	restored-check_details.txt
+thm:loss-small	7.1	21	Five-voter losses	B, Q	five_short/ado_performance/README.md	Local, global and derivative checks rerun	five-local.txt,five-global.txt,five-independent.txt
+thm:loss-small	7.1	21	Seven-voter losses	C, D, R	ado_performance/VERIFICATION.md	Witness and global bounds rerun, inherited eight-order dependency	seven-loss-witness.txt,seven-global.txt,audit-link.txt
+thm:loss-uniform	7.2	22	Uniform bounds	R, S	ado_performance/large_juries/VERIFICATION.md	General and strengthened bounds rerun	seven-general.txt,large-computation.txt
+thm:limits	7.3	23	Limit series	S	ado_performance/large_juries/VERIFICATION.md	Analytical, lower witnesses rerun	limit-witness.txt,large-computation.txt
+thm:limits	7.3	23	Tail variation	U	ado_performance/analytic/VERIFICATION.md	Analytical, identities and inequalities rerun	loss-tail-identities.txt,loss-tail-pairs.txt,loss-tail-weak.txt,loss-tail-median.txt
+thm:limits	7.3	23	Finite attainment in the limit	V	ado_performance/analytic/joint/VERIFICATION.md	Analytical, supporting joint checks rerun	limits-verify_joint.txt,limits-point_checks.txt,limits-centers.txt,limits-diagnostics.txt
+thm:loss-leaders	7.4	23	At most four leaders	T	ado_performance/large_juries/extremal/VERIFICATION.md	Restricted global and local checks rerun	extremal-global.txt,extremal-contraction.txt,extremal-layers.txt,extremal-deletion.txt

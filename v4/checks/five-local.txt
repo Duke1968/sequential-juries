@@ -1,0 +1,4 @@
+[PASS] 120 orders, unique DADO, witness 1 loss times 10^20 rounded down 26243678978859462
+[PASS] 120 orders, unique DADO, witness 2 loss times 10^20 rounded down 42168839978243303
+[PASS] absolute ('0.00026243678978859546204216116', '0.00026243678978859546204216117') 125 curvature boxes
+[PASS] relative ('0.00042168839978243384035470587', '0.00042168839978243384035470588') 125 curvature boxes

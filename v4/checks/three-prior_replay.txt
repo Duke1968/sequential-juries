@@ -1,0 +1,3 @@
+[PASS] direct Bernstein upper bound 946823/1000000 direction 1 leaves and depth (13, 8)
+[PASS] direct Bernstein upper bound 122751/125000 direction 1 leaves and depth (14, 8)
+[PASS] direct Bernstein upper bound 122751/125000 direction -1 leaves and depth (12, 6)

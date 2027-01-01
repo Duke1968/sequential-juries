@@ -1,0 +1,23 @@
+\subsection{Why the direction of the first test matters}
+There are two different restrictions on an opening test. Its direction determines which verdict receives the vote when the signal is high. Its cutoff determines how frequently this occurs. Even within the increasing class the cutoff maximizing team accuracy needs justification.
+
+\paragraph{An increasing opening in the high-ability region.}
+Suppose \(x_1\ge .60,\ x_2\ge .65\). Fix a first ability ratio \(o\) and the remaining word. Measure the public bias toward the announced verdict in units of \(\lambda\). Write \(V(p)\) for the optimized continuation score \((R-1/2)/\lambda\) after a first ballot with scaled bias \(p\). By reflection the function is the same for either announced state. An increasing cutoff \(\theta\) gives biases \(o(1\pm\theta)/2\). In increasing order they are \(y\le z\), with \(y+z=o\). Their respective probabilities are \(z/o\) and \(y/o\). The opening problem reduces to maximizing
+\[
+ A(y)=\frac{zV(y)+yV(z)}{o},\qquad 0\le y\le o/2 .
+\]
+For a fixed continuation the score is affine in the prior, so \(V\) is convex. Convexity alone does not identify a maximizer of this weighted average because the probabilities change with the biases.
+
+The opening and second-ballot tests of Appendix~\ref{pr:increasing} place both biases of an optimal opening in \((.175,.65)\). On that interval \(V'>0\), \(V'\) is Lipschitz and \(2V'(p)-pV''(p)>0\) almost everywhere. It follows by integration that \(V'(p)/p^2\) is decreasing. For \(y<z\) in the interval,
+\begin{align*}
+ o A'(y)
+ &=V(z)-V(y)+zV'(y)-yV'(z)\\
+ &\ge\frac{V'(z)}{z^2}
+ \left(\frac{z^3-y^3}{3}+zy^2-yz^2\right)
+ =\frac{V'(z)}{3z^2}(z-y)^3>0 .
+\end{align*}
+Thus an optimal increasing opening here is a sign test. The proof uses the stated range of ratios. The weak-region argument does not require this restriction.
+
+\paragraph{What changes with a reversed opening.}
+A negative orientation changes the sign of the posterior relative to the announced verdict. It sends play to a continuation where the more probable state trails in the vote count. With two voters left the team has only one path to reverse a lead, so a product of two probabilities determines the correction. With four voters left several paths can undo the vote. Their probabilities depend on the later tests and on the tally when each test is used. The equal-prior argument of Theorem~\ref{thm:three} does not compare those paths. The next example measures how much their joint optimization can matter.
+\par

@@ -1,0 +1,149 @@
+\clearpage\section{Six indispensable pairs of orders}\label{pr:pairs}
+\begingroup
+\let\half\undefined\newcommand{\half}{\tfrac12}
+\let\A\undefined\newcommand{\A}{\mathrm{A}}
+\let\B\undefined\newcommand{\B}{\mathrm{B}}
+\let\V\undefined\newcommand{\V}{V_{s,k}}
+\let\opt\undefined\newcommand{\opt}{\mathcal{O}}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\textbf{Theorem.} For each permutation $w$ of $234$ there is a strictly ordered ability profile in $(0,1)^5$ for which the only optimal orders are $w15$ and $w51$. This holds both for jointly optimized increasing thresholds and for arbitrary measurable binary rules. In particular, let
+\[
+ \mathcal C=\{34215,34251,43215,43251\}.
+\]
+At $a=(.25,.50,.60,.65,.70)$, the optimized accuracies satisfy
+\[
+ \boxed{\quad Q^*_{23415}=Q^*_{23451}>0.7549654>0.754817265625
+         \ \ge\ \max_{\pi\in\mathcal C}Q^*_\pi .\quad}
+\]
+
+\lead{Model}
+Rank voters by increasing ability. The two states $\A,\B$ have equal prior probabilities. Conditional on the state, signals are independent. At ability $d$, the signal $s\in[-1,1]$ has density $(1+\sigma ds)/2$, with $\sigma=+1$ in $\A$ and $-1$ in $\B$. For a fixed order, voters see all previous ballots. They jointly maximize the probability that the majority verdict is correct, extending Alpern and Chen (2022, \S9.1) to five voters.
+
+\lead{Six witnesses}
+Each $L$ rounds a feasible accuracy down. Each $U$ rounds a certified upper bound up for all 118 orders outside the indicated pair. Both columns use seven decimal places.
+\[
+\begin{array}{@{}cclrr@{}}
+\toprule
+ \text{Row} & 100a &\text{All optimal orders} & L & U \\
+\midrule
+1 & (25,50,60,65,70) & 23415,\ 23451 & .7549654 & .7549464\\
+2 & (35,60,75,85,90) & 32415,\ 32451 & .8163739 & .8163539\\
+3 & (10,18,19,27,31) & 24315,\ 24351 & .6054566 & .6054560\\
+4 & (11,18,21,23,30) & 42315,\ 42351 & .6015406 & .6015381\\
+5 & (10,20,50,70,90) & 34215,\ 34251 & .7738540 & .7737772\\
+6 & (20,30,40,60,80) & 43215,\ 43251 & .7422582 & .7421923\\
+\bottomrule
+\end{array}
+\]
+Every sufficient family must intersect all six pairs. Thus it has at least six orders, or at least twelve if closed under swapping the final two voters. Appendices~\ref{pr:increasing} and~\ref{pr:measurable} prove sufficiency under the two respective policy classes.
+
+\lead{Feasible strategies}
+Use the first order in each row. Vote $\A$ if $s>1-2t$. Initially $t=1/2$. The table gives $1000t$ for the indicated vote histories. Interchanging $\A$ and $\B$ throughout a history replaces $t$ by $1-t$.
+\[
+\begin{array}{@{}c|rrrrrrrrr@{}}
+\text{Row}&\A&\A\A&\A\B&\A\A\B&\A\B\A&\A\B\B&\A\A\B\B&\A\B\A\B&\A\B\B\A\\
+\midrule
+1&524&569&496&0&0&858&614&688&248\\
+2&474&560&519&0&84&1000&611&760&302\\
+3&508&497&513&45&0&903&700&573&282\\
+4&483&505&484&55&157&1000&660&699&377\\
+5&531&0&493&0&0&1000&797&481&372\\
+6&452&175&509&0&0&1000&779&668&483
+\end{array}
+\]
+For fixed $\sigma$, replace each entry by the probability $t+\sigma d\,t(1-t)$ using the ability at that history. Denote the resulting probabilities in column order by $x,y,z,i,j,k,r,u,v$. Given an opening $\A$, the chance of an $\A$ verdict is
+\[
+ E_\sigma=x[y+(1-y)(i+(1-i)r)]+(1-x)[z(j+(1-j)u)+(1-z)kv].
+\]
+For opening ability $d_1$, symmetry gives the feasible accuracy
+$(\half+d_1/4)E_++(\half-d_1/4)(1-E_-)$.
+
+\heading{Bounding every competing strategy}
+
+\lead{1. The final pair}
+With two voters left and the verdict still open, one alternative needs both votes to win. Conditional on the state and preceding history, its winning probability is the product of the first voter's probability of supporting it and the second's probability of supporting it after that vote. Exchanging the two rules and their voters preserves this product in each state. The other branch has a fixed verdict. The exchange works after every history and in both directions, so swapping the last two voters preserves $Q^*$ (Alpern and Chen, 2017).
+
+\lead{2. Scope of the optimization}
+Fix the rules at all other decision nodes. At any given node the difference between the contributions of voting $\A$ and $\B$ to expected accuracy, weighted by the signal density, is affine in the signal. Indeed, the two conditional signal densities are affine, and each continuation uses independent future signals given the state. Replacing the rule at this node by a best response gives an upper or lower interval, possibly empty or full. A single pass through all nodes weakly improves any profile. Randomized profiles average deterministic ones.
+
+Thus an upper bound allowing both threshold orientations covers all binary rules. For an interval of uniform mass $t$ and orientation $\varepsilon=\pm1$, voting $\A$ has probability
+\[
+ t+\sigma\varepsilon d\,t(1-t).
+\]
+The trials above use only $\varepsilon=+1$.
+
+\lead{3. Dynamic program}
+Let $\V(p)$ be the maximum accuracy for remaining ability sequence $s$ when $k$ more $\A$ votes are needed and $p=\Pr(\A)$ given the history. If $k\le0$, $\V(p)=p$. If $k>|s|$, $\V(p)=1-p$. Every fixed continuation has affine accuracy in $p$, so $\V$ is convex. Write
+\[
+ H_{s,k}(x,y)=(x+y)V_{s,k}\bigl(x/(x+y)\bigr),\qquad H_{s,k}(0,0)=0.
+\]
+This function is convex as a supremum of linear functions of the two state masses. For $s=(d,s')$ and $e=\varepsilon d$ set
+\begin{align*}
+ R(t)&=H_{s',k-1}\bigl(p[1+e(1-t)],(1-p)[1-e(1-t)]\bigr),\\
+ T(t)&=H_{s',k}\bigl(p[1-et],(1-p)[1+et]\bigr).
+\end{align*}
+The two histories following the current ballot allow independent continuation choices. Consequently
+\[
+ \V(p)=\max_{\varepsilon=\pm1,\ 0\le t\le1}
+         \bigl[tR(t)+(1-t)T(t)\bigr].                                      \tag{1}
+\]
+The desired value is $V_{s,3}(1/2)$ for the full sequence. No symmetry of an optimizing strategy is assumed.
+
+\lead{4. A uniform bound between thresholds}
+Fix the orientation and \emph{both continuation policies}. Let $\delta_\sigma$ be the difference in conditional correctness after an $\A$ ballot versus a $\B$ ballot in state $\sigma$. The accuracy is a quadratic in $t$ whose $t^2$ coefficient is
+\[
+ -e\bigl[p\delta_+-(1-p)\delta_-\bigr],\qquad
+ \bigl|p\delta_+-(1-p)\delta_-\bigr|\le 1 .
+\]
+On an interval $[l,h]$ of length $1/M$, this quadratic exceeds its chord by at most $d(t-l)(h-t)\le d/(4M^2)$. The endpoint optima dominate the values of the fixed policies there. Maximizing over policies therefore yields
+\[
+ \V(p)\le \max_{\varepsilon=\pm1,\ j=0,\ldots,M}
+       \bigl[tR(t)+(1-t)T(t)\bigr]_{t=j/M}+\frac{d}{4M^2}.                   \tag{2}
+\]
+This argument applies even when the optimal continuation changes inside the interval.
+
+\heading{Exact certificates and robustness}
+
+\lead{5. Integer computation}
+Use a grid of $N$ prior intervals and $M$ threshold intervals. Set $D=100M$ and $K=NDM$. Store bounds $B_i/S\ge V_{s,k}(i/N)$ at $0\le i\le N$. Terminal values are exact. For nonnegative integer masses $X,Y$ with positive sum, set
+\[
+ m=X+Y,\qquad b=\lfloor NX/m\rfloor,\qquad r=NX-bm,\qquad
+ I(B;X,Y)=(m-r)B_b+rB_{\min(b+1,N)}.
+\]
+Convexity in the prior implies $I(B;X,Y)/S\ge H_{s,k}(X,Y)$ by linear interpolation. For $d=a/100$ use the two child arrays $B^+$ after an $\A$ vote and $B^-$ after a $\B$ vote. Define
+\[
+ W(B,g)=I\bigl(B;\ i(D+g),(N-i)(D-g)\bigr).
+\]
+The following integer recursion implements (2) with upward rounding.
+\begin{align*}
+ Z_i&=\max_{\substack{f=\pm a\\0\le j\le M,\ j\ \mathrm{integer}}}
+      \{jW(B^+,f(M-j))+(M-j)W(B^-,-fj)\},\\
+ B_i&=\min\left\{S,\ \left\lceil\frac{Z_i+NaS/4}{K}\right\rceil\right\}.
+\end{align*}
+Indeed $K\cdot S d/(4M^2)=NaS/4$. The cap follows from accuracy being at most one. Induction from the terminal arrays proves the enclosure for every node. For fixed $s$, interchanging the labels gives $V_{s,k}(p)=V_{s,|s|+1-k}(1-p)$, reducing duplicate computations.
+
+The script \texttt{certificate.py} checks all 120 orders with $(N,M,S)=(256,256,256\,000\,000)$. For each rival whose upper bound is at least $L-2\cdot10^{-7}$, it takes the smaller of that bound and a second calculation with $(2048,1024,2^{24})$. This affects ten rivals in each of rows 3 and 4. All other rows use the first grid alone. The arrays fit signed 64-bit integers since $m\le2ND$, $B_i\le S$ and $\max(2KS+99NS/4+K,2N^2D)<2^{63}$ on both grids.
+
+For row 1 the exact trial accuracy and the upper bounds for $\mathcal C$ and for all 118 rivals, respectively, are
+\[
+ \frac{368635456644747225862181}{488281250000000000000000},
+ \qquad \frac{9661661}{12800000},\qquad \frac{48316569}{64000000}.
+\]
+
+\lead{6. Independent verification}
+The standard-library script \texttt{replay.py} counts $\B$ votes without identifying complementary subproblems. It uses arbitrary-precision integers, $S=N\cdot10^7$, grids $(N,M)=(300,512)$ and $(2250,2048)$ and a different bound in place of (2). For fixed orientation both $R,T$ in (1) are convex in $t$. On a subinterval $[l,h]$, let $(A,B)$ and $(C,D')$ bound $(R,T)$ at $l,h$ respectively. Replace each function by its secant upper bound. The resulting quadratic is bounded by the largest of its three Bernstein coefficients
+\[
+ l A+(1-l)B,\qquad
+ \frac{hA+(1-h)B+lC+(1-l)D'}2,\qquad h C+(1-h)D'.
+\]
+This follows by writing the quadratic in the nonnegative basis $(1-u)^2,2u(1-u),u^2$ with $u=(t-l)/(h-l)$. Bisect until the interval is bounded by the running upper estimate or has length $1/M$. Use the second grid when a rival's first bound is within $2\cdot10^{-7}$ of the exact trial value or higher. Both checks separate every pair from all its rivals.
+
+\lead{7. Robustness}
+Each gap exceeds $6\cdot10^{-7}$ before rounding. Changing one ability by $\Delta d$ changes either signal law by $|\Delta d|/4$ in total variation. Independence bounds the change for the joint distribution by $\|\Delta a\|_1/4$. The same bound holds uniformly for each strategy and hence for each optimized order. The gap between two orders changes by at most $\|\Delta a\|_1/2$, so each classification persists for $\|\Delta a\|_1<10^{-6}$.
+
+{\small\color{navy}\textbf{Sources.} S. Alpern and B. Chen, \href{https://doi.org/10.1016/j.ejor.2016.09.053}{\emph{Eur. J. Oper. Res.} 258 (2017), 1072--1081}, \S7 of the preprint, and \href{https://doi.org/10.1007/s00355-021-01370-7}{\emph{Soc. Choice Welf.} 58 (2022), 527--565}, \S9.1. The six comparisons above are separate calculations.}
+\par\endgroup

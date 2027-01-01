@@ -1,0 +1,4 @@
+[PASS] side 0 derivative order 567894321
+[PASS] side 1 derivative order 567893241
+[PASS] strict challenger, gap over ADO between 4738095373343249789 and 4738095373343249811 / 2^101
+[PASS] all 362880 permutations, unique 567893241, gap >=1000440/2^61

@@ -1,0 +1,7 @@
+[PASS] worked opening and three signed tie histories
+[PASS] five-voter table, individual columns and exact sums
+[PASS] five root brackets and six interior signs
+[PASS] rank conventions, violation sets, five family counts
+[PASS] weak block slacks 6199/1572864 2231/393216
+[PASS] weak block slacks 66192925/34359738368 51752477/8589934592
+[PASS] G–J constants, tree balance, final nine-voter comparison

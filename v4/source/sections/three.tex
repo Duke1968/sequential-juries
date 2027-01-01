@@ -1,0 +1,33 @@
+\section{Three voters and the role of the prior}\label{sec:three}
+\begin{theorem}[Three voters]\label{thm:three}
+For \(0<a<b<c<1\) and equal priors the complete sets of winning orders are
+\[
+ \winners{I}=\{\word{231}\},\qquad
+ \winners{II}=\winners{III}=\{\word{213},\word{231}\}.
+\]
+For the strategic comparisons the strict median-opening conclusion also holds at \(a=0<b<c\) and at \(c=1\) with distinct abilities. With tied abilities both listed strategic orders still maximize.
+\end{theorem}
+\begin{proof}
+The honest assertion is the median voter theorem \cite[Theorem~2]{ac22}. For the strategic assertions let \(x\) open and let \(y\le z\) remain. Suppose the first vote favors \(A\), with public bias \(m=2p-1\). A reversal requires two \(B\) votes. Parameterize the lower intervals used for these votes by \(u\in[0,y]\) and \(v\in[0,z]\). Their state probabilities are \((1-u/y)(1\mp u)\) and \((1-v/z)(1\mp v)\). For positive abilities the optimized conditional accuracy is \(1/2+C_{y,z}(m)\), where
+\[
+ C_{y,z}(m)=\frac m2+
+ \max_{u,v}(1-u/y)(1-v/z)\{u+v-m(1+uv)\}.
+\]
+At either of the last two seats the vote can affect the decision only in favor of the state voted for. Best responses are therefore increasing even with measurable rules.
+
+Appendix~\ref{pr:trio} eliminates \(v\), maximizes in \(u\), and proves two comparisons. First, \(C_{y,z}(m)\ge C_{y,z}(-m)\) for \(m\ge0\) in the feasible range. Reflecting a reversed opening and reoptimizing the continuation therefore suffices. Second, a sign test is optimal for the increasing opening and the resulting value \(1/2+C_{y,z}(x/2)\) is strictly largest for \(x=b\). The appendix gives the polynomial sign checks and treats zero ability. Lemma~\ref{lem:commute} supplies the two words, and continuity gives the weak conclusion at ties.
+\end{proof}
+
+\paragraph{Equal priors matter.}
+The continuation symmetry no longer justifies the same opening at a skewed prior. In each row below the bound on \word{123} comes from a single feasible policy. The other bound applies to every admissible policy with the median first. The tests and certificates are in Appendix~\ref{pr:trio}.
+\begin{center}
+\begin{tabular}{@{}lccll@{}}
+\toprule
+Model & \((a,b,c)\) & \(\Pr(A)\) & \(R_{123}\)& \(R_{213}=R_{231}\)\\\midrule
+II & \((.70,.80,.81)\)& .945 & \(>.946826\)& \(<.946823\)\\
+III & \((.96,.99,1)\)& .98 & \(>.982013\)& \(<.982008\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+We return to equal priors throughout the remaining results. At five voters the final interchange survives, but the two policy classes can reward different opening sequences.
+\par

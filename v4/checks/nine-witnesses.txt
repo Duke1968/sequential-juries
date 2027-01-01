@@ -1,0 +1,3 @@
+[PASS] 48 distinct strict winners, each checked twice over 362880 orders
+[PASS] 96 exact integrations, minimum certified advantage 22803/2251799813685248
+[PASS] regenerated certificate records match exactly

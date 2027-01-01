@@ -1,0 +1,2 @@
+[PASS] II 118 rivals, largest upper bound 34215 12681485201/20000000000
+[PASS] III 118 rivals, largest upper bound 43215 12681582292/20000000000

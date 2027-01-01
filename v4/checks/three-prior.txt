@@ -1,0 +1,5 @@
+[PASS] weak opener (70, 80, 81) prior 189/200 exact trial 189365280564987469507/200000000000000000000
+[PASS] median opener, direction 1 below 946823/1000000 leaves 13 depth 8
+[PASS] weak opener (96, 99, 100) prior 49/50 exact trial 2109794537206615133/2148437500000000000
+[PASS] median opener, direction 1 below 122751/125000 leaves 14 depth 8
+[PASS] median opener, direction -1 below 122751/125000 leaves 12 depth 6

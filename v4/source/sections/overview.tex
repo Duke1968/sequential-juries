@@ -1,0 +1,59 @@
+\maketitle
+\vspace{-2.5em}
+\begin{abstract}
+A jury chooses a voting order before its members receive private signals. How much does the optimal order depend on what a ballot may communicate? We study sequential majority voting with public ballots, independent signals conditional on the state, and equal priors. For honest voting in the continuous model of Alpern and Chen, two orders suffice at five voters and eight at seven. Each is necessary. At nine, at least 48 orders are necessary and the strongest voter acts by fifth in every optimum. For five voters jointly maximizing accuracy, increasing thresholds and arbitrary measurable binary rules admit exactly the same 64 minimum families, each of size six. Yet on an open set of profiles the three models have pairwise disjoint sets of maximizing orders. We also bound the cost of the ascending--descending order under honest voting. At seven voters its worst relative loss is below \(0.153\%\). At every odd size from nine onward its absolute loss is at most four percentage points and its relative loss at most \(4.5\%\). Both worst losses have positive limits. We give analytical reductions and identify the finite and interval computations used in the proofs.
+\end{abstract}
+\smallskip
+\noindent\textbf{Keywords.} Sequential majority voting, information aggregation, strategic voting, jury design, approximation guarantees.
+
+\section{Introduction}\label{sec:intro}
+A voter with a strong signal can guide the rest of a jury. The same vote can also induce later voters to ignore independent evidence. Waiting allows those voters to reveal what they know, at the risk that a majority will form too soon. A second consideration arises when the jury can plan its ballots. The first voter can convey information by supporting a verdict that the voter privately regards as less likely. The tally then changes along with the information available to the next voter.
+
+For instance, rank five abilities from weakest to strongest and take
+\[
+ a=(.071,.072,.241,.374,.419).
+\]
+The complete sets of winners in the three models are
+\[
+\begin{array}{lll}
+ \text{Honest voting} & \word{34512},\ \word{34521} & \text{rank 3 opens},\\
+ \text{Increasing thresholds} & \word{43215},\ \word{43251} & \text{rank 4 opens},\\
+ \text{Measurable binary rules} & \word{34215},\ \word{34251} & \text{rank 3 opens}.
+\end{array}
+\]
+The three pairs remain disjoint throughout a neighborhood. Nevertheless the \emph{same} short lists solve the order-selection problem under both strategic rules. This distinction between an order at one profile and a family valid over a domain is central to our analysis.
+
+\paragraph{The honest benchmark.}
+Alpern and Chen \cite{ac17} study sequential order with discrete signal experiments, including strategic choices. Their continuous model \cite{ac22} gives each juror a private signal whose informativeness varies with a publicly known ability. The ballot is public and binary. For an honest juror it reports the more probable state conditional on both the private signal and the ballots so far. The private signals are conditionally independent. Earlier ballots make the votes dependent even conditional on the state.
+
+Write \(n=2k+1\), \(Q=k+1\) and rank the abilities increasingly. The honest three-voter theorem \cite[Theorem~2]{ac22} places the middle ability first, then the strongest, then the weakest. Alpern and Chen \cite[Conjecture~1]{ac22} propose the ascending--descending order
+\[
+ \mathrm{ADO}=(a_Q,a_{Q+1},\ldots,a_n,a_{Q-1},\ldots,a_1).
+\]
+Here the most able voter acts at the first position at which a majority can form. Independent counterexamples are due to Ireland \cite{ireland} for every odd \(n\ge5\) and He \cite[Section~2]{he} for \(n=7\). We characterize all honest optima at five and seven voters, give restrictions at nine and at general sizes, and quantify the worst accuracy cost of using ADO.
+
+\paragraph{What constitutes a solution?}
+A family of rank orders is \emph{sufficient} on a domain if, at every profile there, it contains an order maximizing the probability of a correct verdict. A \emph{minimum family} has least possible cardinality. It need not contain every tied maximizer. A strict winner, even at a single profile, is indispensable. If precisely two words win, every sufficient family must meet their pair. These two kinds of witness lead to different counting problems.
+\begin{table}[ht]
+\centering\small
+\caption{Minimum numbers of fixed orders to test with equal priors. The two strategic columns optimize the entire policy for each order. An open entry gives no claim of minimality.}\label{tab:comparison}
+\begin{tabular}{@{}rccccl@{}}
+\toprule
+& All orders & Honest & Increasing & Measurable & Source\\
+\(n\)&\(n!\)& I & II & III &\\\midrule
+3 & 6 & 1 & 1 & 1 & Section~\ref{sec:three}\\
+5 & 120 & 2 & 6 & 6 & Section~\ref{sec:five}\\
+7 & 5,040 & 8 & open & open & Section~\ref{sec:seven}\\
+9 & 362,880 & \(\ge48\) & open & open & Section~\ref{sec:nine}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first three honest entries each give a unique minimum family. With five strategic voters the six necessary pairs instead permit 64 choices. We give the same six tests for both strategic models and separate proofs of their sufficiency. The optimizing policies and the winning tests can differ.
+
+\paragraph{Beyond exact lists.}
+Section~\ref{sec:general} derives an insertion inequality. It rules out the final position for the strongest voter in every honest optimum, including ties. A sufficiently large ability gap forces this voter to act at the quota. Other profiles force earlier or later positions. Section~\ref{sec:loss} measures the cost of adopting ADO without solving the order problem. The sharp five-voter absolute and relative losses arise at distinct limiting profiles. The large-jury analysis explains how either worst loss can persist even when many voters are available.
+
+\paragraph{Information and incentives.}
+In observational learning, earlier actions can rationally outweigh private information \cite{banerjee}. Forward-looking incentives can also generate herding with collective preferences \cite{ak}. Our strategic criteria are team objectives. The team chooses a contingent plan before seeing any signal. An order is fixed even when the votes are contingent. In particular, a proof comparing two continuations after a history does not grant the designer the right to choose the next voter after that history.
+\par

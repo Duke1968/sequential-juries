@@ -1,0 +1,1 @@
+[PASS] 128 dyadic inputs. Both scaled values and all five gap derivatives enclosed.

@@ -1,0 +1,6 @@
+source/** -text
+source/anc/*.jsonl binary linguist-generated=true
+tables/** binary linguist-generated=true
+checks/** -text linguist-generated=true
+*.pdf binary
+*.zip binary

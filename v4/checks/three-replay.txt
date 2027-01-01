@@ -1,0 +1,5 @@
+[PASS] independent curvature cover, 206 leaves
+[PASS] independent curvature cover, 87 leaves
+[PASS] independent slope signs
+[PASS] unreduced order polynomials by exact tensor interpolation
+[PASS] reversed thresholds by exact tensor interpolation

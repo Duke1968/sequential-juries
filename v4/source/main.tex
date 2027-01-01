@@ -1,0 +1,434 @@
+% Compile main.tex three times with pdfLaTeX. All references are embedded.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[hmargin=1.06in,vmargin=1.03in,headheight=15pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{booktabs,tabularx,array,enumitem,needspace}
+\usepackage{xcolor,fancyhdr,titlesec,caption}
+\usepackage{xurl}
+\definecolor{navy}{HTML}{173C54}
+\definecolor{teal}{HTML}{105D62}
+\usepackage[unicode,colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+ pdfauthor={Donglei Du},pdftitle={Optimal Voting Orders in Sequential Juries under Honest and Strategic Voting},
+ pdfsubject={Public ballots, information aggregation and performance of ascending--descending order},bookmarksnumbered=true,hypertexnames=false]{hyperref}
+\usepackage{bookmark}
+\usepackage{tikz}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1pt plus .5pt}
+\setlist{itemsep=2pt,topsep=4pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=*}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\word}[1]{\textnormal{\texttt{#1}}}
+\newcommand{\doi}[1]{\mbox{\href{https://doi.org/#1}{\textsc{doi}~\nolinkurl{#1}}}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\scshape Donglei Du}
+\fancyhead[R]{\small\itshape Optimal voting orders in sequential juries}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\titleformat{\section}{\Large\bfseries\color{navy}}{\thesection}{.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{navy}}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{15pt plus 4pt minus 3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 2pt minus 2pt}{4pt}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\raggedbottom
+\allowdisplaybreaks[1]
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\title{\vspace{-2.3em}\color{navy}\bfseries Optimal Voting Orders in Sequential Juries\\under Honest and Strategic Voting}
+\author{Donglei Du\\[0.4em]
+\small Faculty of Management, University of New Brunswick\\
+\small Fredericton, NB E3B 5A3, Canada\\[0.2em]
+\small \href{mailto:ddu@unb.ca}{ddu@unb.ca}\quad ORCID: 0000-0003-0111-8572}
+\date{}
+\usepackage{graphicx}
+\theoremstyle{plain}
+\newtheorem{localtheorem}{Theorem}
+\newtheorem{locallemma}[localtheorem]{Lemma}
+\newcounter{proofstep}
+\makeatletter
+\newcommand{\localproofsection}{\@ifstar{\subsection*}{\numberedstep}}
+\makeatother
+\newcommand{\numberedstep}[1]{\refstepcounter{proofstep}\subsection*{\theproofstep\quad #1}}
+\newcommand{\ppentry}[2]{\ref{#1} &\hyperref[#1]{#2}&\pageref{#1}\\}
+\newcommand{\chapterlink}[1]{\hyperref[part-#1]{\textbf{#1}}}
+\newcommand{\hereat}[1]{\phantomsection\label{#1}}
+\newcommand{\topic}[2]{\hyperref[#1]{#2}}
+\newcommand{\proofmark}[2]{\par\Needspace{6\baselineskip}\pdfbookmark[2]{#2}{#1}\hereat{#1}}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\E}{\mathbb E}
+\newcommand{\D}{\mathcal D}
+\newcommand{\K}{\mathcal K}
+\newcommand{\sg}{\sigma}
+\newcommand{\bs}{\boldsymbol}
+\input{sections/setup}
+\begin{document}
+\input{sections/overview}
+\input{sections/guide}
+\input{sections/experiment}
+\subsection{Posterior recursion and stopping in Model I}
+Let \(X\) be the public conditional mean of \(S\) and \(x=|X|\). The private posterior has the sign of \(X+hs\). If \(x\ge h\) the voter copies the public favorite and the mean stays fixed. Equality changes only a null event. Otherwise integrating the densities on either side of the cut \(-X/h\) and applying Bayes' rule gives, for \(e=\pm1\),
+\begin{equation}\label{eq:transition}
+ D_e=2+X(eh-X),\qquad
+ p_e=\Pr(e\mid X,h)=\frac{(h+eX)D_e}{4h},\qquad
+ X_e=\frac{X+eh}{D_e}.
+\end{equation}
+Here \(X_e\) is the mean after the public ballot. In particular \(eX_e>0\) on every active branch. The posterior magnitude stays strictly below the largest ability so far on every realized history. Indeed the new magnitude on a vote for a side with incoming signed bias \(r\in(-h,h)\) is
+\[
+ K(r,h)=\frac{h+r}{2+r(h-r)},\qquad
+ h-K(r,h)=\frac{(h-r)(1+hr)}{2+r(h-r)}>0.
+\]
+
+\begin{lemma}[Stopped information]\label{lem:gain}
+For ordered abilities \(h_1,\dots,h_n\) and public means \(X_i\) with \(X_0=0\),
+\begin{equation}\label{eq:gain}
+ 2\rho-1=\mathbb E|X_\tau|
+ =\sum_{i=1}^n\mathbb E\left[\mathbf1_{\{\tau\ge i\}}
+      \frac{(h_i-|X_{i-1}|)_+^2}{2h_i}\right].
+\end{equation}
+Continuing to observe ballots past the stopping time can only increase the expected absolute mean.
+\end{lemma}
+\begin{proof}
+The decisive vote names both the majority choice and the new public favorite. Its conditional probability of being correct is \((1+|X_\tau|)/2\). At an active node,
+\(\sum_e p_e|X_e|=(h^2+X^2)/(2h)\) by \eqref{eq:transition}. Subtract \(x\) and telescope on live histories. A copy contributes zero. The final assertion follows since the signed mean is a martingale and its absolute value a submartingale.
+\end{proof}
+
+For exact evaluation let \(V_{ij}(X)\) be the expected terminal magnitude with \(i\) positive and \(j\) negative votes already cast. At quota set \(V_{ij}=|X|\). Otherwise average the two children at \(X_e\) with weights \(p_e\), increasing the corresponding count and omitting zero-mass children. The next voter has index \(i+j+1\). This recursion also gives a finite optimization formulation. For a permutation matrix \(z\) set \(h_i=\sum_j z_{ij}a_j\) and maximize \(V_{00}(0)\). Equivalently assign distinct real coordinates to voters and take their increasing order. The objective is constant within each order cell. Its dependence on \emph{abilities} is continuous and piecewise rational, since at a switching surface the vanishing branch has bounded payoff and the surviving posterior converges to the copy value. Every strict win consequently holds on a neighborhood. Along a straight exchange of two positive abilities there are finitely many rational pieces, with any identically active equality assigned to copying. Thus one may integrate derivative inequalities across switches.
+
+\paragraph{Scale convention.}
+If abilities are \(\lambda h\) and the mean is \(\lambda v\), the normalized update is
+\begin{equation}\label{eq:scaled}
+ D_e=2+\lambda^2v(eh-v),\qquad
+ p_e=\frac{(h+ev)D_e}{4h},\qquad v_e=\frac{v+eh}{D_e}.
+\end{equation}
+The normalized score \((2\rho-1)/\lambda\) has a continuous extension to \(\lambda=0\) for fixed positive normalized abilities. The active update there is the midpoint \((v+eh)/2\). We call this the zero-scale calculation. In particular it compares leading coefficients of accuracies whose unscaled limits are all \(1/2\).
+
+\paragraph{The last two ballots.}
+At a live tally with two voters left, one side trails by one. It wins only if both voters support it. Putting the stronger voter first weakly improves accuracy at each fixed prefix. Appendix~\ref{app:pair} proves the comparison and its equality conditions. Those conditions will recover the tied orders at five, and a quantitative version will control insertion at every odd size.
+
+\paragraph{What the designer compares.}
+At a live tie just before the last ballot, a voter of ability \(h\) facing magnitude \(x\) adds \((h-x)_+^2/(4h)\) to conditional accuracy. A change earlier in the order affects both the chance of such a tie and the distribution of \(x\) at that tie. An order that is behind after four ballots can therefore win after five. This is the mechanism in the next example.
+\clearpage\input{sections/three}
+\clearpage
+\section{Five voters under three ballot rules}\label{sec:five}
+\subsection{Honest voting and the failure of ADO}
+
+\begin{theorem}[Five voters, analytical]\label{thm:five}
+For every \(0<a_1<\cdots<a_5<1\), define
+\[
+ \begin{array}{rclcl}
+ \mathrm{ADO}&=&(a_3,a_4,a_5,a_2,a_1)&=&\word{34521},\\
+ \mathrm{DADO}&=&(a_2,a_4,a_5,a_3,a_1)&=&\word{24531}.
+ \end{array}
+\]
+Then
+\[
+ \max_{\pi\in S_5}\rho(\pi)=
+ \max\{\rho(\mathrm{ADO}),\rho(\mathrm{DADO})\}.
+\]
+Both orders are necessary. The sign of \(\rho(\mathrm{DADO})-\rho(\mathrm{ADO})\) selects an optimum, with either choice valid at zero.
+\end{theorem}
+
+\subsection{What changes when the median voter waits?}
+DADO exchanges the median voter with the next weaker voter. In the first row of Table~\ref{tab:five}, this move costs about \(0.0006133\) through the third ballot. The fourth recovers only \(0.0005726\). The fifth adds another \(0.0000888\) relative to ADO, enough to reverse the ranking. Increasing only \(a_5\) from \(.25\) to \(.35\) reverses it again.
+Write \(I_i\) for the \(i\)th summand of \eqref{eq:gain} divided by two. No stopping occurs before vote three. In both candidate orders the third juror is the strongest, so
+\begin{equation}\label{eq:fiveval}
+ I_1+I_2+I_3=\frac M4+\frac{\mathbb E X_2^2}{4M},
+ \qquad
+ \rho=\tfrac12+\frac M4+\frac{\mathbb E X_2^2}{4M}+I_4+I_5 .
+\end{equation}
+Indeed the mean magnitude after the strongest acts is \(M/2+X_2^2/(2M)\) conditional on the first two votes. The last two terms depend on both the magnitude and the tally. The fifth ballot contributes only after a tie.
+
+\begin{table}[htbp]
+\centering\small
+\caption{DADO minus ADO in units of \(10^{-9}\) of accuracy. Each entry is truncated toward zero separately. The final column truncates the exact sum.}\label{tab:five}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\(100(a_1,a_2,a_3,a_4,a_5)\)& First three & Fourth & Fifth & Total\\
+\midrule
+\((15,16,17,20,25)\)&\(-613343\)&\(572578\)&\(88830\)&\(48064\)\\
+\((15,16,17,20,35)\)&\(-438102\)&\(314428\)&\(63474\)&\(-60200\)\\
+\((38,39,40,52,62)\)&\(-560753\)&\(457074\)&\(107792\)&\(4113\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For instance, in the first row the integer parts of \(10^{12}\rho\) are
+\(582035198253\) for ADO and \(582083263062\) for DADO. This alone disproves Conjecture~1 of \cite{ac22}. To reproduce the comparison, start a history with joint state masses \(A=B'=1/2\). At ability \(h\), clip \(t=(B'-A)/(h(A+B'))\) to \([-1,1]\). The positive child has masses
+\[
+ \left(A\frac{(1-t)(2+h(1+t))}{4},\
+ B'\frac{(1-t)(2-h(1+t))}{4}\right).
+\]
+Subtract from the parent masses for the negative child. At a majority take the mass of the winning state. Each order requires at most 20 leaves. This calculation uses rational arithmetic only. Running it on all \(120\) orders gives unique winners DADO, ADO and DADO in the three rows respectively (\path{examples.py}). Continuity proves the necessity assertion on open sets. Appendix~\ref{app:five} proves sufficiency for all real profiles.
+
+\Needspace{13\baselineskip}
+\subsection{The reduction and every possible tie}
+Sort the last two voters in decreasing order. If the strongest voter is fourth, exchanging the third and fourth positions improves accuracy strictly. If the strongest is first or third, a descending opening pair can be improved strictly by reversing it. This leaves a possible maximum in second place to deal with.
+
+When the strongest voter is second, the next comparison turns on whether the third voter can dissent after two agreeing votes. On the active side the proof compares changes in the probabilities and posterior magnitudes of the three live histories. On the copying side agreement already ends the vote, so a single bound on the split histories suffices. In each case a fixed replacement moves the strongest voter to third place with a strict improvement. The six remaining possibilities are
+\[
+  \word{12543},\quad\word{13542},\quad\word{14532},\quad
+  \word{23541},\quad\boxed{\word{24531}},\quad\boxed{\word{34521}} .
+\]
+An exchange across the strongest voter and bounds on the gains of the last two ballots eliminate the four unboxed words strictly. Appendix~\ref{app:five} treats equality at each switching threshold.
+
+\begin{corollary}[All five-voter maximizers]\label{five:ties}
+Keep each of \word{34521} and \word{24531} attaining the larger score in Theorem~\ref{thm:five}. For each retained word write \(x>y\) for the last two abilities. Reversing these two voters preserves optimality exactly when, at every live three-vote history of positive probability, the signed posterior \(r\) oriented toward the trailing side satisfies
+\[
+                         r\le -x\qquad\text{or}\qquad r\ge y .
+\]
+This procedure gives every maximizer. In particular there are at most four.
+\end{corollary}
+\begin{proof}
+Sorting the final pair of an optimum preserves optimality. The strict reductions in Appendix~\ref{app:five}, summarized on page~\pageref{five:strict}, leave only the two stated words after sorting. At each live history Lemma~\ref{ins:pair} gives a nonnegative conditional difference, strictly positive for \(-x<r<y\). For \(r\le-x\) the trailer cannot win. For \(r\ge y\) the weaker voter copies the trailer either before the stronger voter acts or after a vote for the trailer. Both orders therefore have identical winning events and posteriors on those events. Averaging proves necessity and sufficiency, including equality at the thresholds.
+\end{proof}
+
+For example, at abilities \((1,2,3,4,16)/20\) the optimal words are \word{34521} and \word{34512}. Both orders reach the last voter with positive probability. Copying accounts for the tie.
+
+\paragraph{Where the optimal order can change.}
+Hold the strongest four abilities fixed and vary \(w=a_1\) in \((0,a_2)\). Both candidates end in \(w\). For either word let \(L\) be accuracy if we decide after at most four ballots, using the posterior favorite on a tie, and let \(m_u\) be the unconditional probability of a live tie at magnitude \(u\) after four ballots. Neither \(L\) nor the masses \(m_u\) depend on \(w\). By \eqref{eq:gain},
+\[
+                 4w\,\rho(w)=4wL+\sum_u m_u(w-u)_+^2 .
+\]
+Between successive magnitudes from the two trees, the sign of a polynomial of degree at most two selects an optimum. If it vanishes identically the candidates tie on that whole interval. The same formula at seven voters, \eqref{eq:knots}, reveals how several changes of winner can occur.
+\input{sections/strategic-five}
+\clearpage\section{Seven and nine voters under honest voting}\label{sec:seven}
+\subsection{A complete characterization at seven}
+
+With seven jurors the quota is four. A vote is \emph{informative} if on some
+positive-probability history before the majority is reached its voter can
+cast either ballot with positive probability. A voter who fails this test
+is a \emph{copier}. Different voters may pass the test on different histories.
+
+\begin{theorem}[Seven jurors, computer-assisted]\label{sev:main}
+For every real $0<a_1<\cdots<a_7=M<1$ in the honest sequential model,
+\[
+ \max_{\pi\in S_7}\rho(\pi)=\max_{1\le i\le8}\rho(\pi_i),
+\]
+where Table~\ref{sev:witness} gives the eight rank words. Every sufficient
+family contains these eight, even on the open region $2a_3<M<2a_4$.
+Every maximizer with seven informative votes belongs to the table.
+
+In every maximizing order, including tied orders with copiers, the
+strongest juror votes third or fourth. If $2M\ge3B$, where $B=a_6$,
+the strongest votes fourth.
+\end{theorem}
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{rclrr}
+\toprule
+$i$ & $\pi_i$ & $D(a_1,\ldots,a_7)$ & $D$ & $\lfloor10^{15}\Delta_i\rfloor$\\
+\midrule
+1 & \word{4567321} & $(1,2,3,4,5,6,7)$ & 10 & 33756894600\\
+2 & \word{3567421} & $(1,2,3,4,5,6,7)$ & 13 & 12285071198\\
+3 & \word{3467521} & $(1,4,5,10,11,12,13)$ & 52 & 5862897570\\
+4 & \word{4567231} & $(18,19,20,30,49,52,53)$ & 57 & 467677098\\
+5 & \word{4576321} & $(2,3,4,12,14,15,16)$ & 62 & 643112246\\
+6 & \word{4675321} & $(10,13,14,104,105,106,118)$ & 1237 & 534694587\\
+7 & \word{5674321} & $(4,5,6,1076,1077,1088,1367)$ & 4222 & 1381540\\
+8 & \word{4576231} & $(56,57,58,137,177,178,192)$ & 1127 & 2780705\\
+\bottomrule
+\end{tabular}
+\caption{Each digit $j$ represents $a_j$. At the indicated profile,
+$\Delta_i$ is the reliability of $\pi_i$ minus the best reliability
+among all $5{,}039$ other orders.}\label{sev:witness}
+\end{table}
+
+\paragraph{How the eight orders arise.}
+The score of a ballot is zero if its voter copies the public favorite. Deferring a voter who always copies preserves the information already obtained and can postpone the verdict. In an optimum this operation cannot create a positive gain. It separates the problem into the order of the informative voters and the placement of the others.
+
+There are at least four informative voters in any optimum. With exactly four, the posterior decision after four observations determines the value. A strict comparison shows that the first three abilities must increase. The proof in Section~\ref{sec:four-votes} adds a fifth voter too weak to transmit information and applies the strict five-voter inequalities when the suppressed fourth vote would copy. A separate continuation estimate covers an informative fourth vote after unanimity. A weak comparison alone would leave the possibility of additional tied prefixes.
+
+With more informative voters, the number of abilities at most \(M/2\) determines which orders need comparison. Appendix~\ref{app:seven} gives the reductions and explains the certified interval estimates. Each row in Table~\ref{sev:witness} wins strictly at its displayed profile and therefore on an open neighborhood. The likelihood calculation in that appendix establishes necessity independently of the interval proof of sufficiency.
+
+\paragraph{Recovering all optima.}
+Evaluate the eight rows and keep every row attaining the largest score. Retain the fully informative winners. From each remaining winner delete its copiers and keep its informative subsequence. Proposition~\ref{sev:slots} places the omitted abilities in every admissible set of slots by checking the tally and posterior on the live histories. The resulting union is the complete set of optimal orders.
+
+\paragraph{What the ability ratios decide.}
+For seven voters the least ratio \(M/B\) guaranteeing ADO uniformly over the remaining abilities is about \(2.46519736\) (Theorem~\ref{thm:sharp}). The weaker condition \(M/B\ge3/2\) already forces the strongest voter into position four. These are different conclusions. Even with the strongest six abilities fixed, changing only the weakest can change the winning order five times. Appendix~\ref{sec:sharp} gives the thresholds and the example.
+\input{sections/nine}
+\clearpage\section{Restrictions for arbitrary odd juries}\label{sec:general}
+The two short lists share several features. The weakest voter comes last. The opening increases up to the strongest voter, who acts by the quota. The upper majority of abilities occupies a block and decreases after its peak. Each of these four restrictions can fail in isolation at a unique optimum (Theorem~\ref{thm:four}).
+
+For instance, with nine voters and \(50a=(1,2,4,25,28,29,34,35,37)\), the unique optimum is \word{467895132}. The weakest voter acts seventh. The best word ending in rank one, \word{467895321}, has exactly the same first six voters. The two endings differ in how they use the weak signal when the tally is tied. Appendix~\ref{sec:structure} identifies the three histories responsible for the gain.
+
+\subsection{A restriction at every odd size}
+There is a way to bound the position of the strongest voter without assuming a shape for the rest of the order. The relevant time is one vote short of a majority.
+
+Write $M=a_n$, $B=a_{n-1}$ and $Q=k+1$.
+Fix any order $w$ of the $2k$ weaker jurors. Write $\rho_j$ for the probability of
+a correct verdict when $M$ is inserted at position $j$, leaving $w$ intact.
+Run $w$ up to the first time $T$ either side collects \emph{$k$ votes}.
+This is one vote short of victory. Put
+\[
+ p_t=\Pr(T=t),\qquad s=\max\{t:p_t>0\},\qquad k\le T\le 2k-1.
+\]
+The index $s$ depends only on $w$ and the abilities. It is determined before voting.
+
+\begin{theorem}[Strongest-voter insertion]\label{ins:main}
+For every $w$ and every $k\le t\le n-2$, $t+2\le j\le n$,
+\begin{equation}\label{ins:eq:main}
+ \rho_{t+1}-\rho_j\ \ge\
+ \underbrace{\frac{(M-B)^2}{32M}}_{\displaystyle\alpha}\,p_t
+ -\underbrace{\frac M4}_{\displaystyle D}\,\Pr(T>t).
+\end{equation}
+In particular,
+\[
+ \boxed{\quad \rho_{s+1}>\rho_{s+2}\ge\cdots\ge\rho_n.\quad}
+\]
+In every optimal order, deleting $M$ to obtain $w$ gives $\operatorname{pos}(M)\le s+1\le n-1$.
+Here $s$ is computed separately for each deleted order, including those arising from tied optima.
+\end{theorem}
+
+\paragraph{Why the insertion bound works.}
+On \(T=t\), inserting \(M\) next lets the most able voter act when a single ballot can settle the verdict. The last-pair comparison, extended along the branch on which the trailer can still win, gives a uniform lower bound on the conditional gain. On \(T>t\) the cost of acting early is bounded by the value of one observation. At \(t=s\) the adverse term vanishes. Appendix~\ref{sec:insertion} proves the bound and follows the surviving gain through later ballots.
+
+\Needspace{14\baselineskip}
+\subsection{When the top ability is separated}
+If the strongest signal dominates all remaining signals, the best opening can be described by the second moment of the public posterior.
+
+\begin{theorem}[Dominant strongest voter]\label{dom:main}
+Suppose $M\ge3B$. Every optimal order has the form
+\[
+ \bigl(\ \pi(a_{k+1},\ldots,a_{2k}),\ M,\ \sigma(a_1,\ldots,a_k)\ \bigr).
+\]
+Here $\pi$ maximizes the expected squared public posterior mean after the first
+$k$ votes among permutations of the indicated voters, and $\sigma$ is arbitrary.
+Every such order is optimal. All $n$ ballots occur together with positive probability.
+If also $a_{i+1}\ge3a_i$ for $k+1\le i<2k$, then the unique maximizing prefix is
+increasing, so there are exactly $k!$ optimal orders.
+\end{theorem}
+
+Indeed the ballot of \(M\) then creates a bias of magnitude at least \(B\) on every history reaching it. All later voters copy. The squared posterior at entry determines the value of that ballot, as in \eqref{eq:fiveval}. Section~\ref{sec:dominant} proves which voters must precede it.
+
+\subsection{How far can the strongest voter move?}
+Call a fixed order \emph{early} if \(M\) votes by \(Q\), and \emph{late} otherwise. To force a late position we need a strict comparison with the entire early class,
+\begin{equation}\label{eq:minimum}
+ \max_{\pi\ \mathrm{late}}\rho(\pi)>\max_{\pi\ \mathrm{early}}\rho(\pi).
+\end{equation}
+A single late maximizer would still allow an early tie. Three constructions separate the possibilities.
+\begin{itemize}
+\item \textbf{Before the quota.} For every odd \(n\ge21\), some profiles force all optima to open with \(a_{k+1},a_k\) and place \(M\) in positions \(3,\ldots,k\). The construction first solves a problem without stopping and then bounds what can be lost to a premature verdict (Theorem~\ref{op:main}).
+\item \textbf{After the quota.} At \(n=27\) a rational profile gives a late order beating every early order by more than \(2^{-271}\). The proof first compares orders of equally able groups by exact integer arithmetic, then separates their members using position derivatives (Theorem~\ref{fin:late}).
+\item \textbf{A prescribed position.} For \(k\ge1000\) and \(1\le\ell\le3\lfloor k/1000\rfloor\), an open set of profiles forces \(M\) into position \(k+\ell\) in every optimum. The construction controls both the location of a group of high abilities and the best position within it (Theorem~\ref{lg:large}).
+\end{itemize}
+
+By Theorems~\ref{thm:three}, \ref{thm:five}, \ref{sev:main} and~\ref{thm:nine}, an early maximizer exists for every profile at sizes three, five, seven and nine. Together with the 27-voter construction this gives \(11\le n_{\min}\le27\) for the first odd size admitting \eqref{eq:minimum}. This conclusion uses no monotonicity in jury size.
+
+Thus a short list at a fixed size and a structural restriction across sizes answer different questions. The insertion inequality excludes last place even for tied optima, while the quota can be missed in either direction. Appendix~\ref{sec:regions} gives complementary conditions forcing early voting, including restrictions on the top two ability ratios.
+\input{sections/loss}
+\input{sections/profile-loss}
+\input{sections/conclusion}
+\clearpage
+\section*{Guide to the proofs}
+\phantomsection\label{proofguide}\addcontentsline{toc}{section}{Guide to the proofs}
+Each appendix below is part of this manuscript. The analytical five-voter proof supplies two inputs to the seven-voter argument. Its maximum formula is used with a three-vote quota. Its strict comparisons also rule out unordered prefixes when four observations are available without stopping.
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}cXr@{}}
+\toprule
+Appendix&Question or proof&Page\\
+\midrule
+\ppentry{app:pair}{Comparing the final pair at a fixed prefix}
+\ppentry{app:five}{Five voters. Analytical reduction and strict exclusions}
+\ppentry{app:seven}{Seven voters. Four observations, certificates and tied orders}
+\ppentry{sec:sharp}{Sharp ability ratios, ties and changes of winner}
+\ppentry{sec:structure}{Four restrictions suggested by small juries}
+\ppentry{sec:insertion}{Insertion and the characterization under a large ability gap}
+\ppentry{sec:forced-opening}{A decreasing opening that forces the strongest to act early}
+\ppentry{sec:finite}{Exact comparison with all early orders at twenty-seven voters}
+\ppentry{sec:large}{Prescribing the strongest voter's position}
+\ppentry{sec:regions}{Conditions ensuring early voting}
+\juryrows proofs/guide.tex
+\bottomrule
+\end{tabularx}
+\end{center}
+\paragraph{Proof methods.}
+The five-voter comparison uses identities, derivative bounds and rational polynomial inequalities. Its two candidate orders are witnessed by elementary evaluations of the stopped tree. The seven-voter reduction also uses interval certificates covering continuous sets of profiles. Exact finite enumeration and estimates on perturbations enter the larger-jury constructions. A verification file used for a computer-assisted result is identified by its path in the accompanying evidence, as explained on page~\pageref{sec:materials}.
+
+\paragraph{Conventions.}
+Ranks in the manuscript start at one. Several archived programs store rank \(i\) as the index \(i-1\). A displayed computer encoding is explicitly marked. The quota counts votes needed for a single state. A terminating decimal in a bound denotes its exact rational value. Within each proof appendix, unqualified step numbers and explicitly tagged formulas refer to that appendix. The evidence for the two strategic criteria is separate.
+ \appendix
+\titleformat{\section}{\Large\bfseries\color{navy}}{Appendix \thesection}{.7em}{}
+\fancyhead[R]{\small\itshape\hyperref[proofguide]{Guide to the proofs}}
+\input{proofs/honest}
+\input{proofs/list}
+\clearpage\section*{Proof materials and reproducibility}
+\phantomsection\label{sec:materials}\addcontentsline{toc}{section}{Proof materials and reproducibility}
+\small
+The manuscript and its \href{https://github.com/Duke1968/sequential-juries/tree/v4.0.0/v4}{versioned proof materials} form one edition. The original honest proof records use the \href{https://github.com/Duke1968/sequential-juries/tree/v3.0.1}{archived v3.0.1 audit}. The analytical five-voter argument in Appendix~\ref{app:five} supplies both the maximum formula and the strict comparisons used by Appendix~\ref{app:seven}. The latter's finite interval checks are identified in the archived route inventory.
+
+From the ancillary directory run \texttt{python3 restore.py evidence} for the historical files in the table below. Run \texttt{python3 unpack.py additions} for the additional evidence. The versioned directory includes the large precomputed tables for the increasing-threshold checks. The file \path{verification.md} lists inputs, reconstruction commands and the scope of the replays. Paths in earlier proof notes are relative to the directories of those notes.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Claim & Starting point\\\midrule
+Five & \path{examples.py} verifies the rational witnesses. The order reduction is proved in Appendix~\ref{app:five}.\\
+Seven & Appendix~\ref{app:seven} gives the current proof. See \path{n7/audit/selector.md} for the regional reductions and \path{n7/audit/likelihood.py} for the eight strict witnesses.\\
+Sharp ratios & \path{n7/critical/README.md} and \path{n7/sharp/verify.py} give the inequalities and scalar test.\\
+Four properties & \path{weakest_last/verify.py} and \path{properties_2_4/audit.py} check the enumeration and reconcile the pattern results.\\
+Insertion and ties & \path{general_order/verify.py} and \path{general_order/check_final_pair.py} check identities and examples.\\
+Forced early block & \path{opening_general/README.md} gives the integer and signal-likelihood checks.\\
+Finite upper bounds & \path{minimum_peak/replay.py} runs both integer searches and derivative checks. See \path{minimum_peak/upper27/certificate.md}.\\
+Prescribed position & \path{peak_window/profile.py} generates the rational profiles. \path{peak_window/check.py} checks the moment identities and margins.\\
+Regional exclusions & \path{minimum_peak/README.md} maps the proof cases to the extended, wide and frontier options of the replay script.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\noindent The strategic three-voter argument uses \path{strategic3/}. For five voters see \path{strategic5/audit/README.md} for the increasing case, \path{strategic5/short-audited/AUDIT.md} for measurable rules and \path{strategic5/common-order/verify.py} for the reversal. The nine-voter entry points are \path{n9/STATUS.md} and \path{minimum_peak/nine/audit9/README.md}. Loss certificates start in \path{five_short/ado_performance/} and \path{ado_performance/}, with the limiting results in its \path{large_juries/} and \path{analytic/} subdirectories.
+
+The proofs combine analytical arguments, exact symbolic and integer computations, and outward bounds on finite subdivisions. An inventory check alone does not re-execute a numerical calculation. The verification record distinguishes new computations from reliance on archived ones. No proof-assistant verification is claimed.
+
+\paragraph{Use of AI tools.}
+OpenAI Codex assisted with developing mathematical arguments, constructing counterexamples, writing and testing verification programs, and drafting the manuscript and supplementary material.
+
+\begin{thebibliography}{9}\setlength{\itemsep}{3pt}
+\bibitem{ak}
+S.~N. Ali and N. Kartik.
+Herding with collective preferences.
+\emph{Economic Theory} \textbf{51} (2012), 601--626.
+\doi{10.1007/s00199-011-0609-7}.
+\bibitem{ac17}
+S. Alpern and B. Chen.
+The importance of voting order for jury decisions by sequential majority voting.
+\emph{European Journal of Operational Research} \textbf{258} (2017), 1072--1081.
+\doi{10.1016/j.ejor.2016.09.053}.
+\bibitem{ac22}
+S. Alpern and B. Chen.
+Optimizing voting order on sequential juries: a median voter theorem and beyond.
+\emph{Social Choice and Welfare} \textbf{58} (2022), 527--565.
+\doi{10.1007/s00355-021-01370-7}.
+\bibitem{banerjee}
+A.~V. Banerjee.
+A simple model of herd behavior.
+\emph{Quarterly Journal of Economics} \textbf{107} (1992), 797--817.
+\doi{10.2307/2118364}.
+\bibitem{ireland}
+D. Ireland.
+The ascending-descending order of a sequential jury is not always the best one.
+Preprint, December 2026.
+\href{https://hexagonmath.org/2612.10748}{Hexagon 2612.10748}.
+\href{https://github.com/dylanireland/sequential-jury-voting-order}{Manuscript and code}.
+\bibitem{he}
+Z. He.
+\emph{Voting order and the authority of the last juror}.
+Version 1.0, 27 December 2026.
+\href{https://worldresearchstate.com/research/papers/WRS-P013035/v/1/paper.pdf}{World Research State, WRS-P013035}, Section~2.
+\end{thebibliography}
+ \end{document}

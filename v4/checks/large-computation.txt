@@ -1,0 +1,35 @@
+[PASS] limiting lower bound 1 22458856468155948 / 10^18
+n >= 327 bound floor at scale 10^9 21944045
+n >= 487 bound floor at scale 10^9 22444790
+n >= 647 bound floor at scale 10^9 22458472
+[PASS] limiting lower bound 2 29079064622356830 / 10^18
+n >= 261 bound floor at scale 10^9 28636080
+n >= 389 bound floor at scale 10^9 29069597
+n >= 517 bound floor at scale 10^9 29078862
+[PASS] three small exhaustive rational grids
+[PASS] 20 0 6793099 nodes range 12
+[PASS] 20 0 6936017 nodes range 11
+[PASS] 20 0 7393053 nodes range 10
+[PASS] 20 0 3761779 nodes range 9
+[PASS] 20 0 3675683 nodes range 14
+[PASS] 20 0 1957735 nodes range 8
+[PASS] 20 0 2479113 nodes range 15
+[PASS] 20 0 685261 nodes range 7
+[PASS] 20 0 51525 nodes range 5
+[PASS] 20 0 10515 nodes range 4
+[PASS] 20 0 1871 nodes range 3
+[PASS] 20 0 217 nodes range 2
+[PASS] 20 0 261659 nodes range 6
+[PASS] 20 0 27 nodes range 1
+[PASS] 20 0 3 nodes range 0
+[PASS] 20 0 5113627 nodes range 13
+[PASS] 12 27 6531627 nodes
+[PASS] 11 21 2862413 nodes
+[PASS] 10 19 2561393 nodes
+[PASS] 15 37 9261377 nodes
+[PASS] 8 15 1085135 nodes
+[PASS] 6 11 288049 nodes
+[PASS] 5 9 67611 nodes
+[PASS] 7 13 678371 nodes
+[PASS] 9 17 2821619 nodes
+[PASS] All odd sizes from nine, 65278779 boxes

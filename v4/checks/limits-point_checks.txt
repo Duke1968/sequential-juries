@@ -1,0 +1,15 @@
+rounded negative Hessian x 10^6
+[709768]
+[-23478, 111171]
+[-31267, -28918, 132144]
+[-82859, -18108, -27412, 177727]
+[-295924, -31012, -46839, -68405, 431905]
+pivots [0.689768, 0.09037186683638557, 0.10077960388489213, 0.12851458234274174, 0.056510394600135724]
+[PASS] absolute center, all core orders, gradient, curvature and gap allocations
+rounded negative Hessian x 10^6
+[1228876]
+[-79955, 215823]
+[-142419, -42642, 276350]
+[-536959, -80453, -120879, 630775]
+pivots [1.208876, 0.19053478017844674, 0.22534619218585247, 0.09497849534870034]
+[PASS] relative center, all core orders, gradient, curvature and gap allocations

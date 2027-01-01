@@ -1,0 +1,452 @@
+\clearpage\section{Limiting losses and stronger uniform bounds}\label{pr:limits}
+\begingroup
+\let\A\undefined\newcommand{\A}{\rho_A}
+\let\D\undefined\newcommand{\D}{\rho_D}
+\let\op\undefined\newcommand{\op}{\rho_*}
+\let\abs\undefined\newcommand{\abs}{\Delta}
+\let\rel\undefined\newcommand{\rel}{\delta}
+\let\E\undefined\newcommand{\E}{\mathbb E}
+\let\F\undefined\newcommand{\F}{\mathcal F}
+\let\T\undefined\newcommand{\T}{\mathcal T}
+\let\pos\undefined\newcommand{\pos}[1]{(#1)_+}
+\let\real\undefined\newcommand{\real}{\mathbb R}
+\let\word\undefined\newcommand{\word}[1]{\texttt{#1}}
+\let\e\undefined\newcommand{\e}{\mathrm e}
+\let\laa\undefined\newcommand{\laa}{C_{\rm a}}
+\let\lar\undefined\newcommand{\lar}{C_{\rm r}}
+\let\calB\undefined\newcommand{\calB}{\mathcal B}
+\let\argmax\undefined\newcommand{\argmax}{\mathop{\rm arg\,max}}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\noindent
+In the Alpern--Chen model, the states \(S=\pm1\) have equal priors.
+Signals are conditionally independent, with density \((1+Shu)/2\)
+on \([-1,1]\) for a voter of ability \(h\). Each voter observes earlier
+ballots and votes for the posterior favorite. Voting ends at \(q\)
+votes for either side in a jury of \(n=2q-1\) members.
+Write the abilities as \(0<a_1<\dots<a_n<1\).
+ADO uses \(a_q,\ldots,a_n,a_{q-1},\ldots,a_1\).
+Let \(\A\) be its accuracy and \(\op\) the greatest accuracy among
+orders fixed before any signal is observed. The two worst losses are
+\[
+ \Delta_n=\sup_a(\op-\A),\qquad
+ \delta_n=\sup_a \frac{\op-\A}{\op}=1-\inf_a\frac{\A}{\op}.
+\]
+
+\begin{theorem}[Sharp limits]\label{limits-limits}
+Along odd integers both limits exist,
+\[
+ \laa=\lim_{n\to\infty}\Delta_n,\qquad
+ \lar=\lim_{n\to\infty}\delta_n.
+\]
+For either loss let \(C\) denote its limit. The explicit rational
+maxima \(B_m\) of Section~5 satisfy
+\[
+ B_m\le C\le B_m+\frac9m,\qquad
+ C=B_1+\sum_{j=0}^{\infty}(B_{2^{j+1}}-B_{2^j}).
+\]
+Every summand is nonnegative. The formula uses fixed orders and has
+no unknown optimizing parameters or limiting jury distributions.
+\end{theorem}
+
+\begin{theorem}[Numerical bounds]\label{limits-numbers}
+For every odd \(n\ge9\),
+\[
+ \Delta_n\le0.040,\qquad \delta_n\le0.045.
+\]
+For the sharp limits the following enclosures hold,
+\[
+ 0.022458856468155948<\laa\le0.040,\qquad
+ 0.029079064622356830<\lar\le0.045.
+\]
+\end{theorem}
+
+\noindent
+The first theorem is analytical. The second combines rational
+examples with an integer calculation over the ability domain.
+The series specifies the exact real numbers with a proved error
+bound. High-order terms are expensive to evaluate. The lower
+endpoints come from individual profiles, whose global extremality
+remains undecided. In particular, the enclosures above do not imply
+a decimal evaluation to the precision displayed at their left ends.
+
+\sectionhead{1. One observation}
+Write \(X=\E[S\mid\text{public ballots}]\) and \(x=|X|\). Orient the
+current favorite positively. A voter of ability \(h\) copies for
+\(x\ge h\), including equality up to a null signal. If \(x<h\) the
+cutoff is \(-x/h\). Integrating the densities on the two sides and
+applying Bayes' rule gives
+\[
+ D_s=2+s(h-s),\qquad p_s=\frac{(h+s)D_s}{4h},\qquad
+ y_s=\frac{h+s}{D_s},\qquad s=x,-x .
+\]
+The first outcome is confirmation, the second dissent. Their
+probabilities are \(p_s\) and their posterior magnitudes are \(y_s\).
+The new sign agrees with the vote, and \(y_s\le h\) because
+\(hD_s-(h+s)=(h-s)(1+hs)\).
+The deciding vote therefore gives \(2\rho-1=\E|X_{\rm stop}|\).
+The signed posterior is a martingale. By conditional Jensen, continuing
+to observe votes after the majority can only increase the expected
+magnitude. Stopping earlier gives a lower bound.
+
+Let \(T_h f(x)=\sum_s p_s f(y_s)\) on activity and \(f(x)\) on
+copying. At zero count both outcomes. Extend \(T_0\) by the identity.
+Write \(e(x)=x\). The identities \(p_s y_s=(h+s)^2/(4h)\) give
+\begin{align}
+ T_h e(x)&=x+\frac{\pos{h-x}^2}{2h}\quad(h>0),\label{limits-mean}\\
+ T_h(e^2)(x)-x^2&=
+ \frac{(h^2-x^2)(1-x^2)^2}{4(1-x^2)-x^2(h^2-x^2)}
+ \quad(x<h).\label{limits-variance}
+\end{align}
+For the second line add the two terms \((h+s)^3/(4hD_s)\),
+using \(D_xD_{-x}=4(1-x^2)-x^2(h^2-x^2)\), and subtract \(x^2\).
+
+\begin{lemma}\label{limits-shape}
+On increasing convex 1-Lipschitz functions of \(x\in[0,1]\), \(T_h\)
+preserves all three properties. If \(h'\ge h\), then
+\(0\le T_{h'}f-T_h f\le(h'-h)/2\).
+\end{lemma}
+\begin{proof}
+It suffices to test \(\pos{x-c}\). A piecewise linear convex
+approximation is a constant plus a nonnegative combination of these
+hinges with total weight at most one, by taking successive slope
+increments. On activity the three possibilities for which branches
+exceed \(c\) give
+\[
+ \max\left\{0,\ (h+x)^2/(4h)-cp_x,\ (h^2+x^2)/(2h)-c\right\}.
+\]
+The terms are convex in \(x\) since \(\partial_{xx}p_x=-3x/(2h)\).
+At zero the right slope is nonnegative. At \(h\) the active left
+slopes are at most one if \(c<h\), and the function vanishes up to
+\(h\) if \(c\ge h\). Thus the copying join preserves the shape.
+When the middle term is active \(c\le y_x\le h\). With \(r=x/h\)
+its derivative in \(h\) is
+\((1-r^2+cx(2-h^2-x^2)/h^2)/4\), between zero and
+\((1-r^2+2r)/4\le1/2\).
+The derivative of the last term is \((1-r^2)/2\). Continuity gives
+the bound across switches and at the endpoints.
+\end{proof}
+
+\sectionhead{2. A finite optimization without a majority threshold}
+Fix \(b\in[0,1]\), the ability of a large group of equal voters, and
+a finite list \(H\) of \(k\) abilities in \([b,1]\). Repetitions are
+allowed in this auxiliary problem. For a word \(w=(w_1,\ldots,w_k)\)
+write \(T_w=T_{w_1}\cdots T_{w_k}\) in chronological order and \(H^\uparrow\)
+for the sorted list. Put \(P_b f(x)=f(\max(b,x))\), and define
+\begin{align*}
+ L(b,H)&=(T_{H^\uparrow} e)(b),\\
+ U(b,w)&=(T_{w_1}P_b T_{w_2}P_b\cdots T_{w_k}P_b e)(b),\\
+ U(b,H)_{\max}&=\max_{w\text{ a permutation of }H} U(b,w).
+\end{align*}
+An empty word has both scores equal to \(b\).
+The objectives on magnitude scores are
+\[
+ D_{\rm a}(u,l)=\tfrac12(u-l),\qquad
+ D_{\rm r}(u,l)=(u-l)/(1+u).
+\]
+Use \(D\) for either. Both increase in \(u\), decrease in \(l\),
+and satisfy \(D(u,l)\le(1-l)/2\) for \(u\le1\).
+Let \(C_m\) be the maximum of \(D(U(b,H)_{\max},L(b,H))\)
+over \(k\le m\), \(b\) and \(H\), and set \(C_\infty=\sup_m C_m\).
+These maxima exist by Lemma~\ref{limits-shape},
+the Lipschitz dependence of \(P_b\) on \(b\), and compactness.
+Using the increasing word and inserting \(P_b\) can only increase
+the score, so \(U(b,H)_{\max}\ge L(b,H)\).
+
+\paragraph{Why the two scores differ.}
+Starting at magnitude \(x\), any block of voters of ability at most
+\(b\) ends at magnitude at most \(\max(x,b)\). Above \(b\) they all
+copy. Below \(b\) their ballots cannot cross \(b\). Thus for an upper
+bound they may be replaced by \(P_b\) before, between and after the
+stronger voters. This follows backwards because both \(T_h\) and
+\(P_b\) preserve increasing convex continuations. A long block of
+equal voters nearly attains this replacement, as shown next.
+
+In ADO, the voters above \(b\) can instead be consecutive, with all
+the \(b\)-voters before them and the voters after them arbitrarily
+weak. A dissent by a stronger voter can reduce the magnitude below
+\(b\). Only the competing word can use an intervening block of
+\(b\)-voters to raise it again. The construction uses the same
+preassigned blocks on all histories.
+
+\paragraph{Two rational witnesses.}
+The following increasing words use integer units of \(10^{-14}\).
+The first entry is \(b\) and the remaining entries form \(w\).
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Absolute & \(44052121068387,\ 45130633259982,\ 53972392931221,\)\\
+         & \(64022532973630,\ 71396299560673\)\\
+Relative & \(38130980936066,\ 45061733128995,\ 54428922633760,\ 62973271010311\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Direct rational substitution gives the strict lower endpoints of
+Theorem~\ref{limits-numbers}. In particular \(C_m>0.02\) for \(m\ge4\).
+
+\sectionhead{3. Realizing the auxiliary values with fixed orders}
+Fix \(0<b<1\). Write \(\gamma_b=(3+b^2)/4\).
+If \(x<b\), the denominator of \eqref{limits-variance} is at most
+\(4(1-x^2)\). The second moment gain is at least
+\((b^2-x^2)(1-b^2)/4\).
+The outgoing magnitude remains at most \(b\), so the expected squared
+deficit \(b^2-X^2\) is multiplied by at most \(\gamma_b\).
+After \(r-1\) votes use \eqref{limits-mean} once more. For any increasing
+1-Lipschitz function \(f\) and \(r\ge1\) this gives
+\begin{equation}\label{limits-block}
+ 0\le P_b f(x)-T_b^r f(x)\le \tfrac b2\gamma_b^{r-1}.
+\end{equation}
+Indeed the difference at \(x<b\) is at most \(b-\E|X_r|\),
+equal to \(\E(b^2-X_{r-1}^2)/(2b)\). At \(x\ge b\) it is zero.
+
+Choose \(m\ge4\) and \(q\ge2m+1\), and put
+\[
+ r=\left\lfloor\frac{q-m}{m+1}\right\rfloor .
+\]
+For a list \(H\) of length \(k\le m\), select \(q\) voters consisting
+of \(H\) and \(q-k\) voters of ability \(b\).
+Let the other \(q-1\) voters have abilities below \(\varepsilon<b\).
+ADO observes the selected voters in increasing order. Its magnitude
+before \(H\) is at most \(b\), so its expected magnitude through
+position \(q\) is at most \(L(b,H)\). The weak tail can add at most
+\(\varepsilon\) because it copies above this threshold.
+
+The rival opens with \(w\) in the prescribed order, putting \(r\)
+voters of ability \(b\) before the first, in each intervening gap
+and after the last. This uses \(k+(k+1)r\le q\) positions. Append
+all unused voters. The prefix must be observed, including any deciding
+vote. Replace the \(k+1\) ideal blocks using \eqref{limits-block}. Every
+earlier operator averages errors or evaluates at a point, so the
+total loss of magnitude relative to \(U(b,w)\) is at most
+\((k+1)b\gamma_b^{r-1}/2\).
+
+The sorted and rival words persist as fixed rank words when the
+positive ties are separated in rank order. Stopped-tree probabilities
+are continuous there. At a copying equality the disappearing branch
+has zero mass. Let the perturbations and \(\varepsilon\) tend to zero.
+Boundary values \(b=0\) and abilities equal to one follow by continuity
+of the auxiliary formulas. For \(u\ge l\), decreasing \(u\) by \(\eta\)
+costs at most \(\eta\) in \(D_{\rm r}\) down to \(u=l\), since
+\(\partial_u D_{\rm r}=(1+l)/(1+u)^2\le1\). If the resulting bound
+is negative, use zero.
+
+Write \(W_n\) for the selected worst loss. At a maximizer of \(C_m\)
+one must have \(b<0.96\), because \(L\ge b\) and \(C_m>0.02\).
+Thus \(\gamma_b\le2451/2500\). We have proved
+\begin{equation}\label{limits-finitebelow}
+ W_n\ \ge\ C_m-\frac{m+1}{2}\left(\frac{2451}{2500}\right)^{r-1}.
+\end{equation}
+In particular \(\liminf W_n\ge C_\infty\).
+
+\sectionhead{4. A bound on the cost of discarding voters}
+Consider an increasing sequence of abilities \(h_1\le\cdots\le h_s\),
+with initial magnitude at most \(h_1\). Let \(\mu_i\) and \(v_i\)
+be the mean and second moment of the magnitude after \(i\) observations.
+The incoming magnitude at step \(i\) never exceeds \(h_i\).
+Define \(d_i=h_i-\mu_i\).
+
+\begin{lemma}\label{limits-sum}
+If \(v_s<1\), then
+\[
+ \sum_{i=1}^s d_i\le F(\sqrt{v_s}),\qquad
+ F(z)=4\log\frac{1+z}{1-z}-2z .
+\]
+\end{lemma}
+\begin{proof}
+Put \(v=v_{i-1}\). By \eqref{limits-variance}, the conditional second
+moment given incoming squared magnitude \(t\) is at least
+\(t+(h_i^2-t)(1-t)/4\). This quadratic is convex in \(t\), whence
+\[
+ v_i-v\ge (h_i^2-v)(1-v)/4 .
+\]
+Since the outgoing magnitude belongs to \([0,h_i]\), \(v_i\le h_i\mu_i\).
+Consequently
+\[
+ d_i\le\frac{h_i^2-v_i}{h_i}
+ \le \frac{3+v}{1-v}\,\frac{v_i-v}{h_i}
+ \le \int_v^{v_i}\frac{3+t}{(1-t)\sqrt{t}}\,dt.
+\]
+The last inequality uses \(h_i\ge\sqrt{v_i}\) and monotonicity of
+\((3+t)/(1-t)\). A zero ability contributes zero. Sum these adjacent
+integrals and substitute \(t=z^2\), obtaining \(F(\sqrt{v_s})-F(\sqrt{v_0})\).
+\end{proof}
+
+Now take either the first \(s=q\) voters of ADO or the increasing word
+of an auxiliary problem of length \(s\). Use \(l,u\) for the actual
+ADO and optimal magnitude scores or for \(L,U_{\max}\), respectively.
+In both cases \(v_s\le\mu_s\le l\le u\). Suppose \(D(u,l)>0.02\).
+Then \(v_s<0.96\). Choose the smallest \(d_i\) among the last \(m\le s\)
+observations. Form a new auxiliary problem with floor \(h_i\) and just
+the \(s-i\) remaining voters, with scores \(L',U'\). We have
+\[
+ u\le U',\qquad L'\le l+d_i.
+\]
+Indeed all discarded abilities are at most \(h_i\), including those
+in the original ADO tail. Extend the competing order past the majority
+and replace each discarded block by the new floor. In the auxiliary
+case this also dominates all former floor operations. For the second
+inequality the increasing continuation is 1-Lipschitz, so replacing
+the magnitude at \(i\) by \(h_i\) costs at most \(h_i-\mu_i\).
+
+\sectionhead{5. Sharpness, convergence and rational evaluation}
+By monotonicity, \(D(u,l)-D(U',L')\) is at most \(d_i/2\) for
+absolute loss and \(d_i/(1+u)\) for relative loss. For \(z=\sqrt{v_s}\)
+the errors are bounded by \(F(z)/(2m)\) and \(F(z)/((1+z^2)m)\).
+The latter is larger. The function \(F(z)/(1+z^2)\) is increasing
+on \([0,1)\), since \(F'\) is increasing, so \(F(z)\le zF'(z)\)
+and the numerator of the quotient derivative is at least
+\((1-z^2)F'(z)\). At \(z=\sqrt{0.96}\),
+\[
+ F(z)<4\log 100-1.8<16.8,\qquad
+ F(z)/(1+z^2)<60/7.
+\]
+Here \((1+z)^2/(1-z^2)<100\), \(z>0.9\), and \(\log100<4.65\),
+as follows by summing the exponential series through degree twelve.
+
+Apply this argument to the auxiliary problems with \(s>m\). Shorter
+lists already enter \(C_m\), and scores at most \(0.02\) do not change
+the supremum \(C_\infty>0.02\). Applying it also with \(m=q\) to
+the original jury gives
+\begin{equation}\label{limits-trunc}
+ C_m\le C_\infty\le C_m+\frac{60}{7m},\qquad
+ W_n\le C_\infty+\frac{60}{7q}.
+\end{equation}
+Together with \eqref{limits-finitebelow} this proves the limit \(C=C_\infty\).
+More explicitly, for \(4\le m\le(q-1)/2\),
+\[
+ -\frac{60}{7m}-\frac{m+1}{2}(2451/2500)^{r-1}
+ \le W_n-C\le\frac{60}{7q}.
+\]
+For example, choosing \(m=\lfloor q/(200\log q)\rfloor\) for large
+\(q\) proves \(W_n=C+O(\log q/q)\).
+
+\paragraph{An exact series.}
+Set \(G_m=8m^2\) and let \(\mathcal G_m=\{0,1/G_m,\ldots,1\}\).
+Define the finite rational number
+\[
+ B_m=\max_{\substack{b\in\mathcal G_m,\ w\in\mathcal G_m^m\\
+                       w_i\ge b\ \text{for all }i}}
+     D\big(U(b,w),(T_{w^\uparrow}e)(b)\big).
+\]
+The word \(w\) is already in competing order. Padding with copies
+of \(b\) keeps both values unchanged. Hence \(B_m\le C_m\) and
+\(B_{2m}\ge B_m\).
+Round an optimizer of \(C_m\) down to this grid, including its floor.
+The lower score cannot increase. The upper score decreases by at most
+\(\eta=(m/2+m+1)/G_m\), using Lemma~\ref{limits-shape} for each ballot
+and \(1/G_m\) for each of the \(m+1\) floor evaluations. Reoptimizing
+the competing word ensures its score is at least the rounded lower
+score. Thus \(C_m-B_m\le\eta\) for either objective.
+Since \(60/7+5/16<9\), \eqref{limits-trunc} proves Theorem~\ref{limits-limits}
+by telescoping.
+
+\sectionhead{6. Uniform upper bounds for finite juries}
+This section and the next prove the upper bounds in
+Theorem~\ref{limits-numbers}. Their calculation is independent of the
+asymptotic approximation. Write \(h_1\ge h_2\ge\cdots\) for decreasing
+abilities. The proof uses the following groups.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Odd sizes covered & Top abilities used below, \(p\) & Largest size used above, \(N\)\\
+\midrule
+\(9,11,\ldots,21\), separately & \(q=(n+1)/2\) & \(n\)\\
+\(23,25,27\) &12&27\\
+\(29,31,33,35,37\) &15&37\\
+\(39,41,\ldots\)&20& unbounded\\
+\bottomrule
+\end{tabular}
+\end{center}
+Enclose the top \(p\) abilities in decreasing coordinate intervals
+with endpoints \(\ell_i,u_i\). In the single-size cases also enclose
+\(h_{p+1}\). The code names \(p\) by \texttt{q} and uses
+\texttt{nmax=0} for the unbounded case.
+
+\paragraph{Lower bound for ADO.}
+Every ADO reaches the end of its opening of length \(q\).
+Take only the strongest \(p\le q\), starting with magnitude zero.
+Removing preceding observations gives a lower bound by monotonicity
+in the incoming magnitude. Reduce their abilities to the lower
+endpoints. A quick bound starts at \(v=0\) and uses
+\[
+ v\gets v+(\ell_j^2-v)(1-v)/4\quad (j=p,\ldots,2),\qquad
+ L_0=(\ell_1^2+v)/(2\ell_1).
+\]
+Use zero if \(\ell_1=0\). Lemma~\ref{limits-sum}'s second moment inequality
+justifies the updates, which increase in \(v\). Equation~\eqref{limits-mean}
+gives \(L_0\) at the last step. The sharper test evaluates
+\(T_{\ell_p}\cdots T_{\ell_1}f(0)\) from below, usually with \(f=e\).
+
+For a single size we can also count part of the next vote.
+Write \(d=\ell_{q+1}\). A stop at \(q\) requires unanimity.
+A lower bound \(z\) for the unanimous magnitude is obtained by
+successively confirming at the lower abilities, starting at zero.
+The confirmation magnitude \((h+x)/(2+x(h-x))\) increases in
+\(h,x\) for \(0\le x\le h\le1\). Its two derivative numerators are
+\(2-2x^2\) and \(2-h^2+2hx+x^2\), respectively.
+For \(d>0\) use
+\[
+ f(x)=\max\{x,\ T_d e(x)-\pos{d-z}^2/(2d)\}.
+\]
+On unanimity \(x\ge z\) implies \(f(x)=x\).
+Otherwise the next observation is available and gives at least
+\(T_d e(x)\). The function \(f\) is increasing, convex and 1-Lipschitz.
+Thus we may apply Lemma~\ref{limits-shape} to reduce the opening abilities
+after establishing this lower continuation for the true opening.
+
+\sectionhead{7. Bounding every competitor and checking the arithmetic}
+For an upper bound extend voting beyond the majority.
+One option, when \(N\) is finite, is to keep the upper endpoints of
+the first \(j\) abilities and raise all other abilities to \(u_{j+1}\),
+appending further voters at this ability up to length \(N\).
+This includes \(j=0\). Another option, valid for every size, is
+to keep the first \(j\) and insert floor \(b=u_{j+1}\) freely.
+In either case allow the next voter to depend on previous ballots.
+Every fixed word is included. For the finite extension set \(b=0\).
+
+For the remaining multiset \(S\), let \(V_\varnothing=P_b e\) and put
+\[
+ V_S(x)=\max\left\{\max(x,b),\
+  \max_{h\in S}\big(P_b T_h V_{S\setminus\{h\}}\big)(x)\right\}.
+\]
+The first entry permits stopping immediately. This gives a valid
+upper bound by backward induction, using Section 2 for discarded
+voters. Repetitions of the same ability need only one choice at
+each node. Each \(V_S\) is increasing, convex and 1-Lipschitz by
+Lemma~\ref{limits-shape}, composition and pointwise maximization.
+
+\paragraph{Interpolation.}
+Abilities have denominator \(128\) and posterior grid points denominator
+\(G=256\). At an outgoing magnitude \(y=(i+\theta)/G\) with
+\(0\le\theta\le1\), an upper bound interpolates upper endpoint
+values \(U_i,U_{i+1}\) linearly by convexity. For the ADO lower
+calculation, monotonicity and the Lipschitz bound give
+\(\max(L_i,L_{i+1}-(1-\theta)/G)\).
+For grid integers \(h,x\), use \(s=\pm x\), \(D=2G^2+s(h-s)\),
+\(Y=(h+s)G^2\) and \(i=\lfloor Y/D\rfloor\).
+The probability times the two interpolation weights has numerators
+\[
+ (h+s)((i+1)D-Y),\qquad (h+s)(Y-iD)
+\]
+over \(4hG^2\). These follow by substituting \(h/G,s/G\) in
+Section 1. On activity \(i<G\), and copying is evaluated directly.
+
+\paragraph{Rounding and coverage.}
+Values use units \(2^{-24}\), rounding upper averages up and lower
+averages down. The unanimous recursion rounds down in units \(2^{-14}\),
+and its subtracted loss rounds up. Products of weights and values
+are at most \(4G^3\,2^{24}=2^{50}\).
+Squared values use at most \(2^{48}\), and the unanimous numerator
+is at most \(2^{43}\). Signed 64-bit arithmetic suffices.
+The cache checks the entire state before reuse.
+
+Accept only when \(1000(U-L)<80\) and \(1000(U-L)<45(1+U)\).
+Otherwise bisect one coordinate, respecting decreasing order by
+raising preceding lower endpoints or lowering subsequent upper
+endpoints. Both children are checked. An unresolved final box fails.
+The two tests prove \(D_{\rm a}<0.040\), \(D_{\rm r}<0.045\)
+pointwise. Taking suprema proves the non-strict bounds.
+\par\endgroup

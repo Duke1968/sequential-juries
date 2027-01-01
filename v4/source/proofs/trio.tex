@@ -1,0 +1,272 @@
+\clearpage\section{The median opener under strategic voting}\label{pr:trio}
+\begingroup
+\let\pos\undefined\newcommand{\pos}[1]{\left[#1\right]_+}
+\let\half\undefined\newcommand{\half}{\tfrac12}
+\let\diff\undefined\newcommand{\diff}{\mathrm d}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\textbf{Theorem.} Consider three voters with distinct abilities $0<a<b<c\le1$, equal state priors and independent signals conditional on the state. For ability $d$, the signal densities on $[-1,1]$ are $(1+ds)/2$ in state $A$ and $(1-ds)/2$ in state $B$. Voters observe all previous votes. They jointly choose history-dependent thresholds to maximize the probability of a correct majority verdict. Then
+\[
+ \boxed{\quad Q^*_{213}=Q^*_{231}>\max\{Q^*_{123},Q^*_{132},Q^*_{312},Q^*_{321}\}.\quad}
+\]
+Ranks increase with ability. The proof uses the strategic objective of Alpern and Chen (2022, \S9.1) and exact polynomial certificates. The last step for equal priors extends the conclusion to arbitrary measurable binary voting rules. The same strict comparison holds if $a=0<b<c$. With ties, both orders remain optimal, possibly together with others. The final comparison shows why the prior assumption matters.
+
+\lead{1. The last two votes}
+Suppose the first vote is $A$ and the public posterior bias is $m=2\Pr(A\mid\text{first vote})-1\ge0$. The other branch follows by reflection. Let $y\le z$ be the remaining abilities. A reversal requires both votes to be $B$. For ability $y$, write the interval for voting $B$ as $[-1,1-2u/y]$. Its probabilities under $A,B$ are $(1-u/y)(1-u)$ and $(1-u/y)(1+u)$. Use $v$ for ability $z$. Only the last voter's threshold after a split matters.
+
+The conditional gain over accepting the first vote is therefore
+\[
+ F(m)=\max_{0\le u\le y,\ 0\le v\le z}P\ell,\qquad
+ P=(1-u/y)(1-v/z),\quad \ell=u+v-m(1+uv).                 \tag{1}
+\]
+The product is invariant under interchanging the two voters with their thresholds. Thus either order has the same optimized continuation. This also follows from the unanimity argument of Alpern and Chen (2017, Theorems 10--11 in the preprint).
+
+\lead{2. Solving the maximization}
+Write $K=1-mz$, $h=z-m+Ku$ and $C(m)=m/2+F(m)$. Since $(u-m)/(1-mu)\le u\le z$, the optimal $v$ on the positive branch is $z-h/[2(1-mu)]$. Hence for $0\le m<1$,
+\[
+ F(m)=\max_{0\le u\le y}\frac{(1-u/y)\pos{h}^2}{4z(1-mu)}. \tag{2}
+\]
+If $h(y)\le0$, then $F=0$. Otherwise on $h>0$ the derivative in $u$ has the sign of
+
+\[
+ B(u)=2K(y-u)(1-mu)-(1-my)h,\qquad B'(u)=-K(3+my-4mu)<0 .
+\]
+If $B(0)\le0$, take $u=0$ and $F=(z-m)^2/(4z)$. Otherwise use the unique interior zero of $B$. The optimizer varies continuously where $F>0$. At the switch to $F=0$, the derivative of the squared positive part tends to zero. Thus $C$ is continuously differentiable on $(0,1)$ and piecewise smooth. It is convex by (1), a maximum of affine functions. Endpoint values follow by continuity.
+
+\lead{Example}
+Take $(a,b,c)=(5/18,5/9,5/6)$. With the median voter first, $m=b/2=5/18$, $B(0)<0$ and $u=0$. In order $213$ the weakest voter deliberately cancels the opening vote. The strongest juror then uses the opener's information and a signal threshold $-1/3$ after an opening $A$, or $1/3$ after $B$. In order $231$ the same voter makes the same decision in seat two. The weakest voter follows the strongest if a third vote is needed. Thus both attain
+\[
+  \half+\frac{c}{4}+\frac{b^2}{16c}=\frac{79}{108}.
+\]
+With honest voting in $213$ the weakest voter instead copies the opener almost surely, giving only $23/36$.
+
+\heading{Why a zero first threshold is optimal}
+\lead{3. A weighted comparison}
+Let $x$ be the first ability. For a first threshold $\tau\in[0,1]$ the two magnitudes of posterior bias are
+\[
+ m=x(1+\tau)/2,\quad n=x(1-\tau)/2,\qquad m+n=x.
+\]
+The branch with bias $m$ has probability $n/x$, and the other has probability $m/x$. Reflection covers negative thresholds. The optimized accuracy is
+\[
+ \frac12+\frac{nC(m)+mC(n)}{x}.                              \tag{3}
+\]
+The envelope in (3) is even in $\tau$. Evenness alone does not imply maximality at zero, since optimization over the other thresholds need not preserve concavity. The following estimates supply that step. For $D=C'$,
+\[
+ \frac13\min\{s/z,1\}\le D(s)\le\frac12,\qquad
+ D'(s)\le\frac{2}{3\max\{z,s\}}\quad (0<s<5/6).            \tag{4}
+\]
+The first pair holds on $0<s<1$. The second applies on smooth pieces. The sign calculation below gives the exact polynomial check.
+
+For $m\ge n>0$, differentiate the numerator of (3) in $m$, keeping $x$ fixed. Convexity bounds the derivative by
+\[
+ nD(m)-mD(n)-C(m)+C(n)
+ \ \le\ n[D(m)-D(n)]-2(m-n)D(n).
+\]
+If $m\le5/6$, integrate (4) from $n$ to $m$ to bound $n[D(m)-D(n)]$ by $2(m-n)\min\{n/z,1\}/3$. If $m\ge5/6$, then $n\le1-m$ and
+\[
+ (2m-n)D(n)\ge(2m-n)n/3\ge n/2\ge nD(m).
+\]
+In both cases the derivative is nonpositive. Thus the first threshold may be set to zero for every order. For the two other abilities $y,z$, write
+\[
+ Q_x=\frac12+\frac{x}{4}+F_{y,z}(x/2).                    \tag{5}
+\]
+
+\lead{4. An explicit formula}
+For an interior maximizer of (1) at $m>0$, put $A=1-m^2$ and $D_0=(1-my)(1-mz)$. Stationarity gives
+\[
+ \ell=(y-u)(1-mv)=(z-v)(1-mu),\qquad
+ p=\frac{1-mu}{1-my}=\frac{1-mv}{1-mz}.
+\]
+Since $m\ell=A-(1-mu)(1-mv)$, one obtains
+\[
+ 2p^2-p=A/D_0,\qquad F(m)=\frac{D_0^2p(p-1)^3}{m^3 yz}.
+\]
+Use the positive root $p=(1+\sqrt{1+8A/D_0})/4$. These identities also hold at the transition $B(0)=0$ with $u=0$. They give the following comparison of openers.
+
+For implementation in the interior, compute $u=[1-p(1-my)]/m$ and $v=[1-p(1-mz)]/m$. After $A$ the voting cutoffs are $1-2u/y$ and $1-2v/z$. Reflect them after $B$. At $u=0$ use $v=(z+m)/2$. If $F=0$, accepting the opener suffices. These prescriptions specify both orders because only the product of reversal probabilities enters (1).
+
+\heading{Comparing the three possible openers}
+\lead{5. The interior region}
+Write $P_*=abc$. For an opener $x$ and remaining abilities $y\le z$, use $m=x/2$ in the definitions of $A,D_0$ above. Put
+\[
+ M_x=x^3P_*-D_0^2+20D_0 A+8A^2,\qquad R_x=D_0(D_0+8A)^3.
+\]
+The root formula in (5) gives
+\[
+ 4x^2P_*(Q_x-\half)=M_x-\sqrt{R_x}.                        \tag{6}
+\]
+It applies if $H_x=y+z-x(1+yz)/2>0$ and $T_x=y(2-xz/2-x^2/4)-z+x/2\ge0$ by (2). Here $T_x=B(0)$.
+
+If $T_b\ge0$, all three openers satisfy both tests. Indeed
+\[
+ T_a-T_b=(b-a)(3/2+ab/4),\qquad
+ T_c-T_b=(c-b)(3/2-a(b+c)/4).
+\]
+Also $c\le 2a+b/2$ implies $H_c\ge 3b/4-abc/2>0$, and $H_x=a+b+c-abc/2-3x/2$.
+
+For either competitor $j=a,c$, put
+\[
+ L=j^2M_b-b^2M_j,\quad U=j^4R_b,\quad V=b^4R_j,\qquad
+ \Delta=(V-U-L^2)^2-4L^2 U .
+\]
+Then $Q_b-Q_j$ has the sign of $L+\sqrt V-\sqrt U$. The exact coefficient checks below give
+\[
+ \begin{array}{c|ccc}
+ j=a<b & L<0 & V-U-L^2>0 & \Delta>0\\
+ j=c>b & L>0 & & \Delta<0
+ \end{array}
+\]
+In the first row $\sqrt V>\sqrt U+|L|$. In the second, use $\Delta=(U-V-L^2)^2-4L^2 V$ to obtain $\sqrt U<L+\sqrt V$. The second row also holds for $a=b<c$.
+
+\lead{6. A boundary optimum}
+If $T_b<0$, formula (2) gives $Q_b=\half+c/4+b^2/(16c)$, independent of $a$. Increase $a$ to the first occurrence of $T_b=0$ or $a=b$. Meanwhile $Q_a$ increases strictly by (4), and $Q_c$ is nondecreasing by (1), since increasing a remaining ability expands its feasible interval and increases the probability factor for any fixed positive gain. Thus it suffices to check the endpoint. The first type has just been handled, including equality at $a=b$ by continuity for that pair.
+
+If $a=b$ and $T_b<0$, put $r=b/c$. Then $1>r(5/2-r/2-r^2/4)$ so $r<9/20$ by monotonicity. By the arithmetic--geometric mean inequality applied to $b-u,b-v,u+v-c/2$ when the last is positive,
+\[
+ F_{b,b}(c/2)\le\frac{(2b-c/2)_+^3}{27 b^2}<\frac{b^2}{16c}.
+\]
+Indeed $(2r-1/2)_+^3/r^4$ increases weakly up to $9/20$, where it is below $27/16$. Thus $Q_c<Q_b=Q_a$ at this endpoint, yielding strict inequalities for the original triple.
+
+\lead{Conclusion}
+The median opener strictly beats either alternative even if the other two voters choose their best thresholds. The two permutations beginning with the median tie by (1). The argument makes no assumption that a unique threshold vector realizes the optimum.
+
+\lead{Zero or equal abilities}
+The optimized value for each order is continuous in all abilities. Indeed, the original objective is a polynomial in the abilities and five thresholds on a fixed compact cube. Thus both orders are optimal on $0\le a\le b\le c\le1$ by taking limits. If $a=0<b<c$, then $T_b=b/2-c<0$. For small positive $a$ the value $Q_b$ stays constant, $Q_a$ increases and $Q_c$ is nondecreasing. Comparison at any such $a$ gives strictness also at zero.
+
+\heading{Certificate for the derivative bounds}
+\lead{7. Parameterizing the maximizer}
+For $F=0$ or $F=(z-m)^2/(4z)$, (4) follows directly from (2). At an interior maximum, the envelope theorem and implicit differentiation give
+\[
+ D=\half-P(1+uv),\quad D'=\frac{P}{\ell}\,d^{\mathsf T}N^{-1}d,\quad
+ d=\binom{1-v^2}{1-u^2},\quad
+ N=\begin{pmatrix}
+  2(1-mv)^2 & 1-m^2\\ 1-m^2 & 2(1-mu)^2
+ \end{pmatrix}.
+\]
+Indeed the Hessian of $P\ell$ in $u,v$ is $-PN/\ell$ and the mixed partials with $m$ form $Pd/\ell$. Since $v-u=p(z-y)\ge0$, set
+\[
+ r=u/v,\quad t=(z-v)/v,\quad w=z^2,\quad J=(1+t)^2,\quad d_0=1-t.
+\]
+Stationarity gives $(m-u)/(1-mu)=2v-z=d_0v$, so $0\le r,w\le1$ and $0\le t\le1+r$. Introduce the polynomials
+\[
+\begin{aligned}
+ A_1&=J+r d_0 w,& B_1&=J-r^2w,& C_1&=J-(r+d_0-rd_0)w,\\
+ E&=J-d_0^2w,& Y&=r C_1+tB_1,& H&=J-w,\\
+ K&=H^2+C_1^2-EH,& T&=4C_1^2-E^2 .
+\end{aligned}
+\]
+Here $v=z/(1+t)$, $m/z=(r+d_0)J/[(1+t)A_1]$, $y=vY/C_1$. The quantities $1-mu,1-mv,1-m^2$ become $B_1/A_1,C_1/A_1,B_1 E/A_1^2$. The determinant of $N$ is $B_1^2T/A_1^4>0$, since $2C_1-E=J-(1+2rt-t^2)w>0$ for $t>0$. Substitution yields
+\[
+ D=\half-\frac{t^2B_1(J+rw)}{(1+t)YJ},\qquad
+ zD'=\frac{2t A_1^3 K}{J^2YT}.                             \tag{7}
+\]
+All denominators are positive at the points used here. The formulas follow by using
+\[
+ P=\frac{t^2 B_1}{(1+t)Y},\qquad
+ \ell=t v\, B_1/A_1,\qquad d=(H,B_1)^{\mathsf T}/J .
+\]
+
+\lead{8. Finite checks}
+Use the coefficient test in the next step with $r,w,s\in[0,1]$. Clear the displayed positive denominators. For $t=rs/2$ the coefficients certify $3D\ge1$. For $t=r/2+(1+r/2)s$ they certify $3D\ge m/z$. These cover the whole range.
+
+For $t=(1+r)s$, verify both $3zD'\le2$ and $3mD'\le2$ where
+\[
+ 25 A_1^2-36wJ(r+d_0)^2>0\qquad (m<5/6).
+\]
+Apply the target test first. If it fails, discard a box only if the premise polynomial has all coefficients nonpositive in the same basis. Otherwise bisect cyclically in $r,s,w$ and visit both halves. The respective counts of certified and excluded leaves are $(105,70)$ and $(53,23)$, with maximum depths 20 and 14. No leaf remains undecided. This establishes (4).
+
+\lead{Independent check}
+The script \texttt{replay.py} interpolates the polynomials using exact arithmetic. The maximum degrees in $(r,s,w)$ are bounded by $(6,6,2)$ and $(8,8,3)$ for the two slope tests, and $(12,12,6)$ for the two curvature tests. It splits in the order $w,r,s$ using the Bernstein subdivision rule.
+
+\heading{Exact signs and scope}
+\lead{9. Reproduction}
+Run \texttt{python3 certificate.py} with SymPy. The script checks identities and polynomial signs over real domains using integer arithmetic. For each polynomial $p$ on a unit cube, with degrees $d_i$ in the individual coordinates, expand
+\[
+     \prod_i(1+X_i)^{d_i}\ p\bigl(X_1/(1+X_1),\ldots,X_n/(1+X_n)\bigr).
+\]
+Nonnegative coefficients imply nonnegativity by substitution and continuity. A positive coefficient suffices for strict positivity in the interior. At an upper face retain only maximal exponents in the coordinates equal to one.
+
+For the comparison of openers substitute $(a,b,c)=(rst,st,t)$ with $r,s,t\in[0,1]$. Divide out the indicated factors before substitution, and use $J_*=j^4 b^4(b-j)^2$. The counts below omit zeros. No negative coefficient occurs.
+\[
+\begin{array}{lcr}
+\toprule
+\text{Polynomial} & j & \text{Positive coefficients}\\
+\midrule
+-L/(b-j)&a,\ c&168,\ 70\\
+(V-U-L^2)/(a^2(b-a))&a&1080\\
+\Delta/J_*,\quad -\Delta/J_* & a,\ c\ \text{respectively}&4358,\ 2321\\
+\bottomrule
+\end{array}
+\]
+The code checks the face $t=1$, including $r=1$ for the comparison with $c$.
+
+\lead{10. Allowing arbitrary binary rules}
+Holding other rules fixed, the unnormalized expected gain of voting $A$ over $B$ is affine in the voter's signal. Replacing the last two voters in turn by best responses gives increasing thresholds, since either is pivotal only on an event independent of their own signal conditional on the state and history. A best first response might be decreasing. We show $C(m)\ge C(-m)$ for $m\ge0$, which allows reflection of such an opening and reoptimization.
+
+At $-m$, if either $u$ or $v$ is zero, at most one signal determines the verdict. The stronger remaining voter alone is feasible in either orientation and is at least as accurate. Otherwise an optimum with positive gain is interior. Optimizing in $v$ as in (2) gives the necessary condition $y(2+mz-m^2)>z+m$ since $B$ with $-m$ in place of $m$ is still decreasing. Thus $m<z$ and the optimum at $+m$ is also interior. For $m>0$ write
+\[
+ G=2+mz-m^2,\quad m=rz,\quad y=\frac{z+m+h(z-m)(1+mz)}{G},\quad 0\le h,r,z\le1 .
+\]
+Set $A=G(1-m^2)$, $D_\pm=G(1\mp my)(1\mp mz)$, $U_\pm=D_\pm(D_\pm+8A)^3$ and
+\[
+ L=32m^4yzG^2-D_+^2-D_-^2+20A(D_++D_-)+16A^2,\quad W=L^2-U_+-U_- .
+\]
+By the root formula above, $32m^3 yzG^2[C(m)-C(-m)]=L-\sqrt{U_+}-\sqrt{U_-}$. The cube test gives $L,W,W^2-4U_+U_-\ge0$, as required. Randomization averages deterministic profiles. The boundary extension above follows for arbitrary rules too, by taking limits for each fixed profile.
+
+\smallskip
+{\small\color{navy}\textbf{Sources.} S. Alpern and B. Chen, \href{https://doi.org/10.1016/j.ejor.2016.09.053}{\emph{Eur. J. Oper. Res.} 258 (2017), 1072--1081}, \S\S6--7, and \href{https://doi.org/10.1007/s00355-021-01370-7}{\emph{Soc. Choice Welf.} 58 (2022), 527--565}, \S\S4, 7, 9.1. The order comparison here is a separate derivation.}
+
+\heading{Why equal priors matter}
+
+\lead{11. Two counterexamples}
+Let $\theta=\Pr(A)$. In each row a feasible order $123$ beats \emph{every} strategy in either median-first order within the specified class. The bounds are strict. The first row uses the five increasing thresholds in Alpern and Chen (2022, \S9.1). The second allows any measurable binary rules.
+\[
+\begin{array}{@{}lcccc@{}}
+\toprule
+\text{Rules} & (a,b,c) & \theta & Q^*_{123} & Q^*_{213}=Q^*_{231}\\
+\midrule
+\text{Increasing thresholds} & (.70,.80,.81) & .945 & >.946826 & <.946823\\
+\text{Arbitrary} & (.96,.99,1) & .98 & >.982013 & <.982008\\
+\bottomrule
+\end{array}
+\]
+
+\lead{Trial strategies}
+An opener of ability $x$ votes $A$ when $dS>2p-1$, where $S$ is the signal, $0\le p\le1$ and $d=\pm1$. With remaining abilities $y,z$, use the reversal rules above with parameters $u,v$ after $A$ and their reflections with parameters $U,V$ after $B$. For the lower bounds use $(x,y,z)=(a,b,c)$ and the following exact inputs in row order.
+\[
+\begin{array}{c|rrrrr}
+ d&10^4 p&10^4u&10^4v&10^4U&10^4V\\ \hline
+ +1&1010&6809&6948&775&846\\
+ -1&7040&6465&6705&60&111
+\end{array}
+\]
+The two trial accuracies, obtained by integrating over the terminal vote histories, are
+\[
+ \frac{189365280564987469507}{200000000000000000000}
+ \qquad\text{and}\qquad
+ \frac{2109794537206615133}{2148437500000000000}.
+\]
+For the unrestricted upper bound it suffices to check both signs of $d$ by the best-response argument above, which holds for every prior.
+
+\lead{12. Certifying the upper bounds}
+Take $(x,y,z)=(b,a,c)$. Write $s=dxp$, $t=dx(1-p)$. After factoring out $1-p$ or $p$, respectively, the joint masses for a correct and an incorrect opening vote are
+\[
+ (T_A,F_A)=(\theta(1+s),(1-\theta)(1-s)),\qquad
+ (T_B,F_B)=((1-\theta)(1+t),\theta(1-t)).
+\]
+Let $g_\pm(q,y)=q[1\pm y(1-q)]$. With $q=1-u/y$, $r=1-v/z$ for branch $A$ and the analogous quantities for $B$, define for $i=A,B$
+\[
+ E_i(p)=\max_{0\le q,r\le1}\big\{T_i[1-g_-(q,y)g_-(r,z)]+F_i g_+(q,y)g_+(r,z)\big\}.
+\]
+Each $E_i$ is convex in $p$ as a maximum of affine functions. Hence on $[l,h]$ replace both by secants in $(1-p)E_A(p)+pE_B(p)$. Given upper bounds $(A,B)$ at $l$ and $(C,D)$ at $h$, the resulting quadratic is bounded by the largest of its three Bernstein coefficients
+\[
+ (1-l)A+lB,\qquad \frac{(1-l)C+(1-h)A+lD+hB}{2},\qquad (1-h)C+hD .
+\]
+Bisect until all three lie below the stated ceiling. The leaf counts for row one and then row two with $d=+1,-1$ are $13,14,12$, with depths $8,8,6$.
+
+\lead{Reproduction}
+\texttt{prior\_replay.py} uses the quadratic Bernstein coefficients $(0,(1\pm y)/2,1)$ of $g_\pm$. It bisects alternately in $q,r$ until each box's largest coefficient is at most the running corner lower bound (rounded down to $10^{-9}$) plus $2\cdot10^{-9}$. The final lower bound plus that allowance bounds the maximum. Independently, \texttt{prior.py} uses the one-variable reduction above and rational bisection.
+\par\endgroup

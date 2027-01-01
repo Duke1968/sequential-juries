@@ -1,0 +1,930 @@
+\clearpage\section{Measurable binary rules at five voters}\label{pr:measurable}
+\begingroup
+\let\file\undefined\newcommand{\file}[1]{{\small\ttfamily\detokenize{#1}}}
+\let\E\undefined\newcommand{\E}{\mathbb E}
+\let\C\undefined\newcommand{\C}{\mathcal C}
+\let\op\undefined\newcommand{\op}{\mathbin{\oplus}}
+\let\pos\undefined\newcommand{\pos}[1]{[#1]_+}
+\let\sg\undefined\newcommand{\sg}{\sigma}
+\let\dd\undefined\newcommand{\dd}{\mathrm d}
+\let\A\undefined\newcommand{\A}{\mathsf A}
+\let\B\undefined\newcommand{\B}{\mathsf B}
+\let\diag\undefined\newcommand{\diag}{\operatorname{diag}}
+\let\supp\undefined\newcommand{\supp}{\operatorname{supp}}
+\let\Var\undefined\newcommand{\Var}{\operatorname{Var}}
+\let\cx\undefined\newcommand{\cx}{\preceq_{\rm cx}}
+\let\tight\undefined\newcommand{\tight}{\setlength{\abovedisplayskip}{5pt plus 2pt}\setlength{\belowdisplayskip}{5pt plus 2pt}}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\color{textink}\tight
+
+There are two equiprobable states $\sg=\pm1$, denoted by $\A,\B$. Conditional on the state the five signals are independent. Voter $i$ observes a private signal with density $(1+\sg a_i s)/2$ on $[-1,1]$, where $0\le a_1\le\cdots\le a_5\le1$. A fixed order $\pi$ is announced before play. Each voter casts one public binary ballot using any measurable function of the previous ballots and the private signal. The team chooses the rules jointly to maximize the probability $Q_\pi$ that the majority is correct. This is the continuous Alpern--Chen signal model with a common objective.
+
+\begin{theorem}\label{iii-thm}
+Put $\C=\{23415,24315,32415,34215,42315,43215\}$. Then
+\[
+ \boxed{\displaystyle\max_{\pi\in S_5}Q_\pi=\max_{\pi\in\C}Q_\pi},
+ \qquad Q_{w15}=Q_{w51}\quad(w\text{ a permutation of }234).
+\]
+A family is sufficient for every profile if and only if it meets all six pairs $\{w15,w51\}$. Thus there are $64$ minimum families, each of size six.
+\end{theorem}
+
+\lead{Main idea} A global optimum satisfies a one-sided inequality for every exchange of two abilities with the voting rules held fixed. We use that inequality to separate nearly tied orders by evaluating them at slightly displaced abilities. A single comparison treats both orientations of each ballot. Only the high-ability region needs a restriction on the opening vote. The proof is computer-assisted. The finite tests below and the accompanying sources specify its computational part.
+
+\subsection{The policy space}
+Fix all rules except one at one history. The difference of the two rewards, including the probability of reaching the history, is affine in the current signal. Taking its nonnegative set gives an upper or lower tail, possibly constant. Visit each history once. The score cannot decrease and the resulting rules are all tails. Randomization independent of the state and signals cannot improve the optimum, by conditioning on the random seeds.
+
+Once one side needs every remaining vote, only one path leads to its victory. At fixed uniform masses, moving every test on that path to the favorable tail improves both statewise success probabilities weakly. These probabilities involve products, so the remaining voters commute. This proves the final-pair identity. The only potentially reversed tests are the opening, the two second votes and the two third votes after a split. Call a policy using any such reversal \emph{exceptional}. We allow constants and null tests in either orientation.
+
+The finitely many tail orientations give compact cubes of masses with continuous payoffs. Thus maxima exist and vary continuously with the abilities. To prove sufficiency we work on $0<a_1<\cdots<a_5<1$ and suppose some order strictly beats the candidate maximum. Any change preserving or improving a global optimum still gives a global optimum, so we may reoptimize its rules. At the end take limits, including at the all-zero profile where $Q_\pi=1/2$.
+
+\subsubsection*{Coordinates and the proof by cases}
+Let $\lambda=a_5$, $x_i=a_i/\lambda$, $t=\lambda^2$. At posterior probabilities $(1\pm\lambda q)/2$ call $q$ the bias. At an upper-tail test of ratio $x$ and uniform mass $u$, the observation has conditional probabilities $u(1\pm\lambda x(1-u))$. Its evidence $d=x(1-u)$ changes the bias and multiplies the history weight by
+\[
+ q\op d=\frac{q+d}{1+tqd},\qquad 1+tqd
+\]
+after removing $u$. Complementation replaces $d$ by $-xu$. Reversal negates evidence. In formulas normalized by $\lambda$ use the polynomial limit at zero. When changing the reference ability to $\lambda X$, divide ratios and biases by $X$ and replace $t$ by $tX^2$.
+
+\begin{itemize}
+\item If $x_1\ge.60$ and $x_2\ge.65$, Certificate~\ref{iii-grid} excludes exceptional optima. Sections~\ref{iii-high} and~\ref{iii-transfer} handle increasing rules directly.
+\item On the remaining region with $x_2\ge.05$, the same certificate compares all policies with feasible candidates. Its only shortcut is the three-voter exchange in Section~\ref{iii-suffix}.
+\item For $x_2\le.05$, Sections~\ref{iii-weak}--\ref{iii-exchange} handle the cases omitted by the certificate, including the corner $x_3\ge.95,\ t\le.25$.
+\end{itemize}
+
+\subsubsection*{Why every pair is needed}
+Each row specifies a profile and one feasible policy. Use a sign first and increasing tests with the indicated A masses, in thousandths, at
+$\A,\A\A,\A\B,\A\A\B,\A\B\A,\A\B\B,\A\A\B\B,\A\B\A\B,\A\B\B\A$.
+Reflect after an initial B. The final column bounds the advantage over every order outside that pair from below in units $10^{-10}$.
+\begin{center}\small
+\begin{tabular}{@{}cll r@{}}
+\toprule
+Order&$100a$&$1000u$&Gap\\\midrule
+23415&25,50,60,65,70&524,569,496,0,0,858,614,688,248&159626\\
+24315&10,18,19,27,31&508,497,513,45,0,903,700,573,282&11186\\
+32415&35,60,75,85,90&474,560,519,0,84,1000,611,760,302&179311\\
+34215&10,20,50,70,90&531,0,493,0,0,1000,797,481,372&757104\\
+42315&11,18,21,23,30&483,505,484,55,157,1000,660,699,377&14144\\
+43215&20,30,40,60,80&452,175,509,0,0,1000,779,668,483&688335\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\lead{Verification} Sum statewise path products exactly. For each of the 118 rivals recurse on the quota, remaining sequence and prior probability $i/N$. A maximum of affine functions of the prior is convex, so chord interpolation gives an upper bound. At fixed continuation and orientation the objective is quadratic in the next mass, with absolute quadratic coefficient at most the ability $a$ since each difference of two conditional accuracies is in $[-1,1]$. Thus using the mass mesh $1/M$ costs at most $a/(4M^2)$, also after maximizing over continuations. Integrate the final signal exactly by the likelihood comparison. Round up in units $10^{-12}$. The files \file{point.py} and \file{point.cpp} eliminate rivals in successive rounds $(M,N)=(192,320),(768,1024),(2048,2560),(4096,4096)$. The six disjoint maximizing pairs prove necessity.
+
+\lead{Why orientation matters} As a separate check at $(.1,.1,.1,.1,.3)$, take $23415$ with a reversed sign first and the nine increasing masses $(389,0,521,0,0,882,519,432,286)/1000$. The same computation restricted to increasing rivals gives a margin above $534265\cdot10^{-10}$ over all 120 orders. Thus reduction to increasing policies everywhere would change the optimum.
+\subsection{One comparison for both orientations}\label{iii-comp}
+Set $F=(2Q-1)/\lambda$. For a fixed policy let $Y$ be the verdict in $\{\pm1\}$ when the inputs are independent uniforms $U_i$ on $[-1,1]$. Multiplication of the densities gives
+\begin{equation}\label{iii-poly}
+ F=\E Y\left(\sum_i x_iU_i+
+ t\sum_{i<j<k}x_ix_jx_kU_iU_jU_k+t^2\prod_i x_iU_i\right).
+\end{equation}
+This is separately affine in the ratios. Write $Y=2{\bf1}_{\A}-1$. Only the six winning words tied after four ballots can contribute to the quadratic coefficient in $t$. A tail of mass $u$ has first moment $\pm u(1-u)$, so the absolute coefficient is bounded by $12\prod_i x_i/1024$.
+
+\begin{lemma}[Displacement at a near tie]\label{iii-shift}
+Fix two ranks $i<j$ and expand the payoff of a globally optimal policy as $K+Ax_i+Bx_j+Cx_ix_j$. Then
+\[
+ G=F+\delta(B-A)\ \ge F
+\]
+for any nonnegative $\delta$. On a box one may interpolate $\delta$ in $x_i,x_j$ alone. The result remains separately affine and has the same quadratic coefficient in $t$ as $F$.
+\end{lemma}
+\begin{proof}
+Exchanging the two abilities at fixed controls changes the payoff by $(x_j-x_i)(A-B)$. Optimality and strict ordering give $B\ge A$. The difference $B-A$ is independent of both coordinates and has degree at most one in $t$ by \eqref{iii-poly}.
+\end{proof}
+
+At a vertex put $\delta=(x_i-x_j)_+$ unless the coordinates tie. This either keeps or interchanges the arguments of $F$. At a tie use a prescribed shift $e$. Evaluate at $(x_i-e,x_j+e)$ and add
+\[
+ e^2\left(\frac{t}{8}\sum_{k\ne i,j}x_k+
+             \frac{12t^2}{1024}\prod_{k\ne i,j}x_k\right).
+\]
+Indeed the shifted evaluation is $G-e^2C$, and $\E|U_iU_jU_k|=1/8$. Use the upper $t$ endpoint in the correction. At both ends of $[l,r]$ in $t$ subtract $6(r-l)^2\prod_i x_i/1024$ from the feasible-minus-upper gap. This covers the maximum downward departure from its chord, using the two quadratic coefficient bounds at the original ratios. Thus nonnegative interpolation suffices. The optimizer is held fixed in this argument, even at vertices outside the ordered simplex.
+
+\subsubsection*{An upper experiment}
+The verifier uses continuous ballot masses. It needs no discretization error estimate for the private signal. Set a bias spacing $1/T$ and at positive scale choose $T$ so that $T/\lambda$ is integral. A continuation score $V(q)$ is convex, since before optimization it is affine in the prior. For evidence $d$ the weighted value
+\[
+ C(q,d)=(1+tqd)\, V((q+d)/(1+tqd))
+\]
+is also a supremum of affine functions of $d$. Interpolate the child score by the chord on adjacent bias indices. If a state weight becomes negative, the sole possibly signed experiment has been spent. Allowing a constant verdict toward the positive weight bounds the contribution by $|q+d|$, even for a forced branch. A zero pair contributes zero. At $t=0$ use $q+d$ directly as the child bias. Forced decisions have values $\pm q$. The unrestricted final signal of ratio $x$ gives
+\[
+ |q|+\pos{x-|q|}^2/(2x)
+\]
+with zero second term for $x=0$, by integrating the absolute affine comparison.
+
+\lead{Quadratic upper bounds} For a mass $s$ of the A ballot and orientation $\epsilon$ the two unweighted branch values are $A(s)=C_{\A}(q,\epsilon x(1-s))$ and $B(s)=C_{\B}(q,-\epsilon xs)$. Both are convex, also for signed experiments by the fixed-policy description. On $[l,r]$ replace each by its chord through endpoint upper bounds. At $s=l+(r-l)y$ the resulting bound on $sA(s)+(1-s)B(s)$ is
+\[
+ (1-y)f_l+y f_r+y(1-y)H,\qquad
+ H=(r-l)(A_l-A_r+B_r-B_l),
+\]
+where $f_i=iA_i+(1-i)B_i$. The larger endpoint suffices if $H\le|f_l-f_r|$. Otherwise add $H/4$ or bisect and take the larger child bound. Stopping early affects only sharpness. Every upper value is rounded upwards in units $10^{-9}$. Index arithmetic and comparisons are integral.
+
+On unanimous paths take the aligned orientation. On a split allow either. To require an exception at the root, a reversed opening frees both continuations. Otherwise require an exception in one of them, either the second report or the third after a split. Unused tests may carry the exception. Reflection exchanges A and B and negates bias, so only one table per reflected pair is needed.
+
+\subsubsection*{Feasible lower witnesses}
+After an initial A of mass $1/2$ start the state weights $\alpha\pm\lambda\beta$ at $(\alpha,\beta)=(1,\epsilon x/2)$, omitting the common half. For an A mass $u$ write $d=\epsilon xu(1-u)$ with orientation $\epsilon=\pm1$. Propagate
+\[
+ \alpha'=u\alpha+td\beta,\qquad \beta'=u\beta+d\alpha
+\]
+on A and use subtraction on B. Sum the signed $\beta$ at the ten stopping words. Reflection accounts for the other opening. The checked witnesses have masses in $2^{-12}\mathbb Z$. The calculation truncates at $10^{-14}$. Both branch matrices have row sums in absolute value at most $1.25$. Four steps cost less than six last-place units per terminal. The starting half-bias is exact since $2D$ divides $10^{14}$ for each ratio denominator $D$. Subtract 100 units before rounding down. This leaves strict slack even for a computed zero gap in part 1 below. Floating-point optimization proposes witnesses only.
+
+A different feasible policy may be used on each subbox. Restrict interpolated gaps by linear interpolation rounded down. Within any block of equal intervals with normalized coordinates $0\le y_1\le\cdots\le y_k\le1$, replace $y_i$ by the sum of the first $i$ consecutive gaps and $1-y_i$ by the remaining gaps. Sum the corner coefficients for each resulting monomial. Nonnegativity of these sums suffices, since all gaps are nonnegative. The verifier enumerates all assignments to gaps and groups by multiplicities.
+
+\begin{vtest}[Order comparison]\label{iii-grid}
+The following comparisons hold, up to interchange of the final pair.
+\begin{enumerate}
+\item For $x_1\ge.60$, an increasing policy on each order beats every exceptional policy on that order.
+\item For $x_2\ge.05$ and either $x_1\le.60$ or $x_2\le.65$, no outside order can attain a global maximum strictly above the candidates.
+\item For $x_2\le.05,\ x_4\ge.20$, the same exclusion holds apart from the cases listed below.
+\end{enumerate}
+\end{vtest}
+
+\lead{Domain of the tests} In part 1 fix a maximum at each of the five positions and divide the other four intervals $[.60,1]$ into eighths. In part 2 use sorted lower corners of width $1/20$ with first index below 12 and second at least 1, together with first and second both 12. There are 8,351 cells. For each of the 54 ordered triples not yielding a candidate, append the remaining ranks in increasing order $d,e$. Displace $(e,5)$ if $e<5$ and $(1,d)$ otherwise. In refining a parent whose last three ranks contain both extremes and whose remaining ratio is at most $1/4$, Lemma~\ref{iii-med} gives a candidate immediately.
+
+In part 3 use width $1/40$ and the 2,288 ordered cells with second index below 2 and fourth at least 8. Displace rank 5 and the highest of ranks 3 or 4 following it, if any. On refinement one may choose a following 3 if $x_3\ge78/80$. Omit the following cases whenever the indicated conditions hold throughout a cell.
+\begin{itemize}
+\item The corner $x_3\ge.95,\ t\le.25$ and the opening 45 with $x_3\le.05$.
+\item A suffix containing 5 with median at most $1/4$ whose first member is not the median. Replace it by the median-first representative by Lemma~\ref{iii-med}. The replacement is either a candidate or subject to a different test.
+\item With 5 last, omit an inactive companion as in Section~\ref{iii-weak}, the orders 31425 and 41325, and 13425 and 14325 when $x_3\ge.60,\ \lambda\le.75$.
+\end{itemize}
+Section~\ref{iii-run} gives the meshes and the exact replay. Only part 1 uses the exceptional upper column. In parts 2 and 3 the free column covers every admissible orientation. This is why no prior increasing-order theorem is required.
+\subsection{Moving the median of a suffix}\label{iii-suffix}
+In the next five sections use score $4(Q-1/2)/\lambda$ unless indicated otherwise. A free expert of ratio one gives $1+q^2-(|q|-1)_+^2$ by integrating at the Bayes cutoff.
+
+\begin{lemma}[Inactivity]\label{iii-idle}
+When reversal requires unanimity including the expert and a voter of ratio $a\le1/2$, the latter can endorse reversal constantly if the bias $y$ toward the default is at most $1-2a$.
+\end{lemma}
+\begin{proof}
+For positive improvement all reversal masses are positive. Conditional on the other tests passing with bias $R_i$ toward reversal, a test of ratio $x$ maximizes $(1-d/x)(R_i+d)$ over its evidence $d$. At an interior test $2d=x-R_i$. The final reversal bias is
+\begin{equation}\label{iii-R}
+ R=(x-d)/(1+td(x-2d)).
+\end{equation}
+Its derivative numerator is $-1+tx^2-2t(x-d)^2$, so activity implies $R<x$. The expert has $R_i\ge-y$ and $d\le(1+y)_+/2$, giving $R\ge\min(1/2,(1-y)/2)$ or $R\ge1$ for constant endorsement. With zero improvement block reversal elsewhere.
+\end{proof}
+
+\begin{lemma}\label{iii-med}
+After a split, a suffix of ratios $a\le b\le1/4,1$ may start with $b$, at every prior. After agreement all three commute.
+\end{lemma}
+\begin{proof}
+Reflect to $q\ge0$ toward A and use strict interior ratios and priors by continuity. The greatest combined weak bias is $D_0=(a+b)/(1+tab)\le1/2$. With expert lower mass $r$, either $q\op r\ge D_0$ or $q\op(r-1)\le-D_0$. Otherwise $r<1/2$ and adding the cleared inequalities gives $1<2D_0+tD_0q(2r-1)\le1$. For an aligned expert only one branch can benefit from reversal. The corresponding original verdict requires the expert test and at least one weak test. For this verdict ask $b$ first. If its weak test passes, let $a$ cancel that ballot and let the expert decide. On failure both remaining tests must pass. For a reversed expert one bin can be assigned a certain verdict. Its opposite is a conjunction, implementable with $b$ first by voting against that verdict on passing and requiring both later votes, while forcing failure on failing. A constant first ballot similarly leaves a conjunction.
+
+It remains to move $a$ from the opening. An expert lower mass $j$ after evidence $d$ toward B gives gain over A in units $\lambda$, including the likelihood multiplier,
+\[
+ H(d,j)=Z(j)+dD(j),\quad Z(j)=j(1-q-j),\qquad D(j)=j(1-tq+tqj).
+\]
+After a B opening, bias toward B is at most $a$, so $b$ endorses A by Lemma~\ref{iii-idle}. Write $u$ for the opening A mass and $r,s$ for optimal expert B masses after BA and AB.
+
+\lead{Increasing opening} Let $v$ be the second A mass after A. Put
+$A=au,\ B=bv,\ y=a-A,\ h=b-B,\ I=1-tBy,\ p=(B-y)/I$. The gain is
+\[
+ (1-u)H(A,r)+u(1-v)I H(p,s).
+\]
+For $r\le s$, ask $b$ first with mass $v$ and interchange the rates. Only two low weak signals change the rate from $r$ to $s$. Their argument $A\op B\ge p$ favors the change since $s$ maximizes $H(p,\cdot)$ and $D$ increases. For $s=0$ or $v=1$ exchange abilities at fixed masses using $D(r)\ge0$. For $v=0,\ r>s$ this gains $u(1-u)(b-a)(D(r)-D(s))$.
+
+Take $r>s>0$ and $0<u,v<1$. Set $P=uv,\ z=Z(s)/D(s),\ L=a(1-tbz),\ M=b(1-taz)$. The common-rate value plus its increment is
+\[
+ J_0+(1-u)KT,\quad J_0=(1-P)Z(s)+PD(s)[a+b-tab(1+P)z-Lu-Mv],
+\]
+where $T=D(r)-D(s)>0$, $KT=H(A,r)-H(A,s)\ge0$. Here $z\le1$ and $0<L<M$. If $v\ge u$ exchange abilities at fixed masses. If $v<u,\ B\ge A$ exchange both abilities and masses, retaining the rates. Neither term falls. Otherwise use masses $c=\max(v,Lu/M)$ and $P/c$. The bracket changes by $(c-v)(Lu/c-M)=0$. By $Mc\ge Lu$ the increment changes by at least $T(u-c)[K-(1-c)tabz]$.
+
+Only $z>0,\ K<tahz$ remains, whence $q<1$. Both expert optima are interior by the derivatives at one. For $k(d)=1-tqd,\ W=D'(s)$, quadratic maximization and stationarity in $v$ give
+\[
+ r-s=\frac{W(A-p)}{2k(A)},\quad K=\frac{k(A)(A-p)}{k(A)+k(p)}\ge\frac38(A-p),\quad
+ IH(p,s)=hD(s)(1-tyz),\quad z=\frac{y+h-B}{1+ty(h-B)} .
+\]
+For $m=a-B>0$ subtraction gives $15m/16\le A-p\le16m/15$, so $m<3tahz$. If $v\ge1/2$ then $z\le y\le m$, impossible. Else $z\le m+b$ gives $m<48ahb/13\le3\min(a,h)/13$, whence $A-p<\min(h/4,B/3)$. From $H(p,s)=k(p)s^2$, $D(s)\ge sW/2$ and $tyz<1/16$ get $s\ge3hW/8$.
+
+Use masses $v,u$ with rates $s,s-hW/4$. The lost increment is $(1-u)W^2(A-p)^2/(4k(A))\le v(1-u)W^2h^2/18$ since $B\le2vh$. Here $(A-p)^2\le(h/4)(B/3)$ and $k(A)\ge3/4$. The new second argument $p'=(A-h)/(1-tAh)$ satisfies $p-p'\ge11h/16$. Indeed $y\le m<B$, so $p\ge B-y$, $p'\le A-h+h/15$ and $b-a=h-m>10h/13$. Expanding at $s$ gains at least $v(1-u)W^2h^2(15/16)(11-5)/64$, which suffices.
+
+\lead{Reversed opening} Now $u$ is the low A mass and $v$ the low B mass after A. For $v=1$ the expert decides freely after the bit. Voter $b$ can simulate it by mixing the same test with probability $a/b$ and otherwise casting an independent ballot of the same mass. Fix the seed. For $r=0$ the B event is a conjunction. For $v=0$ or $s=0$ move its first test from high to low and use a conjunction. Thus take $u,v\in(0,1)$ and $r,s>0$.
+Write
+\[
+ A=a/b,\quad x=Au,\quad d=A-x,\quad e=1-v,\quad T=tqb,\quad P=tb^2,\quad
+ C=1-tq,\quad n=\frac{1-q}{bC}.
+\]
+The high branch requires $q<1,\ x<n$. If the low branch can dispense with $b$, set $v=1$ and use the simulation above. Otherwise $(q-bd)/(1-tqbd)>1-2b$ by Lemma~\ref{iii-idle}, so $q>1/2$. The contrary evidence $bp=b(d+e)/(1+Pde)<1/2$ leaves both expert tests interior. For $\widehat j=j/(bC)$ put $z=Z(s)/(bD(s))$, $\rho=Z(r)/(bD(r))$. Then
+\[
+ \widehat s=\frac{n+p}{2(1-Tp)},\qquad \widehat r=\frac{n-x}{2(1+Tx)},\qquad
+ z=\frac{n-\widehat s}{1+T\widehat s},\qquad \rho=\frac{n-\widehat r}{1+T\widehat r}.
+\]
+The gain is $uvbD(s)(z+d+e+Pzde)+(1-u)bD(r)(\rho-x)$.
+Stationarity in $v$ gives $2v-1=(d+z)/(1+Pdz)$, hence $-2\le z\le1$. Put $L=A(1+Pz)/(1+APz)\in(0,1]$.
+
+For $v\le L$, exchange abilities and take masses $uL,v/L$. The low term is unchanged. The high term increases by
+\[
+ bD(r)\frac{u(1-A)}{1+APz}\,[\rho-x-(1-uL)APz].
+\]
+For $z\le0$ the bracket is nonnegative. For $z>0$, differentiating the low term in $u$ and dividing by $vbD(s)$ gives $v(1+APz)-uA(1+Pz)$ using the $v$ equation. The high term decreases strictly, so $v>uL\ge x$. Now
+\[
+ n-p=2z+Tz(n-p)+2Tnp,\qquad n\ge p+2z+2Tp^2\ge d+e+2z .
+\]
+Here $Tz<1$ and $2Tp\ge Pde$. As $v=e+(d+z)/(1+Pdz)\le e+d+z$, $n-x\ge z$ and $\rho-x=(n-x)(1+Tx)/(2+T(n+x))>z/4\ge APz$.
+
+For $v>L$, hold $d,v,s$ fixed and increase $x$ to $\min(n,v/(1+Pze)-d)$, varying $A=x+d\le1$. Reoptimize the high expert rate. In units $b^2C^2/4$ the low payoff per unit mass is $(n+d)^2/(1-Td)+E$ with constant $E\ge0$ by allowing the expert alone. The total
+\[
+ n^2+\frac{xd(1+Tn)^2}{(1-Td)(1+Tx)}+\frac{x}{x+d}E
+\]
+is nondecreasing. At $v=L$ the preceding comparison uses $v/L=1$, so the second weak ability is immaterial. For $z>0$ one has $x\le v$ directly. At $x=n$ the high term vanishes. Use the lower mass $uv$ of $b$ alone followed by a balancing vote and the expert test on passing. This suffices since
+$1-uv-d-e-Pzde=(1-u)[v-A(1+Pze)]\ge0$.
+\end{proof}
+\subsection{Two weak voters}\label{iii-weak}
+Suppose $x_2\le .05$. In this section subtract 1 from the score, so the free expert gives $q^2-(|q|-1)_+^2$. If the expert is last and the companion can ignore the signal, put rank 1 in that seat. The stronger displaced voter simulates rank 1 earlier by the mixture in Section~\ref{iii-suffix}. This yields a candidate.
+
+\lead{Information budget} With $\beta=tqc,\ J=\sqrt{1-\beta^2}$, let $v$ be the mass of the higher bin of a bit of ability $c$, irrespective of its label. By the two weights in the posterior update, the increment in expected squared bias and its regret are
+\begin{align}
+ V(v)&=\frac{c^2(1-tq^2)^2v(1-v)}{(1+\beta(1-v))(1-\beta v)},\qquad
+ v_*=\tfrac12(1+\beta/(1+J)),\nonumber\\
+ V(v_*)-V(v)&=\frac{2c^2(1-tq^2)^2(v-v_*)^2}{(1+J)(1+\beta(1-v))(1-\beta v)}.\label{iii-regret}
+\end{align}
+In particular $V(v_*)=c^2(1-tq^2)^2/(1+J)^2\le c^2/4$. A full weak signal of ratio $a$ adds at most $a^2(1-tq^2)^2/[3(1-ta^2)]$ by pairing the two signs in the integral with denominator $1+tqas$.
+
+\lead{An early expert} Give an observer the expert bit and all subsequent signals, of total ratio $W$. A sufficient condition for a free expert at entry to match this observer is
+\[
+ t|q|W<1,\qquad 2L\le1-|q|,\qquad L=W(1-tq^2)/(1-t|q|W).
+\]
+Indeed the equal-prior bias $R$ from the later signals satisfies $R\cx WU$, for $U$ uniform on $[-1,1]$. Combine two symmetric experiments under the product of their equal-prior laws. Given magnitudes $u\ge v$, the call at strike $k\ge0$, times four, under the correct joint weight is
+\[
+ (u+v-k-tkuv)_++(u-v-k+tkuv)_+\le (u+v-k)_++(u-v-k)_+ .
+\]
+The two arguments contract at fixed sum for $k\le1/\sqrt t$, and larger strikes give zero on the left. Use symmetry, iteration under independent addition, and Jensen on the weighted sum of uniforms. Under weight $1+tqR$, the centered increment $Z=(1-tq^2)R/(1+tqR)$ satisfies $Z\cx LU$. Indeed $|Z|\le L$ and the calls on $\pm Z$ at $0\le k\le L$ reduce to calls on $(1-tq^2\mp tqk)(\pm R)$ with coefficient magnitude at most $L/W$.
+
+The observer can choose a constant or an aligned cutoff $-q-v$, since a decreasing final decision loses to a constant. The best gain over cutoff $-q$ is the maximum of the three lines $2vZ-v^2$. Replace $Z$ by $LU$ by convexity and divide by $L^2$ (zero is immediate). Moving the outer offsets inward to $\pm2$ and clipping the middle one to this interval can only help. Reflect the latter to $b\ge0$. Integrating the upper envelope, which switches at $(b-2)/2$, gives $-b^2+(2+b)b^2/8\le0$.
+
+For $x_4\le.20$ the bounds on $(|q|,W)$ are $(0,.50)$, $(.05,.45)$ and $(.20,.30)$ for the expert first, second after a weak voter and second otherwise. All qualify. A sign by the preceding voter (or rank 2 in place of 1) maximizes its variance. Constants restore a tie for the expert last. An expert third uses Lemma~\ref{iii-med}, and with the expert last $|q|\le.60$ before the pair. For opening 45 and $x_3\le.05$, $W\le.15$ and the test holds up to $|q|=.70$ since $L\le W$ when $|q|\ge W$. A higher branch costs more than $.20^2$ in opening variance relative to the sign, while even full future signals plus the free expert can recover at most $W^2$.
+
+\lead{Late inactivity} With expert last, the first three ratios plus twice the fourth summing to at most one suffices by Lemma~\ref{iii-idle}. Also suppose $x_3\le.075$ and rank 4 is among the first three. At prior agreement before 4 use unanimity and $|q|\le.15$. Otherwise, with $c=x_4$, $c|v-1/2|\le.20$ leaves absolute bias at most $.85$ before the pair. Outside this range $c|v_*-1/2|<.038$ and \eqref{iii-regret} costs at least $(.20-.038)^2(1-.15^2)^2/1.15>.021$. Choosing $v_*$ and balancing for the expert avoids saturation. Even revealing three full weak signals adds less than $.006$.
+
+\subsubsection*{A common loss for the first two strong reports}
+Given a first ratio $p$ and a later ratio $c$, put
+\[
+ z=p^2/4,\quad f(w)=w+c^2h(w)^2,\quad
+ h(w)=\frac{1-tw}{1+\sqrt{1-t^2c^2w}},\quad G=f(z).
+\]
+A sign and the $v_*$ report attain $G$ if the intervening or following weak ballots restore a tie. The agreeing bias is at most $(p+c)/2$ and the opposing evidence alone is below one. For $s=\sqrt{1-t^2c^2z}$ we have
+\[
+ 1-t/2+t^2/8\le f'(z)\le1,\qquad
+ f(w)\le f(z)+f'(z)(w-z)+c^2t^2(w-z)^2/(1+s)^2. \tag{*}
+\]
+Here $z$ can be any argument with $0\le tz\le1$. Indeed $h'=-t(1-tc^2/(1+s)^2)/(2s)$, and $h$ is concave by $(1+s)^3\ge1+3s$. Use $h\le s^2/(1+s)$ in $f'$ and $|h(w)-h(z)|\le t|w-z|/(1+s)$ by subtraction. If $\ell=p|\nu-1/2|$ at opening mass $\nu$, the squared bias displacement has mean $-\ell^2$ and second moment $\ell^2(p^2-3\ell^2)$. Thus the opening costs at least $(1-t/2+t^2/8-.288t^2)\ell^2$ relative to $G$.
+
+\lead{Weak opener} Take $(e,p,c,n,1)$ with $0<e<n\le.05$, $p,c\ge.6,\ t\le.75$. Condition on opening A and fix all controls of $p,c$. Let $g(q,b)$ be the score with last pair $b,1$ optimized and $U$ the optimum for $(p,c,n,e,1)$. It suffices to find $B$ with
+\[
+ g(q,n)-g(q,e)\le(n-e)B\quad (|q|\le n),\qquad g(0,n)+eB\le U.
+\]
+Indeed $g$ is convex in $q$ as a supremum of affine functions. At either signed opening bias $re$, the chord from 0 to $rn$ gives $(1-e/n)U+(e/n)g(rn,e)$. Reflect for opening B and average. The latter policy uses $(n,p,c,e,1)$.
+
+For default bias $y$, the marginal score in $b$ is at most $.594n$ and vanishes for $y\le1-2n$. To see this, use optimal reversal masses $u,v$ of the weak voter and expert. The derivative is $4m u(1-u)$ with $m=v(1-ty(1-v))$. For an active weak ballot, Lemma~\ref{iii-idle} and \eqref{iii-R} give $y>1-2n$, $m\le v\le R<b$ and $R\le bu/(1-tn^2)$. Hence the bound since $16/[27(1-.75/400)]<.594$. The value is Lipschitz as a maximum on compact boxes, so integrate at differentiability points.
+
+At $z=p^2/4$ the sign and $\bar v=v_*(p/2)$ give $G$, with $\bar v\in[.5,.5+.135t]$. Write $y_*$ for their agreement bias. For $l\le\min(p,c)$, $t\le T\le.75$ set
+\[
+ q_0=\frac{(1-l)/2+.135T}{1-.32T},\qquad
+ L=(.5-.135T)(1-.32T)(1-Tq_0^2)^2/4 .
+\]
+On splits the magnitude is at most $q_0$ by the update. Use a sign by $n$ and cancel with $e$, contributing at least $Ln^2$, with $L>.019$ even for $l=.6,T=.75$. Thus $g(0,n)\le G-.595n^2$ allows $B=.594n$.
+
+Otherwise, observing both strong reports, a weak bit and the free expert shows that losses in opening, second variance and early termination relative to the quadratic bound total less than $.845n^2$. Let $\delta=p(\nu-.5)$ and $m_i$ be the first bias magnitudes. The loss is at least $D\delta^2$ with $D=1-T/2-.28T^2$ by (*) at $t\le .75$. Thus $|\delta|<.068$, both masses exceed $.386$ and $.232\le m_i\le.568$. In coordinates favoring the more likely state let $\tau_i=c(w_i-v_*(m_i))$ for the corresponding bin mass $w_i$. Its regret before weighting is at least $h\tau_i^2$ with $h=(1-.568^2T)^2/(1+.568T)>.4$. Hence $|\tau_i|<.12$ and both second evidences have magnitude below $.5+.264t(.568)+.12<.74$.
+
+After the first reporter votes A use unanimity. If the first report were reversed, the two A reports would force A at bias at most $.74$ and second mass at least $.5-.264(.75)(.568)-.12/.6>.187$. This costs
+$.386(.187)(1-.75(.568)(.74))(.26)^2>.845/400$, impossible. After a first B the prior favors B even with the opening perturbation. A reversed second report has default bias at most $.568+.05$ on either child. One can only improve by relabeling it and still balancing for the expert. Reapply localization. A split now has absolute bias at most $.05+.74$.
+
+\begin{vtest}[Chord]\label{iii-chord}
+Only BB can use the weak signal. Its probability $P$ at zero is multiplied by at most $1+.1t$ at $|q|\le n$ by the likelihood update. Take $B=.594nP(1+.1t)$. The following rational comparison completes the bound.
+\end{vtest}
+Put $s=(1-y_*)/n,\ E=e/n,\ T=\min(.75,.182s),\ l=\max(.6,1-s/10)$. Indeed $y_*\le(p+c)/2$, and $\bar v\ge.5+tpc/8$ gives
+\[
+ 1-y_*\ge\frac{1-(p+c)/2+tpc/4+tpc^2(1-tp/2)/8}{1+t/4}
+ \ge\frac{3t/8-t^2/16}{1+t/4}
+\]
+by monotonicity. Define
+\[
+ A=.5-.068/l,\quad W=.5-\sqrt{.845/(Ah)}/(20l),\quad
+ \mu^{-1}=1/(AW)+1/(D-.1)+1/(Ah).
+\]
+The first masses exceed $A$, and $w_A\ge W>0$. The AA bias satisfies $|y_A-y_*|\le|\delta|+|\tau_A|$ since both update partials on nonnegative inputs lie in $[0,1]$ and $-1\le-cv_*'(m)\le0$ here. Thus $(D-.1)\delta^2+Ah\tau_A^2+AW(1-y_A)^2\ge\mu n^2s^2$. The last term charges early termination. Expanding $P=(1-\nu)w_B(1+tp\nu c(1-w_B))$ gives $P\le.25+.13T+|\delta|/(2l)+(1-A)|\tau_B|/l$. Indeed $(1-\nu)p\nu\le1/4$, $w_B(1-w_B)\le1/4$ and $v_*(p\nu)-.5\le.264tp\nu$. The two strength coefficients sum to at most $.264/4+1/16<.13$. Charge the BB weak bit at $Pn^2/4$. Completing squares with $F=.25+.594E(1+.1T)$ yields
+\[
+ \frac{g(0,n)+eB-G}{n^2}
+ \le F(.25+.13T)+\frac{F^2}{400l^2}\left(\frac58+\frac{(1-A)^2}{4Ah}\right)-\mu s^2.
+\]
+For the candidate use identical weak reversal masses $u$ after agreement, then the expert. With $r=n(1-u),d=e(1-u)$ the weight excluding $u^2$ is $M=1-ty_*(r+d)+trd\le1$ and the updated bias is $(y_*(1+trd)-r-d)/M\in[0,1]$. Since agreement probability is at least half,
+\[
+ (U-G)/n^2\ge L+\tfrac12\max_{u\in\{4,5,6,7,8\}/8}
+ \{u^2[s+(1-T)(1+E)(1-u)]^2-s^2\}.
+\]
+The latter exceeds the preceding upper bound by $.025509$ or more. Use mesh $1/40$ in $(E,s)\in[0,1]\times[0,4]$, upper $T$, lower $l$, and endpoint minima for the concave quadratic at fixed $u$. For $s\ge4$ take $s^2\ge16$ in the loss and $u=1$ in the gain. See \file{constants.cpp}.
+
+\lead{Separated reports} For $(p,b,c,a,1)$, where $b=x_1,\ a=x_2$, compare $(p,a,c,b,1)$. The latter attains $G$ by making $a$ oppose and $b$ balance. If $\ell>.10$, give the observer both weak signals before $c$. Each adds to expected $f$ at most
+\[
+ \frac{a^2}{3(1-a^2)}s^4(1+4/(1+s)^2)\le \frac{2a^2}{3(1-a^2)}
+\]
+by (*) at the current square and $t(q'+q)^2\le4$. Twice this is less than $.337(.10)^2$. Otherwise the actual earlier weak bit adds at most $(1+.483t^2)b^2/4$ to expected $f$ by (*) since $|q|\le.60, |q'|\le.65$ and $1.25^2/1.8^2<.483$. The later bit adds at most $a^2/4$. Comparing with the opening cost gives $\ell\le .80a,1.09a,1.36a$ for $t\le.30,.80,1$ respectively in any improvement.
+
+After agreement $a$ is inactive. After a split take the more likely sign as positive. Its bias $q$ satisfies
+\[
+ q\le(p/2+\ell+a)/(1+t(p/2+\ell)a)\le .65.
+\]
+For reversed $c$ the bias toward either default is at most $q$ so balancing suffices. For increasing $c$ suppose
+\begin{equation}\label{iii-signcond}
+ q\op(c/2)\le1-2a .
+\end{equation}
+For favorable mass $u<.5$, the excess of the favorable bias over $1-2a$ is at most $c(1-tq^2)(.5-u)$. At default bias $0\le y\le1$ and $s=1-y$, the pair gains over default at most
+\[
+ \max_{0\le d\le a}(1-d/a)\frac{(s+d-tyd)^2}{1-tyd}
+ \le\max_d(1-d/a)(s+d)^2\le s^2+(2a-s)_+^2/3.
+\]
+Use $s+d\le1+\sqrt{1-tyd}$ and maximize at $(2a-s)_+/3$. For $y>1$ the extra over the quadratic expert bound is at most $a^2/[3(1-a^2)]$ by full revelation. Thus the variance loss to a sign, at least $c^2(1-tq^2)^2(.5-u)^2$ by the denominator in \eqref{iii-regret}, covers the extra. For $u\ge.5$ only the opposite bin could activate $a$, requiring $u,c>.9$. Its variance loss relative to signs is at least
+$(.25-.09/(1-.65(.9)))(.9)^2(1-.65^2)^2>.008$ by monotonicity of $u(1-u)/(1-.65u)$ there. Thus under \eqref{iii-signcond} one may ignore $a$.
+
+If $\min(p,c)\le.6$, \eqref{iii-signcond} holds by the numerator bound $.89$ for $t\le.3$, then by $q\le p/2+.118$ at $(p,c)=(1,.6),(.6,1)$ with $t=.3$. For $t\ge.75$ use $p=c=1$, $a=.05$ and the bounds for $\ell$ separately on $[.75,.80]$ and $[.80,1]$ at the lower endpoints. This leaves only the range W below.
+\subsection{Aligning the weak reports}\label{iii-signed}
+Use the score of Section~\ref{iii-suffix}. The following two ranges share one calculation. In W, $p,c\in[.6,1]$, $t\le.75$, weak ratios are at most $.05$, and the first strong bias magnitude is $.20\le m\le.60$. In H, after the reduction in Section~\ref{iii-corner}, the last strong voter is the unit, $c\in[.95,1]$, $p\in[.95,1.053]$, $t\le.25$ and weak ratios are at most $.053$. We treat a strong and a weak ballot in either order, then $c$, a weak voter and the unit.
+
+\lead{Alignment} Conditional on the first two ballots agreeing with signed bias $q$, the remaining weak vote is inactive. For support mass $u$ of $c$ the quadratic expert upper bound gives
+\[
+ S(q,u)=2q+(1-u)(1-q+cu(1-tq))^2/(1-tqcu).
+\]
+At positive $q$ the choice $.30$ has interior expert response. The inequality $S(q,.30)>S(-q,u)$ for all $u$ is verified on $.15\le q\le.65$ in W and $.28\le q\le.74,\ .95\le c\le1.053$ in H by \file{constants.cpp}. Change both evidence signs when the strong report is reversed. History weights are preserved, agreement improves, and after a split reflect the continuation. For a weak opener in H this reasoning is conditional, temporarily allowing either sign for its input.
+
+\lead{One scalar envelope} With early weak evidence $\xi$ relative to the strong ballot put
+\[
+ N=1+tm\xi,\quad q=(m+\xi)/N,\quad B=1-tqcu,\quad R=(q-cu)/B,
+ \qquad L(\xi,u)=N(1-u)B(1-R)^2 .
+\]
+The gain over following the strong ballot is $P(\xi)=\max_u L$ on agreement. On a split write the gain $P+G$, $G\ge0$. A reversed $c$ has default biases at most $q$ so one can balance, and recode as increasing. On opposition by $c$ use the free expert. Indeed in H, $.28\le q\le.75$ gives $|R|\le.78$. In W the opposition default bias is at most $.9$ for $u\le.9$. For $u>.9$ the variance loss relative to signs exceeds
+$(.25-.09/(1-.75(.65)))(.6)^2(1-.75(.65)^2)^2>.012$.
+A sign loses at most $.15^2/2$ to saturation by weighting the squared excess, and the late bit adds at most $.05^2/4$. Thus $u>.9$ cannot optimize. Balancing after opposition and blocking after support always realizes $L$.
+
+Use support mass $w$ for $c$ at a split. After support let $r,k$ be the opposition masses of the late weak voter of ratio $a$ and expert, respectively. Set $v=1-k,\ z=a(1-r),\ f=c(1-w)$. Multiplying likelihoods gives
+\begin{align*}
+ D&=(v+z)N-(1+tvz)(m+\xi),\quad B_1=(1+tvz)N-t(v+z)(m+\xi),\\
+ \Phi&=4rkw(D-f B_1),\qquad P+G=\max_{w,r,k}\{L(\xi,w)+\Phi\}.
+\end{align*}
+When $\Phi>0$, $B_1>0$ and $\Phi_w>0$, hence $w\ge u_*$ at an optimum, where $u_*$ maximizes $L$. Indeed
+\[
+ L_u=N(1-R)A,\quad A=2c(1-tq)(1-u)-(1-tqc)(1-R).
+\]
+$A$ decreases through zero. With $b_0=tcq,\ Y=1+(1-q)/(c(1-tq))$,
+$1-u_*=2Y/(3+\sqrt{9+8Yb_0/(1-b_0)})$.
+
+\begin{vtest}[Scalar derivatives]\label{iii-move}
+The following bounds use \file{calculus.cpp}. In W and H respectively, $P''>0$ and $|P'''/P''|\le K=3,1.6$. On $u_*\le u\le w$ use $L_0\ge0$ bounding $L_{u\xi}/(-L_{uu})$ from above. Here $-L_{uu}>0$ by the formula for $A$.
+\begin{enumerate}
+\item In W, for the active path described below, one can take $L_0$ on $h-\Delta\le\xi\le h$ such that for $0\le\alpha\le L_0$
+\[
+ (1-\alpha\Delta/w)\big(1+t\theta z-c\alpha B_1(h-\Delta)/J_0\big)
+ -\alpha y(1-t\theta h)/w>.13 .
+\]
+\item In H, reset $m=q,\xi=0$. At positive excess one can take $L_0$ such that $\Phi_\xi+L_0\Phi_w\le-1.8\Phi$.
+\end{enumerate}
+\end{vtest}
+
+\lead{How to check} The code encloses the displayed radical by dyadic rounding. For the curvature at a reset use $u=u_*+u_*'\eta$ with $u_*'=-L_{u\xi}/L_{uu}$ and offset $\eta$. Stationarity gives error $O(\eta^4)$. The affine likelihood multiplier and $\eta=(d-\xi)/(1-t\xi d)$ give the log curvature derivative at $\xi$ as the reset value plus $3t\xi$, all divided by $1-t\xi^2$. The derivative ratio follows by differentiating $N(1-R)A$ and bounding the fractional linear expression at both endpoints in $-A/(1-R)$. More explicitly, at a reset write $L_u=-RP_1$ locally with $R=1-(q-cu)/(1-tqcu)$, $P_1=-A$, and let $d$ denote new evidence. The ratio at the original offset $\xi$ is
+\[
+ \frac{t\xi RP_1-R_dP_1-R(P_1)_d}{(1-t\xi^2)(R_uP_1+R(P_1)_u)} .
+\]
+This follows by substituting $d=(x-\xi)/(1-t\xi x)$ and the likelihood multiplier $(1-t\xi x)/(1-t\xi^2)$, up to a constant. Both $R$ and $(P_1)_u$ are positive on the tested range.
+
+For W let $Q=q(h)$, $y=ar$ and
+\[
+ J_0=1+tmf-tv(m+f),\quad
+ \theta=\{v(1+tmf)-m-f\}/J_0,\qquad C=4rkwJ_0 .
+\]
+An active weak test $0<r<1$ with positive gain requires $Q\op f>.9$ by Lemma~\ref{iii-idle}, hence $w<1-(.9-Q)/(c(1-.9tQ))$. By \eqref{iii-R},
+$k/(1+tv-2tv^2)=y/(1+taz-2tz^2)$, so $k\le1.002y$, $v>.94$. At $\xi=h\ge0$ the weak first-order equation gives $\theta=(2y-a+h)/(1-th(a-2y))$, $|\theta|<.101$ and $\Phi/C=y(1-t\theta h)\le.0505$. For $\Delta\le .05$ ending at nonpositive offset, $Q-.05\le q,m\le Q$ since $dq/d\xi\le1$. Use $1+t\theta z\ge.995$, $J_0\ge1-t(m+f-mf)$ and $B_1(h-\Delta)\le1+.05t-.94t(m-.05)$.
+
+For H use $u_*>1/4$ and put $D_*=\Phi/(4rkw)$. Then $-\Phi_\xi/(4rkw)=(1+tvz)(1+tqf)-t(v+z)(q+f)$ and $\Phi_w/(4rkw)=D_*/w+cB_1$. If $r<1$, $v>.94$ as above and expert optimality gives $D_*=k(1+tqf-tz(q+f))\le.062$. If $r=1$, $q\op f<1$, $v=(1+q\op f)/2$ and $D_*=(1-q-f+tqf)/2$. Here $w=v_*(q)\le.55$ by \eqref{iii-regret}, since both expert responses are interior and the derivative at $w=1$ is negative. For the first case the negative derivative in the first formula is at least $1-t(q+f-qf)-.014$, since $tz(q+f)\le.25(.053)(.75+.75)$ and the positive $tvz$ term recovers at least $.94tz$. For $r=1$ use the exact formula with $z=0$.
+
+\subsubsection*{Removing a reversed early weak test}
+Let $b$ be its ability, $s$ its opposition mass and $h=b(1-s)$. Reversal makes the split offset $h$ and the agreement offset $-bs$. Put
+\[
+ I(s)=(1-s)P(-bs)+sP(h)-P(0),\qquad
+ s'=\begin{cases}1-s&s\le1/2,\\
+ s-\min(2s-1,\gamma bs(1-s))&s>1/2,\end{cases}
+\]
+with $\gamma=4$ in W and $1.35$ in H. Increasing opposition with mass $s'$ gives baseline gain $I(1-s')\ge I(s)$. Only $j=1-s'<s$ needs proof. Divide $I(s)$ by $b^2s(1-s)$ to get the integral of $P''(b[-\alpha s+\beta(1-s)])$ on $\alpha,\beta\ge0,\alpha+\beta\le1$ by two integrations. Its absolute logarithmic derivative is at most $Kb(2/3)\exp(Kb)\le\gamma b/(1+\gamma b)$, using the mean of $\alpha+\beta$ and $\exp(Kb)\le1/(1-Kb)$. Hence the integral at $s$ is at most $1+\gamma b(s-j)=j(1-j)/(s(1-s))$ times that at $j$, by $\log(1+x)\ge x/(1+x)$.
+
+For the extra gain let $\Delta=b(2-s-s')\le b$. In W an unused late signal gives the desired order by simulation. Otherwise on an active path move the support control at offset $\xi$ to $\max(u_*(\xi),w-L_0(h-\xi))$. The loss $P-L$ cannot grow as $\xi$ falls since its derivative off the root is the integral of $-L_{u\xi}+L_0(-L_{uu})$ from the root to the control. The root increases with offset by differentiation of the radical. Thus the destination is $w-\alpha\Delta$ for $0\le\alpha\le L_0$. Holding $r,k$ fixed, the change in $\Phi$ divided by $C\Delta$ is precisely the first expression in Certificate~\ref{iii-move}. Since $G(h)\le.0505C$, this proves
+$s'G(h-\Delta)\ge sG(h)$, using $s'\ge.9s,\ \Delta\ge2b(1-s)$ when $s'<s$.
+
+In H write $G_0(q)$ for the excess at reset. At positive excess the envelope derivative at zero offset is at most $\Phi_\xi+L_0\Phi_w$ by integrating $L_{u\xi}$ from $u_*$ to $w$ and using $-L_u(w)\le\Phi_w$, including $w=1$. Consequently
+\[
+ (1-tq^2)G_0'(q)+tqG_0(q)\le-1.8G_0(q).
+\]
+Use differentiability almost everywhere of these Lipschitz envelopes. At zero excess the derivative vanishes wherever it exists. Since $G(\xi)=NG_0(q)$ its logarithmic derivative where positive is at most $(-1.8-t\xi)/(1-t\xi^2)\le-1.78$. This gives the same comparison by $s'\ge.96s$ when $s'<s$. Constants need no change.
+
+\lead{A weak opener in H} After aligning the strong report conditionally we must still compare the two signs of the input. Write the opening A bias as $q\in[-r,r]$, $r\le.053$, and the strong A mass as $(p/2+k)/p$, $|k|\le.148$ by Section~\ref{iii-corner}. For sign $i=\pm1$ put $m=p/2-ik,\ z=p-m,\ d=iq,\ N=1+tmd,\ b=m\op d$. The score multiplied by $p$ is
+\[
+ B(k,q)=\sum_i zN(2b+P_b(0))\qquad\text{plus}\qquad
+ zNG_0(b)\ \text{on }i=-1,
+\]
+where $P_b$ is reset at $b$. The test $B_{kq}+.36 B_{kk}<0$ in \file{calculus.cpp} uses the entire rectangle and adds $L_{iu}L_{ju}/(-L_{uu})$ to each fixed-control second derivative in parameters $i,j$. It suffices to compute on $k\ge0$ by $B(k,q)=B(-k,-q)$.
+
+Start at $-r$ and let $\ell=k+.36r$. If $\ell<0$ take $k(q)=\ell+.36q$. The baseline cannot fall by integrating the mixed derivative first in $\ell$ from 0 to $\ell$, then in $q$ from $-r$ to $r$, using reflection at $\ell=0$. Otherwise use the line to $-k$ with identical endpoint baselines. In both cases $\delta=k'(q)\le.36$. By $N^2(1-tb^2)=(1-tm^2)(1-tq^2)$ and the bound on $G_0$, the logarithmic derivative of the positive extra term is bounded below by
+\[
+ -\delta/z-tm\delta/(1-tm^2)-tq/(1-tq^2)
+ +1.8\{1/(1-tq^2)-\delta/(1-tm^2)\}>0 .
+\]
+For $\delta>0$ use $z\ge.475-.36(.053),m\le.675$. The initial values before rescaling satisfy $|Xk|\le.14,\ Xr\le.05$ for last strong ratio $X$. Along either segment $|Xk|\le\max(.14,.36Xr)$. Hence $b\ge(.475-.14-.05)/X>.28$ and $b\le(.5+.14+.05)/X<.74$. The mixed derivative uses the baseline on the larger rectangle. Only the segment needs the excess estimate. Thus both opening branches admit the same increasing orientation.
+
+\subsubsection*{Finishing the exchange in W}\label{iii-weakex}
+Condition on the first strong ballot and reoptimize with increasing controls. Let $s$ now be the early opposition mass, $x=bs,\ h=b-x$ and retain $y=ar,\ z=a-y,\ C,\theta$ from above. Set $\ell_i=1+t\theta i$, $D(\xi)=P(\xi)-L(\xi,w)$ and
+\[
+ T=tR(0,w),\quad
+ Z=\frac{(1-w)(1-tm^2)^2(1-tc^2w^2)^2}{(1-tmcw)^3},\quad
+ V=Z\frac{xh}{(1+Tx)(1-Th)} .
+\]
+Clearing the two denominators of $(1-s)L(x,w)+sL(-h,w)$ gives the total gain
+\[
+ L(0,w)+V+(1-s)D(x)+sC(\theta+h+z+t\theta hz).
+\]
+When the late signal is unused, simulate the early test. If $s=1$ move the late weak test prescribed on support by $c$ to the early seat, keeping $c$ fixed. If $c$ opposes, balance for the expert. Otherwise reproduce the old reversal path with the late vote constant. If $s=0$ use constants. Thus take $0<s,r<1$ with positive reversal gain.
+
+Put $Q=q(-h)$. Activity gives $Q\op f>.9$, hence $w<.7$, $0<C\le2.81y$. Differentiating in $r,s,w$ respectively gives
+\begin{align*}
+ \theta&=(2y-a-h)/(1+th(a-2y)),\qquad g=y\ell_b-b\ell_a,\\
+ D(x)&=(1-s)b(C\ell_a+D'(x))+Cg+V_s,\\
+ -L_u(-h,w)&=CP_0,\qquad
+ P_0=y\ell_h/w+c(1-tmh)(1+tvz)(1-tQ(v+z)/(1+tvz))/J_0.
+\end{align*}
+\begin{vtest}[Active path]\label{iii-act}
+$Z\ge.20$ and $D'(\xi)\ge-.70C$ for $-h\le\xi\le a$.
+\end{vtest}
+Here \file{lib/corner/wide.py} uses boxes in $(Q,c,t)\in[.15,.60]\times[.6,1]\times[0,.75]$. Between $w$ and the root check $X=L_{u\xi}>0$ and, when $A\le0$, $P_0 X\le.70(-L_{uu})$. Use
+\[
+ P_0\le.0502/w+\frac{c(1+.05t)(1-.94tQ)}{1-t(m+f-mf)},\quad
+ -A(-h,w)\le\frac{.201[.051+wc(1+.05t)(1-.94tQ)]}{(1-.03t)(1-R(-h,w))},
+\]
+from $4rk\le.201$. Bound $-A/(1-R)$ by monotonicity of $A$ and test the derivative ratio at its two endpoints. For $w\le u_*$ integrate $X$ directly. Otherwise $-P_0D'\le-.70L_u(\xi,w)\le.70CP_0$.
+
+Now exchange $b,a$, using $s'=s\max(b,y)/a$, $r'=sr/s'$ and keeping $w,k$ fixed. Reoptimize after early support. With $x'=as',\ h'=a-x'$ both coordinates increase weakly. Differentiation using $|T|a\le.0375$ gives $\Delta V\ge.89Z(x'h'-xh)$ and $V_s\ge-1.13Zsb^2$.
+
+If $y\le b$, $x'=x$ and $s'\le s$. The unanimous term changes by $sCt\theta(a-b)(x-y)$. Since $-\theta(x-y)\le1.002ab$ (for $x>y$ use $(a+b-x)x\le ab$), the net gain divided by $sb(a-b)$ is at least $.89Z-1.002Cta>0$.
+
+If $y>b$, set $d=y-b$ and $F=y(a-y)+(1-s)(y^2-b^2)$. Then $s'=sr,\ r'=1$, $x'h'-xh=sF$. Expanding the unanimous term, the net gain divided by $s$ is at least
+\[
+ (1-r)D(x)+(1-s)Cg-.70(1-sr)Cd+.89ZF .
+\]
+Use $D(x)\ge Cg-1.13Zsb^2$ on the fraction $.70s$ of its term. The coefficient on $Cg$ lies in $[.70(1-sr),1]$. Substitute $g=d-t\theta b(a-y)$, $(1-r)b^2\le F,\ \theta\le1.002a$. The result is at least
+$[(.89-.70(1.13))Z-2.81(.75)(1.002)ab]F>0$.
+Both histories now use the same exchanged order.
+\subsection{The corner with three strong voters}\label{iii-corner}
+Let $x_2\le.05,\ x_3\ge.95,\ t\le.25$. Write the strong voters as $Z,Y,X$ and the weak voters as $E,N$ in order of appearance. Use $(Q-1/2)/\lambda$ in this section. Put a strong voter last by the final-pair identity or by Lemma~\ref{iii-med} rescaled at $X$ if the suffix contains two weak voters.
+
+\lead{Two weak openers} Orient toward the first vote. The biases $m_1,m_2$ after opposition and agreement belong to $[-.10,.10]$, at distance at most $.052$ by the update. On opposition three strong signs give
+$F_0=(X+Y+Z)/8-tXYZ/32\ge.3484375$.
+At $m_1\pm.20$ the two bit variance bounds and the full last signal give at most $(X^2+.50+.30^2)/(4X)\le.3975$. An optimal affine policy at $m_1$ has absolute slope at most $.246$, so scores over $.335$ at $m_2$. Agreement gives at most
+\[
+ m_2/2+(3-m_2)^4/256+t/64+3t(-m_2)_+/16<.331.
+\]
+Indeed multiply the three reversal masses $f_i$ by
+$\sum d_i-m_2+t(\prod d_i-m_2\sum_{i<j}d_i d_j)$ with $0\le d_i\le1-f_i$. Use AM--GM with fourth factor $3-m_2-\sum f_i$ if positive, $f_i(1-f_i)\le1/4$, then convexity at the endpoints. Retain the opposition policy, have the second weak ballot always oppose, and postpone it to fourth.
+
+\lead{Centering} With at most one weak opener compare conditionally just before $Z$ to $F_0$, available by canceling the weak ballots. Set $b=.05,\ h=.95,\ \rho=Z|\nu-.5|$ for the mass $\nu$ of the strong vote. Reveal that ballot, all remaining weak signals, the $Y$ bit and the full $X$ signal. For bias $m$ before $Y$ and indicator $I$ of a weak opener, the observer score $F$ satisfies
+\[
+ 4XF\le X^2+Y^2/4+(1-3tY^2/8)\E m^2,\qquad
+ \E m^2\le Z^2/4-\rho^2+\epsilon+I(b^2+1/316),
+\]
+where $\epsilon=2b^2/[3(1-tb^2)]$. Use \eqref{iii-regret}, $(1-z)^2/(1-tz)\le1-3z/2$ for $z=tm^2\le121/400$, and denominator at least $1-1/80$ at $Z$. Comparing with $4XF_0$ gives
+\[
+ \rho^2\le\epsilon+\frac{b^2/2+t h^2(4-3h^2)/32}{1-3t/8}+I(b^2+1/316)
+\]
+by monotonicity of $YZ(4-3YZ)$. Thus $\rho<.12$ if $Z$ opens and $<.14$ otherwise. Bias magnitude is in $[.35,.62]$ after $Z$ alone and in $[.28,.70]$ after adjacent $Z,E$ in either order. The sign follows the strong evidence. Use the alignment argument of Section~\ref{iii-signed} on adjacent $Z,E$, allowing a conditional sign change of a weak opening. It also applies if $N$ precedes $Y$, by inactivity on agreement and reflection on a split. In particular a switch made after a weak opener negates its evidence for the conditional comparison only. The two resulting choices must be reconciled before averaging. This is the purpose of the weak-opener comparison in Section~\ref{iii-signed}.
+
+\lead{Postponement} Suppose $N$ precedes $Y$ after the adjacent pair. On agreement $N$ can oppose. On a split let $p,m$ denote biases toward $Z$ when $N$ supports and opposes $Z$, respectively. Both belong to $[.23,.75]$ with $|p-m|\le b/(1-.70tb)^2<.052$. Set $x=X,\ y=Y$ and take a decision against $Z$ as baseline. At bias $s\in[.03,.95]$ after support, the optimal gain lies between $g(s)-ts/16$ and $g(s)$, where $g(s)=s+(x+y-s)^3/(27xy)$. Indeed maximize
+\[
+ s+uv[x+y-u-v-s(1+t(y-u)(x-v))]/(xy)
+\]
+over reversal masses $u/y,v/x$. Use AM--GM and $u=v=(x+y-s)/3$. The affine policy $L$ optimal at $p$ satisfies
+$L(m)\ge g(m)-tp/16-.052(.252/4+5tp/16)$
+by secants at $p\pm.2$ and $0\le g''\le1/2$. This beats the opposition upper bound $(x+y+m)^3/(27xy)+tm/16$ since the difference without corrections divided by $m$ is
+$1-2(4+(x-y)^2/(xy))/9-2m^2/(27xy)>.064$
+and $p\le m+.052$. Thus $N$ always opposes $E$ and can move to fourth. On the formerly split branch $N$ now supports $Z$. After fixing $N$ as a function of $E$, commute that constant through $Y$ and ignore the postponed report when evaluating the rule of $Y$. The remaining placements are
+\[
+ ZYENX,\qquad ZEYNX,\qquad EZYNX .
+\]
+
+\lead{Two possible labelings} For adjacent $Z,E$ take $Y$ increasing. On a split a reversed $Y$ leaves default bias at most $.70$, so relabel it and balance. On agreement use unanimity. When $Z,Y$ open, orient toward the evidence of $Z$. In the lower bin of $Y$ the absolute bias is below $.72$. On agreement both weak tests are inactive. On a split $E$ can maximize variance and $N$ cancels it, since updated biases stay below $.77$ in magnitude. If $Z$ was reversed, invert both ballots. A split stays tied. On lower-bin agreement the expert still decides freely. On higher-bin agreement the old default opposed the evidence, so the expert could decide freely and that option remains feasible. Thus $Z$ is aligned. Independently on each branch the lower bin may produce a split (ordinary mode) or agreement (reversed mode).
+
+\subsubsection*{Transporting the last two strong tests}
+We can take $y=Y\le x=X$. Suppose $y\ge x$, $\Delta=y-x$ and fix a history at $Y$ with bias $q$ toward $Z$. Multiply gains over following $Z$ by $xy$. For lower-bin mass $u/y$, set $r=y-u,\ n=(q-r)/(1-tqr),\ v=(x-n)/2$. Then $|n|<.78$ and $X$ decides freely. The contribution is
+\[
+ R=uvD,\quad D=x+y-u-v-q(1+t(y-u)(x-v)),
+ \qquad\text{plus}\quad
+ W=\frac{u(1-tqr)E^2(1-tn^2)^2}{4(1+\sqrt{1-t^2E^2n^2})^2}
+\]
+where $W$ applies only to $ZYENX$ in ordinary mode, by \eqref{iii-regret}. In the higher bin sum $P_i w_i T_i$ over disjoint paths allowing reversal. Here $P_i,m_i$ are the probability and bias from the weak reports on that path omitting $Y$, $w_i/x$ is the final reversal mass and
+\[
+ T_i=(y-u)[x-w_i-u-m_i(1-tu(x-w_i))].
+\]
+In reversed mode there are at most two terms, one with a constant balancing vote. Always $m_i\ge.7q$ and $m_i\ge.20$ since bias can fall by at most $.10$ with both weak ballots remaining and $.05$ otherwise. Discard nonpositive terms. Each retained term decreases in $u$ holding controls fixed.
+
+We have $1/8\le v\le1-3q/8$ from $-(1-q)/(1-tq)\le n\le q$. Since $D=v(1-tqr)$, the optimized derivative of $R$ is $v[(v-u)(1-tqx)-tqv\Delta]$. Also $|W_u|\le.001$ by $|n_u|\le1.5$ and absolute derivative at most $4t/3$ for the variance fraction in $n$. Thus $u\le v+.01<x$ at an optimum.
+
+Exchange $y,x$ using $a=\min((v-u)_+,2q\Delta/7),\ u'=u+a,\ v'=v-a$. These are feasible since $a\le.01$. The base rectangle changes by
+\[
+ (v-u-a)[aD-tq(\Delta+a)(u+a)(v-a)]\ge0 .
+\]
+If $v\le u$ both factors are nonpositive. If $a=v-u$ the first vanishes. Otherwise use $u+a\le v$, $D\ge v(1-tq)$ and $(2/7)(1-2tq)\ge t(1-3q/8)\ge tv$. Retain the weak tests and $w_i$, now using $w_i/y$. At fixed $u$ the change in $T_i$ is $\Delta[w_i+m_i(1+tu(w_i-u))]\ge.75(.7q)\Delta$. Moving $u$ costs at most $1.8a$ by $\partial_u T_i\ge-2+m_i$ at the exchanged abilities.
+
+Finally, when $W$ occurs, $q\in[.35,.62]$. Put $r'=x-u'\le r$. For $n\le0$, $r'\ge q-.06$. Otherwise $v\le(x+y-u-q)/2$ gives $3u\le x+y-q+.02$ and $r'\ge(.90+q)/3-1/60$. Thus $r'\ge.77q$. Throughout $r'\le s\le r$ write $n_s=(q-s)/(1-tqs)\le q/4$. After extracting $uE^2/4$ the logarithmic derivative in $s$ of the remaining factor is at most $t(-q+4(n_s)_+)/(1-tqs)\le0$ by differentiation and $(1-tqs)^2(1-tn_s^2)=(1-tq^2)(1-ts^2)$. Reoptimize the final response. Neither contribution decreases.
+
+\lead{Remaining orders} For $ZYENX$ take $(E,N)=(2,1)$ by Lemma~\ref{iii-med}. For the other placements align the weak reporter by H of Section~\ref{iii-signed}, rescaling by $X$. Centering is unchanged. If $Z\ne5$, the order is a candidate or one of $31425,41325,13425,14325$, settled in Sections~\ref{iii-weak}--\ref{iii-signed}. Otherwise the next section handles all three placements.
+\subsection{Exchanging the first and last strong voters}\label{iii-exchange}
+It remains to move the unit voter past the other two strong voters in H. Write $(p,c,x)$ for the strong ratios in their current order, initially $p=1$, $.95\le c\le x\le1$, and $(e,n)$ for weak ratios. In $ZYENX$ take $n\le e$ by Lemma~\ref{iii-med}. Denote the placements $EZYNX,ZEYNX,ZYENX$ by I, II, III. In I condition on the opening ballot, called positive. In II and III orient toward the strong opener. The common scale for this section is $4pcx(Q-1/2)/\lambda$.
+
+\lead{One payoff identity} At either strong report write its mass as $m/p$, $m=p/2+k$. Let $q$ be the signed evidence of the early weak report toward that strong ballot, or zero in III. In I the branches have $(k,q)=(k_0,q_0),(-k_0,-q_0)$ with $0\le q_0\le.05$. In II and III write $k=\pm K_0$, $0\le K_0\le.12$. In II, for opposition mass $s$, average separately at each opening over $q=-e(1-s),es$ with weights $s,1-s$. Put
+\[
+ \begin{gathered}
+ A=q(p-m),\quad M=1+tA,\quad B=p-m+q,\\
+ w=(x+c-B)/3+g,\quad r=c-w,\quad U=M-tBr,\quad V=B-Mr .
+ \end{gathered}
+\]
+Here $w/c$ is the lower-bin mass at $c$. In I and II a low report permits the expert to decide by cancellation, since $|V/U|\le.80$ initially. In III use the two modes of Section~\ref{iii-corner}. Multiply likelihoods and sum the following terms over branches:
+\begin{align*}
+ G&=m[2cxB+w(xU-V)^2/U],\\
+ S&=e^2mwU(1-tb^2)^2/(1+\sqrt{1-t^2e^2b^2})^2,\qquad b=V/U,\\
+ R&=mr\sum_i u_i v_i(D_i)_+^2/K_i .
+\end{align*}
+$G$ is the strong default plus the optimal low-bin reversal. Add $S$ only in ordinary mode III by \eqref{iii-regret}. Add $R$ for the high bin when reversal is possible, namely on weak opposition in I or II and on both branches in III. In I and II take a single term with $u=1$, $d_1=0$ and weak opposition mass $v$. In ordinary III the two opposition masses are $u,v$, $d_1=e(1-u)$. In reversed III sum over the two first weak bins of masses $u_i$ and signed reversal evidence $d_{1i}$, with $v=1$ on the balancing path. Suppressing indices set
+\begin{align*}
+ d_2&=n(1-v),\quad A_0=1+td_1d_2,\qquad d=(d_1+d_2)/A_0,\\
+ Y&=M+tBw,\quad T=B+Mw,\quad D_1=xY-T,\qquad J=Y-txT,\\
+ K&=A_0(Y-tdT),\qquad D=A_0(D_1+dJ).
+\end{align*}
+The high-bin bias stays positive, so the expert integral has precisely the indicated positive part.
+
+\begin{vtest}[Localization]\label{iii-loc}
+The maximizing controls can be restricted as follows. In I write $g=h,H$ on the positive and negative branches.
+\[
+\begin{array}{cl}
+ \mathrm I&-.09\le k_0\le.35q_0+.045t,\quad |h|\le.015t,\quad -.13\le H\le.015t\\
+ \mathrm{II}&s\ge.36,\quad -.13\le g\le.016t,\quad |g|\le.016t\text{ on support}\\
+ \mathrm{III}&-.12\le g\le.012t+.04e\,{\bf1}_{\rm ordinary},\quad w\ge.41\text{ for }k=K_0.
+\end{array}
+\]
+\end{vtest}
+{\raggedright The scalar checks are \file{weakopener/exchange.py}, \file{secondweak/curvature.py}, \file{corner/later.py}, \file{strongfirst/check.py} under \file{lib}, with signed bounds in \file{constants.cpp}. We give the inequalities and the reductions to the checks.\par}
+
+\lead{Localizing the low bin} Put $L=M-tBc,\ \alpha=M-tBx,\ W=w-g$. The low term $f=w(xU-V)^2/U$ has $f_w=C(g_*-g)$ with
+\[
+ C=(xU-V)\alpha[3L+2tB(w+w_*)]/U^2,\qquad
+ 3\alpha Lw_*+2\alpha tBw_*^2=(xM-B+c\alpha)L ,
+\]
+where $g_*=w_*-W$. Bound $g_*$ by substituting $W$ into the quadratic and dividing the residual by $\alpha[3L+2tB(w_*+W)]$. This gives $[-.027t,.018t]$ in I for $|k_0|\le.19$ (already ensured by centering), $|g_*|\le.015t$ at $|k_0|\le.09$, $|g_*|\le.016t$ in II and $[-.015t,.012t]$ in III. $R_w\le0$ at fixed weak controls. In III $C>.65$, $|S_w|/m\le.51e^2$, giving the stated upper limits.
+
+If $g<-.05$ and $w\le c/2-.065$, the total derivative in $w$ is positive. To check, divide by $mM$ and put $j=B/M$, $b_d=x-(T-dY)/(Y-tdT)$. The adverse contribution per weight $uvA_0$ is
+\[
+ (1+tjc-td(j+c))(b_d)_+^2+2r(1-txj+td(x-j))(b_d)_+ .
+\]
+For $d\ge0$ use $b_d-b_0\le d/.98$ in I, II and $d/.95$ in III. Charge the term at zero with total weight at most one and the increase using $\sum uvA_0 d_+\le.0125$ in I, II and $.0151$ in III. The weight bound is the average of the two survival probabilities without strong reports. For III, if the favorable bin has mass $u$, the positive evidence sum divided by $.05$ is bounded by $uv(2-u-v)$ or $u(1-u)+(1-u)^3/4$, both at most $8/27$. Negative $d$ only decreases the displayed expression since $b_d'>.73$ when $b_d>0$ and $t(j+c)\le.41$. The tests \file{wlim} and \file{wbound} split at $b_0=0$. For $b_0\ge0$ the derivative before the variance charge exceeds $.009$ and $.015$ respectively. For $b_0<0$ bound the adverse term from zero by the same first moments. Hence $w\ge\min(W-.05,c/2-.065)$, giving the lower limits, with $H\ge-.095+\min(k_0,0)/3$ before restricting $k_0$ in I.
+
+\lead{Locating the first two controls} For I differentiate at fixed $v$ using $G$ and $R$. The tests \file{klow}, \file{profile}, \file{khigh} give a positive $k_0$ derivative for $-.19\le k_0\le-.09$ and a negative $(\partial_{k_0}-\tfrac12\partial_H)$ derivative for $k_0>.35q_0+.045t$. More explicitly, writing $G=G_0+tG_1+t^2G_2$ as below and summing the two reports,
+\[
+ (G_0)_{k_0}=-a k_0+b q_0-h^2(c+x+2k_0-q_0-h)+H^2(c+x-2k_0+q_0-H),
+\]
+with $2.42\le a\le2.70,\ .50\le b\le.67$ by expansion. For negative $k_0$ use $vD_+\le(D_1)_++ .0125$ in the derivative of $R$. In the positive direction the indicated derivative of $R$ is nonpositive since $\dot w=-5/6,\ r-5m/6\ge.01,\ \dot D\le-.036,\ \dot K\ge-.086,\ D_+\le.4,\ K\ge.98$. The $H^2$ term less $mC(g_*-H)/2$ is at most $.006t$, using $mC/2\ge.22$ for $-.095\le H\le-.05$ and $.20$ for $-.05\le H\le0$. The upper bounds on $(G_1)_{k_0}+t(G_2)_{k_0}$ are $.084,.273$ for $k_0$ below and above $.05$, respectively. These exclude the claimed ranges by stationarity. For the $H$ estimate use $H\le g_*$ and $g_*\ge-.027t$. At $H<0$ the square term is at most $.204|H|$ or $.105|H|$ on the respective intervals. Subtract the corresponding lower bound times $g_*-H$. At $H\ge0$ use $H\le.018t$.
+
+In II divide by $m$ and let $L_0(q)=\max_w G/m,\ F_v=(G+R)/m$. The Hessian test in \file{curvature.py} gives $L_0''\ge.85$ and joint concavity of $F_v-2.65q^2/2$ for $q\le0,\ -.13\le g\le.004$, including both sides of $D=0$. For $s\le.36$ the two tangents at $q_-=-e(1-s)$ and $q_+=es$ evaluated at $q_m=q_-+es=q_+-e(1-s)$ show the derivative in $s$ of the objective at fixed optimizing controls is at least
+\[
+ \max_w F_v(q_m,w)-L_0(q_m)+\tfrac12e^2[.85(1-s)^2-2.65s^2]>0.
+\]
+Here the $w$ derivative vanishes and the first difference is nonnegative. Assign optimizing controls even at null histories. This proves the localization on the strict domain.
+
+\subsubsection*{A common path and three cost bounds}
+Let $\Delta=1-x,\ \ell=x-c$ at entry and $b_0=\Delta+\ell$. Fix modes, $k,q$ and the early weak rule. With $g_0$ the initial offset, move along
+\[
+ 0\le a\le\Delta,\qquad p=1-a,\qquad x=1-\Delta+a,\qquad g=g_0+ta/6 .
+\]
+All masses remain feasible by Certificate~\ref{iii-loc}, $|V/U|<x$, and $pcx$ agrees at the endpoints. Optimize the reversal tests at each point. The following comparisons use derivatives at fixed maximizing controls, valid almost everywhere by Lipschitz continuity.
+
+\begin{vtest}[Reversal and secant]\label{iii-sec}
+For each term of $R$, at fixed weak controls, the derivative is at least $\eta uvD_+$, with $\eta=.22$ in I, II and $.23$ in III. The baseline costs below use the same path.
+\end{vtest}
+Indeed the \file{gain} checks bound
+\[
+ \frac{mr}K\left[2D'-D_+\left(\frac1{2m}+\frac{1/2+t/6}{r}+\frac{K'}K\right)\right]\ge\eta .
+\]
+In III cancel $A_0$ before checking, allowing $-.05\le d\le.10$ for the reversed mode.
+
+\lead{From slope to gain} In I, II, $vD_+\ge.84(D_1)_+$ at an optimum. If $D_1>0$, interior stationarity gives $D(1-vK_v/K)=2vnJ$, $0\le K_v/K\le.02$. Thus $D_1\le((1+2/.98)v-1)nJ$, and the ratio is at least $8/(1+2/.98)^2>.84$. At $v=1$ it is immediate.
+
+For ordinary III, $uvD_+\ge.60(D_1+.06(e+n))_+$. When the right side is positive, $u=v=.5$ gives a positive gain by $J\ge.78,\ |D_1|\le.5$. At the optimum put $L_i=J+td_{3-i}D_1\ge.77$. The derivative in $u$ gives $.49D/(uL_1)\le e\le.50D/(uL_1)$ since $0\le K_u/K\le.02$. At one only the upper bound is needed, as the lower is multiplied by $1-u$. Similarly for $v,n$. Hence
+$D_1+.06(e+n)\le D[2-.43(1/u+1/v)]$
+by distributing $td_1d_2D_1$ equally between the two corrections. Use $z^2(2-.86z)\le5/3$ at $z=1/\sqrt{uv}$.
+
+For reversed III, $\sum uvD_+\ge.60(D_1+.008e)_+$. The single-test argument at fixed first bin replaces $D_1,J$ by $D_1+d_1J,J+td_1D_1$. Average over bins, using $\sum ud_1=0$ and convexity to get $.84(D_1)_+$. This suffices for $D_1\ge.025e$. In the remaining nontrivial range use a sign by $E$ and balance with $N$, obtaining $D\ge.382e$ on the favorable half. Since $.96\le K\le1.13$ and $D_+\le2.03e$, optimality gives the desired estimate by $.96(.382)^2/(2(1.13)(2.03))>.60(.025+.008)$.
+
+On the gaining branch of I or II put $Q=-q$. Then
+\[
+ D_1=a-\Delta/3+(\ell+2Q+2k)/3-g_0+
+ t[xBw-Q(p/2-k)(x-w)-a/6].
+\]
+The bracket is at least $.094$ in I and $.09$ in II. In III on $k=K_0$ use $Q=0$ and $xBw-a/6\ge.12$. Integrate over $[\Delta/3,\Delta]$, using nondecrease elsewhere, convexity of the positive part and Certificate~\ref{iii-loc}. Writing $h=g_0$ on the positive branch of III, the gains per unit $\Delta$ are at least
+\begin{align*}
+ \mathrm I&\quad .04b_0+.052q_0+.08(-k_0)_++ .12(-H)_++ .00588t,\\
+ \mathrm{II}&\quad .12[b_0/3+2(Q+k)/3+(-g_0)_++ .07t]_+\quad\text{on opposition},\\
+ \mathrm{III}&\quad .030b_0+.060K_0+.090(-h)_++ .009t+.00072e .
+\end{align*}
+
+\lead{Cost calculation} Put $V_0=B-r,\ U_1=A-Br,\ V_1=-Ar$. Long division gives $G=G_0+tG_1+t^2G_2$, with $G_0=G|_{t=0}$ at fixed $g$ and
+\[
+ G_1=mw[(x^2-V_0^2)U_1-2(x-V_0)V_1],\qquad G_2=mw[B(rV_0-A)]^2/U .
+\]
+Let $\delta_i$ be the endpoint change of $G_i$ holding $g=g_0$, divided by $\Delta$ by polynomial division for $i=0,1$. Use a star for exchanged abilities. The secant of $G$ is $z_0+tz_1+t^2z_2$, with
+\[
+ z_0=\delta_0,\qquad z_1=\delta_1+G^*_{0,g}/6,\qquad
+ z_2\in\operatorname{range}(\Delta G^*_{0,gg}/72)+
+ \operatorname{range}(G^*_{1,g}/6)+\operatorname{range}(G_2').
+\]
+Use the control segment at exchanged abilities for the first two ranges and the exchange path for the last. In II, from $z_0,z_1$ subtract the odd part in $k$ at $q=g=0$ and $q$ times the linear coefficient in $q$ at $g=0$. Both cancel by summation.
+
+The exact interval checks for $z_1+tz_2$, with the explicit $z_0$ included below, give the following upper bounds on loss per unit $\Delta$. In I and III put $A_*=\Delta+2\ell$ and write $h,H$ for the initial offsets on the two signs. To reproduce the constant terms, sum
+\[
+ z_0=\frac{A_*(A_*^2+48k_0^2-60k_0q_0+12q_0^2)}{54}
+ +\sum_{i=\pm1}g_i^2(-A_*/4-i(k_0+q_0/2)-g_i/2)
+\]
+over the pair as displayed, setting $(k_0,q_0)=(K_0,0)$ in III. In II the centered single-report term is
+\[
+ z_0=A_*(A_*^2+48k^2)/108+q^2(A_*+4k)/9+2q^3/27
+ -g^2(A_*/4+k+q/2+g/2).
+\]
+The resulting bounds are
+\begin{align*}
+ \mathrm I&\quad .039b_0+.051q_0+.079(-k_0)_++ .113(-H)_++ .0058t
+                    +.0004A_*+.0067(-H)_++ .00002t,\\
+ \mathrm{II}&\quad .006K_0+.00275b_0+.0017|q|+.10\chi+.00062t,\\
+ \mathrm{III}&\quad .021025b_0+.0584K_0+.087(-h)_++ .0080003t+.000001e ,
+\end{align*}
+where in II $\chi=0$ on support and $\chi=[(-g_0)_++ .60Q-{\bf1}_{k=-K_0}2K_0/3]_+$ on opposition (label the branches separately at zero). For I bound the quadratic in $k_0,q_0$ below by $-6.75q_0^2$ and use $\max_{z\ge0}z(.115-z/2)<.0067$. In II use $z_0\ge-.0017K_0-.0002|q|-.0125\chi-.00002t$ by completing the square in $-g$. In III use $g^2(-A_*/4-g/2)\ge-A_*^3/108$ for $g\le0$. For $g>0$ use the localization. The remaining cost in III, from $S$, is at most
+$.00021\Delta+.00042K_0+.00009t+.000026e$
+by differentiating, using $|b|\le.30$, $|b'|\le.51t$ and
+$(mw)'\ge-\Delta/6-K_0/3-.011t-.02e$. This lower derivative bound for $S$ is nonpositive per branch and also applies if either mode omits it. Indeed in III, $M=1$, $B'=-1/2$ and $r'=-(1/2+t/6)$. Thus
+\[
+ b'=\frac{t}{1-tBr}\left[\tfrac16-b\left((r+B)/2+tB/6\right)\right],
+ \quad (mw)'=\frac{2p-x-c+2k}{6}-\frac{g}{2}+\frac{mt}{6}.
+\]
+Use $.355\le B\le.62$, $r=(2c-x+B)/3-g$, and the bounds on $g$ along the path.
+
+The gains cover all costs directly in I and III. In II opposition pays $.10\chi+.004Q$ plus $.12(b_0/3+2K_0/3+.07t)$ on the positive branch and at least $.10\chi+.004Q-.004K_0$ on the other. Since $\E|q|=2se(1-s)$, the weighted $.004Q$ covers both absolute-value terms at each history. The remaining net gain per unit is at least
+$.36(.12)(b_0/3+2K_0/3+.07t)-.004K_0-2(.006K_0+.00275b_0+.00062t)>0$.
+Thus III reaches $43215$ directly. I and II now have the strongest last and were settled in Sections~\ref{iii-weak}--\ref{iii-signed}.
+\subsection{Why a sign opens on the high domain}\label{iii-high}
+Assume $x_1\ge.60,\ x_2\ge.65$. By Certificate~\ref{iii-grid} we may restrict attention to increasing policies. For order $(o,b,c,d,e)$ of the ratios let $V(p)$ be the optimized continuation after one vote, oriented toward it, in units $(Q-1/2)/\lambda$. With the last three voters left, let $P(v)$ denote the agreement continuation and $H(h)$ the split continuation, so $H$ is even. These functions are convex in the indicated bias. For second support mass $w/b$ put
+\[
+ g=b-w,\quad L=1-tpw,\quad R=1+tpg,\quad h=(p-w)/L,\quad v=(p+g)/R .
+\]
+Then $bV(p)=\max_{0\le w\le b} F$, where $F=wR P(v)+gL H(h)$.
+
+\begin{vtest}[Opening band]\label{iii-band}
+$V(.175)>V(0)$. Every optimal opening has both bias magnitudes in $(.175,.65)$.
+\end{vtest}
+Write $y\le z$ for the two biases, so $y+z=o$. Compare $(y+z)V((y+z)/2)$ with $zV(y)+yV(z)$, using a fixed feasible policy for the first value. For any fixed continuation $V_*$ the score is separately affine in the four remaining ratios and bias, and quadratic in $t$. Its top coefficient is nonnegative at nonnegative bias. Indeed a winning reversal after agreement has three lower reports after support. After a split the two full paths to account for are support then two lower reports and opposition then two upper reports. Their product signs, including the second vote, are $-,-,+$ respectively, with the first two paths subtracted and the third added. Hence vertex chords suffice above.
+
+\file{lib/band.cpp} uses intervals of width $.1$ for each remaining ratio, $.25$ for $t$, and $40y=i+x,\ 40z=j+x'$ with $0\le x,x'\le1$, $23\le i+j\le39$, $i<7$ or $j\ge26$. These closed cells cover the complement, using a preceding interval at upper faces. The upper experiment at vertices uses $M=20$ and knots $s_j=-1+2j/M$ with weights $f_j(1+\sg\lambda x_i s_j)/(2M)$, $f_j=1$ at endpoints and 2 inside. Sampling from the normalized triangular hat at the observed knot reproduces the original density by linear interpolation. Consecutive hats are stochastically ordered, so a simulated upper tail is a mixture of increasing cuts. Fix the seeds and enumerate the cuts, integrating the last signal exactly.
+
+For the lower policy round masses to multiples of $1/1024$, propagate exact likelihoods, and use quadratic Bernstein coefficients in $t$ (middle control twice the midpoint less half the endpoint sum). With endpoint lower values $f,g$ of the sign support in bias, the affine support is bounded by $f+(x+x')(g-f)/2$ from below. After multiplication by $40(y+z)$ the two pure quadratic coefficients are $(g-f)/2$. Subtract $(g-f)/8$ at each middle-coordinate control of the half-grid values. Positive differences on all 2,408,448 tests prove the band. The secant uses the same bounds. Values use units $2^{-40}$ and the doubled middle coefficient loses two extra units for subtracted floors.
+
+\subsubsection*{Profiling the last three ballots}
+\lead{Agreement} For three ratios $a_i$, write $d_i=a_i(1-u_i)$ for reversal evidence and $\sigma_i$ for the elementary symmetric functions of the $d_i$. With $U=\prod u_i$, $A=\sigma_1+t\sigma_3$, $B=1+t\sigma_2$,
+\[
+ P(v)=v/2+\max U(A-vB).
+\]
+Take zero gain at or above the combined bias $a_1\op a_2\op a_3$. Otherwise positive gain forces $u_i>0$. The final reversal bias $\rho$ satisfies $d_1\op d_2\op d_3=v\op\rho$. Inverting \eqref{iii-R} gives
+\[
+ T_i=\sqrt{(1-3ta_i\rho)^2+8t\rho^2(1-ta_i^2)},\qquad
+ d_i=\frac{2(a_i-\rho)_+}{1+ta_i\rho+T_i}.
+\]
+The left side of the bias equation decreases weakly in $\rho$ and the right increases strictly. Thus stationarity identifies the unique maximizer, with $d_i=0$ on inactive seats. The formulas extend by limits at physical boundaries. At saturation the gain and its first derivative vanish. For the root bracket first rescale to largest ratio one. At $\rho\ge3/4$ an active $d_i$ cannot exceed $a_i/2$ by \eqref{iii-R}, whence $d_i\le a_i-\rho\le1/4$. This brackets the root in $[0,3/4]$. In this normalization $td_i\rho\le1/3$ by \eqref{iii-R} and monotonicity in $a_i,t$ of $td_i\rho$ at fixed $d_i$. The upper bracket includes zero when the optimum saturates.
+
+The slope is $1/2-UB$. For active seats set $h_i=1-td_i\rho,\ Z=1-t\rho^2,\ M_i=Z/(h_iT_i)$, and otherwise $M_i=0$ with $h_i=1$. Differentiating the bias identity gives $dv/d\rho=-(1-tv^2)(1+\sum M_i)/Z$ and hence
+\[
+ P''(v)=\frac{\rho^2(B-t\rho A)^3}{Z\prod_i[h_i\max(a_i,\rho)]}
+ \frac{\sum M_i}{1+\sum M_i}.
+\]
+At an activity change admit both one-sided curvatures. To verify the curvature put $G=B-t\rho A$, $E_i=1-td_i^2$. Then $(a_i-d_i)h_i=\rho E_i$ on active seats and $G^2(1-tv^2)=Z\prod E_i$. At an active seat,
+\[
+ (UB)_{d_i}=-UG/(\rho E_i),\qquad
+ \partial_\rho d_i=-E_i/(h_iT_i).
+\]
+Multiplying and summing gives $(UB)_\rho=UG\sum M_i/(\rho Z)$, which yields the displayed formula. For centered bounds differentiate the same identities on boxes with fixed active set, using $(\partial_{a_i}d_i)_\rho=h_i/T_i$ and $(\partial_t d_i)_\rho=\rho d_i(2d_i-a_i)/T_i$. Otherwise keep the direct enclosures.
+
+\lead{Split} Write the three ratios as $e,y,z$ in voting order with $y\le z$. Against default bias $b$, the last pair has optimal gain
+\[
+ G(b)=\max_{u,v\in[0,1]}uv\{D+E-b(1+tDE)\},\quad D=y(1-u),\ E=z(1-v).
+\]
+Write $L=uv(1+tDE)$, $V=uv(D+E)$ locally. Then $V\le\max(yu,zv)(1-L)\le z(1-L)$ since $1-L=v(1-u)+u(1-v)+(1-u)(1-v)(1-tyzuv)$. Thus $G=-b$ for $b\le-z$, and $G=0$ for $b\ge y\op z$. In between the maximum is positive and the coordinate optima as in \eqref{iii-R} identify it uniquely. For $z-b\ge y[2-tb(z+b)]$ take $u=1,\ zv=(z-b)/2$. Otherwise both are interior. Indeed $v=1$ would require $s=-b>y$ and $y+s\ge z[2-ts(s-y)]$, impossible for $s<z$. For the interior solution put $Y=1-tby,\ Z=1-tbz$ and
+\[
+ C=yu/Y=zv/Z,\qquad 3yu+2tb(yu)^2/Y=y+(z\op(-b)).
+\]
+Use the continuous root with denominator $3+\sqrt{9+8tb(y+(z\op(-b)))/Y}$. These equations follow by differentiating the gain in $u,v$. With $\ell=1+tyz(1-2u)(1-v)$ and $r=1+tyz(1-2v)(1-u)$,
+\[
+ G'=-L,\qquad
+ G''=\frac{C}{2yz}\left(\frac{(\ell+r)^2}{3+4tbC}+(tyz(v-u))^2\right)
+\]
+by implicit differentiation. For a capped test $G''=1/(2z)$, and for an affine piece it is zero. The first derivatives agree at joins. On the relevant negative-bias interval $|tb|\le.70$, $3+4tbC\ge4/(1+.70)-1>1.3$ (use the cap constraint or $yu\le y$).
+
+\lead{The remaining control at a split} At input bias $q$ put $m_s=e/2+sk,\ d_s=e-m_s,\ M_s=1+tsqd_s,\ b_s=(d_s+sq)/M_s$ for $s=\pm1$. Direct expansion gives the score multiplied by $e$ as
+\[
+ kq+e^2/4-k^2+\sum_s m_s M_sG(b_s).
+\]
+Set $A=(q-2k)/(1-2tqk)$, $\ell=1-L_+-L_-$ with subscripts denoting the two optimal pairs. The derivative in $k$ has sign of $A\ell+V_+-V_-$, since the positive multiplier is $1-2tqk$. For $A\ge z$ it is nonnegative by $b_+\ge A$, $V_+-A L_+\ge0$, $V_-\le z(1-L_-)$. At equality the sign is strict since $b_->-z$ and the latter bound is strict at the pair optimum. Indeed $q<e\op z$ in the physical range and $k<e/2$ at equality. Reflect at $A=-z$. The excluded interval cannot contain a maximum since $A$ decreases.
+
+\begin{vtest}[Third report]\label{iii-third}
+For physical input bias of magnitude at most $.70$, the split optimum is unique and interior, with continuous first derivative and bounded piecewise second derivatives.
+\end{vtest}
+In \file{lib/finite3/wide.cpp} normalize by the largest remaining ratio and reflect to $q\ge0$. With sorted normalized ratios $i,j,1$ use $i\ge.60,\ j\ge.65,\ q\le.70\min(i/.60,j/.65),\ tq^2\le.49$. Try all three first positions. For $|A|<z$ test strict inward signs at the endpoints $2k/e=\pm1$. At a possible zero of the derivative check
+\[
+ (1-tq^2)\left\{\frac{2\ell}{1-2tqk}-
+ (1-tq^2)\sum_s\frac{m_sG''(b_s)}{M_s^3}\right\}>.005 .
+\]
+This is minus the second derivative of the multiplied score at stationarity. Include both limiting curvatures at a join. Near $tb=1$ the small denominators can be avoided by $L,V\le(1+yz)^2(1-tb)/(2tbyz)$ in units with largest ratio one. Indeed for positive gain there, $N=y+z-b(1+tyz)\le(1+yz)(1-tb)$. For $b<1$ and $tb\ge.91$ the cap is excluded by $z-b\le1-b$ and $y[2-tb(z+b)]\ge.60(1-b)(2+b)$. For $b\ge1$ the left side is nonpositive and the right side is positive unless $t=b=z=1$, when $N=0$. For positive gain $Y,Z>0$. Multiply the interior equation by $Z$ and use $yu/Y=zv/Z$ to obtain
+\[
+ N=3Zyu+2tb(yu)(zv).
+\]
+Thus $uv\le N/(2tbyz)$, while $V,L\le(1+yz)uv$. In this enclosure the checker requires strict derivative sign only. Thus every root crosses down, proving uniqueness. Envelope differentiation on smooth pieces and matching first derivatives give the regularity asserted.
+
+\subsubsection*{Excluding terminal and constant second votes}
+For fixed maximizing continuations the sign of $F_w$ is that of $P_v(m)-H_h(m)$ where subscripts denote supporting lines at the indicated biases and $m=(p+g-w)/(1+tp(g-w))$. This applies also to optimal choices on unused branches.
+
+\begin{vtest}[Second endpoints]\label{iii-ends}
+For $.175\le p\le.65$ every maximizer has $0<w<b$ and $h>-.65$ in the original units.
+\end{vtest}
+At $w=b$, $m=h\in[-1,5/61]$. Test $P_{.175}(m)<(c+d+e)/8-tcde/32$ at both endpoints using the agreement equations. The left side bounds $P_p(m)$ by convexity, the right is achieved on a split by three signs. At $w=0$, $m=v$. For $p\in[l,r]$ of width $.01$ from $.17$ to $.65$, set $q=r+.10$, $v_0=(l+.60)/(1+.60t_+l)>q$ using the upper squared scale. Then $v\ge v_0$ and for any feasible split policy $H_*$
+\[
+ H_p(v)\le H(q)+(v-q)(H(q)-H_*(r))/.10 .
+\]
+A fixed agreement policy exceeds this at $v_0$ with larger slope. These are the two supporting-line checks in \file{lib/scalethree/support.cpp} and \file{opposition.cpp}. The split upper bound samples the first mass at multiples of $1/128$. For fixed pair rules its quadratic coefficient is $-c[1-L_+-L_-+tq(V_+-V_-)]\ge-2$, in the split notation above, since $0\le V_\pm\le1$ and $q\le.75$. Chords thus cost at most $1/(2\cdot128^2)$, also for the optimized value. At fixed controls the split scores are separately affine in the remaining ratios and $t$. Compare at vertices with the same two feasible policies throughout each cell.
+
+If $a=-h\ge.65$, write $\delta=m-h,\ s=a-\delta$. Then $0\le\delta\le1-a$, $v\ge\delta$. Indeed with $D=1+tpa,\ B=1-tp^2,\ Z=g/(1-tpw)$, we have $Z\le(1-a)/(1+p)$ and $\delta=ZD/(1+tpZ)$. Multiplying $v-\delta$ by $(1+tpZ)(D+tpZB)$ gives $p[D-taZ(2+tpa-tp^2+tpZB)]\ge0$ by $aZ\le1/[4(1+p)]$. Thus $P_v(-s)\le P_\delta(-s)$. For $P_\delta$ write $V_*=UA,\ L_*=UB$ in the agreement notation.
+
+Let $S_i$ be elementary symmetric functions of $c,d,e$, $j=.30,\ k=.70$. Having each voter oppose the favored sign with mass $j$ improves over following it by
+\[
+ M(a)=j^2[2k^2S_1-2tjk^3 S_3-a(3-2j+t(1-2j)k^2 S_2)] .
+\]
+Also $H(1)\le1/2+U_0$, $U_0=(1-t)/12$. At $t=1$ the state is known, and at zero revealing three full signals gives at most $\E(-1-\sum_i U_i)_+=1/12$ for independent uniforms, by convexity and symmetry in the ratios. Interpolate the fixed scores, affine in $t$ since there are just four likelihood factors. Consequently
+\[
+ H_h(-s)-s/2\ge M(a)+\frac{\delta}{1-a}(M(a)-U_0)
+    >V_*-s(1-L_*)=P_\delta(-s)-s/2 .
+\]
+The first bound uses the same line at $-a,-1$. The strict test needs only $a=.65,1-\delta$ by concavity since $M(1)\le U_0$. For $\delta=0$ omit the fraction. \file{terminal.cpp} checks these endpoints over sorted reversal evidences in $[0,.675]^3$, $0\le t\le1$, $0\le\delta\le.35$, inferring abilities from the coordinate equations. At inactive seats intersect $a_i\le\rho$ with the physical range. This proves the exclusion by decreasing $w$.
+
+\subsubsection*{One matrix inequality}
+Renormalize the final triple by its root mean square $S=\sqrt{(c^2+d^2+e^2)/3}$. Divide ratios, biases and values by $S$, replace $t$ by $T=tS^2$, and continue to use $b,p,w,g,L,R,h,v,m$ for the resulting quantities. Set
+\[
+ r=w/b,\quad D=1+Tp(g-w),\quad q=1-Tp^2,\quad J=H'(h),\quad K=P'(v).
+\]
+At stationarity
+\[
+ F_w/D=P(v)-H(h)-(v-m)K-(m-h)J=0,\qquad
+ V'=(1-\gamma)J+\gamma K,\quad\gamma=r(1-Tgm).
+\]
+These identities follow from $v-m=wq/(RD)$ and $m-h=gq/(LD)$. Put $a=1-Tw^2,\ c_*=1-Tg^2,\ X=(1-r)H''/L^3,\ Y=rP''/R^3,\ j=(K-J)/(bD)$. Differentiating $F$ before inserting the stationary identity gives
+\[
+ C=-F_{ww}/b=2jq-q^2(X+Y),\;B=F_{pp}/b=a^2X+c_*^2Y,
+ \;U=F_{pw}/b=j(1-T(g-w)^2)-q(aX+c_*Y).
+\]
+\begin{vtest}[Shape]\label{iii-shape}
+At every possible stationary point with $.175\le Sp\le.65,\ |Sh|\le.65$,
+\[
+ \begin{pmatrix}2V'-pB&\sqrt p\,U\\ \sqrt p\,U&C\end{pmatrix}\succ0 .
+\]
+\end{vtest}
+
+To reproduce this test enclose values, first derivatives and upper curvatures from the two scalar profiles. Use closed cells $T\in[j,j+1]/100$ and argument $\in[i,i+1]/200$, $0\le j<100$. For $|h|$ use $0\le i<206$ and for $v$ use $0\le i<530$, since $S>.633$, $Sv\le1.65$. Reverse only the slope for negative $h$. Retain limiting curvatures at a switch. The agreement table brackets the scalar $\rho$ root by monotonicity and uses the slope and curvature formulas above. The split table brackets the control by opposing derivative signs and applies the envelope correction $-F_{qk}^2/F_{kk}$ to the fixed-control curvature of the split objective, with its normalization restored. The two split curvature enclosures use direct differentiation of the stationary equation or an affine enclosure of the control with residual bounded on both faces. Interval hulls include all feasible normalized triples, so the bounds need not be simultaneously attained.
+In the split value calculation normalize first by the maximum and let $R$ be the resulting root mean square. The physical inputs are enclosed at $(qR,T/R^2)$ for normalized table argument $q$. Around a center root use a radius enclosing the integral of $|F_{ki}/F_{kk}|$ against the coordinate displacements, with $F$ here the split score. The strict radius test prevents first exit. Differentiate the optimized value once at fixed control, then include the control derivative in the slope. Use $R-R_0=(R^2-R_0^2)/(R+R_0)$ for the shared scale. In the affine curvature test use physical ratios $(c,y,z)$ with $c^2+y^2+z^2=3T$. Write $X=1-c^2,\ d=(z-y)^2$. For $T\ge.55$, $c^2\ge.36(3T)/2.36>.25$ and $d\le.16$. The last affine coordinate brackets the control. Strictly opposite residual signs on its faces and Certificate~\ref{iii-third} enclose the optimizing root for every feasible input.
+
+In \file{lib/dyadic.cpp} start with $p\in[.175,1.028]$, $b\in[.6,1.6]$, $0\le r\le1$ for each strength cell. Require
+\[
+ \max(.633,\sqrt T,.60/b,.175/p)\le S\le\min(1,1/b,.65/p).
+\]
+Discard physical impossibilities, empty joint cells and boxes excluding stationarity. Intersect the slope intervals using the stationary equation. Increasing a curvature subtracts a positive semidefinite rank-one matrix, so use both upper endpoints. At fixed other quantities the matrix is affine in the slopes. Test $C>0$ and positive determinant at all four corners. This finishes the matrix check in 2,680,078 leaves.
+
+\lead{From curvature to the opening} The eligible second controls form an interval since $h$ decreases in $w$. Every stationary point there crosses strictly downward, including at switches by the uniform bound on both limiting curvatures. The endpoint exclusions imply a unique optimum. On each smooth piece implicit differentiation gives $V''=B+U^2/C$ and the matrix implies $2V'-pV''>0$. There are finitely many pieces since the formulas, constraints and optimization over compact intervals are semialgebraic. At a persistent switch the switching argument is constant, so its derivative contributes zero. The slopes match and the finite uniform bounds with $C$ bounded away from zero give a Lipschitz $V'$ on the band.
+
+Return to original units. Convexity and Certificate~\ref{iii-band} give $V'>0$. Integration shows that $V'(p)/p^2$ decreases. Thus for $y<z=o-y$ in the band
+\[
+ \frac{\dd}{\dd y}\{zV(y)+yV(z)\}
+ =V(z)-V(y)+zV'(y)-yV'(z)
+ \ge\frac{V'(z)}{3z^2}(z-y)^3>0 .
+\]
+The unique optimal opening is therefore the sign, with $y=z=o/2$.
+\subsection{One exchange at a stationary point}\label{iii-transfer}
+On the high domain write $W=1-x_1$. In any outside order exchange the first rank from $\{1,5\}$ with the later voter nearest to it in rank. Let $\delta$ be the absolute ratio gap. We show strict improvement when $\delta>0$ by constructing a stationary continuation at the old order and a feasible continuation at the new one. The exchanged order need not itself be a candidate.
+
+\lead{A common polynomial} With ratios $(A,B,C,D,E)$ in seat order, let $\Pi=ABCDE$. Condition on an opening positive sign. Write $P=A/2-q,\ M=B-P$ for second support and opposition lengths, so the support mass is $P/B$. The split bias is $q/H$ with $H=1-tAP/2$. The third support mass on this split is $(C/2+k)/C$. For $\sigma=\pm1$ let $d_\sigma=C/2-\sigma k,\ m_\sigma=C-d_\sigma$. Use reversal lengths $y_i$ for $i=C,D,E$ on agreement and $z_{\sigma i}$ for $i=D,E$ after the split and report $\sigma$. Length means uniform mass times ratio. Put $l_i=i-y_i,\ h_{\sigma i}=i-z_{\sigma i},\ J=1+tAM/2$. Define
+\begin{align*}
+ B_3&=J(\textstyle\sum l_i+t\prod l_i)-(B+q)(1+t\textstyle\sum_{i<j}l_i l_j),\\
+ B_\sigma&=(H+t\sigma qd_\sigma)\textstyle\sum h_{\sigma i}
+                -(Hd_\sigma+\sigma q)(1+t\textstyle\prod h_{\sigma i}).
+\end{align*}
+Multiplying the corresponding likelihoods gives $G=\Pi(Q-1/2)/\lambda$ as
+\begin{align*}
+ G={}&A\Pi/4+AMDE\{H(C^2/4-k^2)+q(k-C/2)\}\\
+     &+AP B_3\prod y_i+AM\sum_\sigma m_\sigma B_\sigma\prod_i z_{\sigma i}.
+\end{align*}
+The first line follows the opening verdict on agreement and the third ballot on a split. The second adds the three disjoint reversal paths.
+
+\begin{vtest}[Common deviations]\label{iii-trans}
+For each of the 54 representatives there is a box of deviations common to the two policies. Both policies are interior throughout it and the original split bias has magnitude below $.40$. The old gradient has a zero in the box. On the whole box the new $G$ strictly exceeds the old for $\delta>0$.
+\end{vtest}
+
+\lead{Why this suffices} Interior stationarity of each unanimous continuation first gives a positive reversal bracket, by the coordinate equations, and identifies its optimum by \eqref{iii-R}. Indeed holding the other reversal votes fixed, the affine bracket has strictly positive derivative in the evidence. In the split calculation the two interior tests make $V<z(1-L)$ strict. Thus the outer derivative signs for $|A|\ge z$ in Section~\ref{iii-high} are strict here. The split first-order condition now identifies the optimum by Certificate~\ref{iii-third}. The second condition identifies the unique downward crossing of Section~\ref{iii-high} because its split bias is admissible. The opening sign is optimal there. Thus a better feasible continuation at the exchanged order contradicts global optimality.
+
+\subsubsection*{The two coefficient tests}
+The common method is to certify opposite signs of each stationary equation on opposite box faces and to bound the difference of the two payoffs at identical deviations. The Poincaré--Miranda theorem then supplies a common zero. We specify both box choices and the treatment of degeneracies.
+
+\lead{Positive strengths away from zero} In \file{lib/transfer/probe.cpp} partition $t$ at
+\[
+ 1/4096,\ 1/256,\ 1/32,\ 1/8,\ 3/8,\ 5/8,\ 13/16,\ 27/32,\ 28/32,\ 29/32,\ 30/32,\ 31/32,\ 1 .
+\]
+The enclosing ratio simplex has vertices with the first $j$ entries $1-410/1024$ and the rest one for $0\le j\le4$. Use midpoint subdivision, writing $\beta$ for barycentric coordinates on each child. The spread $W$ and gap $\delta$ are nonnegative linear forms. At the vertices choose centers for all nine actual controls of each order. Binary rational proposals from a numerical solve suffice. Interpolate affinely and add
+\[
+ \Delta q=v,\qquad\Delta k=v/4+b,\qquad
+ \Delta y_i=-v/4+r_i,\qquad
+ \Delta z_{\sigma i}=\sigma(b/3-v/4)+s_{\sigma i}.
+\]
+This invertible map uses nine independent deviations $\xi_i$ with $|\xi_i|\le R_iW$. Test interiority at the vertices for the extreme shifts, including $|q|<.40(1-uP/2)$ at strength upper endpoint $u$. Affinity extends these tests across the box.
+
+For the first two equations use $G_v,G_b$. For a reversal length $a$ with bracket $B_*$ use $B_*+a\partial_a B_*$, dropping positive factors. Homogenize all nine equations to degree nine in $(\beta,\xi)$ with $\sum\beta_i=1$ and the payoff to degree ten. For a quadratic $a+bt+ct^2$ on $[l,u]$ use Bernstein ordinates at the two endpoints and $a+b(l+u)/2+clu$ in the middle. For every monomial in the nonnegative barycentric coordinates use the ordinary homogeneous coefficient.
+
+Write the equations as $f=f_0+H_0\xi+N$, where $N$ starts at degree two in the deviations. Form coefficientwise majorants $E_j$ of $|N_j|$ by absolute values and $|\xi_i|\le R_i W$. With a fixed numerical preconditioner $P_0$, test at each ordinate and coefficient
+\[
+ R_i[W(P_0 H_0)_{ii}]>
+ |[(P_0 f_0)_i]|+\sum_{j\ne i}R_j|[W(P_0 H_0)_{ij}]|+
+ \sum_j |(P_0)_{ij}|[E_j].
+\]
+Test every monomial involving a vertex with $W>0$. At equality require all centers to be the sign policy. Its derivatives vanish since in every pivotal pattern the other four signs split evenly, with identical likelihood in the two states. The strict signs on the faces for $W>0$ imply nonsingularity of $P_0$ as well. A nonzero left null vector would pair positively with $P_0 f$ at a corner matching its signs.
+
+For the new minus old score combine coefficients of identical deviation monomials before bounding. Keep the signed constant, charge the absolute value for a monomial with an odd exponent, and charge only the negative part for all-even exponents. Substitute the radii. Test strict positivity at every degree-ten monomial containing a positive-gap vertex and at least two positive-spread factors with multiplicity. On the gap-zero face the two policies coincide because centers are required to agree there. Terms linear in spread vanish too. Nonconstant deviation terms already require one gap factor and one spread factor. For the constant part differentiate from equality. The controls contribute zero by stationarity and the fixed sign payoff is symmetric in the ratios. If $\delta>0$, a positive-gap vertex with positive weight contributes its pure tenth power. The check uses 11,411 leaves over the twelve slabs.
+
+\lead{Small strengths} For $0<t\le T=1/100$ use instead the exact integer test \file{lib/transfer/minorants.py}. Set
+\begin{align*}
+ q&=(6A-9B+C+D+E+V)/15,\qquad k=q/4+U/60,\\
+ y_i&=(C+D+E-B-q)/4+R_i/60,\\
+ z_{\sigma i}&=(D+E-C/2+\sigma(k-q))/3+S_{\sigma i}/60 .
+\end{align*}
+The deviations $V,U$ and the seven terminal coordinates $Z=(R_i,S_{\sigma i})$ are common to both orders. Use
+\[
+ |V|\le sW^2/4+2tW,\qquad |U|\le rW^2/4+5tW,\qquad |Z_i|\le14tW .
+\]
+Use $(r,s)=(6,4),(8,3),(24,5)$ for $21345,45312,42135$, respectively, $(8,5)$ for $12345$, $12435$, $12534$, $21534$, $32145$, $45123$, $54123$, $54213$, $54312$, and $(28,5)$ otherwise. Thus the caps are $1/4,5/4,.06$. They give $|q|<.257,\ |k|<.086$ by the displayed affine formulas. Also $P=A/10+3B/5-(C+D+E)/15-V/15$. Both second lengths exceed $.20$, the absolute split bias is below $.26$ and $|k-q|\le3|q|/4+1.25/60<.214$. Before terminal deviations the three agreement lengths are at least $(1.8-1-.257)/4$ and at least $(1.8-2+.6-.257)/4$ below each cap. The corresponding split margins are $(1.2-.5-.214)/3$ and $(1.2-1+.3-.214)/3$. All exceed $.06/60$.
+
+Use nonnegative coordinates $d_i=(x_{i+1}-x_i)/2$, $Y=1-5W/2$, so $L=Y+5\sum d_i=1$ and $W=2\sum d_i\le2L/5$ coefficientwise. Take the first two gradient rows in $V,U$. Within a reversal group of size $n$ precondition the bracket equations by $(n+1)I-\mathbf1\mathbf1^\top$, invertible with eigenvalues $1,n+1$. At degree zero in $t$ isolate the diagonal linear term of each row. Bound the remaining terms as follows.
+\begin{itemize}
+\item For a product of $m>0$ nonterminal deviations at $t=0$ select the factor with smaller zero-strength width relative to its cap. Charge its zero-strength width and the other caps, homogenizing by $W^2L^{m-1}$ after removing the width constant. Charge its $tW$ increment separately.
+\item For increments extract $t$, take $t\le T$ on the rest, and use $(a,b,c)W=(s/10+2T,r/10+5T,14T)W$ as bounds on the three types. Multiply by powers of $L$ to common degree. Subtract absolute coefficient bounds from the diagonal magnitude on the face. The resulting zero-order coefficients are nonnegative and the linear bounds are strictly positive on every monomial involving spread.
+\end{itemize}
+For the gain, first clip $V,U$ to their zero-strength widths and set terminal deviations to zero. The resulting lower polynomial at zero is nonnegative. A product of degrees $i,j,k$ contributes at most $W^{i+j+k}a^i b^j c^k$ in magnitude at $T$. For the clipping difference at degree zero in $t$ with $k=0$ subtract $(s/10)^i(r/10)^j$ from this multiplier by expanding around the clipped numbers. Even powers with positive coefficients cannot lose in this expansion. Keep the signed linear constant in $t$ and bound adverse higher terms by $t/T$ times their endpoint bounds. With $\ell=1$ if the first two seats are the two extremes and zero otherwise, the coefficient test is
+\[
+ W^\ell(G_{\rm new}-G_{\rm old})\ge10^{-5}t\delta W^{1+\ell}.
+\]
+Here terms have been homogenized to degree $11+\ell$ using $L$, with reference $\delta W^{1+\ell}L^9$. All 486 face tests and 54 gain tests pass. The two strength ranges overlap.
+\subsection{Conclusion and reproducibility}\label{iii-run}
+\lead{Closing the proof} Suppose a global optimum on the strict domain beats all six candidates. On the high region an exceptional optimum is excluded by the first part of Certificate~\ref{iii-grid}. For an increasing optimum the opening must be a sign. If an extreme rank is outside the final pair, Certificate~\ref{iii-trans} gives a strict improvement. On the intermediate region use the second part of Certificate~\ref{iii-grid}. In the weak region, if $x_4\le.20$ use the early-expert and inactivity comparisons. Otherwise apply the third part of the same certificate. Its median reduction can be made once, before testing the representative. All other omissions give a candidate by Sections~\ref{iii-weak}--\ref{iii-exchange}. This contradiction proves sufficiency. Continuity of the maxima extends it to the closed domain. The six strict witness gaps and the final-pair identity give precisely the family classification in Theorem~\ref{iii-thm}.
+
+\subsubsection*{A replay without saved bounds}
+Run \file{bash replay.sh} at the source root with Python 3, SymPy, Bash, and a C++20 compiler supporting signed 128-bit integers. The four scripts can also be run separately with Bash. Each creates a fresh directory and prints its location. Assertions must be enabled. Use IEEE binary64, nearest rounding, gradual underflow, correctly rounded square roots and no contraction or unsafe algebraic reassociation. No archived proof, stored value table, or subdivision list is read.
+
+\begin{center}\small
+\begin{tabular}{@{}lp{.70\linewidth}@{}}
+\toprule
+Entry point & Mathematical checks\\\midrule
+\file{local.sh}&Six witnesses against all 118 rivals each, the chord, signed derivatives, weak exchange and three strong exchanges.\\
+\file{stationary.sh}&The nine face equations and one gain per order at small strength, then all 54 orders on each of 12 slabs.\\
+\file{continuation.sh}&Opening, endpoint, terminal and third-report tests. Rebuilds 53,000 agreement rows, 20,600 split value rows and 18,830 split curvature rows for the matrix test.\\
+\file{orders.sh}&Regenerates the bounds and feasible policies for Certificate~\ref{iii-grid} by the continuous mass calculation in Section~\ref{iii-comp}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\lead{Arithmetic} The local polynomial checks use rational arithmetic or integer endpoints rounded outward. A box is covered by its closed children. A Bernstein sign test uses the coefficients after the substitution $x=(l+rz)/(1+z)$ and clearing positive denominators. For a polynomial of degree $d$ this replaces $x^j$ by $(l+rz)^j(1+z)^{d-j}$ and covers the upper endpoint by the leading coefficient. The larger stationary boxes round each binary interval operation to the adjacent outer floating-point numbers. For the split continuation the basic absolute padding $2^{-36}$ exceeds a rounding unit at the checked magnitude limit $2^{15}$. The agreement oracle uses $2^{-39}$ at magnitude at most $2^{13}$. For the scalar root probe the discriminant error is below $5\cdot10^{-14}$ by propagating unit roundoff $2^{-53}$ with $a_i,t\le1$ and $\rho\le.75$. Pad by $2^{-42}$ before the square root and again after division by the denominator of at least one. With the displacements fixed, the cleared equation $A(1+tv\rho)-B(v+\rho)=0$ is quadratic in $t$. Use endpoints for its maximum and Bernstein coefficients for a lower bound. For trial biases up to $3$ all three coefficient errors after conversion are below $10^{-12}$, covered by $2^{-36}$. The auxiliary affine calculation keeps the nonlinear remainder in an interval and pads the bounded linear coefficients. The matrix test encloses all binary endpoints by floor and ceiling on the lattice $2^{-40}\mathbb Z$ and uses integer intervals. These statements concern finite numerical enclosures, including their rounding rules. The proof has no assumption that a numerical optimizer finds a global optimum.
+
+\subsubsection*{Order comparison meshes}
+Ratios are measured in units $1/D$, strengths in $1/64$ before squaring. In each row $h$ is the side length in ratio units, $e$ the tie shift in those units, and $T_0$ the initial bias density. The last two columns give counts for the supplied run. A delegated comparison passes to all its ordered children and is counted as proved only there.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Stage & $D$ & $h$ & $e$ & $T_0$ & Tolerance & Proved & Delegated\\\midrule
+High &20&1&0&128&1300&143,360&0\\
+Middle 1 &80&4&2&112&1500&3,109,684&46,994\\
+Middle 2 &80&2&1&256&600&499,918&72,232\\
+Middle 3 &80&1&1&416&240&904,998&46,369\\
+Middle 4 &320&2&2&512&150&1,127,102&4,069\\
+Middle 5 &320&1&1&1280&40&95,290&0\\
+Weak 1 &80&2&1&176&900&679,438&120\\
+Weak 2 &80&1&1&1600&35&2,736&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+For high and the first two middle stages use strength knots $0,24,36,44,52,56,60,64$. Middle 3 adds $16,32,40,48$. Middle 4 adds $12,20,28,34,54,58,62$. Middle 5 bisects each inherited strength interval at its integer midpoint. Weak 1 uses $0,16,24,32,40,48,56,64$. Weak 2 cuts every four units starting at 12. Ratio bisection retains closed children with sorted lower corners. A discarded unsorted child contains no strictly ordered point in its interior. Shared boundaries follow by the closed tests on retained children.
+
+At a strength knot $j$ round $T_0$ up to the next multiple of $j/\gcd(j,64)$, keeping it unchanged at zero. For cutoff mass $s=i/2^{14}$ the update uses integers with evidence numerator $\pm x D i$ or $\pm x D(2^{14}-i)$ over $D2^{14}$. The score bound in \file{adaptive.cpp} can stop subdividing when the quadratic upper estimate lies within the listed tolerance in $10^{-9}$ units of a sampled value, or at adjacent mass indices. In every case retain the rigorous upper bound including the remaining curvature term when required. Cached suffixes only reuse computations with identical inputs.
+
+\file{cover_check.cpp} enumerates the ordered cells and forms all requested keys. It checks the upper tables with the forward calculation of \file{geometry.hpp}. Success on an internal box covers it completely. Otherwise try smaller boxes using their own feasible policies on the normalized lattice of width $1/1024$ in each of the four ratios and in squared strength. Unfinished comparisons pass to the next stage. The verifier rejects an unfinished final stage. The replay generated 9,816,464 upper bounds. Floating-point proposal choices may affect intermediate counts. Only the bounds, complete coverage and zero final remainder constitute the certificate.
+
+\lead{Independent checks} Run \file{bash audit.sh} to regenerate all certificates. The second verifier uses state weights, backward policy evaluation and a separate coverage test. A Schur-complement calculation checks the same scalar tables on a different partition. The stationary identities are checked against the nine histories.
+
+\lead{Correction} In Section~\ref{iii-high}, $y=z=b=1,\ t=.95,\ u=v=.01$ gives positive gain, so $b=1$ alone does not imply saturation. For $y=.6,\ z=b=1,\ t=.99$, $yu>.15$ gives $2tb(yu)^2>N=.006$. The corrected product identity proves precisely the bound used by \file{lib/finite3/base.hpp}.
+
+\medskip
+{\small\textbf{Model reference.} S.~Alpern and B.~Chen, Optimizing voting order on sequential juries: a median voter theorem and beyond, \emph{Social Choice and Welfare} 58 (2022), 527--565. \href{https://doi.org/10.1007/s00355-021-01370-7}{doi 10.1007/s00355-021-01370-7}. The measurable joint optimization and the six-order result above are the subject of this note.}
+\par\endgroup

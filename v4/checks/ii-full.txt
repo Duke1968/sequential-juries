@@ -1,0 +1,125 @@
+Replay workspace <temporary-directory>
+[PASS] p 8 cells 1024 failed 0 min 0.002847186 at 9 9 9 9 3
+[PASS] p 7 cells 1024 failed 0 min 0.001822970 at 9 9 9 9 3
+[PASS] 2408448 tests, minimum 0.00799708
+[PASS] excluded 2680 verified 37634 margin 20/100000000 max depth 26
+[PASS] verified 246 upper values 1546 min 123461066 depth 4
+[PASS] 1000000 physical-scale comparisons
+[PASS] j0 leaves 1501
+[PASS] j1 leaves 1540
+[PASS] j2 leaves 1635
+[PASS] j3 leaves 1667
+[PASS] j4 leaves 1781
+[PASS] j5 leaves 1822
+[PASS] j6 leaves 1914
+[PASS] j7 leaves 1967
+[PASS] j8 leaves 2095
+[PASS] j9 leaves 2134
+[PASS] j10 leaves 2279
+[PASS] j11 leaves 2341
+[PASS] j12 leaves 2492
+[PASS] j13 leaves 2557
+[PASS] j14 leaves 2745
+[PASS] j15 leaves 2813
+[PASS] j16 leaves 3007
+[PASS] j17 leaves 3054
+[PASS] j18 leaves 3300
+[PASS] j19 leaves 3407
+[PASS] j20 leaves 3675
+[PASS] j21 leaves 3772
+[PASS] j22 leaves 4102
+[PASS] j23 leaves 4232
+[PASS] j24 leaves 4568
+[PASS] j25 leaves 4711
+[PASS] j26 leaves 5127
+[PASS] j27 leaves 5321
+[PASS] j28 leaves 5856
+[PASS] j29 leaves 6057
+[PASS] j30 leaves 6694
+[PASS] j31 leaves 6965
+[PASS] j32 leaves 7750
+[PASS] j33 leaves 8070
+[PASS] j34 leaves 9002
+[PASS] j35 leaves 9383
+[PASS] j36 leaves 10738
+[PASS] j37 leaves 11159
+[PASS] j38 leaves 12913
+[PASS] j39 leaves 13536
+[PASS] j40 leaves 15958
+[PASS] j41 leaves 15003
+[PASS] j42 leaves 15588
+[PASS] j43 leaves 14577
+[PASS] j44 leaves 15357
+[PASS] j45 leaves 14512
+[PASS] j46 leaves 15205
+[PASS] j47 leaves 14411
+[PASS] j48 leaves 15349
+[PASS] j49 leaves 14438
+[PASS] j50 leaves 15433
+[PASS] j51 leaves 14806
+[PASS] j52 leaves 15714
+[PASS] j53 leaves 15324
+[PASS] j54 leaves 16341
+[PASS] j55 leaves 14711
+[PASS] j56 leaves 15586
+[PASS] j57 leaves 15355
+[PASS] j58 leaves 16090
+[PASS] j59 leaves 16169
+[PASS] j60 leaves 16147
+[PASS] j61 leaves 15756
+[PASS] j62 leaves 15077
+[PASS] j63 leaves 14219
+[PASS] j64 leaves 13644
+[PASS] j65 leaves 13097
+[PASS] j66 leaves 12777
+[PASS] j67 leaves 12656
+[PASS] j68 leaves 12367
+[PASS] j69 leaves 12262
+[PASS] j70 leaves 12234
+[PASS] j71 leaves 12174
+[PASS] j72 leaves 12132
+[PASS] j73 leaves 12268
+[PASS] j74 leaves 12349
+[PASS] j75 leaves 12443
+[PASS] j76 leaves 12650
+[PASS] j77 leaves 12852
+[PASS] j78 leaves 13207
+[PASS] j79 leaves 12947
+[PASS] j80 leaves 11776
+[PASS] j81 leaves 11102
+[PASS] j82 leaves 10370
+[PASS] j83 leaves 9533
+[PASS] j84 leaves 8993
+[PASS] j85 leaves 8641
+[PASS] j86 leaves 8265
+[PASS] j87 leaves 7966
+[PASS] j88 leaves 7714
+[PASS] j89 leaves 7494
+[PASS] j90 leaves 7346
+[PASS] j91 leaves 7226
+[PASS] j92 leaves 7055
+[PASS] j93 leaves 6819
+[PASS] j94 leaves 6764
+[PASS] j95 leaves 6696
+[PASS] j96 leaves 6466
+[PASS] j97 leaves 6473
+[PASS] j98 leaves 6410
+[PASS] j99 leaves 6415
+[PASS] Full central shape replay
+[PASS] (25, 50, 60, 65, 70) ['23415', '23451'] trial 368635456644747225862181/488281250000000000000000 rivals <= 48316569/64000000 refined 0 worst 24315
+[PASS] four candidates <= 9661661/12800000
+[PASS] (35, 60, 75, 85, 90) ['32415', '32451'] trial 637792176765127503623113/781250000000000000000000 rivals <= 104493289/128000000 refined 0 worst 23415
+[PASS] four candidates <= 104491467/128000000
+[PASS] (10, 18, 19, 27, 31) ['24315', '24351'] trial 9460260198523716699374321669933/15625000000000000000000000000000 rivals <= 5078933/8388608 refined 10 worst 32415
+[PASS] four candidates <= 10157859/16777216
+[PASS] (11, 18, 21, 23, 30) ['42315', '42351'] trial 18798144800193404347915360921013/31250000000000000000000000000000 rivals <= 10092133/16777216 refined 10 worst 34215
+[PASS] four candidates <= 10092133/16777216
+[PASS] (10, 20, 50, 70, 90) ['34215', '34251'] trial 386927041053846217289/500000000000000000000 rivals <= 198086961/256000000 refined 0 worst 43215
+[PASS] (20, 30, 40, 60, 80) ['43215', '43251'] trial 289944640515996679/390625000000000000 rivals <= 190001223/256000000 refined 0 worst 34215
+[PASS] all six prefixes necessary, modulo final interchange
+[PASS] (50, 60, 65, 25, 70) 118 others <= 2264817787/3000000000 trial 368635456644747225862181/488281250000000000000000 refined 0
+[PASS] (75, 60, 85, 35, 90) 118 others <= 2449024429/3000000000 trial 637792176765127503623113/781250000000000000000000 refined 0
+[PASS] (18, 27, 19, 10, 31) 118 others <= 3405687727/5625000000 trial 9460260198523716699374321669933/15625000000000000000000000000000 refined 10
+[PASS] (23, 18, 21, 11, 30) 118 others <= 3383648359/5625000000 trial 18798144800193404347915360921013/31250000000000000000000000000000 refined 10
+[PASS] (50, 70, 20, 10, 90) 118 others <= 1160652317/1500000000 trial 386927041053846217289/500000000000000000000 refined 0
+[PASS] (60, 40, 30, 20, 80) 118 others <= 445308079/600000000 trial 289944640515996679/390625000000000000 refined 0

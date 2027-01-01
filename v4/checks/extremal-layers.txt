@@ -1,0 +1,4 @@
+[PASS] curvature and interior optimum 1 floor x 10^24 22458856468155948797202
+[PASS] curvature and interior optimum 2 floor x 10^24 29079064622356830387273
+[PASS] weak blocks 1 158 intervals, all counts and orders, including arbitrary lower tail with 120 nearby
+[PASS] weak blocks 2 125 intervals, all counts and orders, including arbitrary lower tail with 120 nearby

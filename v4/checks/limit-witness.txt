@@ -1,0 +1,9 @@
+[PASS] limiting lower bound 1 22458856468155948 / 10^18
+n >= 327 bound floor at scale 10^9 21944045
+n >= 487 bound floor at scale 10^9 22444790
+n >= 647 bound floor at scale 10^9 22458472
+[PASS] limiting lower bound 2 29079064622356830 / 10^18
+n >= 261 bound floor at scale 10^9 28636080
+n >= 389 bound floor at scale 10^9 29069597
+n >= 517 bound floor at scale 10^9 29078862
+[PASS] three small exhaustive rational grids

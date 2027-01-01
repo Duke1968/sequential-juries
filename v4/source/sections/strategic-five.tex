@@ -1,0 +1,126 @@
+\input{sections/method}
+\subsection{Two strategic characterizations}\label{sec:strategic-five}
+The honest argument uses the fact that the deciding vote identifies the posterior favorite. A strategic plan may sacrifice that property. Instead we compare the best attainable continuation scores. Write
+\[
+ \mathcal W=\{\word{234},\word{243},\word{324},
+                 \word{342},\word{423},\word{432}\},
+ \qquad P_w=\{w\word{15},w\word{51}\}.
+\]
+A prefix in \(\mathcal W\) uses precisely the three intermediate ranks. In the final pair the strongest and weakest voters can be interchanged.
+
+\begin{theorem}[Increasing thresholds]\label{thm:inc}
+For every \(0\le a_1\le\cdots\le a_5\le1\),
+\[
+ \max_{\pi\in S_5}\modscore{II}_\pi(a)=
+ \max_{w\in\mathcal W}\modscore{II}_{w15}(a).
+\]
+A family is sufficient for Model II if and only if it meets every \(P_w\).
+\end{theorem}
+\begin{theorem}[Measurable binary rules]\label{thm:meas}
+For every \(0\le a_1\le\cdots\le a_5\le1\),
+\[
+ \max_{\pi\in S_5}\modscore{III}_\pi(a)=
+ \max_{w\in\mathcal W}\modscore{III}_{w15}(a).
+\]
+A family is sufficient for Model III if and only if it meets every \(P_w\).
+\end{theorem}
+\begin{corollary}\label{cor:families}
+In each strategic model the minimum cardinality is six. There are \(2^6=64\) minimum families, identical across the two models. There is a unique smallest family closed under the final interchange. It contains twelve words.
+\end{corollary}
+\begin{proof}
+The six pairs are disjoint. By the theorems, one representative from each is necessary and sufficient. Closure requires the other member of every represented pair.
+\end{proof}
+
+\paragraph{Necessity for both theorems.}
+Table~\ref{tab:pairs} shows why a smaller universal list fails. For each row the witness is an increasing policy. Its accuracy exceeds an upper bound for all measurable policies on all 118 orders outside the pair. By Lemmas~\ref{lem:orient} and~\ref{lem:commute}, exactly that pair wins under either class. The strict gaps persist under small perturbations. The upper bound can cover both models because the lower witness belongs to the smaller class.
+\begin{table}[ht]
+\centering\small
+\caption{Profiles that force each pair. The last column gives strict lower bounds on the advantage of a feasible policy over all outsiders, in units of \(10^{-10}\). The policy masses and certificate are in Appendices~\ref{pr:pairs} and~\ref{pr:measurable}.}\label{tab:pairs}
+\begin{tabular}{@{}cllr@{}}
+\toprule
+\(w\)& \(100a\) & All winners & Lower bound\\\midrule
+234 & \((25,50,60,65,70)\) & \word{23415}, \word{23451} & 159626\\
+243 & \((10,18,19,27,31)\) & \word{24315}, \word{24351} & 11186\\
+324 & \((35,60,75,85,90)\) & \word{32415}, \word{32451} & 179311\\
+342 & \((10,20,50,70,90)\) & \word{34215}, \word{34251} & 757104\\
+423 & \((11,18,21,23,30)\) & \word{42315}, \word{42351} & 14144\\
+432 & \((20,30,40,60,80)\) & \word{43215}, \word{43251} & 688335\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Sufficiency in Theorem~\ref{thm:inc}]
+When \(a_5=0\) the assertion is immediate. Otherwise put \(x_i=a_i/a_5\) and \(t=a_5^2\). Appendix~\ref{pr:increasing} proves the following two reductions by calibrated upper estimates for continuations and an exchange of stationary policies.
+\begin{enumerate}
+\item On \(x_1\le .60\) or \(x_2\le .65\) the weak-region comparison bounds the best outside score by the best score on the six pairs. This argument allows the first threshold to differ from zero.
+\item On the complementary region, suppose an optimum omits one extreme ability from the last pair. Assign each extreme rank to the last occurrence of its value. The earlier of the two designated ranks can be exchanged with a later, different ability by the stationary-policy comparison. The proof checks that the stationary continuation being compared attains the fixed-order optimum. The resulting improvement is strict.
+\end{enumerate}
+The second case is impossible unless both extreme values are represented in the last pair. If all abilities coincide all words tie. Otherwise relabel any ties to put ranks 1 and 5 there. Interchange the pair if necessary. This proves the claim on the entire closed domain.
+\end{proof}
+
+\begin{proof}[Sufficiency in Theorem~\ref{thm:meas}]
+By Lemma~\ref{lem:orient} the policy space can be represented by a finite collection of cubes, one for each assignment of orientations. A test with both orientations allowed can invalidate the previous exchange by changing the continuation on the other branch. The separate comparison in Appendix~\ref{pr:measurable} works on the following cover.
+\begin{enumerate}
+\item For \(x_1\ge .60,\ x_2\ge .65\), a certificate excludes exceptional optima involving reversed tests. The stationary comparison for the remaining increasing policies is supplied in the same appendix.
+\item Outside that region with \(x_2\ge .05\), the upper experiment bounds the optimized scores of the outside orders. The lower estimates come from feasible candidate policies. The suffix exchange used to reduce the comparisons allows either orientation.
+\item For \(x_2\le .05\) one must also control a reversed weak ballot. The estimates for two weak voters, the signed comparisons and the residual exchanges cover this range, including \(x_3\ge .95,\ t\le .25\).
+\end{enumerate}
+These comparisons prove sufficiency on the strict domain. The maximum of finitely many continuous values is continuous. Taking limits from strictly ordered profiles proves the claim on the closed domain. The proof requires no assertion that every tied optimum belongs to a displayed pair.
+\end{proof}
+
+\input{sections/openings}
+\subsection{When the optimal orders disagree}
+Theorems~\ref{thm:inc} and~\ref{thm:meas} describe the same decision problem at the level of a shortlist. They differ at the level of a decision.
+
+\begin{proposition}[Three pairwise disjoint sets of winners]\label{thm:separate}
+Let \(\widehat a=(.071,.072,.241,.374,.419)\). Throughout
+\(\|a-\widehat a\|_1\le3\cdot10^{-6}\),
+\[
+ \winners{I}(a)=\{\word{34512},\word{34521}\},\quad
+ \winners{II}(a)=P_{432},\quad
+ \winners{III}(a)=P_{342}.
+\]
+At the center the optimized accuracy in Model III strictly exceeds the best accuracy achievable in Model II.
+\end{proposition}
+\begin{proof}
+For the honest comparison, enlarge the ball to the box of coordinate deviations at most \(3\cdot10^{-6}\). The first three voters in \word{34521} always see an incoming magnitude below their respective abilities. After the three ballots, the posterior magnitude exceeds \(.095429\) on every live history. Both remaining abilities are below \(.073\), so the last two jurors copy. The two suffix orders tie. On the entire box,
+\[
+ \rho(\word{34521})>.631800,\qquad
+ \rho(\word{24531})<.630234 .
+\]
+Theorem~\ref{thm:five} and Corollary~\ref{five:ties} therefore give exactly the first pair. Appendix~\ref{pr:reversal} details the interval arithmetic.
+
+The strategic comparisons use all 120 orders, independently of either strategic sufficiency theorem. Each row compares a feasible policy with every admissible policy outside the winning pair at the center.
+\begin{center}
+\begin{tabular}{@{}clccc@{}}
+\toprule
+Model & Word & Feasible value & Outside upper bound & Gap exceeds\\\midrule
+II & \word{43215} & \(>.634076350\) & \(.634074800\) & \(1.550\cdot10^{-6}\)\\
+III & \word{34215} & \(>.634081852\) & \(.634079617\) & \(2.235\cdot10^{-6}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second policy reverses only the opening sign. All subsequent thresholds are increasing. The best upper bound needed over \emph{all} Model II orders is \(.634077122\). Appendix~\ref{pr:reversal} gives the policies, the integer calculations and their error bounds.
+
+In either state the total variation distance between the signal laws with abilities \(h,h'\) is \(|h-h'|/4\). Coupling the independent signals bounds the change in any fixed policy's accuracy by \(\|a-\widehat a\|_1/4\). Maximization preserves that bound. Thus a gap between two optimized orders falls by at most \(1.5\cdot10^{-6}\) on the stated ball. Both margins survive, and Lemma~\ref{lem:commute} preserves the ties within each pair.
+\end{proof}
+
+Reversing a sign interchanges the evidence attached to the opening labels. The remaining voters can interpret either code. The majority rule counts the opening label toward a specific quota, so the two encodings do not leave the continuation problem unchanged. This constraint explains why an order theorem for one admissible class needs a new comparison for the other.
+
+\paragraph{Holding the order fixed.}
+The three models also differ if the committee chooses the order first and only then considers the ballot rule. For the same profile, the following are exact floors computed with \path{anc/profile.py}. Consecutive rows within each group exchange only the last two voters.
+\begin{center}
+\begin{tabular}{@{}lcr@{}}
+\toprule
+Optimal under & Order & \(\lfloor10^{12}\rho(\pi)\rfloor\) under honest voting\\\midrule
+I & \word{34521} & 631849287374\\
+I & \word{34512} & 631849287374\\\addlinespace
+II & \word{43251} & 606399475699\\
+II & \word{43215} & 599781208908\\\addlinespace
+III & \word{34251} & 619518888740\\
+III & \word{34215} & 603206049465\\
+\bottomrule
+\end{tabular}
+\end{center}
+The honest winners tie because the final pair always copies. At each strategic winner, changing the order of the pair changes the honest accuracy. The strategic interchange works because the team can move the tests with the jurors. An honest juror must instead use the posterior at the new seat. Thus even a committee that knows which two voters should act last needs to specify how their ballots will be chosen.
+\par

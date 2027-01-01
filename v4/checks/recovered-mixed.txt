@@ -1,0 +1,5 @@
+[PASS] 14 symbolic moment and derivative identities
+[PASS] split-history bounds, marginal gains and adjacent exchanges
+[PASS] late-order margin 3677/102400 and both prefix replacement bounds
+[PASS] 636 live prefix paths, including an informative split-history suffix
+[PASS] 362880 words, unique 567894321, gap >=858397133/2^61

@@ -1,0 +1,6 @@
+[PASS] n = 9, 45543 nodes, depth 31
+[PASS] n = 11, 172575 nodes, depth 33
+[PASS] n = 13, 748453 nodes, depth 38
+[PASS] n = 15, 2453605 nodes, depth 42
+[PASS] n = 17, 5661111 nodes, depth 46
+[PASS] n >= 19, 9175705 nodes, depth 48

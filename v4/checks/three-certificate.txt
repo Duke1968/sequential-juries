@@ -1,0 +1,11 @@
+[PASS] branch optimization, stationary Hessian and radical identity
+[PASS] curvature 105 positive and 70 excluded boxes, depth 20
+[PASS] curvature 53 positive and 23 excluded boxes, depth 14
+[PASS] both slope bounds
+[PASS] L lower, 168 nonzero positive coefficients
+[PASS] L upper, 70 nonzero positive coefficients
+[PASS] radical separation, 1080 nonzero positive coefficients
+[PASS] discriminant lower, 4358 nonzero positive coefficients
+[PASS] discriminant upper, 2321 nonzero positive coefficients
+[PASS] reversed first vote, three nonnegative polynomial signs
+[PASS] strategic median first for all strict triples with equal priors

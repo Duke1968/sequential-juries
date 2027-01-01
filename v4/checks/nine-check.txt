@@ -1,0 +1,5 @@
+[PASS] X,Y,Z 14/39 - 7*e/39 14/39 - 7*e/39 14/39 - 7*e/39 five comparisons, positive coefficients 38
+[PASS] X,Y,Z 5/13 - 5*e/26 14/39 - 7*e/39 16/39 - 8*e/39 five comparisons, positive coefficients 38
+[PASS] X,Y,Z 5/13 - 5*e/26 5/13 - 5*e/26 5/13 - 5*e/26 five comparisons, positive coefficients 38
+[PASS] four narrow comparisons, positive coefficients 16
+[PASS] 19 independent positive Bernstein tests, affine and moment identities

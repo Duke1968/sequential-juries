@@ -1,0 +1,3 @@
+[PASS] five extensions and five oriented exchanges
+[PASS] first numerator 93750 C-D between 50215935702871619 and 50215935702871636 over 2^85
+[PASS] first numerator 99000 C-D between -897157500298633444 and -897157500298633428 over 2^85

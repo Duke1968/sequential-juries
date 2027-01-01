@@ -1,0 +1,27 @@
+\clearpage
+\subsection*{From the results to a choice of order}
+The relevant comparison depends on what is held fixed. For a committee with specified signal distributions the goal may be one optimal order, all optimal orders, or an order whose accuracy is uniformly close to optimal. The following distinctions are useful when implementing the results.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.215\linewidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{.19\linewidth}@{}}
+\toprule
+Question & Decision rule or guarantee & Main result\\\midrule
+Which order wins at three? & Open with the median ability. Under either strategic criterion the last two seats are interchangeable. & Theorem~\ref{thm:three}\\[4pt]
+Which honest order wins at five? & Compare two stopped trees. Check the live histories at the final pair to recover every tie. & Theorem~\ref{thm:five} and Corollary~\ref{five:ties}\\[4pt]
+Which strategic order wins at five? & For each permutation of the three intermediate abilities, optimize the contingent votes with the extremes last. & Theorems~\ref{thm:inc} and~\ref{thm:meas}\\[4pt]
+Does enlarging the policy class preserve the winner? & At the introductory profile all three winning sets are disjoint. This persists under perturbation. & Proposition~\ref{thm:separate}\\[4pt]
+What changes at seven and nine? & Eight honest comparisons suffice at seven. At nine, the 48 compulsory orders give a lower bound. The proof also identifies exact regional lists. & Theorems~\ref{sev:main} and~\ref{thm:nine}\\[4pt]
+How long can the strongest voter wait? & For each ordering of the remaining voters, bound the insertion point by the last possible time one side comes within one vote of victory, plus one. & Theorem~\ref{ins:main}\\[4pt]
+What does it cost to choose ADO? & Bound the worst shortfall in probability and the worst fraction of optimal accuracy lost. & Theorems~\ref{thm:loss-small}--\ref{thm:loss-leaders}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\paragraph{Interpreting the loss guarantees.}
+At five voters the worst absolute loss is about \(0.026244\) percentage points. The worst relative loss is about \(0.042169\%\) of optimal accuracy. At seven the corresponding numbers are \(0.103071\) percentage points and \(0.152697\%\). The bounds for all larger odd juries imply that ADO preserves at least \(95.5\%\) of the optimal honest accuracy. These comparisons allow the competing order to depend on the abilities. Both orders use honest voting on the same profile.
+
+\paragraph{How the proofs fit together.}
+The analytical five-voter argument also enters the seven-voter proof. The two strategic proofs share the signal experiment, the final interchange and the necessity witnesses. Their upper comparisons differ. The large-jury loss bounds need no solution of the order problem at nine or beyond. A \hyperref[proofguide]{guide to the appendices} follows the conclusions. The \hyperref[sec:materials]{reproducibility notes} identify the supporting calculations.
+\clearpage
+\par

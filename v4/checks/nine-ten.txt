@@ -1,0 +1,38 @@
+[PASS] 5101 adversarial vectors × 58 rivals, 778 exact comparisons including 6 full permutation scans, posterior identity
+[PASS] low_drop cover 1743681 nodes
+[PASS] low_drop alternate 1758105 nodes
+[PASS] rotation cover 210758 nodes
+[PASS] rotation alternate 154602 nodes
+[PASS] low 529 chart points on both meshes, 299 with copying, 49 with negative hinges, 2116 exact tails, stopped and unrestricted
+[PASS] near 120 chart points on both meshes, 0 with copying, 65 with negative hinges, 480 exact tails, stopped and unrestricted
+[PASS] 5101 adversarial vectors × 58 rivals, 778 exact comparisons including 6 full permutation scans, posterior identity
+[PASS] 288 signed comparisons with and without stopping, exterior reversal
+[PASS] total 723316 nodes
+[PASS] total 698704 nodes
+[PASS] 72 Bernstein coefficients and four identities
+[PASS] 96 direct signed comparisons, opening gain, old bonus and stopped transfer
+[PASS] 231549 nodes 115775 accepted 0 skipped 33 depth
+[PASS] 228675 nodes 114338 accepted 0 skipped 35 depth
+[PASS] 14 signed, moment, transport, curvature and endpoint identities
+[PASS] second moment convexity, mixed slope endpoints and concavity
+[PASS] ascending unanimity comparisons without dividing by the ability gap
+[PASS] independent 44-bit cover, 88580 leaves, depth 32, margin 2255221/17592186044416
+[PASS] 5101 adversarial vectors × 58 rivals, 778 exact comparisons including 6 full permutation scans, posterior identity
+[PASS] 72 Bernstein coefficients and four identities
+[PASS] mode 0, 96 signed checks, 61 laws with copies, single-rival failures [0, 0]
+[PASS] mode 1, 96 signed checks, 0 laws with copies, single-rival failures [1, 0]
+[PASS] mode 0 visits 44698 accepted 22353
+[PASS] mode 1 visits 145112 accepted 72560
+[PASS] ten compulsory projections, four five-voter prefixes, strongest fourth or fifth
+[PASS] all 222 tied orders at 14 archived profiles, both lists
+[PASS] 24 additional ties with the last informative voter as late as ninth
+[PASS] 456897 count 6 lower gap x 2^61 3970372532
+[PASS] 457896 count 6 lower gap x 2^61 11556371575148
+[PASS] 467895 count 6 lower gap x 2^61 8393242647650
+[PASS] 467985 count 12 lower gap x 2^61 20673748643425
+[PASS] 468975 count 18 lower gap x 2^61 355000172274
+[PASS] 478965 count 18 lower gap x 2^61 47702019
+[PASS] 567894 count 6 lower gap x 2^61 62425250453592
+[PASS] 567984 count 18 lower gap x 2^61 13369926086303
+[PASS] 568974 count 18 lower gap x 2^61 5602367423829
+[PASS] 578964 count 18 lower gap x 2^61 5068382163

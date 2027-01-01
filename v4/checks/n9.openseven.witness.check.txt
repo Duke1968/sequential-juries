@@ -1,0 +1,16 @@
+[PASS] 4568973 2 optima, gap units 2^-61 287644355510050 forced-list intersection 456897321
+[PASS] 4578963 2 optima, gap units 2^-61 512145770006072 forced-list intersection 457896321
+[PASS] 4678953 2 optima, gap units 2^-61 206748171819327 forced-list intersection 467895321
+[PASS] 4679853 4 optima, gap units 2^-61 19381544247861 forced-list intersection 467985321
+[PASS] 4689753 6 optima, gap units 2^-61 660314450982 forced-list intersection 468975321
+[PASS] 4789653 6 optima, gap units 2^-61 136217968 forced-list intersection 478965321
+[PASS] 5678943 2 optima, gap units 2^-61 402127584724599 forced-list intersection 567894321
+[PASS] 5679843 4 optima, gap units 2^-61 44500857120140 forced-list intersection 567982431,567984321
+[PASS] 5689743 6 optima, gap units 2^-61 16401165126930 forced-list intersection 568972431,568974321
+[PASS] 5789643 12 optima, gap units 2^-61 311847018711 forced-list intersection 578962431,578964231,578964321
+[PASS] 5679843 2 optima, gap units 2^-61 26453752734822 forced-list intersection 567984321
+[PASS] 5689743 2 optima, gap units 2^-61 603024010969 forced-list intersection 568974321
+[PASS] 5789643 4 optima, gap units 2^-61 485823350 forced-list intersection 578962431,578964321
+[PASS] 10 disjoint optimal sets, 46 full orders, both 9! scans on 13 profiles
+[PASS] every live comparison in every maximizing order is strictly off contact
+[PASS] 36864 minimum families on these profiles, 2 within the global 48

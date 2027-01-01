@@ -1,0 +1,843 @@
+\clearpage\section{Tail estimates, algebraicity and finite variation}\label{pr:tails}
+\begingroup
+\let\A\undefined\newcommand{\A}{\rho_A}
+\let\D\undefined\newcommand{\D}{\rho_D}
+\let\op\undefined\newcommand{\op}{\rho_*}
+\let\abs\undefined\newcommand{\abs}{\Delta}
+\let\rel\undefined\newcommand{\rel}{\delta}
+\let\E\undefined\newcommand{\E}{\mathbb E}
+\let\F\undefined\newcommand{\F}{\mathcal F}
+\let\T\undefined\newcommand{\T}{\mathcal T}
+\let\pos\undefined\newcommand{\pos}[1]{(#1)_+}
+\let\real\undefined\newcommand{\real}{\mathbb R}
+\let\word\undefined\newcommand{\word}[1]{\texttt{#1}}
+\let\e\undefined\newcommand{\e}{\mathrm e}
+\let\laa\undefined\newcommand{\laa}{C_{\rm a}}
+\let\lar\undefined\newcommand{\lar}{C_{\rm r}}
+\let\calB\undefined\newcommand{\calB}{\mathcal B}
+\let\argmax\undefined\newcommand{\argmax}{\mathop{\rm arg\,max}}
+\let\ca\undefined\newcommand{\ca}{C_{4,\mathrm a}}
+\let\crr\undefined\newcommand{\crr}{C_{4,\mathrm r}}
+\let\eps\undefined\newcommand{\eps}{\varepsilon}
+\let\lip\undefined\newcommand{\lip}{\operatorname{Lip}}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\noindent
+With equal priors on \(S=\pm1\), a voter of ability \(h\) receives
+a signal with conditional density \((1+Shu)/2\) on \([-1,1]\).
+Signals are conditionally independent. Each ballot favors the state
+that is more probable given all previous ballots and the private
+signal. For \(n=2q-1\), voting stops when one side has \(q\) votes.
+On \(0<a_1<\cdots<a_n<1\), ADO orders voters by
+\(a_q,\ldots,a_n,a_{q-1},\ldots,a_1\). Write \(\A\) for its accuracy
+and \(\op\) for the greatest accuracy of a fixed permutation. Define
+\[
+ \Delta_n=\sup_a(\op-\A),\qquad
+ \delta_n=\sup_a\frac{\op-\A}{\op}.
+\]
+
+\paragraph{Results.}
+In the limiting formulation, a profile is a nonincreasing sequence
+\(x_1\ge x_2\ge\cdots\) in \([0,1]\). Repeating a final level forever
+represents a finite list with that floor. Section 1 defines its value.
+
+\begin{theorem}[Two exclusions]\label{tails-ex}
+Suppose \(x_i>0\) and \(x_i\to0\). Either of the following eventual
+conditions suffices for the profile to be strictly beaten by a
+finite list with a floor, for both losses.
+\begin{align}
+ x_{\lfloor m/2\rfloor}&\le(11/10)x_m
+                    &&\text{for all large }m,\label{tails-slow}\\
+ x_{m+1}&\le x_m/2 &&\text{for all large }m.\label{tails-fast}
+\end{align}
+\end{theorem}
+For example, \eqref{tails-slow} covers \(x_m\sim A m^{-r}\) with
+\(A>0\) and \(0<r<\log_2(11/10)\), as well as slowly varying
+sequences tending to zero. Neither condition covers \(x_m=1/m\).
+The proofs in Sections 2--5 use no interval subdivisions.
+
+\begin{theorem}[Finite sizes]\label{tails-finite}
+For either \(W_n=\Delta_n\) or \(W_n=\delta_n\), and odd \(n'\ge n\),
+\[
+ W_{n'}\ge W_n-O\big(\sqrt n\,e^{-c\sqrt n}\big)
+\]
+for an absolute \(c>0\). Both sequences have finite total variation.
+For each fixed odd \(n\), both losses are real algebraic numbers.
+Sections 7--8 give a finite expression using arithmetic, sign tests
+and ordered real roots of univariate polynomials.
+\end{theorem}
+The estimate leaves open the signs of the successive
+differences. The real-root expression has very high complexity.
+The global comparison of all finite lists with the proposed
+four- and three-leader profiles remains open.
+
+\sectionhead{1. One vote and the limiting objective}
+Measure accuracy on the magnitude scale \(2\rho-1\).
+For incoming magnitude \(z=|\E[S\mid\text{ballots}]|\) orient the
+current favorite positively. A voter of ability \(h\) copies for
+\(z\ge h\). Otherwise the cutoff is \(-z/h\). Integrating on the two
+sides and applying Bayes' rule gives the probability \(p_s\) and
+posterior magnitude \(y_s\) of confirmation and dissent, respectively,
+at \(s=z,-z\),
+\[
+ D_s=2+s(h-s),\qquad p_s=(h+s)D_s/(4h),\qquad y_s=(h+s)/D_s.
+\]
+In particular \(y_{-z}\le h/2\), \(z\le y_z\le h\).
+The deciding vote agrees with the public posterior favorite after
+the vote. Hence \(2\rho-1\) equals the expected magnitude at stopping.
+The signed posterior is a martingale, so additional observations can
+only increase the expected magnitude.
+
+Write \(e(z)=z\), \(P_t f(z)=f(\max(t,z))\), and
+\(T_h f(z)=p_zf(y_z)+p_{-z}f(y_{-z})\) on activity and \(f(z)\)
+on copying. At zero count both branches. In particular
+\(T_he(z)=z+(h-z)_+^2/(2h)\) for \(h>0\).
+For an ordered word \(H\), write \(T_H\) for the composition in
+chronological order. Define
+\[
+ L_H(t)=(T_{H^\uparrow} e)(t),\qquad
+ U_w(t)=(T_{w_1}P_t\cdots T_{w_k}P_t e)(t),\qquad U_H^*(t)=\max_w U_w(t)
+\]
+over all permutations \(w\) of \(H\), with \(0\le t\le\min H\).
+The two objectives are
+\[
+ D_{\rm a}(u,l)=(u-l)/2,\qquad D_{\rm r}(u,l)=(u-l)/(1+u).
+\]
+Write \(C_m\) for the largest value with at most \(m\) leaders,
+\(C=\sup_m C_m\), for the objective in question. For an infinite
+profile \(x\) let \(d_m(x)\) be the value on the top \(m\) with
+floor \(x_{m+1}\). Each component score decreases weakly with \(m\).
+Indeed the new weakest observation in the increasing score leaves
+magnitude at most the old floor. In the competing score the old
+floor dominates the new floor and weakest observation in every gap.
+Consequently \(d(x)=\lim_m d_m(x)\) exists and \(d(x)\le C\).
+The connection to \(\lim_n W_n=C\) is recalled in Section 6.
+
+\paragraph{Shape of continuations.}
+Both operators preserve increasing convex 1-Lipschitz functions.
+For \(T_h\) test \((z-c)_+\), since piecewise linear convex
+approximations are constants plus nonnegative sums of these hinges
+with total weight at most one. On activity the result is
+\[
+ \max\{0,\ (h+z)^2/(4h)-c p_z,\ (h^2+z^2)/(2h)-c\}.
+\]
+These terms are convex since \(p_z''=-3z/(2h)\).
+The maximum has nonnegative right slope at zero. At \(h\), for
+\(c<h\) the active left slopes are at most one and copying gives
+slope one. For \(c\ge h\) the result vanishes up to \(h\).
+This also justifies the backward comparisons used above.
+
+\sectionhead{2. Two derivative bounds near zero}
+The following bounds apply to fixed words. They do not assume that
+any particular order is optimal.
+
+\begin{lemma}[Propagation through a competing word]\label{tails-lower}
+Suppose \(f\) is increasing, convex and 1-Lipschitz. Put \(g=P_t f\).
+On \(t\le z<h\), write \(p=p_z,\ y=y_z,\ v=y_{-z}\).
+Almost everywhere,
+\[
+ (T_hg)'(z)\ge [py'+(1-p)v'] g'(y)\ge\frac{z}{2h}g'(y).
+\]
+In particular a suffix of a word with abilities among \(x_i\) has
+slope at least \(S(d)=\prod_{x_i\ge d}d/(2x_i)\) on \([d,1]\)
+whenever \(d>t\).
+\end{lemma}
+\begin{proof}
+Since \(p'\ge0\), \(y\ge v\), \(v'\le0\) and \(g'(v)\le g'(y)\),
+differentiating gives the first inequality. The chain rule applies
+almost everywhere because both branch derivatives are nonzero in
+the active interior. With \(D=4(1-z^2)-z^2(h^2-z^2)\),
+\[
+ py'+(1-p)v'=\frac zh\left(1-
+ \frac{4(1-z^2)^2-(h^2-z^2)^2}{2D}\right).
+\]
+The denominator \(D\) minus the numerator inside the fraction equals
+\(z^2[4(1-z^2)-(h^2-z^2)]+(h^2-z^2)^2\ge0\).
+For the product bound proceed backwards. Confirmation preserves
+\([d,1]\) and smaller abilities copy there. The lower bounds integrate
+since the continuations are Lipschitz.
+\end{proof}
+
+\begin{lemma}[Quadratic cost for ADO]\label{tails-upper}
+For a fixed sequence \(x_i\downarrow0\) of positive abilities, let
+\(F_m=T_{x_m}\cdots T_{x_1}e\). There is a constant \(B\) depending
+only on this sequence such that, for all large \(m\),
+\[
+ 0\le F_m'(z)\le B(4/5)^m z\qquad (0\le z\le x_m)
+\]
+using one-sided derivatives at endpoints.
+\end{lemma}
+\begin{proof}
+The increasing continuation has a smooth active formula up to its
+smallest ability and is even near zero. Each branch stays in range for
+the next ability. At \(h=1\) use \(y_{-z}=1/(2+z)\) by cancellation
+at the endpoint. Thus a fixed initial segment has bounded second
+derivative on its active range.
+
+Suppose \(0\le f''\le A,\ f'(0)=0\) on \([0,h]\), \(h\le1/10\).
+For the two branches write \(p_i,y_i\). Differentiating
+\(p_i y_i=(h\pm z)^2/(4h)\) twice yields
+\[
+ (T_h f)''=\sum_{i=\pm}\left[p_i(y_i')^2 f''(y_i)
+ +\left(\frac1{2h}-p_i''y_i\right)f'(y_i)\right]
+ +p_+''(f(y_+)-f(y_-)).
+\]
+The last term is nonpositive. Both coefficients of \(f'\) are
+positive, with \(|p_i''|\le3/2\). Use \(f'(y_i)\le A y_i\),
+\(|y_i'|\le1.03/1.98\) and \(y_++y_-\le 2h/1.98\). Only the
+positive correction \(-p_+''y_+^2\) need be retained. Thus
+\[
+ 0\le(T_h f)''\le A\{(1.03/1.98)^2+1/1.98+0.015\}<4A/5.
+\]
+Iterate from a fixed rank beyond which \(x_i\le1/10\), and integrate.
+\end{proof}
+
+\sectionhead{3. Slowly decreasing tails}
+Assume \eqref{tails-slow}. Fix \(m\) large and write \(t=x_{m+1}\),
+\(t'=x_m\), so \(0<t\le t'\le1.1t\). We prove that for sufficiently
+large \(m\) raising the floor from \(t\) to \(t'\) improves either
+objective strictly whenever \(t<t'\).
+
+\paragraph{A lower bound on sensitivity.}
+Set \(d=1.35t\) and \(J=\#\{i:x_i\ge d\}\). Three halvings of the
+rank \(m+1\) yield an ability at most \(1.1^3t<d\). Hence
+\(J\le(m+1)/8\). The dyadic hypothesis also implies that
+\(\log(1/t)=O(\log m)\), by halving down to the fixed initial ranks.
+Starting at \(J+1\), whose ability is below \(d\), gives
+\[
+ -\log S(d)=J\log2+\sum_{i\le J}\log(x_i/d)
+ \le J\log2+2(J+1)\log(1.1)+O(\log m).
+\]
+Indeed rank \(i\) requires at most
+\(\lceil\log_2((J+1)/i)\rceil\) halvings. The sum of these counts
+is at most \(\sum_{r\ge0}(J+1)2^{-r}=2(J+1)\) by counting ranks
+requiring more than \(r\) halvings. Finitely many initial ranks cost
+\(O(\log m)\). Consequently
+\begin{equation}\label{tails-rate}
+ \liminf_m S(d)^{2/m}\ge(2\cdot1.1^2)^{-1/4}>4/5.
+\end{equation}
+
+\paragraph{Many opportunities for a reset.}
+Call the \(P\) leaders with \(x_i\ge1.8t\) the core. We have
+\(P\to\infty\) and \(P\le m\). From
+\(x_{\lfloor(P+1)/2\rfloor}\le1.1x_{P+1}<1.98t\), at least \(P/2\)
+core voters have ability below \(2t\). A dissent by any of these
+resets the magnitude to \(t\). Every core confirmation or copy
+from \(z\ge t\) gives magnitude at least \(1.38t\), because
+\(y_z\) increases in \(z,h\) and \(2.8t/(2+0.8t^2)>1.38t\)
+for small \(t\).
+
+Fix a word maximizing the competing score at floor \(t\). Temporarily
+remove any core voter. Inserting it first in the shortened word
+increases value by at least \(0.015tS(d)\), by the confirmation
+probability \(1/2\) or more and Lemma~\ref{tails-lower} on
+\([1.35t,1.38t]\). The original position must give at least this
+gain. At an active input \(z\) its conditional gain is at most
+\[
+ p(y-z)+(1-p)(v-z)_+
+ =(1-p)\{z+v+(v-z)_+\}\le2(1-p),
+\]
+by the Lipschitz bound and \(py-(1-p)v=z\). Copying contributes zero.
+Thus each such voter dissents with unconditional probability at least
+\(0.0075t S(d)\). This estimate needs no independence between
+different voters' dissent events.
+
+\sectionhead{4. Completing the comparison and treating the opposite scale}
+Among the gaps following the \(P/2\) or more core voters below
+\(2t\), one contains \(s\le 2m/P=o(m)\) noncore voters before the
+next core voter or the end. Raise only the floor immediately after
+this chosen voter. On its dissent the suffix input rises by \(t'-t\).
+The suffix slope on \([t,1]\) is at least
+\[
+ 4^{-s}(t/2)S(d).
+\]
+Indeed, after the next core confirmation or copy the magnitude
+exceeds \(d\), leaving slope at least \(S(d)\). In the core step
+use \(z/(2h)\ge t/2\). Each intervening noncore step costs a factor
+at worst \(1/4\) since \(h<1.8t\). If there is no next core vote,
+\(4^{-s}\) alone suffices. Raising the other floors and the initial
+value only helps. Thus the competing gain is at least
+\[
+ 0.00375\,t^2\,4^{-s}S(d)^2(t'-t).
+\]
+The ADO cost is at most \(B(4/5)^m t'(t'-t)\) by Lemma~\ref{tails-upper}.
+For each \(D_j\), its derivative in the competing score is at least
+\(1/4\) and its derivative in the ADO score has magnitude at most
+one. Equation~\eqref{tails-rate}, \(s=o(m)\) and \(\log(1/t)=O(\log m)\)
+therefore give the desired strict comparison. At \(t'\) the weakest
+voter is redundant. Reoptimizing gives \(d_{m-1}(x)\ge d_m(x)\)
+eventually, with infinitely many strict inequalities because \(x_i\)
+decreases to zero through positive values. This proves the first
+part of Theorem~\ref{tails-ex}.
+
+\paragraph{A necessary condition on the beginning of a maximizing word.}
+Now suppose only \(x_i>0,\ x_i\to0\). If \(d(x)=C\), for every fixed
+\(K\), the largest ability before the first of the top \(K\) voters in
+any maximizing word for the \(m\)th projection must be bounded
+away from zero as \(m\to\infty\). Count an empty prefix as zero.
+
+To prove this, suppose the prefix maximum tends to zero along a
+subsequence. Fix a large \(r>K\) and \(u=x_r<x_K/4\). For all
+sufficiently large projections on this subsequence, the input to the
+first of the top \(K\) is at most \(u/2\). Raise the floor to \(u\)
+and discard all voters of rank greater than \(r\). The new input there
+is \(u\). Its old continuation, including that core vote, has slope
+at least \(z S(x_K/3)/2\) on \([u/2,u]\) by Lemma~\ref{tails-lower},
+since confirmation reaches at least \(x_K/2\).
+The new continuation dominates the old one, because the higher
+floor covers each omitted vote. The competing gain is at least
+\(3u^2 S(x_K/3)/16\). The ADO increase is at most
+\(F_r(u)-F_r(0)\le B(4/5)^r u^2/2\). Choosing \(r\) large first gives
+a uniform strict improvement along that subsequence, contradicting
+\(d(x)=C\). This argument also works if \(d(x)\) is assumed merely
+to dominate all finite profiles, since that assumption implies equality.
+
+\sectionhead{5. A necessary condition for finite global optimality}
+For absolute loss put \((\beta,A)=(1,2C)\), and for relative loss
+put \((\beta,A)=(1-C,C)\). Thus the gap \(A+L-\beta U\)
+is nonnegative for every finite profile and every word.
+Fix \(H\ne\varnothing\) with \(\min H>0\), a permutation \(w\),
+and write
+\[
+ F(z)=L_H(z),\qquad
+ V(z,t)=(T_{w_1}P_t\cdots T_{w_k}P_t e)(z).
+\]
+The two arguments of \(V\) separate the initial magnitude from the
+level used to reset smaller magnitudes after votes.
+
+\begin{lemma}[Reset sensitivity]\label{tails-reset}
+Suppose \(0<b<\min H\) and the word at floor \(b\) attains \(C\).
+Then
+\[
+ \beta\liminf_{\eta\downarrow0}
+ \frac{V(b,b)-V(b,b-\eta)}{\eta}
+ \ \ge F'(b)-\beta\partial_z^+V(b,b)
+ \ \ge\frac{F(b)-F(0)}{b}>0.
+\]
+Consequently, for every \(0\le t<b<\min H\), whether or not the
+word is optimal, \(D_j(V(b,t),F(b))<C\).
+\end{lemma}
+\begin{proof}
+Prepend a new weakest leader \(a>b\) close to \(b\), keeping floor
+\(b\). Write \(p\) for confirmation probability, \(y,v\) for the
+outputs. Then \(v<b\), \(v\to0\), \(y\downarrow b\). Comparing the
+new nonnegative gap to the old zero gap gives
+\[
+ p\{F(y)-F(b)-\beta[V(y,b)-V(b,b)]\}
+ \ge(1-p)(F(b)-F(v)).
+\]
+Divide by \(p(y-b)=(1-p)(b+v)\) and let \(a\downarrow b\).
+The derivative exists on the right by convexity, and \(F\) is strictly
+increasing by Lemma~\ref{tails-lower}. This proves the second inequality.
+
+Put \(s=b-\eta\). Optimality gives
+\(\beta[V(b,b)-V(s,s)]\ge F(b)-F(s)\). By convexity, for any fixed
+small \(\xi>0\),
+\[
+ \frac{V(b,s)-V(s,s)}{\eta}
+ \le\frac{V(b+\xi,s)-V(b,s)}{\xi}.
+\]
+Subtract, pass first to \(\eta\downarrow0\) using continuity, then
+to \(\xi\downarrow0\). This proves the first inequality.
+If a smaller reset level \(t\) gave equality with \(C\), monotonicity
+would force \(V(b,\cdot)\) to be constant on \([t,b]\), a contradiction.
+\end{proof}
+
+\paragraph{A restriction on the first voter.}
+For example, at floor zero let a proposed maximizing competitor
+start at ability \(h>0\). Some remaining ability must lie strictly
+between \(h/2\) and \(h\). Otherwise both initial outputs equal \(h/2\).
+Keep the remaining abilities at least \(h\), bounding the others
+above in the competing word by floor \(h/2\). Omitting the lower
+abilities in ADO gives the matching increasing lower bound, strictly
+if a positive one was omitted, by strict increase of the continuation
+and Jensen's inequality. If none was omitted, Lemma~\ref{tails-reset}
+applies with initial magnitude \(h/2\) and reset zero. If none was
+kept, the competing score cannot exceed ADO's. Zero entries at floor
+zero are redundant. This restriction applies at every finite length.
+
+\sectionhead{5.1. An adjacent-voter inequality}
+\begin{lemma}[Adjacent comparison]\label{tails-pair}
+Let \(0<a\le h/2\) and \(0\le z\le a/2\). For any increasing
+convex 1-Lipschitz continuation \(f\),
+\[
+ T_aT_h f(z)\ge T_hT_a f(z).
+\]
+The inequality is strict for strictly increasing \(f\).
+\end{lemma}
+\begin{proof}
+It suffices to test \(f_c(u)=(u-c)_+\). Take the probability
+\(q=p_{-z}\) and dissent magnitude \(v=y_{-z}\) at ability \(h\).
+Confirmation reaches at least \(a\). Thus the gain from putting
+\(a\) directly after \(h\), relative to \(T_h f_c(z)\), is
+\(q(T_a f_c(v)-f_c(v))\). Putting \(a\) before \(h\) gives a
+nonnegative gain by convexity. If \(v\ge a\) or \(c\ge a\) this
+suffices. For strictness at small \(c\) use the variance term below.
+
+Suppose \(v<a\), so \(v\ge(h-z)/2\ge3a/4\). Let \(P\) and \(Y\)
+be confirmation probability and magnitude at \(v\) with ability
+\(a\). Dissent there leaves magnitude at most \(a/2<v\).
+For \(c\le v\) the gain after \(h\) is at most \(qP(Y-v)\).
+For \(c>v\) it is exactly \(qP(Y-c)_+\).
+The incoming second-moment increment from \(a\) is
+\[
+ V=T_a(e^2)(z)-z^2=
+ \frac{(a^2-z^2)(1-z^2)^2}{4(1-z^2)-z^2(a^2-z^2)}
+ \ge (a^2-z^2)(1-z^2)/4.
+\]
+This follows by substituting the two branches of Section 1.
+
+For \(c<a\), bound \(T_h f_c(u)\) from below by each of
+\[
+ A_c(u)=(h^2+u^2)/(2h)-c,\qquad
+ B_c(u)=(h+u)^2/(4h)-c p_u .
+\]
+The first is exact at \(z\) for \(c\le v\), the second for \(c>v\).
+The first increases in expectation by \(V/(2h)\) after the vote of
+ability \(a\). The second increases by at least \(V/(4h)\), since
+\(B_c(u)-u^2/(4h)\) is convex and has nonnegative slope at zero
+for \(c\le h/2\). Thus for \(c\le v\) the gain before \(h\) is at
+least \(V/(2h)\), including the previously deferred case \(v\ge a\)
+for small \(c\). For \(v<c<a\) it is at least
+\[
+ \max\{V/(2h)-q(c-v),\,V/(4h)\}.
+\]
+For \(v<a\), both cases are settled by
+\begin{equation}\label{tails-compare}
+ (1+P)V/(4h)>qP(Y-v).
+\end{equation}
+Indeed for \(v<c<Y\) use weights \(P,1-P\) on the two entries in
+the maximum, which gives exactly the required linear decrease in \(c\).
+For \(c\ge Y\) the competing gain is zero.
+
+To verify \eqref{tails-compare}, write \(r=z/a\le1/2\), \(u=v/a\ge3/4\).
+Use
+\[
+ P\ge(1+u)/2,\quad P(Y-v)=\frac{(a^2-v^2)(1-v^2)}{4a},
+ \quad q\le\frac{h-z}{2h}\le\frac vh .
+\]
+Since \(z\le v\), it suffices that
+\[
+ (3+u)(1-r^2)>8u(1-u^2).
+\]
+The left side is at least \(45/16\). The right side decreases on
+\([3/4,1]\) and is at most \(21/8\).
+This proves the hinge comparison, strictly for \(c\) sufficiently
+close to zero. For strictly increasing \(f\) the hinge representation
+has positive weight there. Explicitly, take the mass at zero to be
+\(f'_+(0)\) and on \((0,1)\) use the increments of \(f'_+\).
+Zero mass on an initial interval would make \(f\) constant there.
+\end{proof}
+
+\paragraph{With an intermediate floor.}
+If \(t\le z\le a/2\), voting at \(h\) first yields both magnitudes
+at least \(3a/4\), so the intervening floor has no effect in that
+order. Voting at \(a\) first can only benefit from this floor.
+Applying the lemma with continuation \(P_t f\) gives
+\[
+ T_aP_t T_hP_t f(z)\ge T_hP_t T_aP_t f(z).
+\]
+This form permits equality at copying thresholds and will be used
+to select a competing word.
+
+\sectionhead{5.2. Geometrically separated tails}
+Assume \eqref{tails-fast} and \(d(x)=C\). Choose \(K\) so large that
+\(x_{i+1}\le x_i/2\) for \(i\ge K\). In each optimal word call the
+part before the first of the top \(K\) voters its prefix. Among
+optimal words choose one with the fewest inversions in this prefix.
+
+\paragraph{The prefix increases.}
+If its first descent is from \(h\) to \(a\), all earlier abilities
+are at most \(h/2\). Thus \(h\) leaves magnitude at least \(h/4\).
+If \(a\le h/4\), this voter always copies. Moving the voter to the
+beginning strictly improves the score. Its ability exceeds the floor,
+its confirmation strictly raises the input and the remaining finite
+continuation is strictly increasing above the floor by
+Lemma~\ref{tails-lower}. Otherwise \(a\) is the immediately smaller rank,
+since two rank steps would give at most \(h/4\). All voters preceding
+\(h\) have ability at most \(a/2\), and the floor is at most \(a/2\).
+The adjacent comparison removes the inversion without lowering the
+score. Either outcome contradicts the choice of word.
+
+By Section 4 we may pass to a subsequence with fixed largest prefix
+ability \(h=x_j\), \(j>K\). Put \(a=x_{j+1}\), \(H=(x_1,\ldots,x_{j-1})\).
+The prefix ends at \(h\). Write \(Y\) for its output starting at zero
+without resets. We may omit all original floors and start at zero
+at a cost at most \((m+1)x_{m+1}\to0\) by the Lipschitz bound and
+\eqref{tails-fast}. We have \(h/4\le Y\le3h/4\).
+All missing tail voters other than possibly \(a\) have ability
+at most \(h/4\).
+
+\paragraph{No fixed omission is possible.}
+If \(a\) is missing, compare the remaining word to the auxiliary
+problem with floor \(Y\) and leaders \(H\) and \(a\), discarding \(a\)
+when \(a\le Y\). This bounds the conditional competing score above.
+The corresponding increasing score is \(T_a L_H(Y)\).
+In the original ADO sequence first omit all missing tail voters
+except \(a\), which gives a lower bound. Its last two tail votes
+are \(a,h\), with incoming magnitude at most \(a/2\). By
+Lemma~\ref{tails-pair} their value with continuation \(L_H\) strictly exceeds
+that for \(h,a\), uniformly on the compact input interval because
+\(L_H\) is strictly increasing. Thus ADO exceeds \(\E T_a L_H(Y)\)
+by a fixed positive amount. This contradicts convergence of the
+linear gap \(A+L-\beta U\) to zero, since each conditional auxiliary
+gap is nonnegative.
+
+Once \(a\) is present use only \(H\) with starting magnitude \(Y\).
+All missing voters have ability at most \(h/4\). For the competitor
+each residual gap is therefore bounded above by resetting to \(h/4\).
+For ADO omission of those voters bounds its score below by
+\(\E L_H(Y)\). Take the relative order \(w\) of \(H\) fixed on a
+further subsequence. Then
+\[
+ A+L_H(Y)-\beta V(Y,h/4)\ge0.
+\]
+On confirmation at \(h\), of probability at least \(1/2\), we have
+\(Y\in[h/2,3h/4]\). The displayed gap has strictly positive minimum
+on that interval by Lemma~\ref{tails-reset} and continuity, since
+\(\min H\ge2h\). This again contradicts convergence to zero and
+proves Theorem~\ref{tails-ex}.
+
+\sectionhead{6. A contraction without a coefficient table}
+For the finite-size comparison we give a direct analytical proof of
+the weighted derivative bound used in \emph{Extremal profiles for ADO}.
+Write \(W(r)=1+4r\) and \(\theta(h)=(4+h^2)/5\).
+
+\begin{lemma}\label{tails-contract}
+For \(0<h<1\), let \(f\) be increasing and Lipschitz on \([0,h]\)
+with \(f'(z)\le B W(z/h)\) almost everywhere. Then
+\((T_h f)'(z)\le B\theta(h)W(z/h)\) almost everywhere there.
+\end{lemma}
+\begin{proof}
+Put \(r=z/h,\ H=h^2,\ g(r)=f(hr)/h\) and
+\[
+ P=\frac{1+r}{2+Hr(1-r)},\quad M=\frac{1-r}{2-Hr(1+r)},\quad
+ p=\frac{(1+r)(2+Hr(1-r))}{4}.
+\]
+Primes in this proof denote derivatives in \(r\).
+The normalized continuation is \(p g(P)+(1-p)g(M)\).
+Here \(P\ge M,\ P'\ge0,\ M'\le0,\ p'\ge0\).
+Integrate the derivative bound between \(M\) and \(P\) to obtain
+\[
+ g(P)-g(M)\le B\{(1+4P)(P-M)-2(P-M)^2\}.
+\]
+Dropping the nonpositive derivative contribution from \(M\), the
+derivative of the normalized continuation is at most
+\[
+ B\Big[(1+4P)\{p'(P-M)+pP'\}-2p'(P-M)^2\Big].
+\]
+The first brace is at most \((1+3r)/4\). Indeed
+\(pP+(1-p)M=(1+r^2)/2\), so that brace equals
+\[
+ r-(1-p)M'=r+(1-r)\{1-H(1+2r)M\}/4 .
+\]
+
+To bound the subtracted term, set \(u=1-H,\ w=H(1-r^2)\).
+Then \(4p'=2u+3w\), and
+\[
+ P-M=\frac{r(4u+2w)}{4(u+w)-H^2r^2(1-r^2)}
+ \ge r\,\frac{u+w/2}{u+w}.
+\]
+It follows that \(2p'(P-M)^2\ge r^2 u\), because
+\[
+ (2u+3w)(u+w/2)^2-2u(u+w)^2
+ =u^2w+\tfrac32uw^2+\tfrac34 w^3\ge0.
+\]
+Finally \(P\le(1+r)/2\), and
+\begin{align*}
+ (1+4r)(4+H)/5-(3+2r)(1+3r)/4+r^2u
+ &=(1-r)\left(\frac{1+6r}4-u\frac{1+5r}5\right)\ge0 .
+\end{align*}
+This is the desired derivative bound.
+\end{proof}
+For increasing abilities \(h_1\le\cdots\le h_m\) and \(0\le c\le h_1\),
+put \(F=T_{h_1}\cdots T_{h_m}e\). The last derivative \(z/h_m\)
+is at most \(W(z/h_m)/5\). At earlier steps use
+\(W(z/h_{i+1})\le W(z/h_i)\). Integrating and taking limits at
+boundary abilities gives
+\begin{equation}\label{tails-cost}
+ F(c)-F(0)\le(3c/5)\prod_{i<m}\theta(h_i).
+\end{equation}
+
+\sectionhead{6.1. Truncating a profile}
+For absolute and relative losses respectively define
+\[
+ E_m=2.11\exp(-0.01756(m-1)),\qquad
+ E_m=2.30\exp(-0.02258(m-1)).
+\]
+We prove, for \(m\ge4\),
+\[
+ C_m\le C\le C_m+E_m,\qquad W_{2q-1}\le C_m+E_m\quad(q>m).
+\]
+In a longer auxiliary profile or a stopped jury with \(q>m\),
+keep the strongest \(m\) abilities \(h_1\le\cdots\le h_m\). Set
+\(c\) equal to the largest omitted ability. The actual increasing
+or ADO score \(l\) is at least \(F(0)\), since all these votes occur
+in order before ADO can stop. The actual competing score \(u\)
+is bounded by that of the retained order with floor \(c\). Indeed
+continuation past stopping can only help, and every discarded gap
+starting at \(z\) ends at most at \(\max(z,c)\). Compare backwards
+using Section 1. The new increasing score is \(F(c)\).
+The cost in loss is at most \((F(c)-F(0))/2\) or
+\((F(c)-F(0))/(1+u)\). In both problems \(u\ge h_m/2\)
+when using the optimal competitor, by the bound for \(l\) and
+the final formula for \(T_{h_m}e\). Equation~\eqref{tails-cost} therefore
+bounds the cost by \(0.3\) or \(0.4\) times the product in that equation.
+
+It remains to control the product for losses above \(C_m\).
+The following rational profiles have the stated lower bounds \(D_0\),
+by direct substitution in the increasing word with and without resets.
+\begin{center}\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+ & Floor followed by leaders & \(D_0\) & \(d_0\)\\\midrule
+Absolute&\(0.44,\ 0.45,\ 0.54,\ 0.64,\ 0.71\)&0.022456&0.0878\\
+Relative&\(0.38,\ 0.45,\ 0.54,\ 0.63\)&0.029076&0.1129\\\bottomrule
+\end{tabular}
+\end{center}
+Since either loss is at most \((1-l)/2\), it suffices to consider
+\(l<1-2D_0\). Let \(v_i\) be the second moment after the first
+\(i\) retained votes starting at zero. By the moment formula of
+Lemma~\ref{tails-pair}, conditional on incoming square \(s\) the next
+second moment is at least \(s+(h_i^2-s)(1-s)/4\).
+This is convex in \(s\). Thus
+\[
+ v_i-v_{i-1}\ge (h_i^2-v_{i-1})(1-v_{i-1})/4,\quad
+ \sqrt{v_{m-1}}\le(h_m+v_{m-1}/h_m)/2=F(0)\le l .
+\]
+The zero-maximum case is trivial. Hence \(1-v_{m-1}\ge d_0\).
+Rearranging and integrating \(1/(1-s)\) over successive intervals,
+\[
+ \sum_{i<m}(1-h_i^2)\ge(m-1)d_0
+ -4\sum_{i<m}\frac{v_i-v_{i-1}}{1-v_{i-1}}
+ \ge(m-1)d_0-4\log(1/d_0).
+\]
+Now \(\theta(h)\le\exp(-(1-h^2)/5)\) bounds the product by
+\(d_0^{-4/5}\exp(-(m-1)d_0/5)\). Multiplying by \(0.3\) or \(0.4\)
+gives the two claimed bounds.
+
+\sectionhead{6.2. Comparing different jury sizes}
+For \(q'\ge2m+1\), set \(s=\lfloor(q'-m)/(m+1)\rfloor\).
+Take a profile realizing \(C_m\), padded to \(m\) leaders by floor
+entries. Its floor \(b\) is below \(0.96\), since \(C_m>0.02\),
+\(L\ge b\) and \(D_j(U,L)\le(1-L)/2\). For instance floor \(0.44\)
+and leaders \(0.45,0.54,0.64,0.71\) give both losses above \(0.02\)
+by substitution. Use \(q'-m\) additional voters of ability \(b\)
+and \(q'-1\) voters of ability below \(\epsilon\). ADO reaches its
+\(q'\)th vote and its opening score is at most \(L\).
+The weak tail adds at most \(\epsilon\). The rival puts \(s\) floor
+voters before, between and after the leaders, using at most \(q'\)
+positions, so this entire prefix is observed.
+
+At input \(z\le b\), the second-moment formula in Lemma~\ref{tails-pair}
+bounds the expected squared deficit from \(b^2\) after one floor
+vote by \((3+b^2)(b^2-z^2)/4\). Thus the cost per block compared
+with \(P_b\) is at most \(b((3+b^2)/4)^s\), since
+\(b-z\le(b^2-z^2)/b\). Errors add by the Lipschitz property.
+Let \(\epsilon\to0\) and separate tied positive abilities by arbitrarily
+small perturbations. The stopped probabilities are continuous there
+as every disappearing branch has vanishing probability. Endpoint
+profiles follow by continuity from positive floors and interior
+leader abilities. This gives
+\[
+ W_{2q'-1}\ge C_m-(m+1)(2451/2500)^s .
+\]
+For relative loss, the derivative in \(U\) is at most one while
+\(U\ge L\), and a negative lower bound is automatic.
+
+Take \(m=\lfloor\sqrt q\rfloor\) for \(q\ge16\). For all \(q'\ge q\),
+\[
+ W_{2q-1}-W_{2q'-1}\le E_m+(m+1)(2451/2500)^s .
+\]
+As \(s\ge m-2\), this proves Theorem~\ref{tails-finite}'s estimate, for
+example with \(c=0.01\). The same bounds give
+\(|W_{2q-1}-C|\le E_m+(m+1)(2451/2500)^{m-2}\).
+The sum of these bounds converges by grouping the \(2m+1\)
+consecutive values of \(q\) having the same \(m\). The triangle
+inequality proves finite total variation.
+
+\sectionhead{6.3. What padding can and cannot prove}
+The existing finite-size results imply
+\[
+ W_1=W_3=0<W_5<W_7<\inf_{n\ge9,\ n\ {\rm odd}}W_n
+\]
+for either loss. The positive comparisons use the five- and
+seven-voter results in the project's two performance notes,
+including their computer-assisted upper bounds and the corresponding
+optimal-order characterizations. For \(n\ge9\), the lower witnesses
+alone suffice. In units of \(10^{-6}\), the bounds used are
+\[
+\begin{array}{c|ccc}
+ & n=5 & n=7 & n\ge9\\ \hline
+ \Delta_n &(262,263)&(1030,1031)&>1310\\
+ \delta_n &(421,422)&(1526,1527)&>2046
+\end{array}
+\]
+Here the three-voter assertion is the usual median--strongest--weakest
+result in this model. The monotonicity of the auxiliary maxima \(C_m\)
+follows by inclusion of lists. The same argument does not carry
+over to the full finite-jury problem, since its stopping rule and
+ADO order depend on \(q\).
+
+\paragraph{Two profile comparisons.}
+Define the profile losses by omitting the supremum in the definitions
+above and still optimizing over every fixed order. In the table
+the entries are rounded down after multiplication by \(10^{12}\).
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Profile &Absolute & Relative\\\midrule
+\(a=(.18,.23,.29,.30,.40)\)&176350947&280882623\\
+\(a\) with \(.001,.002\) added&75319195&119550410\\[2pt]
+\(b=(.344,.378,.381,.418,.424,.455,.507)\)&454666998&657624437\\
+\(b\) with one zero and another \(.418\)&364167383&520830490\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first comparison is on strict profiles. In the second, the largest
+score at exactly zero is obtained by placing that voter last. Moving
+a zero voter to the end leaves the informative sequence unchanged
+and can only postpone stopping in that sequence. Thus eight positive
+voters with threshold five give the required limiting score.
+If the positive votes split four to four, the last voter copies.
+The same conclusion follows for a zero public posterior by zero
+conditional information gain.
+
+For clarity about this limit, erasing a vanishing voter in any
+position preserves the limiting positive-ballot process. At a
+nonzero public posterior it eventually copies. At a zero limiting
+posterior, either direction has limiting posterior magnitude zero,
+so its vote merely randomizes the tally independently of the state
+in the limit. The remaining positive-ballot process can be observed
+further until five positive votes agree or all eight have voted.
+This bounds each limiting competitor above by its zero-last version.
+ADO already has the smallest voter last. Perturb the tied abilities
+in rank order and let the smallest ability decrease to zero.
+Hence the second strict loss decrease persists under sufficiently
+small admissible perturbations as well.
+
+These obstructions concern fixed profiles. Monotonicity of \(W_n\)
+remains undecided. The two scripts evaluating the table use
+exact rational branch probabilities and test the finite permutations
+of the indicated positive voters.
+
+\sectionhead{7. A finite expression for each odd size}
+This section specifies the allowed operations explicitly. Besides
+rational arithmetic and comparisons, use the ordered distinct real
+roots of a univariate polynomial. There is no numerical optimization
+or multivariate root oracle in the construction.
+
+\paragraph{A polynomial predicate.}
+For each fixed order form a binary tree ending at \(q\) votes for
+either state. At a node let \(P,Q\) be the joint probabilities of
+reaching the node and of the two respective states, starting at
+\(P=Q=1/2\). At ability \(h\), let
+\(A=h(P+Q), B=Q-P\). Introduce one cutoff variable \(v\) per
+nonterminal node. Require \(-1\le v\le1\) and
+\[
+ (v=-1\ \land\ B\le-A)\quad\lor\quad
+ (v=1\ \land\ B\ge A)\quad\lor\quad Av=B .
+\]
+For \(A>0\) this specifies the clipped cutoff. At a null node
+both outgoing weights vanish for every admissible cutoff. The
+positive child's state weights are
+\[
+ P^+=P(1-v)(2+h(1+v))/4,\qquad
+ Q^+=Q(1-v)(2-h(1+v))/4 .
+\]
+Use \(P-P^+,Q-Q^+\) for the other child. Sum \(P\) over positive
+decision leaves and \(Q\) over negative decision leaves to obtain
+the accuracy \(R\) as a polynomial in the variables.
+
+For each competing order use two trees sharing the abilities,
+one for the order and one for ADO. Use their accuracies \(R,R_A\).
+Require \(0<a_1<\cdots<a_n<1\), all cutoff conditions and
+\[
+ R-R_A>t \quad\text{or, for relative loss,}\quad
+ (1-t)R-R_A>0 .
+\]
+Take the disjunction over competing orders, existentially quantifying
+all variables but \(t\). Denote the resulting predicate by \(\Phi_n(t)\).
+For each objective \(0\le t\le1\) gives
+\[
+ \Phi_n(t)\quad\Longleftrightarrow\quad t<W_n .
+\]
+In particular this construction treats open-simplex suprema directly.
+
+\paragraph{Root expression.}
+Eliminate the quantified variables by the finite sign operations in
+Section 8. Let \(\mathcal P_n\) be the nonzero univariate polynomials
+in the resulting Boolean expression \(\Psi_n\).
+List the distinct roots in \((0,1)\) of \(\prod_{P\in\mathcal P_n}P\),
+adjoining both endpoints, as \(0=r_0<\cdots<r_s=1\).
+Use product one for an empty family. Then
+\[
+ \boxed{\displaystyle W_n=\sum_{i=0}^{s-1}(r_{i+1}-r_i)
+ \mathbf 1\!\left\{\Psi_n\big((r_i+r_{i+1})/2\big)\right\}.}
+\]
+All signs are constant on each open component and finitely many
+endpoints have length zero. The formula also shows that \(W_n\)
+is an endpoint, hence algebraic. Its size is the main limitation.
+
+\sectionhead{8. Elimination by univariate sign tests}
+Consider one existential variable \(y\). The input is any Boolean
+combination of sign tests on polynomials \(f_1,\ldots,f_l\) in
+\(y\) whose coefficients are polynomials in the remaining parameters.
+Branch on the degree of each polynomial by testing the coefficients.
+An identically zero polynomial has fixed sign zero.
+If all are constant, evaluate the Boolean formula directly.
+
+Let \(P\) be the product of all nonconstant polynomials on the branch.
+For the two outermost intervals the signs at \(\pm\infty\) are
+determined by degrees and leading coefficients. To test the other
+possibilities, sample the distinct real roots of \(R=PP'\).
+Indeed \(P\) captures every root and between two consecutive distinct
+roots of \(P\), Rolle's theorem supplies a root of \(P'\).
+This also works with multiple roots. We need only the signs attained
+at these sample points, which are computed symbolically as follows.
+
+\paragraph{Signs by a trace matrix.}
+In the degree-\(d\) quotient \(\mathbb R[y]/(R)\) let \(M_f\) be
+multiplication by \(f\) in the basis \(1,y,\ldots,y^{d-1}\).
+Reduction modulo \(R\) uses only rational functions of the
+coefficients. For a polynomial \(g\) form the symmetric matrix
+\[
+ H_R(g)_{ij}=\operatorname{tr} M_{g y^{i+j}},\qquad 0\le i,j<d.
+\]
+Its signature, positive eigenvalue count minus negative count, equals
+\(\sum_{R(r)=0,\ r\in\mathbb R}\operatorname{sign} g(r)\) with
+distinct roots. To see this, over \(\mathbb C\) split \(R\) into
+coprime powers \((y-r)^{m_r}\). Multiplication on each local factor
+has constant diagonal \(f(r)\) in powers of \(y-r\). Hence the real
+quadratic form on polynomial representatives \(u\) is
+\(\sum_r m_r g(r)u(r)^2\).
+By interpolation the real values and one complex value per conjugate
+pair are independent coordinates, with any extra directions null.
+A real root contributes the indicated sign. A conjugate pair contributes
+zero, since \(2\operatorname{Re}(c z^2)\) is zero or has one positive
+and one negative direction.
+
+Compute the signature by completing squares. Choose a nonzero diagonal
+pivot, add its sign and take the Schur complement. If all diagonal
+entries vanish but \(H_{ij}\ne0\), first replace basis vector \(i\)
+by the sum of vectors \(i,j\) to obtain pivot \(2H_{ij}\).
+Stop at the zero matrix. Each branch tests signs of rational functions
+with nonzero denominators, equivalently polynomial signs by multiplying
+by the squared denominators.
+
+\paragraph{Recovering the joint signs.}
+For each \(e\in\{0,1,2\}^l\) take \(g=\prod_i f_i^{e_i}\).
+The signatures are the moments \(\sum_{\sigma}N_\sigma\prod_i
+\sigma_i^{e_i}\) of the counts of roots with sign vector
+\(\sigma\in\{-1,0,1\}^l\), with \(0^0=1\).
+For a single coordinate the inverse sends \((s_0,s_1,s_2)\) to
+\(((s_2-s_1)/2,s_0-s_2,(s_2+s_1)/2)\).
+Apply it in each coordinate to obtain every \(N_\sigma\).
+A positive count for an accepted vector, or an accepted outer sign
+vector, is exactly the existential condition. This eliminates one
+variable by a finite Boolean combination of coefficient signs.
+Iteration proves the formula of Section 7.
+\par\endgroup

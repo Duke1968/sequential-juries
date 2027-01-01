@@ -1,0 +1,653 @@
+Evidence <temporary-directory>
+Evidence <temporary-directory>
+[PASS] 23415 increasing rivals only 120 margin in units 1e-10 exceeds 534265
+[PASS] 23415 measurable rivals 118 margin in units 1e-10 exceeds 159626
+[PASS] 32415 measurable rivals 118 margin in units 1e-10 exceeds 179311
+[PASS] 24315 measurable rivals 118 margin in units 1e-10 exceeds 11186
+[PASS] 42315 measurable rivals 118 margin in units 1e-10 exceeds 14144
+[PASS] 34215 measurable rivals 118 margin in units 1e-10 exceeds 757104
+[PASS] 43215 measurable rivals 118 margin in units 1e-10 exceeds 688335
+[PASS] signed chord, 6440 cells, millionths >= 25509
+[PASS] agreement W leaves 2097042 depth 33
+[PASS] agreement H leaves 38801 depth 18
+[PASS] signed exchange leaves 457 depth 15
+[PASS] W curvature leaves 3469 depth 16
+[PASS] H curvature leaves 180 depth 10
+[PASS] W shift leaves 2743 depth 15
+[PASS] H shift leaves 1760 depth 22
+[PASS] signed opening leaves 130784 depth 19
+Checking corner/check
+[PASS] centering, cancellation and retained public continuations
+[PASS] exact exchange and posterior identities
+[PASS] uniform finite-signal estimates
+[PASS] reduced outside orders 13425 14325 15324 25314 31425 41325 51324 52314 53214
+Checking corner/differentiation
+[PASS] derivatives for the full strip comparison
+[PASS] single-weak reversal stationarity and squared-scale variance radical
+Checking weakexchange/quarter
+[PASS] Posterior, score, stationarity, adaptation, both exchanges and scalar margins
+Checking corner/wide
+[PASS] exact full strip boxes {'inactive': 228, 'depth': 15, 'active': 247}
+Checking weakopener/check
+[PASS] derivative, variance, posterior and localization constants
+[PASS] variance regret and reversal identities
+lower bound in millionths 28599
+[PASS] 6440 rectangles including the unbounded tail
+Checking weakopener/exchange
+[PASS] k and threshold bounds, reversal gain, secant leaves 7
+Checking secondweak/curvature
+[PASS] g* coefficient (-0.015934808539, 0.014524015589) w derivative floor 9826652165 / 10^12, curvature leaves 859 3356
+Checking corner/later
+[PASS] single-report identities and constants
+[PASS] gain and first-order agreement bound
+1 False 22
+1 True 27
+-1 False 23
+-1 True 699
+[PASS] all four mixed-scale bounds
+Checking strongfirst/check
+[PASS] strong-first exchange, benchmark, threshold, gain and secant leaves 14
+[PASS] Local inequalities and necessity
+Evidence <temporary-directory>
+[PASS] 0 12345 473099927/1296000000000
+[PASS] 1 12435 473099927/1296000000000
+[PASS] 2 12534 413648927/1296000000000
+[PASS] 3 13245 8451108403/2592000000000
+[PASS] 4 13425 24329447951/2592000000000
+[PASS] 5 13524 2848365817/864000000000
+[PASS] 6 14235 8451108403/2592000000000
+[PASS] 7 14325 24329447951/2592000000000
+[PASS] 8 14523 2848365817/864000000000
+[PASS] 9 15234 3920976209/7776000000000
+[PASS] 10 15324 489924817/864000000000
+[PASS] 11 15423 489924817/864000000000
+[PASS] 12 21345 180987084154995246578005509683/1153300781250000000000000000000000
+[PASS] 13 21435 47396657471/7776000000000
+[PASS] 14 21534 106647378839/69984000000000
+[PASS] 15 23145 271769938536784211697335543/65917968750000000000000000000
+[PASS] 16 23514 1002982901/259200000000
+[PASS] 17 24135 271769938536784211697335543/65917968750000000000000000000
+[PASS] 18 24513 613192375018559969628772337/593261718750000000000000000000
+[PASS] 19 25134 2498219327/1944000000000
+[PASS] 20 25314 10328675027/1944000000000
+[PASS] 21 25413 585140861/486000000000
+[PASS] 22 31245 10114751927/7776000000000
+[PASS] 23 31425 48804972671/7776000000000
+[PASS] 24 31524 10100015471/7776000000000
+[PASS] 25 32145 49182544163/11664000000000
+[PASS] 26 32514 1002982901/259200000000
+[PASS] 27 34125 5882736907/1296000000000
+[PASS] 28 34512 613192375018559969628772337/593261718750000000000000000000
+[PASS] 29 35124 2498219327/1944000000000
+[PASS] 30 35214 10328675027/1944000000000
+[PASS] 31 35412 585140861/486000000000
+[PASS] 32 41235 9559759127/7776000000000
+[PASS] 33 41325 48804972671/7776000000000
+[PASS] 34 41523 10077381071/7776000000000
+[PASS] 35 42135 5659020728974309379631987563/1922167968750000000000000000000
+[PASS] 36 42513 334100961764695781371256737/213574218750000000000000000000
+[PASS] 37 43125 5882736907/1296000000000
+[PASS] 38 43512 334100961764695781371256737/213574218750000000000000000000
+[PASS] 39 45123 2866660927/1944000000000
+[PASS] 40 45213 1472356138357141085601325243/320361328125000000000000000000
+[PASS] 41 45312 32069348656966362008151328247/103797070312500000000000000000000
+[PASS] 42 51234 1662621539/3888000000000
+[PASS] 43 51324 1662621539/3888000000000
+[PASS] 44 51423 743715191/1296000000000
+[PASS] 45 52134 14394137039/3888000000000
+[PASS] 46 52314 30986873789/3888000000000
+[PASS] 47 52413 14859471073/3888000000000
+[PASS] 48 53124 14394137039/3888000000000
+[PASS] 49 53214 30986873789/3888000000000
+[PASS] 50 53412 14859471073/3888000000000
+[PASS] 51 54123 1553369/3456000000
+[PASS] 52 54213 1394833/3456000000
+[PASS] 53 54312 1394833/3456000000
+54 small-strength certificates
+[PASS] slab 0, 54 orders, 405 leaves, depth 8
+[PASS] slab 1, 54 orders, 240 leaves, depth 7
+[PASS] slab 10, 54 orders, 1833 leaves, depth 11
+[PASS] slab 11, 54 orders, 2352 leaves, depth 11
+[PASS] slab 2, 54 orders, 155 leaves, depth 7
+[PASS] slab 3, 54 orders, 380 leaves, depth 10
+[PASS] slab 4, 54 orders, 459 leaves, depth 10
+[PASS] slab 5, 54 orders, 1533 leaves, depth 12
+[PASS] slab 6, 54 orders, 679 leaves, depth 9
+[PASS] slab 7, 54 orders, 882 leaves, depth 9
+[PASS] slab 8, 54 orders, 1101 leaves, depth 10
+[PASS] slab 9, 54 orders, 1392 leaves, depth 10
+12 slabs 11411 leaves
+[PASS] Stationary transfers
+Evidence <temporary-directory>
+[PASS] b=9 boxes=602112 scaled gap 191696872480/17592186044416, secant 5539888556/2199023255552
+[PASS] b=8 boxes=602112 scaled gap 260253812384/17592186044416, secant 6154536544/2199023255552
+[PASS] b=7 boxes=602112 scaled gap 287045764736/17592186044416, secant 6648419036/2199023255552
+[PASS] b=6 boxes=602112 scaled gap 313763600464/17592186044416, secant 7108695570/2199023255552
+[PASS] excluded 2680 verified 37634 margin 20/100000000 max depth 26
+[PASS] verified 246 upper values 1546 min 123461066 depth 4
+[PASS] excluded 16197 verified 223985 margin 12/100000000 max depth 32
+3964 2456906 45235207 12549 21792 60286188 12607283 0 depth 42
+16473 549826 7805477 19290 5903 11163352 2811136 0 depth 39
+12367 74151 650288 15635 2040 1139397 413731 0 depth 37
+[PASS] 1000000 physical-scale comparisons
+   20600 firstband/h.txt
+   53000 openroot/agreement.tab
+   14280 wholeopen/curvature.txt
+    4550 shapetail/h2.txt
+   92430 total
+[PASS] j=0 nodes=3021
+[PASS] j=1 nodes=3185
+[PASS] j=2 nodes=3439
+[PASS] j=3 nodes=3643
+[PASS] j=4 nodes=3981
+[PASS] j=5 nodes=4159
+[PASS] j=6 nodes=4529
+[PASS] j=7 nodes=4761
+[PASS] j=8 nodes=5247
+[PASS] j=9 nodes=5515
+[PASS] j=10 nodes=6067
+[PASS] j=11 nodes=6341
+[PASS] j=12 nodes=7007
+[PASS] j=13 nodes=7311
+[PASS] j=14 nodes=8053
+[PASS] j=15 nodes=8445
+[PASS] j=16 nodes=9293
+[PASS] j=17 nodes=9693
+[PASS] j=18 nodes=10729
+[PASS] j=19 nodes=11233
+[PASS] j=20 nodes=12513
+[PASS] j=21 nodes=13111
+[PASS] j=22 nodes=14623
+[PASS] j=23 nodes=15437
+[PASS] j=24 nodes=17183
+[PASS] j=25 nodes=18105
+[PASS] j=26 nodes=20285
+[PASS] j=27 nodes=21539
+[PASS] j=28 nodes=24395
+[PASS] j=29 nodes=25843
+[PASS] j=30 nodes=29425
+[PASS] j=31 nodes=31403
+[PASS] j=32 nodes=35753
+[PASS] j=33 nodes=38227
+[PASS] j=34 nodes=43927
+[PASS] j=35 nodes=46735
+[PASS] j=36 nodes=54975
+[PASS] j=37 nodes=58505
+[PASS] j=38 nodes=69961
+[PASS] j=39 nodes=74583
+[PASS] j=40 nodes=89789
+[PASS] j=41 nodes=92579
+[PASS] j=42 nodes=98507
+[PASS] j=43 nodes=88321
+[PASS] j=44 nodes=92935
+[PASS] j=45 nodes=86729
+[PASS] j=46 nodes=88519
+[PASS] j=47 nodes=91211
+[PASS] j=48 nodes=93501
+[PASS] j=49 nodes=90305
+[PASS] j=50 nodes=91783
+[PASS] j=51 nodes=91721
+[PASS] j=52 nodes=101171
+[PASS] j=53 nodes=90449
+[PASS] j=54 nodes=103871
+[PASS] j=55 nodes=90575
+[PASS] j=56 nodes=103077
+[PASS] j=57 nodes=93451
+[PASS] j=58 nodes=98035
+[PASS] j=59 nodes=104825
+[PASS] j=60 nodes=103483
+[PASS] j=61 nodes=102129
+[PASS] j=62 nodes=96033
+[PASS] j=63 nodes=93437
+[PASS] j=64 nodes=82341
+[PASS] j=65 nodes=82711
+[PASS] j=66 nodes=78697
+[PASS] j=67 nodes=76841
+[PASS] j=68 nodes=81821
+[PASS] j=69 nodes=76981
+[PASS] j=70 nodes=79149
+[PASS] j=71 nodes=75593
+[PASS] j=72 nodes=78055
+[PASS] j=73 nodes=72703
+[PASS] j=74 nodes=75863
+[PASS] j=75 nodes=78783
+[PASS] j=76 nodes=77797
+[PASS] j=77 nodes=81505
+[PASS] j=78 nodes=90651
+[PASS] j=79 nodes=81825
+[PASS] j=80 nodes=74901
+[PASS] j=81 nodes=75593
+[PASS] j=82 nodes=67101
+[PASS] j=83 nodes=59707
+[PASS] j=84 nodes=59931
+[PASS] j=85 nodes=51245
+[PASS] j=86 nodes=50975
+[PASS] j=87 nodes=52467
+[PASS] j=88 nodes=46343
+[PASS] j=89 nodes=48103
+[PASS] j=90 nodes=48589
+[PASS] j=91 nodes=42697
+[PASS] j=92 nodes=44501
+[PASS] j=93 nodes=41649
+[PASS] j=94 nodes=43839
+[PASS] j=95 nodes=41189
+[PASS] j=96 nodes=42545
+[PASS] j=97 nodes=44099
+[PASS] j=98 nodes=46089
+[PASS] j=99 nodes=38561
+Leaves by rule 162273 0 1439484 0 1078321 0 max depth 29
+[PASS] Increasing policies on the high domain
+Evidence <temporary-directory>
+[PASS] adaptive T 128 L 0 rows 14373
+[PASS] adaptive T 129 L 24 rows 14373
+[PASS] adaptive T 135 L 36 rows 14373
+[PASS] adaptive T 132 L 44 rows 14373
+[PASS] adaptive T 130 L 52 rows 14373
+[PASS] adaptive T 133 L 56 rows 14373
+[PASS] adaptive T 128 L 64 rows 14373
+[PASS] adaptive T 135 L 60 rows 14373
+[PASS] high proved 143360 delegated 0 groups 0 nodes 0 path evaluations 4587520 omissions 0 0 0 0 0 0 0 0
+high 114984 upper bounds 11.41 s
+[PASS] adaptive T 112 L 0 rows 429033
+[PASS] adaptive T 114 L 24 rows 429033
+[PASS] adaptive T 117 L 36 rows 429033
+[PASS] adaptive T 112 L 56 rows 429033
+[PASS] adaptive T 121 L 44 rows 429033
+[PASS] adaptive T 117 L 52 rows 429033
+[PASS] adaptive T 112 L 64 rows 429033
+[PASS] adaptive T 120 L 60 rows 429033
+[PASS] weak proved 444293 delegated 6661 groups 8351 nodes 114021 path evaluations 4626880 omissions 0 0 0 0 0 0 0 0
+[PASS] weak proved 442508 delegated 8446 groups 8351 nodes 142864 path evaluations 5749344 omissions 0 0 0 0 0 0 0 0
+[PASS] weak proved 440674 delegated 10280 groups 8351 nodes 169999 path evaluations 6781280 omissions 0 0 0 0 0 0 0 0
+[PASS] weak proved 444436 delegated 6518 groups 8351 nodes 111740 path evaluations 4565184 omissions 0 0 0 0 0 0 0 0
+[PASS] weak proved 445877 delegated 5077 groups 8351 nodes 88481 path evaluations 3661184 omissions 0 0 0 0 0 0 0 0
+[PASS] weak proved 445960 delegated 4994 groups 8351 nodes 87559 path evaluations 3638496 omissions 0 0 0 0 0 0 0 0
+[PASS] weak proved 445936 delegated 5018 groups 8351 nodes 86873 path evaluations 3628128 omissions 0 0 0 0 0 0 0 0
+weak 3432264 upper bounds 164.53 s
+[PASS] adaptive T 261 L 36 rows 170032
+[PASS] adaptive T 256 L 0 rows 197378
+[PASS] adaptive T 258 L 24 rows 206637
+[PASS] adaptive T 264 L 44 rows 138558
+[PASS] adaptive T 259 L 56 rows 103525
+[PASS] adaptive T 260 L 52 rows 128138
+[PASS] adaptive T 256 L 64 rows 97723
+[PASS] adaptive T 270 L 60 rows 103251
+[PASS] better proved 70974 delegated 10441 groups 18910 nodes 219384 path evaluations 8713696 omissions 0 0 0 0 0 0 0 0
+[PASS] better proved 108711 delegated 15918 groups 20566 nodes 313377 path evaluations 12431072 omissions 0 0 0 0 0 0 0 0
+[PASS] better proved 86688 delegated 16637 groups 20955 nodes 326355 path evaluations 12931456 omissions 0 0 0 0 0 0 0 0
+[PASS] better proved 56542 delegated 5025 groups 17431 nodes 123549 path evaluations 5028064 omissions 0 0 0 0 0 0 0 0
+[PASS] better proved 54986 delegated 5655 groups 18346 nodes 136223 path evaluations 5592928 omissions 0 0 0 0 0 0 0 0
+[PASS] better proved 67728 delegated 11803 groups 20346 nodes 246788 path evaluations 9968096 omissions 0 0 0 0 0 0 0 0
+[PASS] better proved 54289 delegated 6753 groups 19971 nodes 158915 path evaluations 6573504 omissions 0 0 0 0 0 0 0 0
+better 1145242 upper bounds 273.64 s
+[PASS] adaptive T 416 L 0 rows 198305
+[PASS] adaptive T 416 L 16 rows 198305
+[PASS] adaptive T 417 L 24 rows 216274
+[PASS] adaptive T 418 L 44 rows 145272
+[PASS] adaptive T 423 L 36 rows 188348
+[PASS] adaptive T 416 L 32 rows 186562
+[PASS] adaptive T 416 L 52 rows 134139
+[PASS] adaptive T 420 L 60 rows 49033
+[PASS] adaptive T 420 L 56 rows 44532
+[PASS] adaptive T 417 L 48 rows 133991
+[PASS] adaptive T 420 L 40 rows 116232
+[PASS] adaptive T 416 L 64 rows 43442
+[PASS] next proved 218571 delegated 10014 groups 85026 nodes 290460 path evaluations 10939232 omissions 31159 0 0 0 0 0 0 0
+[PASS] next proved 148459 delegated 10510 groups 55452 nodes 268736 path evaluations 10324768 omissions 31159 0 0 0 0 0 0 0
+[PASS] next proved 77894 delegated 2259 groups 32511 nodes 84398 path evaluations 3104640 omissions 31159 0 0 0 0 0 0 0
+[PASS] next proved 138846 delegated 14304 groups 59810 nodes 342358 path evaluations 13337088 omissions 31159 0 0 0 0 0 0 0
+[PASS] next proved 78297 delegated 1856 groups 32511 nodes 75933 path evaluations 2772256 omissions 31159 0 0 0 0 0 0 0
+[PASS] next proved 92556 delegated 1494 groups 43948 nodes 80488 path evaluations 2867232 omissions 31159 0 0 0 0 0 0 0
+[PASS] next proved 150375 delegated 5932 groups 63140 nodes 197192 path evaluations 7449792 omissions 31159 0 0 0 0 0 0 0
+next 1654435 upper bounds 384.95 s
+[PASS] adaptive T 512 L 32 rows 241689
+[PASS] adaptive T 518 L 28 rows 241689
+[PASS] adaptive T 513 L 24 rows 244721
+[PASS] adaptive T 515 L 20 rows 186248
+[PASS] adaptive T 512 L 0 rows 180885
+[PASS] adaptive T 512 L 16 rows 195805
+[PASS] adaptive T 525 L 60 rows 65420
+[PASS] adaptive T 513 L 36 rows 64114
+[PASS] adaptive T 527 L 34 rows 63382
+[PASS] adaptive T 527 L 62 rows 58369
+[PASS] adaptive T 513 L 12 rows 180885
+[PASS] adaptive T 515 L 40 rows 53146
+[PASS] adaptive T 512 L 64 rows 58369
+[PASS] adaptive T 517 L 44 rows 41097
+[PASS] adaptive T 518 L 56 rows 38818
+[PASS] adaptive T 522 L 58 rows 35916
+[PASS] adaptive T 513 L 48 rows 31265
+[PASS] adaptive T 513 L 54 rows 25541
+[PASS] adaptive T 520 L 52 rows 28934
+[PASS] table4 proved 176136 delegated 107 groups 111036 nodes 124251 path evaluations 4177984 omissions 0 0 0 0 0 0 0 0
+[PASS] table4 proved 169820 delegated 196 groups 107138 nodes 132702 path evaluations 4554240 omissions 0 0 0 0 0 0 0 0
+[PASS] table4 proved 186146 delegated 543 groups 122537 nodes 173253 path evaluations 5989952 omissions 0 0 0 0 0 0 0 0
+[PASS] table4 proved 182627 delegated 1 groups 104610 nodes 108168 path evaluations 3573056 omissions 0 0 0 0 0 0 0 0
+[PASS] table4 proved 52017 delegated 0 groups 39005 nodes 39329 path evaluations 1272544 omissions 0 0 0 0 0 0 0 0
+[PASS] table4 proved 180361 delegated 1126 groups 119021 nodes 207408 path evaluations 7298208 omissions 0 0 0 0 0 0 0 0
+[PASS] table4 proved 179995 delegated 2096 groups 103771 nodes 247420 path evaluations 8850656 omissions 0 0 0 0 0 0 0 0
+table4 2036293 upper bounds 460.7 s
+[PASS] adaptive T 1281 L 48 rows 37871
+[PASS] adaptive T 1287 L 52 rows 37871
+[PASS] adaptive T 1300 L 50 rows 37871
+[PASS] adaptive T 1280 L 40 rows 10847
+[PASS] adaptive T 1287 L 44 rows 21081
+[PASS] adaptive T 1288 L 46 rows 21081
+[PASS] adaptive T 1281 L 42 rows 10657
+[PASS] adaptive T 1287 L 36 rows 4276
+[PASS] adaptive T 1292 L 38 rows 4276
+[PASS] adaptive T 1280 L 0 rows 3275
+[PASS] adaptive T 1281 L 6 rows 3275
+[PASS] adaptive T 1281 L 12 rows 3275
+[PASS] adaptive T 1280 L 20 rows 399
+[PASS] adaptive T 1281 L 24 rows 343
+[PASS] adaptive T 1287 L 22 rows 327
+[PASS] adaptive T 1281 L 28 rows 160
+[PASS] adaptive T 1280 L 16 rows 72
+[PASS] adaptive T 1287 L 26 rows 128
+[PASS] adaptive T 1287 L 18 rows 72
+[PASS] adaptive T 1290 L 30 rows 72
+[PASS] adaptive T 1280 L 32 rows 72
+[PASS] adaptive T 1302 L 62 rows 40
+[PASS] adaptive T 1323 L 63 rows 40
+[PASS] adaptive T 1280 L 64 rows 40
+[PASS] table5 proved 4488 delegated 0 groups 3994 nodes 3994 path evaluations 127808 omissions 0 0 0 0 0 0 0 0
+[PASS] table5 proved 2610 delegated 0 groups 1548 nodes 4873 path evaluations 200320 omissions 0 0 0 0 0 0 0 0
+[PASS] table5 proved 12572 delegated 0 groups 11372 nodes 11372 path evaluations 363904 omissions 0 0 0 0 0 0 0 0
+[PASS] table5 proved 24 delegated 0 groups 24 nodes 24 path evaluations 768 omissions 0 0 0 0 0 0 0 0
+[PASS] table5 proved 0 delegated 0 groups 0 nodes 0 path evaluations 0 omissions 0 0 0 0 0 0 0 0
+[PASS] table5 proved 26216 delegated 0 groups 23918 nodes 23973 path evaluations 767488 omissions 0 0 0 0 0 0 0 0
+[PASS] table5 proved 49380 delegated 0 groups 45334 nodes 45971 path evaluations 1476992 omissions 0 0 0 0 0 0 0 0
+table5 197421 upper bounds 473.92 s
+[PASS] adaptive T 176 L 64 rows 154483
+[PASS] adaptive T 177 L 48 rows 154483
+[PASS] adaptive T 182 L 56 rows 154483
+[PASS] adaptive T 176 L 32 rows 152443
+[PASS] adaptive T 176 L 0 rows 151924
+[PASS] adaptive T 180 L 40 rows 152443
+[PASS] adaptive T 176 L 16 rows 151924
+[PASS] adaptive T 177 L 24 rows 151924
+[PASS] strip proved 96608 delegated 2 groups 2279 nodes 2374 path evaluations 76608 omissions 0 1458 2688 118416 9408 28882 20428 4026
+[PASS] strip proved 96610 delegated 0 groups 2279 nodes 2279 path evaluations 72928 omissions 0 1458 2688 118416 9408 28882 20428 4026
+[PASS] strip proved 96552 delegated 58 groups 2279 nodes 3492 path evaluations 118944 omissions 0 1458 2688 118416 9408 28882 20428 4026
+[PASS] strip proved 97009 delegated 15 groups 2288 nodes 2504 path evaluations 81376 omissions 0 1458 2688 118416 9408 28882 20428 4026
+[PASS] strip proved 97009 delegated 15 groups 2288 nodes 2504 path evaluations 81376 omissions 0 1458 2688 118416 9408 28882 20428 4026
+[PASS] strip proved 97825 delegated 15 groups 2288 nodes 2504 path evaluations 81376 omissions 0 1458 2688 118416 9408 28882 20428 4026
+[PASS] strip proved 97825 delegated 15 groups 2288 nodes 2504 path evaluations 81376 omissions 0 1458 2688 118416 9408 28882 20428 4026
+strip 1224107 upper bounds 538.34 s
+[PASS] adaptive T 1600 L 0 rows 2292
+[PASS] adaptive T 1602 L 12 rows 2292
+[PASS] adaptive T 1600 L 16 rows 2292
+[PASS] adaptive T 1600 L 32 rows 520
+[PASS] adaptive T 1602 L 36 rows 520
+[PASS] adaptive T 1600 L 40 rows 520
+[PASS] adaptive T 1606 L 44 rows 520
+[PASS] adaptive T 1602 L 48 rows 520
+[PASS] adaptive T 1612 L 52 rows 520
+[PASS] adaptive T 1603 L 56 rows 520
+[PASS] adaptive T 1600 L 20 rows 81
+[PASS] adaptive T 1605 L 60 rows 520
+[PASS] adaptive T 1600 L 64 rows 520
+[PASS] adaptive T 1602 L 24 rows 81
+[PASS] ts2 proved 48 delegated 0 groups 24 nodes 24 path evaluations 768 omissions 0 0 0 0 0 0 0 0
+[PASS] ts2 proved 0 delegated 0 groups 0 nodes 0 path evaluations 0 omissions 0 0 0 0 0 0 0 0
+[PASS] ts2 proved 1488 delegated 0 groups 128 nodes 146 path evaluations 4832 omissions 0 0 0 0 0 0 0 0
+[PASS] ts2 proved 300 delegated 0 groups 60 nodes 60 path evaluations 1920 omissions 0 0 0 0 0 0 0 0
+[PASS] ts2 proved 300 delegated 0 groups 60 nodes 60 path evaluations 1920 omissions 0 0 0 0 0 0 0 0
+[PASS] ts2 proved 300 delegated 0 groups 60 nodes 60 path evaluations 1920 omissions 0 0 0 0 0 0 0 0
+[PASS] ts2 proved 300 delegated 0 groups 60 nodes 60 path evaluations 1920 omissions 0 0 0 0 0 0 0 0
+ts2 11718 upper bounds 548.55 s
+[PASS] Upper bounds regenerated 9816464
+[PASS] Full order comparisons
+high.16 [PASS] D 20 L 64 T 128 rows 14373
+high.6 [PASS] D 20 L 24 T 129 rows 14373
+high.11 [PASS] D 20 L 44 T 132 rows 14373
+high.0 [PASS] D 20 L 0 T 128 rows 14373
+high.9 [PASS] D 20 L 36 T 135 rows 14373
+high.15 [PASS] D 20 L 60 T 135 rows 14373
+high.14 [PASS] D 20 L 56 T 133 rows 14373
+high.13 [PASS] D 20 L 52 T 130 rows 14373
+[PASS] independent high 114984
+weak.14 [PASS] D 80 L 56 T 112 rows 429033
+weak.13 [PASS] D 80 L 52 T 117 rows 429033
+weak.15 [PASS] D 80 L 60 T 120 rows 429033
+weak.0 [PASS] D 80 L 0 T 112 rows 429033
+weak.16 [PASS] D 80 L 64 T 112 rows 429033
+weak.9 [PASS] D 80 L 36 T 117 rows 429033
+weak.11 [PASS] D 80 L 44 T 121 rows 429033
+weak.6 [PASS] D 80 L 24 T 114 rows 429033
+[PASS] independent weak 3432264
+better.9 [PASS] D 80 L 36 T 261 rows 170032
+better.0 [PASS] D 80 L 0 T 256 rows 197378
+better.6 [PASS] D 80 L 24 T 258 rows 206637
+better.11 [PASS] D 80 L 44 T 264 rows 138558
+better.13 [PASS] D 80 L 52 T 260 rows 128138
+better.14 [PASS] D 80 L 56 T 259 rows 103525
+better.16 [PASS] D 80 L 64 T 256 rows 97723
+better.15 [PASS] D 80 L 60 T 270 rows 103251
+[PASS] independent better 1145242
+next.0 [PASS] D 80 L 0 T 416 rows 198305
+next.4 [PASS] D 80 L 16 T 416 rows 198305
+next.6 [PASS] D 80 L 24 T 417 rows 216274
+next.11 [PASS] D 80 L 44 T 418 rows 145272
+next.9 [PASS] D 80 L 36 T 423 rows 188348
+next.8 [PASS] D 80 L 32 T 416 rows 186562
+next.13 [PASS] D 80 L 52 T 416 rows 134139
+next.15 [PASS] D 80 L 60 T 420 rows 49033
+next.12 [PASS] D 80 L 48 T 417 rows 133991
+next.14 [PASS] D 80 L 56 T 420 rows 44532
+next.10 [PASS] D 80 L 40 T 420 rows 116232
+next.16 [PASS] D 80 L 64 T 416 rows 43442
+[PASS] independent next 1654435
+table4.32 [PASS] D 320 L 32 T 512 rows 241689
+table4.28 [PASS] D 320 L 28 T 518 rows 241689
+table4.24 [PASS] D 320 L 24 T 513 rows 244721
+table4.0 [PASS] D 320 L 0 T 512 rows 180885
+table4.20 [PASS] D 320 L 20 T 515 rows 186248
+table4.16 [PASS] D 320 L 16 T 512 rows 195805
+table4.60 [PASS] D 320 L 60 T 525 rows 65420
+table4.36 [PASS] D 320 L 36 T 513 rows 64114
+table4.34 [PASS] D 320 L 34 T 527 rows 63382
+table4.64 [PASS] D 320 L 64 T 512 rows 58369
+table4.12 [PASS] D 320 L 12 T 513 rows 180885
+table4.62 [PASS] D 320 L 62 T 527 rows 58369
+table4.40 [PASS] D 320 L 40 T 515 rows 53146
+table4.44 [PASS] D 320 L 44 T 517 rows 41097
+table4.58 [PASS] D 320 L 58 T 522 rows 35916
+table4.56 [PASS] D 320 L 56 T 518 rows 38818
+table4.48 [PASS] D 320 L 48 T 513 rows 31265
+table4.54 [PASS] D 320 L 54 T 513 rows 25541
+table4.52 [PASS] D 320 L 52 T 520 rows 28934
+[PASS] independent table4 2036293
+table5.48 [PASS] D 320 L 48 T 1281 rows 37871
+table5.50 [PASS] D 320 L 50 T 1300 rows 37871
+table5.52 [PASS] D 320 L 52 T 1287 rows 37871
+table5.40 [PASS] D 320 L 40 T 1280 rows 10847
+table5.44 [PASS] D 320 L 44 T 1287 rows 21081
+table5.46 [PASS] D 320 L 46 T 1288 rows 21081
+table5.42 [PASS] D 320 L 42 T 1281 rows 10657
+table5.38 [PASS] D 320 L 38 T 1292 rows 4276
+table5.36 [PASS] D 320 L 36 T 1287 rows 4276
+table5.0 [PASS] D 320 L 0 T 1280 rows 3275
+table5.6 [PASS] D 320 L 6 T 1281 rows 3275
+table5.12 [PASS] D 320 L 12 T 1281 rows 3275
+table5.20 [PASS] D 320 L 20 T 1280 rows 399
+table5.24 [PASS] D 320 L 24 T 1281 rows 343
+table5.22 [PASS] D 320 L 22 T 1287 rows 327
+table5.28 [PASS] D 320 L 28 T 1281 rows 160
+table5.26 [PASS] D 320 L 26 T 1287 rows 128
+table5.32 [PASS] D 320 L 32 T 1280 rows 72
+table5.18 [PASS] D 320 L 18 T 1287 rows 72
+table5.16 [PASS] D 320 L 16 T 1280 rows 72
+table5.30 [PASS] D 320 L 30 T 1290 rows 72
+table5.62 [PASS] D 320 L 62 T 1302 rows 40
+table5.63 [PASS] D 320 L 63 T 1323 rows 40
+table5.64 [PASS] D 320 L 64 T 1280 rows 40
+[PASS] independent table5 197421
+strip.16 [PASS] D 80 L 64 T 176 rows 154483
+strip.12 [PASS] D 80 L 48 T 177 rows 154483
+strip.14 [PASS] D 80 L 56 T 182 rows 154483
+strip.10 [PASS] D 80 L 40 T 180 rows 152443
+strip.8 [PASS] D 80 L 32 T 176 rows 152443
+strip.4 [PASS] D 80 L 16 T 176 rows 151924
+strip.0 [PASS] D 80 L 0 T 176 rows 151924
+strip.6 [PASS] D 80 L 24 T 177 rows 151924
+[PASS] independent strip 1224107
+ts2.0 [PASS] D 80 L 0 T 1600 rows 2292
+ts2.4 [PASS] D 80 L 16 T 1600 rows 2292
+ts2.3 [PASS] D 80 L 12 T 1602 rows 2292
+ts2.11 [PASS] D 80 L 44 T 1606 rows 520
+ts2.10 [PASS] D 80 L 40 T 1600 rows 520
+ts2.16 [PASS] D 80 L 64 T 1600 rows 520
+ts2.8 [PASS] D 80 L 32 T 1600 rows 520
+ts2.9 [PASS] D 80 L 36 T 1602 rows 520
+ts2.15 [PASS] D 80 L 60 T 1605 rows 520
+ts2.12 [PASS] D 80 L 48 T 1602 rows 520
+ts2.5 [PASS] D 80 L 20 T 1600 rows 81
+ts2.6 [PASS] D 80 L 24 T 1602 rows 81
+ts2.13 [PASS] D 80 L 52 T 1612 rows 520
+ts2.14 [PASS] D 80 L 56 T 1603 rows 520
+[PASS] independent ts2 11718
+[PASS] independent two-state replay 9816464
+[PASS] high 24 36 inputs 20480 analytical 0 delegated 0 proved 20480
+[PASS] high 36 44 inputs 20480 analytical 0 delegated 0 proved 20480
+[PASS] high 0 24 inputs 20480 analytical 0 delegated 0 proved 20480
+[PASS] high 44 52 inputs 20480 analytical 0 delegated 0 proved 20480
+[PASS] high 52 56 inputs 20480 analytical 0 delegated 0 proved 20480
+[PASS] high 56 60 inputs 20480 analytical 0 delegated 0 proved 20480
+[PASS] high 60 64 inputs 20480 analytical 0 delegated 0 proved 20480
+[PASS] weak 36 44 inputs 450954 analytical 0 delegated 6661 proved 444293
+[PASS] weak 24 36 inputs 450954 analytical 0 delegated 8446 proved 442508
+[PASS] weak 0 24 inputs 450954 analytical 0 delegated 10280 proved 440674
+[PASS] weak 52 56 inputs 450954 analytical 0 delegated 5077 proved 445877
+[PASS] weak 44 52 inputs 450954 analytical 0 delegated 6518 proved 444436
+[PASS] weak 56 60 inputs 450954 analytical 0 delegated 4994 proved 445960
+[PASS] weak 60 64 inputs 450954 analytical 0 delegated 5018 proved 445936
+[PASS] better 24 36 inputs 103325 analytical 0 delegated 16637 proved 86688
+[PASS] better 36 44 inputs 81415 analytical 0 delegated 10441 proved 70974
+[PASS] better 52 56 inputs 61567 analytical 0 delegated 5025 proved 56542
+[PASS] better 44 52 inputs 79531 analytical 0 delegated 11803 proved 67728
+[PASS] better 56 60 inputs 60641 analytical 0 delegated 5655 proved 54986
+[PASS] better 60 64 inputs 61042 analytical 0 delegated 6753 proved 54289
+[PASS] better 0 24 inputs 124629 analytical 0 delegated 15918 proved 108711
+[PASS] next 16 24 inputs 205899 analytical 71364 delegated 9132 proved 125403
+[PASS] next 0 16 inputs 205899 analytical 71364 delegated 8677 proved 125858
+[PASS] next 24 32 inputs 216271 analytical 87652 delegated 12337 proved 116282
+[PASS] next 36 40 inputs 133566 analytical 53413 delegated 2259 proved 77894
+[PASS] next 32 36 inputs 216271 analytical 87652 delegated 2690 proved 125929
+[PASS] next 40 44 inputs 133566 analytical 53413 delegated 1856 proved 78297
+[PASS] next 52 56 inputs 63865 analytical 39431 delegated 1378 proved 23056
+[PASS] next 44 48 inputs 151706 analytical 57656 delegated 1494 proved 92556
+[PASS] next 48 52 inputs 151706 analytical 57656 delegated 1337 proved 92713
+[PASS] next 56 60 inputs 72453 analytical 47922 delegated 1967 proved 22564
+[PASS] next 60 64 inputs 87174 analytical 59486 delegated 3242 proved 24446
+[PASS] table4 12 16 inputs 116884 analytical 0 delegated 0 proved 116884
+[PASS] table4 0 12 inputs 116884 analytical 0 delegated 107 proved 116777
+[PASS] table4 16 20 inputs 123116 analytical 0 delegated 1 proved 123115
+[PASS] table4 20 24 inputs 123116 analytical 0 delegated 8 proved 123108
+[PASS] table4 32 34 inputs 35418 analytical 0 delegated 0 proved 35418
+[PASS] table4 24 28 inputs 166029 analytical 0 delegated 3 proved 166026
+[PASS] table4 28 32 inputs 166029 analytical 0 delegated 1 proved 166028
+[PASS] table4 34 36 inputs 35418 analytical 0 delegated 0 proved 35418
+[PASS] table4 36 40 inputs 29191 analytical 0 delegated 196 proved 28995
+[PASS] table4 40 44 inputs 23360 analytical 0 delegated 542 proved 22818
+[PASS] table4 52 54 inputs 16599 analytical 0 delegated 0 proved 16599
+[PASS] table4 44 48 inputs 18158 analytical 0 delegated 1117 proved 17041
+[PASS] table4 54 56 inputs 16599 analytical 0 delegated 0 proved 16599
+[PASS] table4 56 58 inputs 23941 analytical 0 delegated 0 proved 23941
+[PASS] table4 58 60 inputs 23941 analytical 0 delegated 0 proved 23941
+[PASS] table4 60 62 inputs 40213 analytical 0 delegated 0 proved 40213
+[PASS] table4 48 52 inputs 16062 analytical 0 delegated 2093 proved 13969
+[PASS] table5 0 6 inputs 1305 analytical 0 delegated 0 proved 1305
+[PASS] table5 12 14 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 14 16 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 16 18 inputs 12 analytical 0 delegated 0 proved 12
+[PASS] table5 18 20 inputs 12 analytical 0 delegated 0 proved 12
+[PASS] table5 20 22 inputs 84 analytical 0 delegated 0 proved 84
+[PASS] table5 22 24 inputs 84 analytical 0 delegated 0 proved 84
+[PASS] table5 6 12 inputs 1305 analytical 0 delegated 0 proved 1305
+[PASS] table5 24 26 inputs 27 analytical 0 delegated 0 proved 27
+[PASS] table5 28 30 inputs 12 analytical 0 delegated 0 proved 12
+[PASS] table5 26 28 inputs 27 analytical 0 delegated 0 proved 27
+[PASS] table5 32 33 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 30 32 inputs 12 analytical 0 delegated 0 proved 12
+[PASS] table5 33 34 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 34 35 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 35 36 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table4 62 64 inputs 40213 analytical 0 delegated 1 proved 40212
+[PASS] table5 36 38 inputs 2244 analytical 0 delegated 0 proved 2244
+[PASS] table5 38 40 inputs 2244 analytical 0 delegated 0 proved 2244
+[PASS] table5 40 42 inputs 6274 analytical 0 delegated 0 proved 6274
+[PASS] table5 42 44 inputs 6274 analytical 0 delegated 0 proved 6274
+[PASS] table5 44 46 inputs 13015 analytical 0 delegated 0 proved 13015
+[PASS] table5 46 48 inputs 13015 analytical 0 delegated 0 proved 13015
+[PASS] table5 52 53 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 53 54 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 54 55 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 55 56 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 56 57 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 57 58 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 58 59 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 59 60 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 60 61 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 61 62 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] table5 62 63 inputs 9 analytical 0 delegated 0 proved 9
+[PASS] table5 63 64 inputs 9 analytical 0 delegated 0 proved 9
+[PASS] table5 48 50 inputs 24663 analytical 0 delegated 0 proved 24663
+[PASS] strip 0 16 inputs 123552 analytical 26942 delegated 58 proved 96552
+[PASS] table5 50 52 inputs 24663 analytical 0 delegated 0 proved 24663
+[PASS] strip 16 24 inputs 123552 analytical 26942 delegated 2 proved 96608
+[PASS] strip 24 32 inputs 123552 analytical 26942 delegated 0 proved 96610
+[PASS] strip 32 40 inputs 123552 analytical 26528 delegated 15 proved 97009
+[PASS] strip 40 48 inputs 123552 analytical 26528 delegated 15 proved 97009
+[PASS] ts2 0 12 inputs 744 analytical 0 delegated 0 proved 744
+[PASS] ts2 12 16 inputs 744 analytical 0 delegated 0 proved 744
+[PASS] ts2 16 20 inputs 24 analytical 0 delegated 0 proved 24
+[PASS] ts2 20 24 inputs 24 analytical 0 delegated 0 proved 24
+[PASS] ts2 24 28 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] ts2 28 32 inputs 0 analytical 0 delegated 0 proved 0
+[PASS] ts2 32 36 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] ts2 36 40 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] ts2 40 44 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] ts2 44 48 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] strip 48 56 inputs 123552 analytical 25712 delegated 15 proved 97825
+[PASS] ts2 48 52 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] ts2 52 56 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] ts2 56 60 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] ts2 60 64 inputs 150 analytical 0 delegated 0 proved 150
+[PASS] strip 56 64 inputs 123552 analytical 25712 delegated 15 proved 97825
+[PASS] totals high 143360 0 0 143360
+[PASS] totals weak 3156678 0 46994 3109684
+[PASS] totals better 572150 0 72232 499918
+[PASS] totals next 1638376 687009 46369 904998
+[PASS] totals table4 1131171 0 4069 1127102
+[PASS] totals table5 95290 0 0 95290
+[PASS] totals strip 864864 185306 120 679438
+[PASS] totals ts2 2736 0 0 2736
+[PASS] aggregate certified comparisons 6562526
+[PASS] aggregate independent upper bounds 9816464
+[PASS] 23415 unrestricted 118 lower gap x 1e10 343022
+[PASS] 24315 unrestricted 118 lower gap x 1e10 12877
+[PASS] 32415 unrestricted 118 lower gap x 1e10 388772
+[PASS] 34215 unrestricted 118 lower gap x 1e10 923956
+[PASS] 42315 unrestricted 118 lower gap x 1e10 32451
+[PASS] 43215 unrestricted 118 lower gap x 1e10 847217
+[PASS] 23415 increasing 120 lower gap x 1e10 560873
+[PASS] Unanimous test and both suffix orientations 9 identities
+[PASS] Signed envelopes, stationarity and variance 7 identities
+[PASS] Strong transport and common exchange 5 identities
+[PASS] Pair first-order equations and corrected product 4 identities
+[PASS] Both original boundary errors reproduced exactly
+[PASS] Small-strength interior bounds
+[PASS] Agreement inverse, implicit derivatives and log curvature 14 identities
+[PASS] Discriminant and quotient error bounds 8.291978215169168e-15 3.830269434956794e-15
+[PASS] Cleared equation through bias 3 2.2565282975506316e-14 2.7283730830163235e-14
+[PASS] C++ agreement and split scoring equals the direct probability tree in all powers of t
+[PASS] All 21 reversal-derivative coefficient identities hold with free controls
+[PASS] Lifted integer score, zero-strength derivatives, exchange map and 54 classes
+[PASS] Mixed-path and k derivatives of both rational remainders
+[PASS] Logarithmic derivative of the active reversal score after removing D
+[PASS] Both independent-w Hessians and four factorizations
+[PASS] 34 independent polynomial identities
+[PASS] Schur test 100 rows 154769 outside 1362195 nonstationary 999268 positive 2516232 leaves depth 29
+[PASS] Independent cross-checks completed.

@@ -1,0 +1,10 @@
+[PASS] weighted slope inequality on the full unit square
+[16, 288, 1568, 4256, 6720, 6496, 3808, 1248, 176]
+[264, 3512, 17480, 45832, 71400, 68744, 40312, 13240, 1872]
+[896, 11188, 54004, 137592, 206304, 187932, 101692, 29720, 3536]
+[1264, 15372, 72790, 180002, 256306, 214358, 101060, 23528, 1840]
+[816, 9788, 45648, 109271, 145718, 107778, 40336, 5720, 0]
+[200, 2380, 10950, 25285, 31040, 19140, 4560, 0, 0]
+[PASS] both uniform truncation constants
+[PASS] sufficient margins for the complementary problem at 2000
+[PASS] forward derivative identity and confirmation gain

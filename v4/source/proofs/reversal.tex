@@ -1,0 +1,116 @@
+\clearpage\section{A strict reversal of the optimal opening}\label{pr:reversal}
+\subsection{The honest benchmark on the same box}
+For \(\widehat a\) of Proposition~\ref{thm:separate}, put \(I_j=[\widehat a_j-3\cdot10^{-6},\widehat a_j+3\cdot10^{-6}]\). All interval endpoints here are rational. Compute sums and products by endpoint arithmetic, reciprocals only on positive intervals, and clip thresholds by clipping both endpoints. In \path{anc/neighborhood.py} the first calculation starts with \(X=0\) and weight one. On each of the eight sign histories of prefix \word{345} use \eqref{eq:transition} with \(h\) ranging over the appropriate interval, multiplying the weight by the branch probability. The resulting magnitude on each nonunanimous history exceeds \(.095429\). Thus either possible order of the two weak voters implements the posterior favorite after three votes. Sum the weights times \((1+|X|)/2\) on all eight histories. The resulting accuracy lies in \([.631806,.631893]\).
+
+For DADO it is necessary to continue the tree. If \(p,q\) are the joint masses in the two states at the current node, put \(u=(1-\operatorname{clip}((q-p)/(h(p+q))))/2\), with clipping to \([-1,1]\), and \(v=1-u\). The child masses are
+\[
+ (pu(1+hv),qu(1-hv)),\qquad
+ (pv(1-hu),qv(1+hu)).
+\]
+Begin at \((1/2,1/2)\), drop zero-mass branches and sum the winning state masses at the first majority. The enclosure is \([.629701,.630233]\). As a separate check, \path{anc/profile.py} evaluates all 120 orders at the center without intervals. The only maximizers are \word{34512} and \word{34521}.
+
+\subsection{The two strategic calculations}
+\begingroup
+\let\II\undefined\newcommand{\II}{\mathrm{II}}\let\III\undefined\newcommand{\III}{\mathrm{III}}
+\let\half\undefined\newcommand{\half}{\tfrac12}
+\let\gap\undefined\newcommand{\gap}{\vspace{3pt}}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\color{navy}\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+Five jurors have increasing abilities $a_1<\cdots<a_5$. A fixed rank word specifies their order.
+Conditional on the equiprobable state $\sigma=\pm1$, their signals are independent with densities
+$(1+\sigma a_i s)/2$ on $[-1,1]$. Each juror sees all previous ballots and one private signal.
+The team maximizes the probability that the majority is correct.
+
+In \textbf{Model II}, voting for A (state $+1$) requires an upper-tail signal at a threshold chosen for that history. In \textbf{Model III}, any measurable binary rule is allowed. Both classes include constants.
+
+\par\begingroup \textbf{Proposition.} At the strictly ordered ability profile
+\[
+ \widehat a=(.071,\ .072,\ .241,\ .374,\ .419),
+\]
+the complete sets of maximizing orders are
+\[
+ \mathcal O_{\II}=\{43215,43251\},\qquad
+ \mathcal O_{\III}=\{34215,34251\}.
+\]
+They remain disjoint with these same members for $\|a-\widehat a\|_1\le 3\cdot10^{-6}$.\endgroup\par
+
+\lead{Proof.} The final two voters commute in either model. After three votes, an unsettled verdict can change from the current majority only if both remaining ballots oppose it. In each state the probability of this event is the product of the two opposition-test probabilities. Exchanging the tests with their voters preserves that product. This argument works separately at each public history.
+
+\lead{Two feasible policies.} In the first row the opener votes A on a positive signal. In the second row the opener votes A on a negative signal. All later rules in both rows are increasing. At a listed history $h$, divide the entry by $1000$ to obtain the uniform mass $u_h$ and vote A for $s\ge1-2u_h$. If the history starts with B, exchange A and B throughout it and complement the listed mass.
+\begin{center}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Order&A&AA&AB&AAB&AABB&ABA&ABAB&ABB&ABBA\\
+\midrule
+$43215$&491&51&501&38&854&0&626&1000&541\\
+$34215$&488&0&509&0&587&0&185&811&121\\
+\bottomrule
+\end{tabular}
+\end{center}
+With opening mass $1/2$, a test of mass $u$ has A probability $u+\sigma\epsilon a_i u(1-u)$, where $\epsilon=-1$ only at the second row's opening. Sum path products to the third matching ballot, then average the two statewise success probabilities. The next comparison gives the upper bounds over all admissible policies.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model&Feasible accuracy&All 118 outsiders, at most&Gap exceeds\\
+\midrule
+II &$>.634076350$&$.634074800$&$1.550\cdot10^{-6}$\\
+III&$>.634081852$&$.634079617$&$2.235\cdot10^{-6}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+A change in ability by $\delta$ changes either conditional signal law by $|\delta|/4$ in total variation. By the product bound each fixed policy and each optimized order changes in accuracy by at most $\|a-\widehat a\|_1/4$. Hence the gaps shrink by at most $1.5\cdot10^{-6}$ on the stated ball. \hfill$\square$
+
+\lead{Consequence.} Allowing only the opener to use a reversed sign, in addition to the rules of Model II, already gives exactly the Model III maximizing pair here. The second witness beats all its rivals even when they use unrestricted rules.
+
+\lead{Why both models matter.} Model II is the increasing-threshold benchmark of Alpern and Chen (2022, \S9.1) extended to five voters. At each order $\pi$, enlarging the strategy set gives $Q^\II_\pi\le Q^\III_\pi$. The gains can differ across orders. Here even the strict ranking of $43215$ and $34215$ reverses.
+
+\hd{An integer certificate for all 120 orders}
+\lead{Reduction to two tails.} Fix all rules except the current report at one history. Conditional on the state and this history, future signals are independent of the current signal. The difference in unnormalized expected success from voting A versus B is therefore affine in the signal. Its nonnegative set is a tail, possibly constant. Replacing the rule increases or preserves success. Visit each history once to obtain a policy of tails. This suffices even if a later replacement changes which action would be best at an earlier history. In Model II only upper tails are used. Random seeds independent of the state and signals can be fixed.
+
+\lead{Recursion.} Write $V_{w,r}(p)$ for optimal accuracy at public prior $p=\Pr(\sigma=+1)$, with suffix $w$ and $r$ more A ballots needed. Forced verdicts give $p$ or $1-p$. For a pivotal last voter of ability $a$, put $b=2p-1$. Integrating the larger weighted density gives
+\[
+ V_{w,1}(p)=\begin{cases}
+ (1+|b|)/2,& |b|\ge a,\\
+ 1/2+(a^2+b^2)/(4a),& |b|< a.
+ \end{cases}
+\]
+For a nonempty suffix $w=iw'$ with at least two voters, use child values $V_A=V_{w',r-1}$ and $V_B=V_{w',r}$. Define
+\[
+ C(V,d)=(1+bd)V\!\left(\frac{p(1+d)}{1+bd}\right).
+\]
+Factoring the uniform masses out of the two ballot probabilities gives
+\[
+ V_{w,r}(p)=\max_{u,\epsilon}
+ \left[u\,C(V_A,\epsilon a_i(1-u))+(1-u)\,C(V_B,-\epsilon a_i u)\right].
+\]
+Here $0\le u\le1$, with $\epsilon=+1$ in Model II and $\epsilon\in\{-1,+1\}$ in Model III. The root uses $r=3$ and $p=1/2$.
+
+\lead{Two upper bounds.} Every fixed continuation has accuracy affine in its prior. Their supremum is convex, so interpolating upper values at adjacent priors $j/N$ bounds the exact child value from above.
+
+For fixed child policies and orientation, the expression in brackets is quadratic in $u$. Its quadratic coefficient has absolute value at most $a_i$, since it is a signed, prior-weighted sum of statewise differences of success probabilities, multiplied by $a_i$. On an interval of length $1/M$ it exceeds the chord by at most $a_i/(4M^2)$. The optimized values at the endpoints dominate the same fixed policies there. Thus a mesh maximum plus this allowance bounds the continuous maximum, including when optimizers switch.
+
+\lead{Integer implementation.} Use units $1/S$ with $S=10^9$ and round upwards. At $p=i/N$ and $u=k/M$ set $B=1000M$. For each branch, $d=m/B$ for an integer $m$. Write
+\[
+ x=i(B+m),\quad z=x+(N-i)(B-m),\quad
+ j=\min(\lfloor Nx/z\rfloor,N-1),\quad r'=Nx-jz .
+\]
+From the child's integer table $U$ the upper entry for $C$ is
+$\lceil((z-r')U_j+r'U_{j+1})/(NB)\rceil$.
+Combine with weights $k/M,1-k/M$, round up, maximize and add the rounded mesh allowance. Cap at $S$. The final-voter formula uses unbounded integers. The array operations fit signed 64-bit integers since $4NB\max(N,S)<2^{63}$.
+
+\lead{Replay.} Run \texttt{python3 verify.py} with NumPy and assertions enabled. Start with $(M,N)=(256,512)$ for all orders. Recompute bounds at or above $.634074810$ in II and $.634079630$ in III with $(1024,2048)$. This refines five and eight orders, respectively. The largest upper bound over \emph{all} orders in II is $.634077122$, below the Model III witness. No prior order theorem is used.
+
+\lead{Independent check.} The optional \texttt{crosscheck.cpp} uses $2p-1$ on a grid of step $1/2048$ and bounds $2V-1$ in units of $10^{-10}$. After extracting ballot masses, each branch value is convex in $u$, being a maximum of affine functions. On a mass interval $[l,h]$, use upper endpoint chords of the two branch values $A,B$. With $z=(u-l)/(h-l)$ and $f_i=i A_i+(1-i)B_i$, the resulting upper bound is
+\[
+ (1-z)f_l+zf_h+z(1-z)H,\qquad H=(h-l)(A_l-A_h+B_h-B_l).
+\]
+If $H\le |f_h-f_l|$ the larger endpoint suffices. Otherwise bisect or add $H/4$ to that endpoint. This independently separates both pairs without a mesh error allowance for ballot masses.
+
+\smallskip
+{\small S.~Alpern and B.~Chen, \emph{Optimizing voting order on sequential juries}, Social Choice and Welfare 58 (2022), 527--565. \href{https://doi.org/10.1007/s00355-021-01370-7}{doi 10.1007/s00355-021-01370-7}.}
+\par\endgroup

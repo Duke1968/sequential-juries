@@ -1,0 +1,55 @@
+\section{Signals, ballots and objectives}\label{sec:model}
+Let \(S\) be uniform on \(\{-1,1\}\). Call the two states \(B\) and \(A\), respectively, when writing histories of ballots. Conditional on \(S\), voters receive independent signals. A juror of publicly known ability \(h\) observes \(s\) with density
+\[
+ f_h(s\mid S)=\tfrac12(1+Shs),\qquad -1\le s\le1 .
+\]
+The jury has \(n=2k+1\ge3\) members. The ability profile \(a\) and the permutation \(\pi\) are public before any signal is drawn. The juror in seat \(j\) knows the ballots in seats \(1,\ldots,j-1\) and a private signal. The majority verdict becomes irreversible at time \(\tau\), when one state has \(Q=k+1\) votes. The objective is the probability of a correct verdict.
+
+We write \(\word{231}\) for the list \((a_2,a_3,a_1)\). Ranks and positions start at one. For the honest theorems use the strict domain \(0<a_1<\cdots<a_n=M<1\) and put \(B=a_{n-1}\) in ability comparisons. In the strategic theorems allow \(0\le a_1\le\cdots\le a_n\le1\) unless strict comparisons are stated. Tied abilities retain separate labels. A tie of voting orders means equality of their accuracies and can occur with all abilities distinct.
+
+\subsection{Three rules for using a signal}
+\begin{description}[leftmargin=1.6em,style=nextline]
+\item[Model I. Honest voting.] Each juror votes for the state with higher posterior probability after observing the earlier ballots and the private signal. We denote the resulting accuracy by \(\rho(\pi)=\modscore{I}_\pi(a)\). On the strict domain a posterior tie occurs with probability zero.
+\item[Model II. Increasing thresholds.] At each live public history the team specifies a number \(c\in[-1,1]\). The next vote is \(A\) for \(s\ge c\) and \(B\) otherwise. The two endpoints give constant votes almost surely. Let \(\modscore{II}_\pi(a)\) be the maximum over these contingent plans. This extends the threshold formulation in \cite[\S9.1]{ac22}.
+\item[Model III. Measurable binary rules.] At each history the team chooses any measurable subset of the signal interval for an \(A\) vote. Write \(\modscore{III}_\pi(a)\) for the maximum over these plans. The ballot still counts toward the verdict exactly as announced.
+\end{description}
+In particular, jurors cannot pass a private message in addition to voting. Joint optimization specifies a team optimum, without requiring a particular equilibrium selection.
+
+\paragraph{A discrete and a continuous experiment.}
+The ten-signal experiment of Alpern and Chen \cite[Proposition~8]{ac17} uses five ability levels. A jury with one member of each level therefore has just one strictly ranked profile. Its optimal strategic orders include \word{34215} and \word{34251} in our rank notation. The corresponding discrete result does not quantify over a continuum of gaps between the five ordered abilities. Section~\ref{sec:strategic-five} shows that these two words constitute one of six indispensable pairs when the signal experiment and ability domain are continuous.
+
+With finitely many signal values, as in the discrete experiments of \cite{ac17}, a deterministic threshold can move probability only in increments corresponding to atoms. Here choosing an upper interval of uniform mass \(u=(1-c)/2\) gives
+\begin{equation}\label{eq:ballotlaw}
+ \Pr(A\mid S)=u+Shu(1-u).
+\end{equation}
+Every \(u\in[0,1]\) is available. At a neutral prior an honest voter chooses \(u=1/2\), with accuracy \(1/2+h/4\). A strategic voter can change the frequency of an announcement continuously. For example, when \(h=1/2\), an upper interval with \(u=1/4\) gives \(A\)-probabilities \(11/32\) and \(5/32\) in the two states. A lower interval of the same mass exchanges them. Reversing the interval preserves the information in the announcement up to relabeling, but changes which state gains a vote.
+
+\begin{lemma}[Orientation and existence]\label{lem:orient}
+In Model III some optimal plan uses only upper and lower intervals, allowing constants. For \(j=\mathrm{II},\mathrm{III}\), the functions \(a\mapsto R^j_\pi(a)\) are continuous. On the common strict domain,
+\[
+ \rho(\pi)\le \modscore{II}_\pi(a)\le\modscore{III}_\pi(a).
+\]
+\end{lemma}
+\begin{proof}
+Fix the rules at all other nodes. At the node in question, multiply the two possible continuation payoffs in each state by the probability of that state and of reaching the node. The difference of the resulting integrands is a linear combination of \(1+hs\) and \(1-hs\). Its nonnegative set is an interval at one end, the whole signal space or the empty set, up to null sets. Choose a maximizing interval. Doing this once at each node weakly improves any initial plan. There are finitely many orientations and each resulting cube of masses is compact. For each orientation the score is a sum of products of the probabilities in \eqref{eq:ballotlaw}, with \(h\) replaced by \(-h\) for a lower interval. Continuity on the product of compact sets proves both existence and continuity of the optimum. Honest posterior comparison is increasing in the signal, giving the first inclusion. The second follows from measurability.
+\end{proof}
+
+\paragraph{Two different maximizations.}
+Write \(\winners{j}(a)=\arg\max_\pi R^{\mathrm{j}}_\pi(a)\) for the winning orders in model \(\mathrm{j}\). The inequality in Lemma~\ref{lem:orient} holds separately at each word. It imposes no ordering on the increases at different words. In particular, optimizing first over a class of policies and then over words need not preserve a winning word when the class expands.
+
+\subsection{Strategic continuation and the last pair}
+For a remaining word \(w\), let \(V_{w,r}(p)\) be the optimal strategic probability of a correct decision at public probability \(p=\Pr(A)\) when \(r\) more votes for \(A\) would settle the verdict. The other quota is \(|w|-r+1\). Thus \(V_{w,0}(p)=p\) and \(V_{w,|w|+1}(p)=1-p\). If \(w=iw'\), write \(p_h\) for the posterior after ballot \(h\in\{A,B\}\) and \(P_h\) for its probability. Then
+\[
+ V_{iw',r}(p)=\max_{u,\epsilon}
+ \big\{P_A V_{w',r-1}(p_A)+P_B V_{w',r}(p_B)\big\}.
+\]
+The orientation \(\epsilon\) is \(+1\) for Model II and takes both signs for Model III. Use \eqref{eq:ballotlaw} with \(\epsilon a_i\) and Bayes' rule. Terms of zero probability contribute zero. For a fixed plan the payoff is affine in \(p\). Hence the optimized continuation is convex, a useful source of certified upper bounds by interpolation.
+
+\begin{lemma}[Interchange at a live pair]\label{lem:commute}
+For any prior and each fixed prefix, interchanging the final two jurors preserves the optimal score in either strategic model.
+\end{lemma}
+\begin{proof}
+At a live history with two voters left one side trails by one ballot. The trailing side wins only if both remaining voters support it. Fix the first juror's test for supporting that side and the second juror's test after that support. Conditional on each state the probability of reversal is the product of the two test probabilities. Carry the tests with their jurors when swapping them. This preserves both products, and the construction works in both directions, independently at every live history. Compare the unanimity argument of \cite{ac17}.
+\end{proof}
+The honest juror instead recomputes a threshold from the current posterior. Exchanging two such jurors can change the tests. We next record the identities behind the honest comparisons.
+\par

@@ -1,4 +1,18 @@
-# Optimal voting orders for honest sequential juries
+# Optimal Voting Orders in Sequential Juries under Honest and Strategic Voting
+
+[Donglei Du](https://orcid.org/0000-0003-0111-8572) · Faculty of Management, University of New Brunswick
+
+**[Version 4.0.0](v4/)** · [Manuscript](v4/main.pdf) · [arXiv source](v4/arxiv-submission.zip) · [Proof and replay guide](v4/source/anc/verification.md) · [Claim index](v4/source/anc/claims.tsv)
+
+The paper compares honest ballots, strategic increasing thresholds and arbitrary measurable binary rules. At five voters the strategic models have the same 64 minimum candidate families, yet their optimal orders can be disjoint. The paper also gives honest-order results through nine voters and absolute and relative guarantees for ascending–descending order (ADO).
+
+The main text occupies pp. 1–25. The guide on p. 26 links to 22 appendices. The results combine analytical and computer-assisted proofs. Lean verification was waived for this edition. The [verification record](v4/source/anc/verification.md) distinguishes fresh computations from earlier audits.
+
+For exact earlier editions see [v1.0.0](https://github.com/Duke1968/sequential-juries/tree/v1.0.0), [v2.0.0](https://github.com/Duke1968/sequential-juries/tree/v2.0.0), [v3.0.0](https://github.com/Duke1968/sequential-juries/tree/v3.0.0) and [v3.0.1](https://github.com/Duke1968/sequential-juries/tree/v3.0.1). The earlier files retain their paths and zero-based rank notation. Version 4 uses one-based ranks.
+
+---
+
+## Archived guide to the honest-voting edition
 
 **Version 3.0.1.** All 351 routes passed the [independent audit](audit/README.md). The corrections to Lemma 2.3 and Section 11 preserve all theorem statements. The updated replay script excludes only CPU times from the comparison.
 

@@ -1,0 +1,4 @@
+[PASS] group 0 leaves 158 margin 1091354 / 2^36
+[PASS] group 1 leaves 224 margin 763429295 / 2^36
+[PASS] group 2 leaves 96 margin 186181529 / 2^36
+[PASS] group 3 leaves 553 margin 1477251 / 2^36

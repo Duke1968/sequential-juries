@@ -1,0 +1,4 @@
+[PASS] 43 inputs, 28213636 compressed bytes
+[PASS] Three pdfLaTeX passes. Clean final log.
+60844732ed45193df4ac1bbb7f453488df44a4918127338286729be87b680572 arxiv-submission.zip
+83a21c3ff2521493927468a91bed6d14fe117d26e4fba870faf3c1ad5d3e9bfc main.pdf

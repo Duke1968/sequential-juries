@@ -1,0 +1,556 @@
+\clearpage\section{Seven voters and uniform loss bounds}\label{pr:lg7}
+\begingroup
+\let\A\undefined\newcommand{\A}{\rho_A}
+\let\D\undefined\newcommand{\D}{\rho_D}
+\let\op\undefined\newcommand{\op}{\rho_*}
+\let\abs\undefined\newcommand{\abs}{\Delta}
+\let\rel\undefined\newcommand{\rel}{\delta}
+\let\E\undefined\newcommand{\E}{\mathbb E}
+\let\F\undefined\newcommand{\F}{\mathcal F}
+\let\T\undefined\newcommand{\T}{\mathcal T}
+\let\pos\undefined\newcommand{\pos}[1]{(#1)_+}
+\let\real\undefined\newcommand{\real}{\mathbb R}
+\let\word\undefined\newcommand{\word}[1]{\texttt{#1}}
+
+\setlength{\parskip}{2pt plus .3pt}\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.09}
+\setlength{\emergencystretch}{1.7em}
+\allowdisplaybreaks[2]
+\noindent
+There are \(n=2k+1\) voters with distinct abilities
+\(0<a_1<\cdots<a_n=M<1\). The states \(S=\pm1\) have equal priors.
+Conditional on \(S\), signals are independent with density
+\((1+Shu)/2\) on \([-1,1]\) for a voter of ability \(h\).
+Each voter observes past ballots and votes for the posterior favorite.
+Voting stops at \(q=k+1\) ballots for either side. A fixed order must be
+chosen before any signal is seen.
+
+Write \(\rho_\pi\) for the probability of a correct majority,
+\(\op=\max_\pi\rho_\pi\), and \(\A\) for the accuracy of ADO,
+the order \(a_q,a_{q+1},\ldots,a_n,a_{q-1},\ldots,a_1\).
+Define the two worst losses separately over the open ability simplex,
+\[
+ \Delta_n=\sup(\op-\A),\qquad
+ \delta_n=\sup\frac{\op-\A}{\op}
+          =1-\inf\frac{\A}{\op}.
+\]
+A loss of \(0.001\) in the first measure is \(0.1\) percentage points.
+In the second it means a shortfall of \(0.1\%\) of optimal accuracy.
+
+\begin{theorem}[Seven voters, computer-assisted]\label{lg7-main}
+By Theorem~\ref{sev:main} and the certificates below,
+\begin{align*}
+ 0.001030706102814208&<\Delta_7<0.001030707,\\
+ 0.001526968030176480&<\delta_7<0.001526969.
+\end{align*}
+The lower bounds have independent witnesses among all \(7!\) orders.
+\end{theorem}
+\noindent
+In particular ADO retains more than \(99.8473031\%\) of optimal accuracy.
+The enclosures have width below \(10^{-9}\) in probability units. They
+make no claim about attainment or the exact maximizing profiles.
+
+\begin{theorem}[Larger odd juries]\label{lg7-all}
+For every odd \(n\ge9\),
+\[
+ \Delta_n\le0.075,\qquad \delta_n\le0.085.
+\]
+For every odd \(n\ge9\), \(\Delta_n>0.001310\) and
+\(\delta_n>0.002046\). For every odd \(n\ge399\), the respective
+lower bounds improve to \(0.022451\) and \(0.029078\).
+Moreover, along odd jury sizes,
+\[
+ \liminf_{n\to\infty}\Delta_n\ge0.0224533083873,\qquad
+ \liminf_{n\to\infty}\delta_n\ge0.0290790644818.
+\]
+\end{theorem}
+\noindent
+The uniform upper bounds use a finite integer calculation. The lower
+bounds follow from explicit fixed orders and an analytical convergence
+estimate. Thus the worst losses stay bounded away from zero. Their
+sharp values for general \(n\) remain open here.
+
+\sectionhead{1. The public posterior and a comparison valid for every order}
+
+Write \(X=\E[S\mid\text{ballots}]\), \(x=|X|\). Orient the current favorite
+positively. If \(x\ge h\) the next voter copies, also at equality up to a
+null signal. Otherwise the threshold is \(-x/h\). Integrating above
+and below this threshold gives, for \(s=x,-x\),
+\[
+ D_s=2+s(h-s),\qquad
+ p_s=\frac{(h+s)D_s}{4h},\qquad y_s=\frac{h+s}{D_s}.
+\]
+Here \(p_x\) is the confirmation probability and \(p_{-x}\) the dissent
+probability. The posterior points toward the ballot just cast and has
+magnitude \(y_s\). In particular \(p_s y_s=(h+s)^2/(4h)\).
+On activity \(y_s\le h\), since \(hD_s-(h+s)=(h-s)(1+hs)\).
+The deciding vote therefore agrees with the posterior and
+\(2\rho_\pi-1=\E|X_{\rm stop}|\). The signed posterior is a martingale,
+so the expected magnitude can only increase if more ballots are observed.
+
+Let \(T_h f(x)=\sum_s p_s f(y_s)\) on activity and \(f(x)\) on copying,
+counting both outcomes at \(x=0\). This operator describes a ballot
+observed irrespective of the tally. For \(f(x)=x\) it gives
+\[
+ T_h f(x)=x+\frac{\pos{h-x}^2}{2h}.
+\]
+For \(x<h\), the gain in the second moment is
+\begin{equation}\label{lg7-variance}
+ \sum_s p_s y_s^2-x^2=
+ \frac{(h^2-x^2)(1-x^2)^2}{4(1-x^2)-x^2(h^2-x^2)}.
+\end{equation}
+Indeed, add \((h+s)^3/(4hD_s)\) over the two signs, subtract \(x^2\)
+and use \(D_xD_{-x}=4(1-x^2)-x^2(h^2-x^2)\).
+
+\paragraph{Monotonicity and sensitivity.}
+For an increasing convex 1-Lipschitz function \(f\) on \([0,1]\),
+\(T_h f\) has these same properties and increases by at most
+\((h'-h)/2\) if \(h\) is raised to \(h'\).
+It suffices to check \(f(x)=\pos{x-c}\). The slopes of a convex
+piecewise linear approximation give nonnegative hinge weights summing
+to at most one, in addition to a constant. For \(x<h\) the answer is
+\[
+ \max\left\{0,\ \frac{(h+x)^2}{4h}-c p_x,\
+                    \frac{h^2+x^2}{2h}-c\right\}.
+\]
+The three alternatives count neither branch, confirmation only, or both.
+They are convex in \(x\) since \(\partial_{xx}p_x=-3x/(2h)\).
+At zero the right slope is nonnegative. At \(h\), if \(c<h\) the
+active left slopes are at most one, and if \(c\ge h\) the function
+vanishes up to \(h\). This proves the asserted shape including the join.
+For the middle term when active, \(c\le y_x\le h\). With \(r=x/h\)
+its derivative in \(h\) is
+\[
+ \frac{1-r^2}{4}+\frac{cx(2-h^2-x^2)}{4h^2}
+ \ \in\ \left[0,\frac{1-r^2+2r}{4}\right]\subseteq[0,1/2].
+\]
+The last derivative is \((1-r^2)/2\), proving sensitivity by continuity.
+
+\sectionhead{2. Bounds for an arbitrary ability profile}
+Index abilities in decreasing order \(h_1=M,\ldots,h_n=a_1\) in this
+section. Define \(L\) using any \(1\le m\le q\). Start at \(v=0\)
+and perform the updates
+\[
+ v\ \longleftarrow\ v+\tfrac14(h_j^2-v)(1-v)
+  \quad(j=m,m-1,\ldots,2),\qquad L=\frac{M^2+v}{2M}.
+\]
+ADO necessarily observes its first \(q\) ballots. By Section 1 we can
+omit all but the last \(m\) of these for a lower bound. Abilities
+increase along this segment, so the incoming magnitude never exceeds the
+next ability. The denominator in \eqref{lg7-variance} is at most \(4(1-x^2)\).
+Consequently the conditional second moment is at least the update at
+\(v=x^2\). This update is increasing and convex in \(v\in[0,1]\),
+with derivative \(1-(1+h_j^2-2v)/4\). Jensen's inequality gives the recursion
+for the unconditional second moment. The final observation of \(M\)
+now proves \(2\A-1\ge L\).
+
+For the upper bound allow all ballots to be observed. Take
+\(0\le b<M\), let \(f_b(x)=\max(b,x)\), and put
+\[
+ g_b(h)=(T_h f_b)(b)-b
+ =\begin{cases}
+ 0,&h\le b,\\
+ \displaystyle\max\left\{\frac{(h-b)^2}{2h},
+                  \frac{(h^2-b^2)(1-b^2)}{4h}\right\},&h>b .
+ \end{cases}
+\]
+The formula follows from the hinge calculation with \(c=x=b\).
+For \(x\le b\), \(T_h f_b(x)\le b+g_b(h)\).
+For \(b\le x\le M\) use the chord to \((M,M)\). Both ranges give
+\[
+ M-T_h f_b(x)\ge
+ \left(1-\frac{g_b(h)}{M-b}\right)(M-f_b(x)).
+\]
+Every factor is nonnegative. Iteration in any fixed order gives
+\begin{equation}\label{lg7-prod}
+ 2\op-1\le U_b=M-(M-b)\prod_{j=1}^n
+          \left(1-\frac{g_b(h_j)}{M-b}\right).
+\end{equation}
+A second bound, using \(e(x)=x\), is
+\begin{equation}\label{lg7-cap}
+ 2\op-1\le V_b=(T_b^n e)(0)+\tfrac12\sum_j\pos{h_j-b}.
+\end{equation}
+Indeed, cap every ability at \(b\) and use the sensitivity estimate one
+ballot at a time. The operators preceding the changed ballot average
+the pointwise error. Increasing all capped abilities to \(b\) gives the
+display. For \(b=0\) take the limit. Hence for any upper bound \(U\)
+from these estimates the two profile losses are at most
+\[
+ \frac{U-L}{2},\qquad \frac{U-L}{1+U}.
+\]
+Both expressions increase in \(U\). No optimal-order conjecture enters.
+
+\sectionhead{3. Certifying the uniform bounds}
+The file \texttt{general.cpp} uses only signed integer arithmetic.
+Take \(m=\min(q,10)\) and enclose the first \(m\) decreasing abilities
+in a box with decreasing lower and upper corners \(\ell,u\).
+The lower recursion at \(\ell\) is valid because the updates increase
+in ability, and \(M/2+v/(2M)\) increases for \(M^2\ge v\).
+Use zero if \(\ell_1=0\). For the upper bounds enlarge the first \(m\)
+abilities to \(u\) and all others to \(u_m\). This is valid for the
+unstopped value by Section 1. The upper bound \(M\) then uses \(u_1\).
+For \(m<10\) there are \(m-1\) remaining voters. For \(m=10\) use
+only \eqref{lg7-prod} with \(b\ge u_{10}\), or \(u_1\) itself. Every
+additional factor is one, simultaneously covering all odd \(n\ge19\).
+
+\paragraph{Arithmetic.}
+Numbers have denominator \(2^{26}\). The lower recursion rounds
+squares and nonnegative increments down. For \eqref{lg7-prod} the two
+expressions for \(g_b\) round up, with \(b^2\) rounded down in
+\(1-b^2\). Starting at \(u_1-b\), round each product with the next
+factor down. Subtracting the result from \(u_1\) gives an upper bound.
+A test can be abandoned early when even the partial product fails.
+
+For \eqref{lg7-cap} round a selected \(u_i\) up to a multiple of \(1/512\)
+to choose \(b\). Compute \(T_b^r e\) at the multiples of \(1/4096\)
+starting from \(e\). On copying the value is \(x\). On activity round
+both outgoing magnitudes up to grid points using lower denominators,
+capping at one. This preserves an upper bound by monotonicity of the
+true continuation. If the resulting upper values are \(C,D\) on
+confirmation and dissent, respectively, replace \(C\) by \(\max(C,D)\).
+Then the weighted average increases in the confirmation probability,
+so round that probability and the final average up. This proves the
+table by induction. All products fit signed 64-bit integers, since the
+largest scale is \(2^{26}\), the grid is smaller, and even \(1000\cdot
+(2^{26})^2<2^{63}\).
+
+\paragraph{Coverage.}
+Accept only if \(1000(U-L)<150\) and
+\(1000(U-L)<85(1+U)\) in real units.
+Otherwise bisect a coordinate. Raising its lower endpoint also raises
+all preceding lower endpoints as needed. Lowering an upper endpoint
+similarly lowers subsequent ones. These operations preserve every
+ordered tuple in at least one child. The verified counts are
+\[
+\begin{array}{c|rrrrrr}
+ n&9&11&13&15&17&\ge19\\ \hline
+ \text{nodes}&45\,543&172\,575&748\,453&2\,453\,605&5\,661\,111&9\,175\,705\\
+ \text{depth}&31&33&38&42&46&48
+\end{array}
+\]
+The strict tests imply the stated non-strict bounds after taking suprema.
+
+\sectionhead{4. Lower bounds for every larger jury}
+Select \(m\le q\) voters of fixed positive abilities. Compare the
+increasing order of these \(m\) voters, with unstopped expected final
+magnitude \(A\), against a permutation with value \(C>A\).
+Then for \emph{every} odd \(n\ge2m-1\),
+\begin{equation}\label{lg7-padding}
+ \Delta_n\ge(C-A)/2,\qquad \delta_n\ge(C-A)/(1+C).
+\end{equation}
+Indeed, choose the other \(n-m\) voters below \(\varepsilon\).
+ADO places \(q-m\) of them first, then the selected voters in increasing
+order, followed by the remaining weak voters. The starting magnitude
+for the selected voters is at most \(\varepsilon\). Section 1 bounds
+the increase over \(A\) through position \(q\) by \(\varepsilon\).
+The tail can raise the magnitude by at most another \(\varepsilon\),
+since it copies above that threshold and cannot exceed it from below.
+The rival opens with its chosen permutation, whose \(m\) votes must
+all be observed. Further ballots can only raise its expected magnitude.
+Let \(\varepsilon\) tend to zero. Tied positive abilities in the selected
+group are also permissible for this limit. At a switching equality
+the disappearing branch has zero probability, so the finite trees
+are continuous there. Perturb the selected abilities in rank order.
+
+\paragraph{Five to sixteen selected voters.}
+Take \(m-1\) abilities equal to \(b\) and a single \(M>b\).
+The rival places \(i\) of the \(b\)-voters before \(M\) and the rest
+after it. The table gives strict lower bounds for every odd \(n\)
+at or above the indicated threshold. Both loss columns are in
+millionths of a probability or ratio, respectively.
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+\(n\ge\)&\(m\)&\(i\)&\(10^4 b\)&\(10^4 M\)&\(10^6\Delta_n>\)&\(10^6\delta_n>\)\\
+\midrule
+9&5&3&3109&3907&1310&2046\\
+11&6&4&3531&4585&2381&3566\\
+13&7&5&3761&4980&3279&4787\\
+15&8&5&3491&4881&4103&6040\\
+17&9&6&3695&5219&5237&7550\\
+19&10&6&3580&5205&6200&8953\\
+23&12&8&3770&5600&8252&11648\\
+27&14&9&3780&5710&10164&14243\\
+31&16&10&3800&5780&11806&16451\\
+\bottomrule
+\end{tabular}
+\end{center}
+The routine \texttt{grid} in \texttt{families.py} evaluates both trees
+with integers in units of \(10^{-16}\). Round outgoing magnitudes up
+for \(A\) and down for \(C\), using monotonicity of the true continuation.
+At each node enclose the confirmation probability between its two
+grid neighbors. The average is affine in this probability, so use the
+larger endpoint evaluation for the upper bound and the smaller for the
+lower bound. Round the average in the same direction. This inductive
+enclosure gives the displayed strict comparisons in \eqref{lg7-padding}.
+
+\sectionhead{5. Repeated opportunities to recover information}
+Among the selected voters let there be \(j\) leaders of increasing
+abilities \(H=(h_1,\ldots,h_j)\), with all other selected voters of
+ability \(b<h_1\). In increasing order the magnitude before the leaders
+is at most \(b\). Thus an upper bound for \(A\) is
+\[
+ \overline A=(T_{h_1}\cdots T_{h_j}e)(b),\qquad e(x)=x.
+\]
+The rival retains the leaders' order and places \(r_0\) of the
+\(b\)-voters before them, \(r_i\) between leaders \(i\) and \(i+1\),
+and \(r_j\) after them. A dissent by a leader can reduce the public
+magnitude below \(b\). An intervening block can then increase the
+expected magnitude before the next leader votes.
+
+Put \(\gamma=(3+b^2)/4\). At \(x<b\), \eqref{lg7-variance} gives an
+increase of at least \((b^2-x^2)(1-b^2)/4\) in the second moment,
+and the outgoing magnitude remains below \(b\).
+Hence after \(r-1\) such votes the expected deficit in squared
+magnitude is at most \((b^2-x^2)\gamma^{r-1}\).
+Using the exact mean for the last ballot gives the lower bound
+\[
+ R_r(x)=\begin{cases}
+ b-(b^2-x^2)\gamma^{r-1}/(2b),&x<b,\\
+ x,&x\ge b
+ \end{cases}
+ \quad(r\ge1),\qquad P_r f=f\circ R_r .
+\]
+For increasing convex \(f\), Jensen's inequality yields \(T_b^r f\ge P_r f\).
+The map \(R_r\) is increasing and convex since its left slope at \(b\)
+is \(\gamma^{r-1}\le1\). Applying the replacements successively gives
+\[
+ C\ge \underline C=(P_{r_0}T_{h_1}P_{r_1}\cdots T_{h_j}P_{r_j}e)(0).
+\]
+Use \(\overline A,\underline C\) in \eqref{lg7-padding} with
+\(m=j+\sum_i r_i\). The following rational comparisons use
+\texttt{blocks} in \texttt{families.py}.
+\begin{center}\small
+\begin{tabular}{@{}rllrr@{}}
+\toprule
+\(n\ge\)&\((r_0,\ldots,r_j)\)&\(10^4(b,H)\)&\(10^6\Delta_n>\)&\(10^6\delta_n>\)\\
+\midrule
+39&(12,7)&(3412,5440)&12022&17137\\
+59&(17,12)&(3933,6160)&16369&22327\\
+79&(16,10,12)&(4006,5635,6517)&19292&25501\\
+99&(20,13,15)&(4183,5881,6737)&20617&26875\\
+159&(28,12,16,21)&(4317,5170,6232,7012)&21957&28037\\
+239&(32,24,29,32)&(4388,5338,6358,7106)&22402&28421\\
+399&(54,36,63,44)&(4406,5364,6382,7126)&22451&28448\\
+399&(54,36,63,44)&(3813,4506,5443,6297)&21918&29078\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the lower limits take \(j=3\), all \(r_i=\lfloor(q-3)/4\rfloor\)
+and pass to \(R_\infty(x)=\max(x,b)\).
+The two inputs \(10^5(b,H)=(44070,53650,63823,71267)\) and
+\((38129,45057,54425,62970)\) give the absolute and relative
+bounds in Theorem~\ref{lg7-all}, respectively.
+
+\sectionhead{6. Seven voters and two independent lower bounds}
+Use digits \(1,\ldots,7\) for increasing ranks. Theorem~\ref{sev:main}
+gives the following sufficient list,
+with ADO first,
+\[
+ \word{4567321},\quad\word{3567421},\quad\word{3467521},\quad
+ \word{4567231},\quad\word{4576321},\quad
+ \word{4675321},\quad\word{5674321},\quad\word{4576231}.
+\]
+When \(2M\ge3a_6\) the strongest votes fourth in every optimum.
+This is the only regional refinement used in the upper calculation.
+For fixed ADO accuracy, both \(v-\A\) and \(1-\A/v\) increase in
+\(v>0\), so both comparisons can use the same seven rivals.
+
+\begin{center}
+\begin{tabular}{@{}crr@{}}
+\toprule
+ & Absolute-loss example & Relative-loss example\\
+ & \(10^{17} a_i\) & \(10^{17}a_i\)\\
+\midrule
+1&24461795796894415&17680152253007004\\
+2&24461795796894416&17680152253007005\\
+3&31504822034336904&21350101748986276\\
+4&45643764659344734&36535052863218539\\
+5&45643764659344735&36535052863218540\\
+6&45643764659344736&36535052863218541\\
+7&57051196304218833&47351859933978079\\
+\midrule
+\(\A\)&.698390568120367915&.660800230743080804\\
+\(\op\)&.699421274223182124&.661810794668565395\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two accuracies in each column are rounded down. At both strict
+profiles \word{3467521} uniquely wins over all \(5\,040\) orders.
+The word starts with the third weakest voter and saves the fifth
+weakest for the first position after the strongest. ADO saves the
+third weakest for that position.
+
+\paragraph{Independent likelihood computation.}
+The file \texttt{witness.py} starts with joint state and history
+probabilities \(P=Q=1/2\). Given the next ability \(h\), put
+\(z=\max(-1,\min(1,(Q-P)/(h(P+Q))))\). On a positive vote replace
+\(P,Q\) by
+\[
+ P(1-z)(2+h(1+z))/4,\qquad Q(1-z)(2-h(1+z))/4.
+\]
+On a negative vote use the complementary conditional probabilities.
+At the fourth vote for either side return the joint mass of that side.
+Bounds use integer endpoints in units of \(10^{-85}\). The threshold
+decreases in \(P\) and increases in \(Q\). Both positive-vote probabilities
+decrease in \(z\). For an undefined endpoint ratio the full probability
+range suffices. The program encloses each leaf, sums the bounds and
+checks that both endpoints give the same floor in units of \(10^{-40}\).
+The strict comparisons and the lower bounds in Theorem~\ref{lg7-main}
+use these enclosures, independently of the eight-order theorem.
+
+\sectionhead{7. Seven-voter upper bounds by finite differences}
+Normalize all abilities and magnitudes by \(M\), and write \(t=M^2\).
+In the formulas of Section 1 replace \(D_s\) by \(2+ts(h-s)\).
+When the next ability is \(h\), the increment in twice the expected
+normalized magnitude is \(\phi(h,x)=\pos{h-x}^2/h\).
+The score \(4\rho\) equals two plus \(M\) times twice the expected
+terminal normalized magnitude.
+
+The first two abilities \(u,v\) increase. The first ballot may be fixed
+positive by symmetry. After the second, the two branches have incoming
+magnitudes \(x=y_{u/2}\) and \(x=y_{-u/2}\), respectively, using \(h=v\).
+If the strongest votes third, twice the expected magnitude at that
+vote is \(1+x^2\). Add the expected \(\phi\) gains at live positions
+four through seven. If the strongest votes fourth, denote the third
+ability by \(z\). Twice the expected magnitude at vote four given \(x\) is
+\[
+ 1+w+\frac{Ag}{4-t^2wr},\qquad
+ w=x^2,\quad A=z^2-w,\quad g=1-tw,\quad r=A/g .
+\]
+This is the normalized form of \eqref{lg7-variance}, followed by the
+strongest vote. Here \(x\le z\) and \(0\le r\le1\).
+Add the live gains at positions five through seven. No verdict
+can precede position four. In both recursions the current favorite has
+\(i\) votes out of \(j\). Confirmation gives its side \(i+1\) votes,
+dissent gives the new favorite \(j+1-i\). A branch ends on reaching four.
+
+\paragraph{Enclosing a whole box.}
+The program \texttt{global.cpp} uses the six normalized smaller
+abilities and \(M\) in the unit cube. For center \(c\), put
+\(\partial f=f(x)-f(c)\) in this section, with subscript \(0\)
+indicating evaluation at \(c\). These are finite differences.
+The program bounds each score by a center interval and seven interval
+coefficients multiplying the coordinate differences. For products
+use \(\partial(ab)=a\partial b+b_0\partial a\). For a quotient use
+\[
+ \partial(a/b)=\frac{\partial a-(a/b)_0\partial b}{b}.
+\]
+For example, with \(d=(4-t^2wr)^{-1}\) and \(V=Agd\), these rules give
+\begin{align*}
+ \partial V&=d\big[g_0\partial A+A\partial g+
+ V_0\{(t+t_0)wr\,\partial t+t_0^2r\,\partial w+
+ t_0^2w_0\partial r\}\big],\\
+ \partial r&=(\partial A-r_0\partial g)/g,\quad
+ \partial g=-w\partial t-t_0\partial w,\quad
+ \partial A=(z+z_0)\partial z-\partial w .
+\end{align*}
+This supplies the coefficients in the routine \texttt{second}.
+No differentiability at a switching threshold is required.
+
+\sectionhead{8. Ballot coefficients and switching equalities}
+On an active ballot put \(s=\pm x\), \(r=s/h\),
+\(D=2+ts(h-s)\), \(p=(1+r)D/4\), \(y=(h+s)/D\).
+If \(F\) represents gains on the succeeding subtree, the same rules give
+\begin{align*}
+ \partial D&=s(h-s)\partial t+t_0s\partial h+
+                      t_0(h_0-s-s_0)\partial s,\\
+ \partial p&=\tfrac14\left((1+r)\partial D+
+                  D_0(\partial s-r\partial h)/h_0\right),\\
+ p\,\partial y&=\tfrac14(1+r)
+               \left(\partial h+\partial s-y_0\partial D\right),\\
+ \partial(pF)&=F_0\partial p+p\,\partial F .
+\end{align*}
+The coefficient of \(\partial y\) in the last line uses the third identity.
+At ballot two the probabilities sum to one. Thus the probability
+term is the difference of the two center continuations times
+\(\partial p_+\). If the lower endpoint of the second ability is
+zero, the code instead bounds that term directly with the interval
+\(p_+-p_{+,0}\). It then adds the term multiplied by \(M\) to the
+center enclosure. All actual abilities are strictly positive.
+
+\paragraph{Copying.}
+In the active formula substitute \(x'=\min(x,h)=h-\pos{h-x}\).
+On copying this gives confirmation with probability one and magnitude
+\(h\). Restore the actual magnitude by adding \(\pos{x-h}\) to the
+confirmation magnitude. This correction can be omitted whenever
+later abilities are at most \(h\), since then both magnitudes give
+zero subsequent gain. Among the eight words only a fifth ballot
+followed by a stronger sixth ballot can need this correction after
+the strongest. Before the strongest the opening abilities increase.
+
+For \(a=h-x\), write \(\partial(a_+)=\lambda\partial a\). The secant
+slope is zero or one if both arguments are on the same side, and
+lies in \([0,1]\) across zero. For \(a_0>0>a\) it is
+\(a_0/(a_0-a)\), and for \(a>0>a_0\) it is \(a/(a-a_0)\).
+The extreme opposite endpoint gives the outer bound in each case.
+Hence \(\partial x'=\lambda\partial x+(1-\lambda)\partial h\).
+With \(e=1-x'/h\), the identity
+\[
+ \partial\phi=(e+e_0)(\partial h-\partial x')-ee_0\partial h
+\]
+follows by expanding \((h-x')^2/h\). This also handles exact equality.
+
+\paragraph{Ranges.}
+For \(0\le x\le h\le1\), \(y_x\) increases in \(x,h\) and decreases
+in \(t\), while \(y_{-x}\) decreases in \(x\) and increases in \(h,t\).
+Indeed the numerators of the derivatives with respect to \(s,h,t\)
+are \(2-t(h^2-2hs-s^2),\,2-2ts^2,\,-s(h^2-s^2)\), respectively,
+over \(D^2\). Thus the end values used by \texttt{Vote} enclose
+all magnitudes. In particular \(y_x\le(h+x)/2\), \(y_{-x}\le h/2\).
+The input through ballot six is at most \(31/32\), so
+\(D\ge2-(31/32)(63/32)>0.04\).
+
+\sectionhead{9. Coverage, rounding and reproduction}
+Let \(Y=4\rho_\pi\) for one rival and \(X=4\A\). For the upper
+endpoints \(\alpha,\beta\) in Theorem~\ref{lg7-main}, bound
+\[
+ Y-X-4\alpha,\qquad Y-X-\beta Y .
+\]
+The program reduces both target decimals by \(10^{-14}\), leaving
+more than sufficient room for their binary conversion.
+For each expression, if a nonnegative \(\eta\) is chosen for
+normalized coordinates \(i<j\), adding \(\eta(x_j-x_i)\) can only
+increase the expression. In the center representation this adds
+\(\eta(c_j-c_i)\) to the constant and subtracts and adds \(\eta\)
+to the respective coefficients. This explains the ordered-coordinate
+adjustment before summing the interval bounds.
+If both upper endpoints are nonpositive the box is complete.
+Otherwise the program bisects one coordinate and preserves order
+as in Section 3, now in increasing rank. The scale \(M\) varies
+independently. When \(a_6/M<0.66\), the strongest-third rivals can
+be omitted by the seven-voter theorem. The origin and tied faces
+may lie in enclosing boxes. Only the strict domain is needed.
+
+\paragraph{Floating-point enclosure.}
+Run in IEEE binary64 round-to-nearest with contraction and fast math
+disabled. Each ordinary interval operation with computed endpoints
+\(l,r\) expands them by \(2^{-51}(1+\max(|l|,|r|))\) on both sides.
+For a normal endpoint the error of an elementary rounded operation is
+at most \(2^{-53}\) times its exact magnitude. Equivalently it is at
+most \(2^{-53}/(1-2^{-53})\) times its rounded magnitude.
+The expansion is at least four units of this relative scale before
+rounding the expansion itself. Its relative computation error is
+at most \(2^{-53}\) for the addition to one, and the last outward
+addition or subtraction costs at most one further rounding error.
+The absolute part covers subnormal results. Minima, maxima, sign
+changes and intersections with proved ranges need no padding.
+The program stops on failed range or denominator checks and on
+an unresolved terminal box.
+
+\paragraph{Reproduction.}
+From the directory containing the source files, use
+\begin{verbatim}
+python3 witness.py
+python3 families.py
+c++ -O3 -std=c++17 general.cpp -o general
+./general
+c++ -O3 -std=c++17 -fno-fast-math -ffp-contract=off global.cpp -o global
+./global 6
+\end{verbatim}
+The last argument selects the thread count. The accompanying
+verification record gives the completed counts. The finite checks
+certify the displayed inequalities. Numerical optimization only
+suggested the examples. No claim of exact symbolic optimization or
+formal proof is made.
+\par\endgroup

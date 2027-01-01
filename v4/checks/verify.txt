@@ -1,0 +1,1 @@
+[PASS] 5101 adversarial vectors × 58 rivals, 778 exact comparisons including 6 full permutation scans, posterior identity

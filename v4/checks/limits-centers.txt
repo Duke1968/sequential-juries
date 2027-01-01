@@ -1,0 +1,3 @@
+[PASS] absolute loss 0.0224588564681559487972 gradient norm 9.176e-23 minimum eigenvalues 0.1685371 0.4794621
+[PASS] relative loss 0.02907906462235683038727 gradient norm 1.58e-22 minimum eigenvalues 0.1805108 0.5643754
+[PASS] 100 terminal-tie perturbations with weak voters before and after the core

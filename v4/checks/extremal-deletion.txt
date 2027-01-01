@@ -1,0 +1,2 @@
+[PASS] five-leader losses exceed 0.0168053 and 0.0189838
+[PASS] every replacement floor and all 24 orders 3852 intervals visited
