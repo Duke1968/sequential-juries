@@ -2,7 +2,11 @@
 
 [Donglei Du](https://orcid.org/0000-0003-0111-8572) · Faculty of Management, University of New Brunswick
 
-**[Version 4.0.0](v4/)** · [Manuscript](v4/main.pdf) · [arXiv source](v4/arxiv-submission.zip) · [Proof and replay guide](v4/source/anc/verification.md) · [Claim index](v4/source/anc/claims.tsv)
+**[Manuscript v4.0.1](manuscript/v4.0.1/)** · [PDF](manuscript/v4.0.1/main.pdf) · [arXiv source](manuscript/v4.0.1/arxiv-submission.zip) · [Proof and replay guide](v4/source/anc/verification.md) · [Claim index](v4/source/anc/claims.tsv)
+
+For the verification software and certificates, cite Donglei Du (2027), *Optimal Voting Orders in Sequential Juries under Honest and Strategic Voting*, version 4.0.0, Zenodo. [DOI 10.5281/zenodo.25870396](https://doi.org/10.5281/zenodo.25870396).
+
+Manuscript v4.0.1 adds this citation on pp. 312–313. The [original v4.0.0 release](https://github.com/Duke1968/sequential-juries/releases/tag/v4.0.0) preserves the earlier paper, source and proof materials.
 
 The paper compares honest ballots, strategic increasing thresholds and arbitrary measurable binary rules. At five voters the strategic models have the same 64 minimum candidate families, yet their optimal orders can be disjoint. The paper also gives honest-order results through nine voters and absolute and relative guarantees for ascending–descending order (ADO).
 

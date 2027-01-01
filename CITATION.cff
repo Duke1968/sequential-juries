@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Please cite the manuscript and name the release used for any computational results."
-type: dataset
+message: "Please cite the manuscript and identify the v4.0.0 verification software by https://doi.org/10.5281/zenodo.25870396."
+type: software
 title: "Optimal Voting Orders in Sequential Juries under Honest and Strategic Voting"
 authors:
   - family-names: Du
@@ -8,8 +8,9 @@ authors:
     affiliation: "Faculty of Management, University of New Brunswick"
     orcid: "https://orcid.org/0000-0003-0111-8572"
 version: "4.0.0"
+doi: "10.5281/zenodo.25870396"
 repository-code: "https://github.com/Duke1968/sequential-juries"
-url: "https://github.com/Duke1968/sequential-juries/tree/v4.0.0/v4"
+url: "https://doi.org/10.5281/zenodo.25870396"
 preferred-citation:
   type: manuscript
   title: "Optimal Voting Orders in Sequential Juries under Honest and Strategic Voting"
@@ -17,4 +18,5 @@ preferred-citation:
     - family-names: Du
       given-names: Donglei
       orcid: "https://orcid.org/0000-0003-0111-8572"
-  url: "https://github.com/Duke1968/sequential-juries/blob/v4.0.0/v4/main.pdf"
+  version: "4.0.1"
+  url: "https://github.com/Duke1968/sequential-juries/blob/main/manuscript/v4.0.1/main.pdf"
