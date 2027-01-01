@@ -18,6 +18,8 @@ For exact earlier editions see [v1.0.0](https://github.com/Duke1968/sequential-j
 
 ## Archived guide to the honest-voting edition
 
+The [v3.0.2 Zenodo snapshot](https://doi.org/10.5281/zenodo.25759949) preserves the same source commit as [v3.0.1](https://github.com/Duke1968/sequential-juries/releases/tag/v3.0.1), which hosts the original release assets. Use the v4.0.0 DOI above for the current manuscript.
+
 **Version 3.0.1.** All 351 routes passed the [independent audit](audit/README.md). The corrections to Lemma 2.3 and Section 11 preserve all theorem statements. The updated replay script excludes only CPU times from the comparison.
 
 [Donglei Du](https://orcid.org/0000-0003-0111-8572) · Faculty of Management, University of New Brunswick
